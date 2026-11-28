@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-29T05:10:10+09:00",
+ "built": "2026-11-29T06:24:43+09:00",
  "prev": "/2026/11/28/",
  "next": null,
  "alerts": [
@@ -285,7 +285,7 @@
     "url": "https://x.com/ANA_flight_info/status/2126234572111442101"
    },
    {
-    "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Ishuty、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
    }
   ],
@@ -383,7 +383,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf"
     },
     {
-     "label": "写真:miyuki、CC BY-SA 2.1 jp(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:miyuki、CC BY-SA 2.1 jp",
      "url": "https://commons.wikimedia.org/wiki/File:Hachij%C5%8Djima_Airport_01.jpg"
     }
    ],
@@ -477,7 +477,7 @@
      "url": "https://kokkai.ndl.go.jp/txt/107604339X00419751106/235"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -558,7 +558,7 @@
      "url": "https://x.com/HAT_info_8jo/status/2126598967517655222"
     },
     {
-     "label": "写真:Chihaya Sta、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Chihaya Sta、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Fuji_Dream_Airlines_JA08FJ_at_Nagoya_Airfield.jpg"
     }
    ],
