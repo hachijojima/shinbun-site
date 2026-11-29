@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-28T19:29:18+09:00",
+ "built": "2026-11-29T12:44:00+09:00",
  "prev": "/2026/11/23/",
  "next": "/2026/11/25/",
  "alerts": [
@@ -221,15 +221,40 @@
  "side": [],
  "shorts": [
   {
-   "headline": "くりぃむ雑学で八丈島の富士山",
+   "headline": "八丈島の富士山、撮影日は見えず",
    "body": [
-    "テレビ番組『日曜くりぃむ雑学』で、八丈島から見える富士山が扱われた。リードパークリゾート八丈島が22日、番組を見た人へのお礼を投稿した。",
-    "リードパークリゾート八丈島によると、撮影の日は富士山が見えなかった。真冬の空気が澄んだ日には、八丈島から富士山が見えることがあるという。"
+    "テレビ朝日系で22日に放送された『日曜くりぃむ雑学』のゴールデン特番で、八丈島から見える富士山が取り上げられた。三根のリードパークリゾート八丈島が同日、公式Xで番組を見た人にお礼を述べた。投稿によると、撮影の日は富士山が見えなかった。",
+    "特番は18時30分から19時50分まで放送された。TV LIFEの紹介記事によると、「シン雑学」のコーナーで、日本で最も遠くから富士山が見える建物を探した。番組は専門家と探索チームをつくり、衛星データをもとにした「富士山が見える場所マップ」を手がかりに、東西南北の候補地で実際に富士山が見えるかを確かめた。番組の見逃し配信はTVerにあり、樫立のあしたば加工工場はXで、八丈島の場面は「59分ごろから」と案内している。",
+    "同ホテルは投稿で、「真冬の空気がとても澄んだ日には、八丈島から富士山が見えることがあります」とも書いた。ホテルは公式サイトによると、八丈富士のふもとの太平洋を見渡す高台にある。富士山が見える範囲について、山と溪谷社のサイトは南の限界を八丈島としている。同社の山岳データベースは、明治期の地誌『伊豆七島志』の記述として、八丈富士の山頂から秋晴れの日に遠く駿河の富士山を望めるとの一節を引いている。両山頂の位置から本紙が計算すると、直線距離は約265キロになる。"
    ],
    "sources": [
     {
      "label": "リードパークリゾート八丈島",
      "url": "https://x.com/lidohotels8jo"
+    },
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2124472997407064121"
+    },
+    {
+     "label": "TV LIFE web",
+     "url": "https://www.tvlife.jp/variety/820492"
+    },
+    {
+     "label": "TVer 見逃し配信ページ",
+     "url": "https://tver.jp/episodes/epczre0l6m"
+    },
+    {
+     "label": "山と溪谷社 山と溪谷オンライン",
+     "url": "https://www.yamakei-online.com/special2/fuji_view_other.php"
+    },
+    {
+     "label": "山と溪谷社 山岳データベース",
+     "url": "https://www.yamakei-online.com/yamanavi/yama.php?yama_id=412"
+    },
+    {
+     "label": "リードパークリゾート八丈島 施設概要",
+     "url": "https://www.lidohotels.jp/park/outline.php"
     }
    ],
    "label": "文化",
@@ -245,7 +270,8 @@
     "caption": "リードパークリゾート八丈島",
     "credit": "",
     "file": "own/lido-park-2.jpg"
-   }
+   },
+   "edited": "2026-11-29T12:43:42+09:00"
   },
   {
    "headline": "Elicoさん、宿で朝食提供",
@@ -301,7 +327,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
     },
     {
-     "label": "写真:Kuldeepburjbhalaike、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kuldeepburjbhalaike、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg"
     }
    ],
