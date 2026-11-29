@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-27T22:58:55+09:00",
+ "built": "2026-11-30T04:46:11+09:00",
  "prev": "/2026/08/01/",
  "next": "/2026/08/03/",
  "alerts": [],
@@ -122,11 +122,12 @@
    }
   },
   {
-   "headline": "島民大学講座、今年も開催へ",
+   "headline": "島民大学講座に都立大学長",
    "body": [
-    "八丈町は1日、今年も八丈島民大学講座を開くと伝えた。テーマは宇宙と、運動と脳の関係。講師は東京都立大学の教員が務める。",
-    "広報はちじょう2024年8月号によると、第86回の講座は東京都立大学と共催で8月24日と25日に町役場内の商工会研修室で開いた。テーマは介護予防と東京の植物誌づくりで、受講は無料、オンラインでも受けられた。",
-    "2021年7月号によると、第80回は7月26日と27日に商工会研修室で開き、大気環境と子どもの貧困をテーマにした。"
+    "第90回八丈島民大学講座が22日と23日に三根公民館で開かれる。主催する八丈島文化協会の案内によると、講師は東京都立大学の2人だ。学長で天文学者の大橋隆哉氏が「ダークでブラックな宇宙」、同大学大学院の西島壮准教授が運動と脳の関係について講義する。八丈町は1日、Xで今年の開催を伝えた。",
+    "大橋氏は2021年4月に都立大の学長に就いた。科学研究費助成事業のデータベースによると、1990年代後半には同大学理学研究科の教授として、銀河や銀河団にある高温のガスをX線で観測する研究の代表者を務めた。",
+    "西島氏の演題は「最新の脳科学が明かすスポーツのすすめ～学力向上から認知症予防まで」。専門はスポーツ神経科学と運動生理学で、所属は人間健康科学研究科だ。科研費のデータベースによると、2022年度からは、運動が記憶をつかさどる脳の海馬の働きを高める仕組みを研究している。",
+    "文化協会によると、都立大と共催する回はインターネットでも配信され、島外からも受講できる。島民大学講座はほぼ半年ごとに開かれている。文化協会の一覧では、昨夏の第88回が「地域資源としての音・音楽」と「ＡＩの進化とともに生きる」、今年2月の第89回がくさやをテーマにした。"
    ],
    "sources": [
     {
@@ -134,12 +135,28 @@
      "url": "https://x.com/hachijomachi/status/2083341950481228280"
     },
     {
-     "label": "広報はちじょう2021年7月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23130330/hachijo2107.pdf"
+     "label": "八丈島文化協会「八丈島民大学講座」",
+     "url": "https://8jobunka.jimdofree.com/%E4%B8%BB%E5%82%AC%E4%BA%8B%E6%A5%AD/%E5%85%AB%E4%B8%88%E5%B3%B6%E6%B0%91%E5%A4%A7%E5%AD%A6%E8%AC%9B%E5%BA%A7/"
     },
     {
-     "label": "広報はちじょう2024年8月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121923/hachijo2408.pdf"
+     "label": "東京都立大学 学長就任の発表 2021年1月",
+     "url": "https://kyodonewsprwire.jp/prwfile/release/M102495/202101260171/_prw_PR1fl_jEFCDkXs.pdf"
+    },
+    {
+     "label": "KAKEN 研究課題08404010",
+     "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-08404010"
+    },
+    {
+     "label": "東京都立大学 教員紹介 西島壮",
+     "url": "https://www.tmu.ac.jp/stafflist/data/na/681.html"
+    },
+    {
+     "label": "KAKEN 研究課題22K11528",
+     "url": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-22K11528"
+    },
+    {
+     "label": "広報はちじょう2026年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
     }
    ],
    "label": "教育",
@@ -148,14 +165,15 @@
    "id": "5a24e2",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/5a24e2.jpg?v=0188cb",
-    "og": "/img/kiji/5a24e2-og.jpg?v=0188cb",
-    "s": "/img/kiji/5a24e2-s.jpg?v=0188cb",
-    "m": "/img/kiji/5a24e2-m.jpg?v=0188cb",
-    "caption": "八丈町商工会の研修室",
+    "src": "/img/kiji/5a24e2.jpg?v=c49d7c",
+    "og": "/img/kiji/5a24e2-og.jpg?v=c49d7c",
+    "s": "/img/kiji/5a24e2-s.jpg?v=c49d7c",
+    "m": "/img/kiji/5a24e2-m.jpg?v=c49d7c",
+    "caption": "八丈町三根出張所・三根公民館",
     "credit": "",
-    "file": "own/shokokai-kenshu-1.jpg"
-   }
+    "file": "own/mitsune-shucchojo-1.jpg"
+   },
+   "edited": "2026-11-30T04:45:54+09:00"
   },
   {
    "headline": "八丈島乳業が工場のパート募集",
