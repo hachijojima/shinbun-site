@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-28T19:23:42+09:00",
+ "built": "2026-11-30T16:43:47+09:00",
  "prev": "/2026/09/23/",
  "next": "/2026/09/25/",
  "alerts": [],
@@ -121,7 +121,7 @@
      "url": "https://www.hb-nippon.com/games/47934"
     },
     {
-     "label": "写真:小石川人晃、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:小石川人晃、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Takahagi_City_Baseball_Stadium_04.jpg"
     }
    ],
@@ -174,16 +174,32 @@
    }
   },
   {
-   "headline": "花の会、27日に笑いヨガ講座",
+   "headline": "笑いヨガ講座、申込25日まで",
    "body": [
-    "NPO法人八丈島花の会は27日、東京から講師を招き、「笑いヨガ」の体験講座を開く。申込の締め切りを25日まで延ばした。",
-    "同会によると、島内でさまざまな催しがあり、参加者は少なめという。興味のある人は同会に連絡するよう呼びかけている。",
-    "笑いヨガをめぐっては、同会が2024年6月4日、教室の開催を案内した。会員の知り合いで元島の学校の先生が主催し、会場は富士見公会堂、時間は午後だった。今月11日には、参加を希望する人は連絡するよう呼びかけていた。"
+    "NPO法人八丈島花の会は27日13時30分から15時まで、三根の富士見地区公会堂で「笑いヨガ」の体験講座を開く。東京から講師を招き、参加費は500円。申し込みの締め切りは、案内チラシでは20日としていたが、25日まで延ばした。23日朝、同会がXで告知した。",
+    "講師は二胡桃子さん。チラシは「EQ（一休）スマイル」の代表と紹介し、「北区赤羽で仲間と笑って13年」と記している。笑いヨガは笑いの体操とヨガの呼吸法を組み合わせた健康法で、チラシは「誰でも簡単にできる」と説明している。動きやすい服装で、飲み物とタオルを持って行く。1人でも友人と一緒でも参加できる。",
+    "花の会は大賀郷に事務所を置き、認知症や障害があっても安心して暮らせる「地域共生の町」を目指している。定款では、地域での勉強会や講演会を事業の一つに掲げている。今回の講座について同会は、島内でさまざまな催しがあるため参加者は少なめだとしている。申し込みは花の会、電話2-0095。"
    ],
    "sources": [
     {
      "label": "八丈島花の会",
      "url": "https://x.com/8johana2417/status/2102509103834882165"
+    },
+    {
+     "label": "八丈町地域公会堂条例",
+     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000333.html"
+    },
+    {
+     "label": "八丈町 富士見地区公会堂の施設案内",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/kouhou/k-shisetsu-annai/fchikuko/"
+    },
+    {
+     "label": "東京都 NPO法人八丈島花の会の定款",
+     "url": "https://www.seikatubunka.metro.tokyo.lg.jp/houjin/npo_houjin/list/ledger/0014508/14508-SNS-I1708474431060.pdf"
+    },
+    {
+     "label": "写真:Stephen and Helen Jones from England、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Laughter_Yoga_-_WOMAD_2023_(53091100382).jpg"
     }
    ],
    "label": "くらし",
@@ -192,14 +208,15 @@
    "id": "da4755",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/da4755.jpg?v=4581e7",
-    "og": "/img/kiji/da4755-og.jpg?v=4581e7",
-    "s": "/img/kiji/da4755-s.jpg?v=4581e7",
-    "m": "/img/kiji/da4755-m.jpg?v=4581e7",
-    "caption": "ヨガの教室",
+    "src": "/img/kiji/da4755.jpg?v=ce70e8",
+    "og": "/img/kiji/da4755-og.jpg?v=ce70e8",
+    "s": "/img/kiji/da4755-s.jpg?v=ce70e8",
+    "m": "/img/kiji/da4755-m.jpg?v=ce70e8",
+    "caption": "資料写真:屋外で行われた笑いヨガ(WOMAD 2023、英国。八丈島での講座とは関係しない)",
     "credit": "",
-    "file": "ac/24810485.jpg"
-   }
+    "file": "commons/Laughter_Yoga_-_WOMAD_2023__53091100382_.jpg"
+   },
+   "edited": "2026-11-30T16:43:16+09:00"
   },
   {
    "headline": "ゆーゆー牧場、搾乳時間を通常に",
