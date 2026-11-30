@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-28T17:09:47+09:00",
+ "built": "2026-11-30T12:45:26+09:00",
  "prev": "/2026/08/08/",
  "next": "/2026/08/10/",
  "alerts": [],
@@ -118,10 +118,13 @@
  "side": [],
  "shorts": [
   {
-   "headline": "空港駐車場、夏の混雑で協力依頼",
+   "headline": "空港駐車場、増設後も満車相次ぐ",
    "body": [
-    "八丈島空港ターミナルビルは7日、夏季の混雑期間中の八丈島空港の駐車場について、混雑緩和への協力を利用者に求めた。対象の期間は示されていない。",
-    "広報はちじょう2023年12月号によると、八丈町は年末年始の混雑時に長期駐車を控えるよう呼びかけた。送迎は乗り合わせや短時間での利用にするよう求めた。2024年12月号も、駐車場が満車になると利用できなくなるとして同じ協力を求め、停車帯への駐車は禁止と案内した。2024年5月号にも、混雑緩和への協力依頼が載っている。"
+    "八丈島空港ターミナルビルは7日、夏の混雑期間中の八丈島空港駐車場について、混雑を和らげるための協力をXで求めた。この駐車場は、東京都が2022年度に駐車台数を約150台増やす改修をした。しかし改修の後も、年末年始や大型連休には満車やほぼ満車が繰り返し告知されている。",
+    "7日の投稿は12時15分と12時18分の2回で、本文は協力を求める短い文だけだった。対象の期間は書かれていない。同社は都の指定管理者として空港を管理している。都港湾局の空港指定管理者評価委員会の資料によると、業務には利用者への指導や、駐車場を含む施設の維持管理が含まれる。同社は2023年から毎年、大型連休と夏、年末年始の前に同じような呼びかけを出している。2023年と24年の夏は5回に分けて投稿し、満車になる場合があるとして乗り合わせや公共交通機関の利用を求めた。あわせて、枠の外への駐停車をしないよう伝えた。",
+    "八丈支庁の広報紙「支庁の風」2022年1月号によると、支庁港湾課は2021年11月から23年3月末までの予定で、ターミナル駐車場の駐車台数を増やす改修工事を始めた。完成すると今より約150台増えるため、「繁忙期においても駐車場が利用しやすくなる」と説明していた。東側の三根側は22年3月末に完成した。西側の大賀郷側はその後、6月末まで閉鎖して工事を続けた。23年3月号では、その年度の事業として「駐車スペース増設のため、空港ターミナル駐車場の改修を行いました」と報告している。",
+    "ただ、空港管理事務所がXで知らせてきた空き状況を見ると、改修後も繁忙期の不足は解消していない。2023年12月29日14時に全区域が満車となり、30日と31日の朝、24年1月2日の朝も「ほぼ満車」だった。25年1月1日14時は三根側が満車で、中央は残り6台、大賀郷側は残り1台だった。25年12月30日は9時の時点で三根側の残りが4台、中央が8台、大賀郷側が11台となり、17時30分には全区域が満車になった。今年の大型連休中の5月3日9時にも、三根側は残り0台だった。",
+    "八丈町の広報はちじょう2024年12月号も、満車になると駐車場を使えなくなるとして、長期駐車を控え、送迎は乗り合わせて短時間で済ませるよう求めた。停車帯への駐車も禁じている。空港管理事務所は2025年4月1日、駐車場中央のモニュメント付近に優先駐車区画を設けた。三根側にある車椅子使用者用の駐車区画とあわせて使うよう案内している。"
    ],
    "sources": [
     {
@@ -129,16 +132,32 @@
      "url": "https://x.com/HAT_info_8jo/status/2085566190248989029"
     },
     {
-     "label": "広報はちじょう2024年5月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121946/hachijo2405.pdf"
+     "label": "東京都八丈支庁「支庁の風」2022年1月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/kaze/220101.pdf"
     },
     {
-     "label": "広報はちじょう2023年12月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23122719/hachijo2312.pdf"
+     "label": "東京都八丈支庁「支庁の風」2022年5月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4600_a-220501"
     },
     {
-     "label": "広報はちじょう2024年12月号",
+     "label": "東京都八丈支庁「支庁の風」2023年3月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/a-230301.pdf"
+    },
+    {
+     "label": "東京都港湾局 空港の指定管理者評価委員会資料",
+     "url": "https://www.kouwan.metro.tokyo.lg.jp/jigyo/kuukou_hyouka_siryou.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2024年12月号",
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121937/hachijo2412.pdf"
+    },
+    {
+     "label": "八丈島空港管理事務所の空き状況告知",
+     "url": "https://x.com/i/web/status/1740603510042046715"
+    },
+    {
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
     }
    ],
    "label": "くらし",
@@ -147,14 +166,15 @@
    "id": "deabb6",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/deabb6.jpg?v=d12ed0",
-    "og": "/img/kiji/deabb6-og.jpg?v=d12ed0",
-    "s": "/img/kiji/deabb6-s.jpg?v=d12ed0",
-    "m": "/img/kiji/deabb6-m.jpg?v=d12ed0",
-    "caption": "八丈島空港から見る八丈富士",
+    "src": "/img/kiji/deabb6.jpg?v=629985",
+    "og": "/img/kiji/deabb6-og.jpg?v=629985",
+    "s": "/img/kiji/deabb6-s.jpg?v=629985",
+    "m": "/img/kiji/deabb6-m.jpg?v=629985",
+    "caption": "八丈島空港(資料写真)。制限区域側から撮影",
     "credit": "",
-    "file": "ac/35109177.jpg"
-   }
+    "file": "commons/Hachijojima_airport2.jpg"
+   },
+   "edited": "2026-11-30T12:44:41+09:00"
   },
   {
    "headline": "西野ファームがSUN HATCH開業へ",
@@ -197,7 +217,7 @@
      "url": "https://web.tsuribito.co.jp/suburb/wada-kazuhiro-hachijojima"
     },
     {
-     "label": "写真:Shizhao、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Shizhao、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Oplegnathus_punctatus_at_Beijing_Zoo.JPG"
     }
    ],
