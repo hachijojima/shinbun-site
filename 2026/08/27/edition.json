@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-29T07:55:53+09:00",
+ "built": "2026-12-01T08:54:51+09:00",
  "prev": "/2026/08/26/",
  "next": "/2026/08/28/",
  "alerts": [],
@@ -371,6 +371,10 @@
     {
      "label": "写真:ノボホショコロトソ、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hiyashi_chuka_02.jpg"
+    },
+    {
+     "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio.jpg"
     }
    ],
    "label": "文化",
@@ -379,13 +383,13 @@
    "id": "959155",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/959155.jpg?v=360bbe",
-    "og": "/img/kiji/959155-og.jpg?v=360bbe",
-    "s": "/img/kiji/959155-s.jpg?v=360bbe",
-    "m": "/img/kiji/959155-m.jpg?v=360bbe",
-    "caption": "冷やし中華(資料写真。千両の料理ではありません)",
+    "src": "/img/kiji/959155.jpg?v=7e8567",
+    "og": "/img/kiji/959155-og.jpg?v=7e8567",
+    "s": "/img/kiji/959155-s.jpg?v=7e8567",
+    "m": "/img/kiji/959155-m.jpg?v=7e8567",
+    "caption": "樫立",
     "credit": "",
-    "file": "commons/Hiyashi_chuka_02.jpg"
+    "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio.jpg"
    }
   },
   {

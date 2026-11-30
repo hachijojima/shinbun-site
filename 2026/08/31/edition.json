@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-30T07:43:17+09:00",
+ "built": "2026-12-01T08:55:48+09:00",
  "prev": "/2026/08/30/",
  "next": "/2026/09/01/",
  "alerts": [],
@@ -113,6 +113,10 @@
    {
     "label": "東京都 東京 島じまん食材使用店 宵酔処 らいす",
     "url": "https://www.shimajiman.metro.tokyo.lg.jp/02_shop/info_171/"
+   },
+   {
+    "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+    "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(13).jpg"
    }
   ],
   "label": "くらし",
@@ -122,13 +126,13 @@
   "id": "4382c9",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/4382c9.jpg?v=78f560",
-   "og": "/img/kiji/4382c9-og.jpg?v=78f560",
-   "s": "/img/kiji/4382c9-s.jpg?v=78f560",
-   "m": "/img/kiji/4382c9-m.jpg?v=78f560",
-   "caption": "新鮮な馬刺しの赤身肉を盛り付けた刺身料理",
+   "src": "/img/kiji/4382c9.jpg?v=4f96d5",
+   "og": "/img/kiji/4382c9-og.jpg?v=4f96d5",
+   "s": "/img/kiji/4382c9-s.jpg?v=4f96d5",
+   "m": "/img/kiji/4382c9-m.jpg?v=4f96d5",
+   "caption": "八丈島・三根の街並み",
    "credit": "",
-   "file": "ac/35605181.jpg"
+   "file": "commons/Mitsune__Hachijo__Tokyo_100-1511__Japan_-_panoramio__13_.jpg"
   }
  },
  "side": [],
