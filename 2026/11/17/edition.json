@@ -334,13 +334,13 @@
    "id": "0e08f3",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/0e08f3.jpg?v=4d1b84",
-    "og": "/img/kiji/0e08f3-og.jpg?v=4d1b84",
-    "s": "/img/kiji/0e08f3-s.jpg?v=4d1b84",
-    "m": "/img/kiji/0e08f3-m.jpg?v=4d1b84",
+    "src": "/img/kiji/0e08f3.jpg?v=c9a62f",
+    "og": "/img/kiji/0e08f3-og.jpg?v=c9a62f",
+    "s": "/img/kiji/0e08f3-s.jpg?v=c9a62f",
+    "m": "/img/kiji/0e08f3-m.jpg?v=c9a62f",
     "caption": "八丈太鼓",
     "credit": "",
-    "file": "own/hachijo-taiko-1.jpg"
+    "file": "own/hachijo-taiko-2.jpg"
    }
   }
  ],
@@ -440,7 +440,13 @@
   "people_diff": -4,
   "households": null,
   "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/"
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
  },
  "giin": [
   {
@@ -519,5 +525,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

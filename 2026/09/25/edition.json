@@ -78,7 +78,7 @@
     "url": "https://x.com/HachijoTown/status/2102959960137023792"
    },
    {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
     "url": "https://www.tecforce.jp/202510/index.html"
    }
   ],
@@ -374,5 +374,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

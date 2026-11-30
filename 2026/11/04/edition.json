@@ -362,7 +362,7 @@
      "url": "https://gtfweb.com/gcd2026/"
     },
     {
-     "label": "写真:Jakub Hałun、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Jakub Hałun、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Shinjuku_Gyoen_National_Garden,_Tokyo,_20240822_1447_5457.jpg"
     }
    ],
@@ -584,5 +584,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

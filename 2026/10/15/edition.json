@@ -223,7 +223,7 @@
      "url": "https://x.com/i/status/2110144814687846499"
     },
     {
-     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Salvia_Maru_220604c.jpg"
     }
    ],
@@ -366,5 +366,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

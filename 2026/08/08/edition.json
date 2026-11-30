@@ -190,7 +190,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23143554/hachijo1206.pdf"
     },
     {
-     "label": "写真:DassaiOffice、Public domain(Wikimedia Commons)",
+     "label": "写真:DassaiOffice、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Oki_SAIGO_KOU.JPG"
     }
    ],
@@ -226,7 +226,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23135950/hachijo1607.pdf"
     },
     {
-     "label": "写真:アラツク、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:アラツク、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hikawa_town_hall.jpg"
     }
    ],
@@ -366,5 +366,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

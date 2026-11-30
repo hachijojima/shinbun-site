@@ -114,7 +114,7 @@
      "url": "https://x.com/dairyu0317/status/2100142782874820987"
     },
     {
-     "label": "写真:Sakurai Midori、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Sakurai Midori、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Lentinula_edodes_shiitake.JPG"
     }
    ],
@@ -349,5 +349,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

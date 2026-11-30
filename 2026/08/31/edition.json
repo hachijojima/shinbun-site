@@ -190,7 +190,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf#page=16"
     },
     {
-     "label": "写真:MaedaAkihiko、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:MaedaAkihiko、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo-Kotsu-Kaikan.jpg"
     }
    ],
@@ -562,5 +562,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

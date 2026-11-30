@@ -113,7 +113,7 @@
     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150126/hachijo0809.pdf"
    },
    {
-    "label": "写真:Saigen Jiro、CC0(Wikimedia Commons)",
+    "label": "写真:Saigen Jiro、CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Terminal_building_and_Ferry_Kuniga_in_port_of_Saigo_(Shimane).JPG"
    }
   ],
@@ -180,7 +180,7 @@
      "url": "https://www.tokyo-park.or.jp/park/hachijo/news/greenhouse/2026/2026_8_15.html"
     },
     {
-     "label": "写真:Basile Morin、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Basile Morin、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Plumeria_(Frangipani)_flowers.jpg"
     }
    ],
@@ -533,5 +533,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

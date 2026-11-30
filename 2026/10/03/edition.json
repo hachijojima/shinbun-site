@@ -157,7 +157,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23142928/hachijo1311.pdf"
     },
     {
-     "label": "写真:U.S. Air Force、Public domain(Wikimedia Commons)",
+     "label": "写真:U.S. Air Force、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Frostbite_Road_Race_brings_together_Team_Yokota,_local_communities_(8836647).jpg"
     }
    ],
@@ -390,5 +390,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

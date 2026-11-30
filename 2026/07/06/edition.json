@@ -146,7 +146,7 @@
     "url": "https://x.com/hachijomarine/status/2073544252618051612"
    },
    {
-    "label": "写真:Syced、CC0(Wikimedia Commons)",
+    "label": "写真:Syced、CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
    }
   ],
@@ -294,7 +294,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133642/hachijo1903.pdf"
     },
     {
-     "label": "写真:RuinDig/Yuki Uchida、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:RuinDig/Yuki Uchida、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Haneda-Airport-Terminal3---2025-06-15_167.jpg"
     }
    ],
@@ -336,7 +336,7 @@
      "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
     },
     {
-     "label": "写真:Christian \"VisualBeo\" Horvat、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Christian \"VisualBeo\" Horvat、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Beer_wuerzburger_hofbraue_v.jpg"
     }
    ],
@@ -417,7 +417,7 @@
      "url": "https://x.com/hachijomachi/status/1944916406577061989"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:View_from_the_sea_on_the_east_side_of_Hachijo-Kojima_Island_01.jpg"
     }
    ],
@@ -531,5 +531,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

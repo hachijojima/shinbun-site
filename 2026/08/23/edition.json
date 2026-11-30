@@ -283,7 +283,7 @@
      "url": "https://ja.wikipedia.org/wiki/マイマイ新子と千年の魔法"
     },
     {
-     "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Daibo Taku、CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio.jpg"
     }
    ],
@@ -599,5 +599,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

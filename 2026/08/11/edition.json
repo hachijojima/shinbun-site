@@ -198,7 +198,7 @@
      "url": "https://x.com/tokyo8jouhs/status/2086822543256846402"
     },
     {
-     "label": "写真:Chiba ryo、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Chiba ryo、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Substitution2.jpg"
     }
    ],
@@ -598,5 +598,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

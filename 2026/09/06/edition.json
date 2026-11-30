@@ -309,6 +309,20 @@
    "headlines": [
     "シルバーパス、PASMOへ"
    ]
+  },
+  {
+   "date": "2026-08-31",
+   "url": "/2026/08/31/4382c9/",
+   "headlines": [
+    "宵酔処らいす 30日で営業終了"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "url": "/2026/08/30/e85141/",
+   "headlines": [
+    "樫立踊りと太鼓、9月5日再開へ"
+   ]
   }
  ],
  "population": {
@@ -345,5 +359,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

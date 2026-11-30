@@ -220,7 +220,7 @@
      "url": "https://www.data.jma.go.jp/svd/eew/data/nc/fc_hist/2026/08/20260814185857/index.html"
     },
     {
-     "label": "写真:Land topography and viewer by 国土地理院 (Geospatial Information Authority of Japan),、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Land topography and viewer by 国土地理院 (Geospatial Information Authority of Japan),、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Izu_Islands_and_Zenisu_Ridge_500m_mesh_bathymetry.png"
     }
    ],
@@ -261,7 +261,7 @@
      "url": "https://for-good.net/project/1002850"
     },
     {
-     "label": "写真:Fumikas Sagisavas、CC0(Wikimedia Commons)",
+     "label": "写真:Fumikas Sagisavas、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Takoyaki_balls_(1).jpg"
     }
    ],
@@ -445,7 +445,7 @@
      "url": "https://funamisou.com/"
     },
     {
-     "label": "写真:miyuki、CC BY-SA 2.1 jp(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:miyuki、CC BY-SA 2.1 jp",
      "url": "https://commons.wikimedia.org/wiki/File:Hachij%C5%8Djima_Airport_01.jpg"
     }
    ],
@@ -579,5 +579,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

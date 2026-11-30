@@ -187,7 +187,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
     },
     {
-     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2F%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89ANA%E6%A9%9F%E3%82%92%E6%9C%9B%E3%82%80.jpg"
     }
    ],
@@ -385,5 +385,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

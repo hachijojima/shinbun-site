@@ -146,7 +146,7 @@
      "url": "https://x.com/tokyo8jouhs/status/2100413289008333099"
     },
     {
-     "label": "写真:京浜にけ、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:京浜にけ、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Saitama_Akigase_Park_1.JPG"
     }
    ],
@@ -345,5 +345,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

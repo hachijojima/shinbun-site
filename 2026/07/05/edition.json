@@ -303,7 +303,7 @@
      "url": "https://www.agri.metro.tokyo.lg.jp/files/kisyou/7_E697A5E785A7E4B88DE8B6B3.pdf"
     },
     {
-     "label": "写真:Wilfredor、CC0(Wikimedia Commons)",
+     "label": "写真:Wilfredor、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island,_Venezuela.jpg"
     }
    ],
@@ -388,7 +388,7 @@
      "url": "https://www.metro.ed.jp/hachijo-he/assets/令和７年度定時制課程学校経営報告.pdf"
     },
     {
-     "label": "写真:securecat、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:securecat、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Eel_Chazuke_and_eggplants_miso_soup.jpg"
     }
    ],
@@ -616,5 +616,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

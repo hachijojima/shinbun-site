@@ -273,7 +273,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23144917/hachijo0909.pdf"
     },
     {
-     "label": "写真:Snap55、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Snap55、CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Rosoku-is.jpg"
     }
    ],
@@ -360,7 +360,7 @@
      "url": "https://www.tokyo-mayors.jp/cmsfiles/contents/0000000/236/R7houkoku.pdf"
     },
     {
-     "label": "写真:Mizushimasea、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Mizushimasea、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Small_Worlds_Tokyo_Koto-ku_Tokyo.jpg"
     }
    ],
@@ -593,5 +593,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

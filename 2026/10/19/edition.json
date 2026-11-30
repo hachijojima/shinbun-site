@@ -101,7 +101,7 @@
      "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/428b1782e514156d8f0abd6cc8db463f-2.pdf"
     },
     {
-     "label": "写真:東京九州フェリー、CC0(Wikimedia Commons)",
+     "label": "写真:東京九州フェリー、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:%E3%81%95%E3%82%8B%E3%81%B3%E3%81%82%E4%B8%B8(2%E4%BB%A3).jpg"
     }
    ],
@@ -443,5 +443,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

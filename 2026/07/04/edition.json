@@ -119,7 +119,7 @@
     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
    },
    {
-    "label": "写真:portioid、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:portioid、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Technomyrmex_brunneus_123370476.jpg"
    }
   ],
@@ -558,5 +558,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

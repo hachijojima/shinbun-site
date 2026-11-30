@@ -138,7 +138,7 @@
     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
    },
    {
-    "label": "写真:支線亭賀毛女、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:支線亭賀毛女、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Salvia-Maru_3rd.jpg"
    }
   ],
@@ -228,7 +228,7 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=8&day=28&view="
     },
     {
-     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E5%85%AB%E4%B8%88%E5%B3%B6%E4%B8%8B%E8%88%B9%E5%8F%A3%E3%81%AF2F_%E9%9D%92%E3%83%B6%E5%B3%B6%E4%B8%8B%E8%88%B9%E5%8F%A3%E3%81%AF3F.jpg"
     }
    ],
@@ -593,5 +593,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

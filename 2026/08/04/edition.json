@@ -186,13 +186,13 @@
    "id": "cdd4ff",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/cdd4ff.jpg?v=baa772",
-    "og": "/img/kiji/cdd4ff-og.jpg?v=baa772",
-    "s": "/img/kiji/cdd4ff-s.jpg?v=baa772",
-    "m": "/img/kiji/cdd4ff-m.jpg?v=baa772",
-    "caption": "八丈島の大賀郷と樫立を結ぶ大坂トンネル",
+    "src": "/img/kiji/cdd4ff.jpg?v=948365",
+    "og": "/img/kiji/cdd4ff-og.jpg?v=948365",
+    "s": "/img/kiji/cdd4ff-s.jpg?v=948365",
+    "m": "/img/kiji/cdd4ff-m.jpg?v=948365",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
-    "file": "ac/24702422.jpg"
+    "file": "own/yakuba-6.jpg"
    },
    "edited": "2026-11-28T18:45:01+09:00"
   },
@@ -348,5 +348,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

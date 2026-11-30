@@ -239,7 +239,7 @@
      "url": "https://x.com/tokyo8jouhs/status/2041780040598483311"
     },
     {
-     "label": "写真:Richard Webb、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Richard Webb、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Walking_football_-_geograph.org.uk_-_6369726.jpg"
     }
    ],
@@ -324,7 +324,7 @@
      "url": "https://x.com/ohakoya18/status/2089156941625053198"
     },
     {
-     "label": "写真:Shalu Sharma、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Shalu Sharma、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Green_chili_peppers.jpg"
     }
    ],
@@ -396,7 +396,7 @@
      "url": "https://x.com/8jo_vc/status/1856220826401681907"
     },
     {
-     "label": "写真:photographer=User:Opencage、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:photographer=User:Opencage、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Polistes_chinensis_antennalis_(cropped).jpg"
     }
    ],
@@ -592,5 +592,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

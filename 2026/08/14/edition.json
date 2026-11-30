@@ -430,7 +430,7 @@
      "url": "https://x.com/Go_Hachijo_JP/status/2086954292343435478"
     },
     {
-     "label": "写真:Airman 1st Class Tiffany DeNault、Public domain(Wikimedia Commons)",
+     "label": "写真:Airman 1st Class Tiffany DeNault、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Armed_Forces_Indoor_Volleyball_Tournament_130508-F-EX835-151.jpg"
     }
    ],
@@ -630,5 +630,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

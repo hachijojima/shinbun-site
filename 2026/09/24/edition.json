@@ -198,7 +198,7 @@
      "url": "https://www.seikatubunka.metro.tokyo.lg.jp/houjin/npo_houjin/list/ledger/0014508/14508-SNS-I1708474431060.pdf"
     },
     {
-     "label": "写真:Stephen and Helen Jones from England、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Stephen and Helen Jones from England、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Laughter_Yoga_-_WOMAD_2023_(53091100382).jpg"
     }
    ],
@@ -397,5 +397,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

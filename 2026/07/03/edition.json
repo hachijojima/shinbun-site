@@ -218,7 +218,7 @@
      "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/nature-councildocuments-files-siryou1"
     },
     {
-     "label": "写真:Alpsdake、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Alpsdake、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Nakao_Geothermal_Power_Plant.jpg"
     }
    ],
@@ -315,7 +315,7 @@
      "url": "https://ritokei.com/article/hottopics/36582"
     },
     {
-     "label": "写真:Joi Ito、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Joi Ito、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:AshitabaJI1.jpg"
     }
    ],
@@ -555,5 +555,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

@@ -437,7 +437,7 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 .mvp .mk{display:inline-flex;flex-direction:column;align-items:center;line-height:var(--lh-1)}
 .mvp .crown{display:block;width:44px;height:33px}
 .mvp .mk b{font-size:var(--fs-m);font-weight:700;color:#b8912f;margin-top:var(--sp-xs)}
-.mvp .nm{font-size:var(--fs-h);font-weight:700;line-height:var(--lh-1)}
+.mvp .nm{font-size:var(--fs-kan);font-weight:700;line-height:var(--lh-1)}
 .mvp .pt{font-size:var(--fs-s);font-weight:700;font-feature-settings:"tnum"}.mvp .pt small{font-size:var(--fs-m)}
 .mvp .tg{display:inline-flex;flex-wrap:wrap;gap:var(--sp-xs)}
 @media (max-width:640px){.mvp .tg{flex-direction:column;align-items:flex-start;gap:var(--sp-xs)}}

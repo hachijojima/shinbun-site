@@ -124,7 +124,7 @@
     "url": "https://www.mlit.go.jp/report/press/kaiji06_hh_000343.html"
    },
    {
-    "label": "写真:Tky_910_A3、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Tky_910_A3、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A9%98%E4%B8%B8.jpg"
    }
   ],
@@ -265,7 +265,7 @@
      "url": "https://8jobunka.jimdofree.com/%E4%B8%BB%E5%82%AC%E4%BA%8B%E6%A5%AD/%E5%85%AB%E4%B8%88%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BA%E3%83%95%E3%82%A7%E3%82%B9-%E6%96%87%E5%8C%96%E4%BA%A4%E6%B5%81%E4%BA%8B%E6%A5%AD/"
     },
     {
-     "label": "写真:Pedroacevedo、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Pedroacevedo、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:San-francisco-lesbian-gay-freedom-band-40th-anniversary-concert-band.jpg"
     }
    ],
@@ -366,7 +366,7 @@
      "url": "https://yuko.8jyo.info/2025/07/10/2025%E6%98%9F%E7%A9%BAyoga-%E9%96%8B%E5%82%AC-%EF%BD%9E%E4%BB%8A%E5%B9%B4%E3%82%82%E6%98%9F%E7%A9%BA%E3%81%AE%E4%B8%8B%E3%81%A7%EF%BD%9E/"
     },
     {
-     "label": "写真:Vuemobi Media、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Vuemobi Media、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Outdoor_Yoga_At_the_Park.jpg"
     }
    ],
@@ -566,5 +566,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

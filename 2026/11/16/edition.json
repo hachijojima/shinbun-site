@@ -484,7 +484,13 @@
   "people_diff": -4,
   "households": null,
   "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/"
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
  },
  "giin": [
   {
@@ -563,5 +569,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

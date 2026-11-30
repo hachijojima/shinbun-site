@@ -178,7 +178,7 @@
      "url": "https://x.com/tokyo8jouhs/status/2101255278025158748"
     },
     {
-     "label": "写真:小石川人晃、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:小石川人晃、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Takahagi_City_Baseball_Stadium_05.jpg"
     }
    ],
@@ -396,5 +396,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }

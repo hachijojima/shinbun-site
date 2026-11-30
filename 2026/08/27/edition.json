@@ -304,7 +304,7 @@
      "url": "https://izucinema.com/about/"
     },
     {
-     "label": "写真:Badseed、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Badseed、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Open_air_movie_theater_at_Athens.jpg"
     }
    ],
@@ -369,7 +369,7 @@
      "url": "https://plaza.rakuten.co.jp/livemachine2/diary/201002070001/"
     },
     {
-     "label": "写真:ノボホショコロトソ、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ノボホショコロトソ、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hiyashi_chuka_02.jpg"
     }
    ],
@@ -436,7 +436,7 @@
      "url": "https://x.com/izu_shibaura/status/2091739154212368405"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Yaene_fishing_port_in_Hachijojima_02.jpg"
     }
    ],
@@ -571,5 +571,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e983cb916c0f"
+ "chrome": "e948facab943"
 }
