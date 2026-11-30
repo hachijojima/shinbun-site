@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-01T05:10:13+09:00",
+ "built": "2026-12-01T06:21:27+09:00",
  "prev": "/2026/11/30/",
  "next": null,
  "alerts": [],
@@ -241,7 +241,7 @@
     "url": "https://www.tokaikisen.co.jp/news/848513/"
    },
    {
-    "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Ishuty、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
    }
   ],
@@ -460,7 +460,7 @@
      "url": "https://www.spf.org/islandstudies/jp/info_library/ogasawara-islands-01-history--index-001.html"
     },
     {
-     "label": "写真:国土交通省、Attribution(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:国土交通省、Attribution",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_Airport_Aerial_photograph.1978.jpg"
     }
    ],
@@ -512,7 +512,7 @@
      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/request/mlit/09y_mlit_k_22.pdf"
     },
     {
-     "label": "写真:KQuhen、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:KQuhen、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
     }
    ],
