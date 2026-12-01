@@ -30,7 +30,15 @@
       const kiji = g ? D.kiji.filter((c) => c.g === g) : D.kiji;
       return tab === "shinchaku" ? kiji.slice() : osusume(kiji, !g);
     };
-    return { load, list, byId, isSaved, toggle };
+    const eds = {};
+    const body = (c) => {
+      const m = c.url.match(/^\/(\d{4})\/(\d{2})\/(\d{2})\//);
+      if (!m) return Promise.reject(new Error("no edition"));
+      const u = `/${m[1]}/${m[2]}/${m[3]}/edition.json`;
+      eds[u] = eds[u] || fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
+      return eds[u].then((ed) => [ed.top, ...(ed.side || []), ...(ed.shorts || [])].find((a) => a && a.id === c.id) || Promise.reject(new Error("no article")));
+    };
+    return { load, list, byId, isSaved, toggle, body };
   })();
 
   
@@ -49,7 +57,7 @@
 
   const acts = (c) => {
     const on = Feed.isSaved(c.id);
-    return `<div class="acts"><a class="more" href="${esc(c.url)}">${c.k === "toku" ? "特集を読む" : "全文を読む"}</a>` +
+    return `<div class="acts"><a class="more" href="${esc(c.url)}">${c.k === "toku" ? "特集を読む" : "本文を読む"}</a>` +
       `<button type="button" class="act" data-save="${esc(c.id)}" aria-pressed="${on}">${on ? "保存済み" : "保存"}</button>` +
       `<button type="button" class="act" data-share="${esc(c.id)}">共有</button></div>`;
   };
@@ -171,6 +179,76 @@
     if (cs[i]) cs[i].scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" });
   };
 
+  
+  const rd = $("#rd"), rdIn = $("#rd-in"), rdBar = $("#rd-bar");
+  const R = { open: false, c: null };
+  const para = (t) => `<p>${esc(t)}</p>`;
+  const fill = (c, a) => {
+    const im = c.img || (a && a.photo && a.photo.src ? { src: a.photo.src, alt: a.photo.caption || c.h } : null);
+    const src = (a && a.sources) || [];
+    rdIn.innerHTML = `<p class="meta"><span class="g">${esc(c.g)}</span><span>${hiduke(c.date)}</span></p>` +
+      `<h2 class="rh" id="rd-h" tabindex="-1">${esc(a ? a.headline : c.h)}</h2>` +
+      (im ? `<figure class="rf"><img src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>` : "") +
+      `<div class="rb">${a ? (Array.isArray(a.body) ? a.body : [String(a.body || "")]).map(para).join("") : '<p class="wait">本文を読み込んでいます…</p>'}</div>` +
+      (src.length ? `<details class="src"><summary>出典</summary><ul>${src.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label || x.url)}</a></li>`).join("")}</ul></details>` : "") +
+      `<div class="rend"><a class="more" href="${esc(c.url)}">記事のページで開く</a><button type="button" class="act" data-next>次の記事へ</button></div>`;
+  };
+  const prog = () => { const h = rd.scrollHeight - rd.clientHeight; rdBar.style.transform = `scaleX(${h > 0 ? Math.min(1, rd.scrollTop / h) : 1})`; };
+  rd.addEventListener("scroll", prog, { passive: true });
+  const openRd = (c, push = true) => {
+    if (!c) return;
+    if (c.k === "toku") { sw.classList.add("leave"); location.href = c.url; return; }
+    R.open = true; R.c = c;
+    fill(c, null); rd.scrollTop = 0; prog();
+    rd.hidden = false; rd.style.transform = ""; void rd.offsetWidth;
+    sw.classList.add("reading"); rd.setAttribute("aria-hidden", "false");
+    if (push) history.pushState({ rd: c.id }, "", location.href.split("#")[0] + "#read");
+    Feed.body(c).then((a) => { if (R.c === c) { fill(c, a); prog(); } })
+      .catch(() => { if (R.c === c) $(".rb", rdIn).innerHTML = `<p class="wait">本文を読み込めませんでした。<a href="${esc(c.url)}">記事のページ</a>でお読みください。</p>`; });
+    setTimeout(() => { const h = $("#rd-h"); if (h) h.focus({ preventScroll: true }); }, 60);
+  };
+  const closeRd = (pop = false) => {
+    if (!R.open) return;
+    R.open = false;
+    sw.classList.remove("reading"); rd.style.transform = ""; rd.setAttribute("aria-hidden", "true");
+    setTimeout(() => { if (!R.open) rd.hidden = true; }, calm.matches ? 0 : 320);
+    if (!pop && history.state && history.state.rd) history.back();
+    const b = $(".card.on a.more"); if (b) b.focus({ preventScroll: true });
+  };
+  addEventListener("popstate", () => { if (R.open) closeRd(true); });
+
+  
+  const swipe = (el, onMove, onEnd) => {
+    let x0 = 0, y0 = 0, t0 = 0, ax = "";
+    el.addEventListener("touchstart", (e) => { if (e.touches.length !== 1) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); ax = ""; }, { passive: true });
+    el.addEventListener("touchmove", (e) => {
+      const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0;
+      if (!ax && Math.hypot(dx, dy) > 10) ax = Math.abs(dx) > Math.abs(dy) * 1.2 ? "x" : "y";
+      if (ax === "x") { e.preventDefault(); onMove(dx); }
+    }, { passive: false });
+    el.addEventListener("touchend", (e) => {
+      if (ax !== "x") return;
+      const dx = e.changedTouches[0].clientX - x0, v = dx / Math.max(1, Date.now() - t0);
+      onEnd(dx, v); ax = "";
+    });
+  };
+  const W = () => sw.clientWidth;
+  swipe(feed, (dx) => {
+    if (dx >= 0) return;
+    const c = st.list[st.cur];
+    if (!c || c.k === "toku") { $$(".card.on").forEach((x) => (x.style.transform = `translateX(${dx / 3}px)`)); return; }
+    if (!R.c || R.c !== c || rd.hidden) { R.c = c; fill(c, null); rd.hidden = false; }
+    rd.style.transition = "none"; rd.style.transform = `translateX(${Math.max(0, W() + dx)}px)`;
+  }, (dx, v) => {
+    $$(".card.on").forEach((x) => (x.style.transform = ""));
+    rd.style.transition = "";
+    const c = st.list[st.cur];
+    if (c && (dx < -W() * 0.25 || v < -0.5)) openRd(c);
+    else { rd.style.transform = ""; if (!R.open) setTimeout(() => { if (!R.open) rd.hidden = true; }, 320); }
+  });
+  swipe(rd, (dx) => { if (dx > 0) { rd.style.transition = "none"; rd.style.transform = `translateX(${dx}px)`; } },
+    (dx, v) => { rd.style.transition = ""; if (dx > W() * 0.25 || v > 0.5) closeRd(); else rd.style.transform = ""; });
+
   const say = (t) => {
     toast.textContent = t; toast.hidden = false;
     clearTimeout(say.t); say.t = setTimeout(() => (toast.hidden = true), 2200);
@@ -208,11 +286,19 @@
       return;
     }
     if (t.dataset.share) { const c = Feed.byId(t.dataset.share); if (c) share(c); return; }
-    if (t.matches("a.more,.h a")) sw.classList.add("leave");
+    if (t.id === "rd-back") { closeRd(); return; }
+    if (t.dataset.next !== undefined) { closeRd(); setTimeout(() => go(st.cur + 1), 340); return; }
+    if (t.matches(".card a.more,.card .h a") && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
+      const c = Feed.byId(t.closest(".card").dataset.id);
+      if (c) { e.preventDefault(); openRd(c); return; }
+    }
+    if (t.matches("a.more,.h a") && !t.closest("#rd")) sw.classList.add("leave");
   });
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !sheet.hidden) { openSheet(false); $("#b-g").focus(); return; }
+    if (R.open) { if (e.key === "Escape" || e.key === "ArrowLeft") { e.preventDefault(); closeRd(); } return; }
+    if (e.key === "ArrowRight" && !e.altKey && sheet.hidden) { e.preventDefault(); openRd(st.list[st.cur]); return; }
     if (e.altKey || e.ctrlKey || e.metaKey || !sheet.hidden) return;
     const tag = (e.target.tagName || "").toLowerCase();
     const k = e.key;
@@ -226,6 +312,7 @@
   let acc = 0, lock = 0, quiet = 0;
   feed.addEventListener("wheel", (e) => {
     if (Math.abs(e.deltaY) < Math.abs(e.deltaX)) return;
+    if (R.open) return;
     e.preventDefault();
     clearTimeout(quiet);
     quiet = setTimeout(() => { lock = 0; acc = 0; }, 180);
@@ -242,6 +329,11 @@
   const tab = q.get("tab");
   st.tab = ["osusume", "shinchaku", "tokushu", "saved"].includes(tab) ? tab : "osusume";
   st.g = ["町政", "くらし", "産業", "教育", "文化"].includes(q.get("g")) ? q.get("g") : "";
-  Feed.load(sw.dataset.feed).then(() => show(q.get("id")))
+  const hint = () => {
+    try { if (localStorage.getItem("swipe.hint")) return; localStorage.setItem("swipe.hint", "1"); } catch (e) { return; }
+    setTimeout(() => say("上へめくって次へ。左へ払うと本文"), 900);
+  };
+  if (location.hash === "#read") history.replaceState(null, "", location.href.split("#")[0]);
+  Feed.load(sw.dataset.feed).then(() => { show(q.get("id")); hint(); })
     .catch(() => { feed.innerHTML = '<article class="card end on"><div class="in"><p class="big">読み込めませんでした。</p><p>通信の具合を確かめて、もう一度開いてください。</p><a class="more" href="/swipe/">読み直す</a></div></article>'; });
 })();

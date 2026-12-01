@@ -17,7 +17,7 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/swipe/swipe.css?v=a5d576a5">
+<link rel="stylesheet" href="/swipe/swipe.css?v=74eba0a4">
 </head>
 <body>
 <div class="sw" id="sw" data-feed="/swipe/feed.json?v=d434a33b">
@@ -47,9 +47,13 @@
     </div>
   </div>
   <main class="feed" id="feed" tabindex="-1"></main>
+  <aside class="rd" id="rd" role="dialog" aria-modal="true" aria-labelledby="rd-h" aria-hidden="true" hidden>
+    <div class="rbar"><button type="button" class="back" id="rd-back" aria-label="カードに戻る">戻る</button><span class="rprog"><i id="rd-bar"></i></span></div>
+    <div class="rin" id="rd-in"></div>
+  </aside>
   <p class="toast" id="toast" role="status" hidden></p>
   <noscript><p class="nojs">SWIPE. はスクリプトで動きます。<a href="/">八丈島新聞のトップ</a>からお読みください。</p></noscript>
 </div>
-<script src="/swipe/swipe.js?v=580ed93c"></script>
+<script src="/swipe/swipe.js?v=2b1cae28"></script>
 </body>
 </html>
