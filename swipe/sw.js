@@ -2,7 +2,7 @@
 const V = "97aa3a68";
 const SHELL = "swipe-shell-" + V, DATA = "swipe-data", IMG = "swipe-img", IMG_MAX = 200;
 const SHELL_FILES = ["/swipe/", "/swipe/swipe.css?v=825dd771", "/swipe/swipe.js?v=7eb75b88", "/swipe/manifest.webmanifest",
-  "/android-chrome-192x192.png", "/android-chrome-512x512.png"];
+  "/swipe/icon-192.png", "/swipe/icon-512.png"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(SHELL).then((c) => c.addAll(SHELL_FILES)).then(() => self.skipWaiting()));
