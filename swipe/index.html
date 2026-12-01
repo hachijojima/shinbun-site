@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>八丈島新聞 SWIPE.｜ニュースを、めくろう。</title>
+<meta name="description" content="八丈島新聞の記事と特集を、1枚ずつめくって読む。">
+<meta name="theme-color" content="#141617">
+<link rel="canonical" href="https://shinbun.hachijojima.jp/swipe/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="八丈島新聞">
+<meta property="og:title" content="八丈島新聞 SWIPE.">
+<meta property="og:description" content="ニュースを、めくろう。">
+<meta property="og:url" content="https://shinbun.hachijojima.jp/swipe/">
+<meta property="og:image" content="https://shinbun.hachijojima.jp/ogp.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/swipe/swipe.css?v=a5d576a5">
+</head>
+<body>
+<div class="sw" id="sw" data-feed="/swipe/feed.json?v=d434a33b">
+  <header class="top">
+    <div class="row">
+      <a class="logo" href="/" aria-label="八丈島新聞のトップへ"><b>八丈島新聞</b> <i>SWIPE.</i></a>
+      <div class="tools">
+        <button type="button" class="ic" id="b-g" aria-haspopup="true" aria-expanded="false" aria-controls="gsheet"><span id="g-name">分野</span></button>
+        <button type="button" class="ic" id="b-saved" aria-pressed="false">保存</button>
+      </div>
+    </div>
+    <nav class="tabs" aria-label="並び">
+      <button type="button" data-tab="osusume" aria-pressed="true">おすすめ</button>
+      <button type="button" data-tab="shinchaku" aria-pressed="false">新着</button>
+      <button type="button" data-tab="tokushu" aria-pressed="false">特集</button>
+    </nav>
+  </header>
+  <div class="gsheet" id="gsheet" hidden>
+    <p class="gt">分野で絞る</p>
+    <div class="chips" role="group" aria-label="分野">
+      <button type="button" data-g="" aria-pressed="true">すべて</button>
+      <button type="button" data-g="町政" aria-pressed="false">町政</button>
+      <button type="button" data-g="くらし" aria-pressed="false">くらし</button>
+      <button type="button" data-g="産業" aria-pressed="false">産業</button>
+      <button type="button" data-g="教育" aria-pressed="false">教育</button>
+      <button type="button" data-g="文化" aria-pressed="false">文化</button>
+    </div>
+  </div>
+  <main class="feed" id="feed" tabindex="-1"></main>
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="nojs">SWIPE. はスクリプトで動きます。<a href="/">八丈島新聞のトップ</a>からお読みください。</p></noscript>
+</div>
+<script src="/swipe/swipe.js?v=580ed93c"></script>
+</body>
+</html>
