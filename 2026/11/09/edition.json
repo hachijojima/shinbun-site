@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-27T07:43:40+09:00",
+ "built": "2026-12-01T10:54:20+09:00",
  "prev": "/2026/11/08/",
  "next": "/2026/11/10/",
  "alerts": [
@@ -336,11 +336,11 @@
      "url": "https://x.com/8jo_greenpost/status/2118583696303534451"
     },
     {
-     "label": "グリーンポスト八丈島のX投稿（2026年8月29日）",
+     "label": "グリーンポスト八丈島のX投稿",
      "url": "https://x.com/8jo_greenpost/status/2093560918970089506"
     },
     {
-     "label": "りとふる（ブッキングリゾートの開業発表を掲載）",
+     "label": "りとふる",
      "url": "https://ritoful.com/archives/44102"
     },
     {
@@ -350,6 +350,10 @@
     {
      "label": "グリーンポスト八丈島公式サイト",
      "url": "https://greenpost-hachijojima.jp/"
+    },
+    {
+     "label": "写真:Shixart1985、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
     }
    ],
    "label": "産業",
@@ -358,13 +362,13 @@
    "id": "2668d2",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/2668d2.jpg?v=d56f63",
-    "og": "/img/kiji/2668d2-og.jpg?v=d56f63",
-    "s": "/img/kiji/2668d2-s.jpg?v=d56f63",
-    "m": "/img/kiji/2668d2-m.jpg?v=d56f63",
-    "caption": "八丈小島に沈む夕日",
+    "src": "/img/kiji/2668d2.jpg?v=d00cc6",
+    "og": "/img/kiji/2668d2-og.jpg?v=d00cc6",
+    "s": "/img/kiji/2668d2-s.jpg?v=d00cc6",
+    "m": "/img/kiji/2668d2-m.jpg?v=d00cc6",
+    "caption": "庭に椅子が並べられた屋外の結婚式会場(資料写真、八丈島の施設ではない)",
     "credit": "",
-    "file": "ac/35110768.jpg"
+    "file": "commons/Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
    },
    "edited": "2026-12-01T10:46:51+09:00"
   }
