@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-27T04:43:31+09:00",
+ "built": "2026-12-01T14:42:48+09:00",
  "prev": "/2026/11/25/",
  "next": "/2026/11/27/",
  "alerts": [],
@@ -318,16 +318,28 @@
    }
   },
   {
-   "headline": "ゆーゆー牧場、削蹄見学を中止",
+   "headline": "ゆーゆー牧場の削蹄見学会中止",
    "body": [
-    "八丈島乳業は、ゆーゆー牧場で28日と29日に予定していた削蹄見学会を中止する。八丈島乳業によると、理由は「事情により」で、またの機会にと案内している。",
-    "見学会は、削蹄師の来島に合わせて牛のひづめを削る作業を見るもの。八丈島乳業は7日、28日と29日に削蹄見学と牛の餌やり体験を行うと案内した。予約は不要だった。",
-    "八丈島乳業は2024年12月に、ゆーゆー牧場では半年に一度削蹄していると伝えていた。見学は同月のほか、2025年5月、同年11月1日・2日、2026年5月4日・5日にも案内した。"
+    "八丈島乳業は25日夜、三根のゆーゆー牧場で28日と29日に予定していた削蹄見学会を中止すると、同社のXで発表した。理由は「事情により」とし、「またの機会に」と案内している。",
+    "同社は7日、両日に牧場で牛の削蹄見学と餌やり体験を予約なしで受け付けると告知していた。25日の告知は見学会の中止を伝えるもので、餌やり体験の扱いには触れていない。",
+    "削蹄は、牛のひづめを削って形を整える作業。牛は体重をすべてひづめで支えている。森永乳業の酪農情報サイトによると、ひづめの角度が崩れると牛の立ち方が変わり、ほかのひづめに負担がかかるため、削蹄で土台を整えることが牛の暮らしやすさにつながる。作業は削蹄師が担い、公益社団法人日本装削蹄協会が研修・認証の制度を設けている。"
    ],
    "sources": [
     {
      "label": "八丈島乳業",
      "url": "https://x.com/milk8jo/status/2125536752123428937"
+    },
+    {
+     "label": "八丈島乳業 会社概要",
+     "url": "https://www.hachijo-milk.co.jp/company"
+    },
+    {
+     "label": "森永乳業「ミルシ」削蹄シリーズ第1回前編",
+     "url": "https://milushi.morinagamilk.co.jp/category-dojo/category-dojo-dairy/milkcow24-1-1.html"
+    },
+    {
+     "label": "写真:Flominator (talk)、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Klauenpflege_Kuh_9787.jpg"
     }
    ],
    "label": "産業",
@@ -337,14 +349,15 @@
    "id": "fc294b",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/fc294b.jpg?v=e6aae8",
-    "og": "/img/kiji/fc294b-og.jpg?v=e6aae8",
-    "s": "/img/kiji/fc294b-s.jpg?v=e6aae8",
-    "m": "/img/kiji/fc294b-m.jpg?v=e6aae8",
-    "caption": "八丈島乳業直営 ゆーゆー牧場",
+    "src": "/img/kiji/fc294b.jpg?v=4fa395",
+    "og": "/img/kiji/fc294b-og.jpg?v=4fa395",
+    "s": "/img/kiji/fc294b-s.jpg?v=4fa395",
+    "m": "/img/kiji/fc294b-m.jpg?v=4fa395",
+    "caption": "牛の削蹄(ひづめの手入れ)の様子。ゆーゆー牧場で撮影したものではなく、資料写真(Wikimedia Commons)",
     "credit": "",
-    "file": "own/yuyu-bokujo-2.jpg"
-   }
+    "file": "commons/Klauenpflege_Kuh_9787.jpg"
+   },
+   "edited": "2026-12-01T14:42:11+09:00"
   }
  ],
  "agenda": [
