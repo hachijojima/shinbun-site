@@ -60,7 +60,11 @@ a{color:inherit}
 .meta .g{font-weight:700;padding:2px 8px;border-radius:3px;background:var(--ki);color:var(--sumi);letter-spacing:.08em}
 .h{margin:0;font-weight:700;line-height:1.32;letter-spacing:.01em;font-size:clamp(25px,7.4vw,33px);text-wrap:balance;word-break:keep-all;overflow-wrap:anywhere}
 .h a{text-decoration:none}
-.d{margin:0;font-size:15px;line-height:1.75;opacity:.9;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden}
+.d{margin:0;font-size:15px;line-height:1.75;opacity:.9;display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;max-height:7em}
+.card.k3 .d{-webkit-line-clamp:3;max-height:5.25em}
+.card.k2 .d,.card.kf .d{-webkit-line-clamp:2;max-height:3.5em}
+.card.k0 .d,.card.kf .d{display:none}
+.card.kf .fig{aspect-ratio:auto;height:26vh;height:26dvh}
 .acts{position:relative;z-index:3;display:flex;align-items:center;gap:10px;margin-top:6px}
 .more{display:inline-flex;align-items:center;gap:6px;font-size:15px;font-weight:700;text-decoration:none;padding:11px 18px;border-radius:99px;
   background:var(--kinari);color:var(--sumi);min-height:44px}
@@ -107,7 +111,7 @@ a{color:inherit}
 
 /* TYPE */
 .type{justify-content:center}
-.type .num{font-weight:700;line-height:1;letter-spacing:-.01em;font-size:clamp(64px,22vw,104px);margin:0 0 4px;font-feature-settings:"palt"}
+.type .num{white-space:nowrap;font-weight:700;line-height:1;letter-spacing:-.01em;font-size:clamp(64px,22vw,104px);margin:0 0 4px;font-feature-settings:"palt"}
 .type .h{font-size:clamp(28px,8.6vw,40px);line-height:1.28}
 .type .in{flex:1;justify-content:center}
 .type.c0{background:var(--sumi);color:var(--kinari)}
@@ -132,7 +136,7 @@ a{color:inherit}
 .discover.frame .in{flex:1;justify-content:flex-end}
 .kicker{font-family:var(--min);font-size:13px;letter-spacing:.4em;color:var(--ki)}
 .discover .h{font-family:var(--min);font-size:clamp(32px,10vw,46px);line-height:1.25;letter-spacing:.02em}
-.discover .d{font-family:var(--min);-webkit-line-clamp:5;font-size:15.5px}
+.discover .d{font-family:var(--min);-webkit-line-clamp:5;font-size:15.5px;max-height:8.75em}
 .discover .more{background:var(--ki);color:var(--sumi)}
 
 /* 本文 */

@@ -1,7 +1,7 @@
 
-const V = "e35ec4d8";
+const V = "d1a6ffe8";
 const SHELL = "swipe-shell-" + V, DATA = "swipe-data", IMG = "swipe-img", IMG_MAX = 200;
-const SHELL_FILES = ["/swipe/", "/swipe/swipe.css?v=d19203ee", "/swipe/swipe.js?v=17a8eb9e", "/swipe/manifest.webmanifest",
+const SHELL_FILES = ["/swipe/", "/swipe/swipe.css?v=e7eb091d", "/swipe/swipe.js?v=1b82a052", "/swipe/manifest.webmanifest",
   "/swipe/icon-192.png", "/swipe/icon-320.png", "/swipe/icon-512.png"];
 
 self.addEventListener("install", (e) => {

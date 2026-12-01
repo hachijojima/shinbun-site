@@ -121,6 +121,26 @@
     return el;
   };
 
+  
+  const KIRI = ["k3", "k2", "k0", "kf"];
+  const fit = (el) => {
+    const n = el.querySelector(".num");
+    if (n) {
+      n.style.fontSize = "";
+      let fs = parseFloat(getComputedStyle(n).fontSize);
+      while (n.scrollWidth > n.clientWidth + 1 && fs > 24) { fs -= 2; n.style.fontSize = fs + "px"; }
+    }
+    const inn = el.querySelector(".in");
+    if (!inn || el.classList.contains("end")) return;
+    el.classList.remove(...KIRI);
+    const ok = () => {
+      const r = el.getBoundingClientRect(), b = inn.getBoundingClientRect(), cs = getComputedStyle(el);
+      return b.top >= r.top + parseFloat(cs.paddingTop) - 1 && b.bottom <= r.bottom - parseFloat(cs.paddingBottom) + 1;
+    };
+    for (const k of KIRI) { if (ok()) return; el.classList.add(k); }
+  };
+  const fitAll = () => feed.querySelectorAll(".card").forEach(fit);
+
   const endCard = (empty) => {
     const el = document.createElement("article");
     el.className = "card end";
@@ -179,7 +199,9 @@
     st.shown = end;
     const old = $(".card.end", feed);
     if (old) old.remove();
+    const added = [...f.children];
     feed.appendChild(f);
+    added.forEach(fit);
     if (st.shown >= st.list.length) { const el = endCard(false); feed.appendChild(el); nowIO.observe(el); }
   };
 
@@ -307,7 +329,7 @@
   };
 
   const share = async (c) => {
-    const url = location.origin + "/swipe/?id=" + encodeURIComponent(c.id);
+    const url = location.origin + "/swipe/c/" + encodeURIComponent(c.id) + "/";   
     if (navigator.share) {
       try { await navigator.share({ title: c.h + "｜八丈島新聞", url }); return; } catch (e) { if (e && e.name === "AbortError") return; }
     }
@@ -378,7 +400,8 @@
   }, { passive: false });
 
   let rz = 0;
-  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { feed.scrollTop = st.cur * feed.clientHeight; }, 120); });
+  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { fitAll(); feed.scrollTop = st.cur * feed.clientHeight; }, 120); });
+  if (document.fonts) document.fonts.ready.then(fitAll);
   addEventListener("pageshow", () => sw.classList.remove("leave"));
 
   const q = new URLSearchParams(location.search);

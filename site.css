@@ -48,6 +48,7 @@ img{max-width:100%}
 .nb::-webkit-scrollbar{display:none}
 .nb a{color:var(--ink);padding:3px 9px;font-weight:700}
 .nb a[aria-current]{background:var(--tamamushi);color:#fff}.nb a[aria-current]:hover{text-decoration:none}
+.nb a[href="/features/"]{position:relative;margin-left:9px}.nb a[href="/features/"]::before{content:"";position:absolute;left:-5px;top:22%;bottom:22%;border-left:var(--line)}   /* 5つの分野と特集の間の縦の区切り(灰の線) */
 .tvl{display:block;flex:none}.tvl img{display:block;height:20px;width:auto}
 .nbq,.menu,.sbar{display:none}
 .nbs{position:relative;margin-left:auto;flex:0 1 340px}
