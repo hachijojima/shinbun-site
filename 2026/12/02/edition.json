@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T05:10:14+09:00",
+ "built": "2026-12-02T06:27:28+09:00",
  "prev": "/2026/12/01/",
  "next": null,
  "alerts": [],
@@ -242,7 +242,7 @@
     "url": "https://fuji-jhs.8jo.ed.jp/n/n206fb2a98a67"
    },
    {
-    "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:さかおり、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
    }
   ],
@@ -341,7 +341,7 @@
      "url": "https://www.tokaikisen.co.jp/news/835173/"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -510,7 +510,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/14195036/hachijo2024.pdf"
     },
     {
-     "label": "写真:Ministry of Land, Infrastructure, Transport and Tourism、Attribution(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ministry of Land, Infrastructure, Transport and Tourism、Attribution",
      "url": "https://commons.wikimedia.org/wiki/File:Iwo_Jima_LORAN-C_transmitter_1978_1.jpg"
     }
    ],
@@ -594,7 +594,7 @@
      "url": "https://x.com/Go_Hachijo_JP/status/2125384929697767934"
     },
     {
-     "label": "写真:W.carter、CC0(Wikimedia Commons)",
+     "label": "写真:W.carter、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:SAIS_kids%27_soccer_practice_1.jpg"
     }
    ],
