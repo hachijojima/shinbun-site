@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T07:09:55+09:00",
+ "built": "2026-12-02T08:55:46+09:00",
  "prev": "/2026/12/01/",
  "next": null,
  "alerts": [],
@@ -591,7 +591,7 @@
      "url": "https://www.galpo.info/news/10448"
     },
     {
-     "label": "写真:CNEcija12345、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:CNEcija12345、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cranberries_Acoustic_Guitar_Female_singer_songwriter_buskerCNE_02.jpg"
     }
    ],
@@ -601,13 +601,13 @@
    "id": "ea0595",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/ea0595.jpg?v=4eb9d9",
-    "og": "/img/kiji/ea0595-og.jpg?v=4eb9d9",
-    "s": "/img/kiji/ea0595-s.jpg?v=4eb9d9",
-    "m": "/img/kiji/ea0595-m.jpg?v=4eb9d9",
-    "caption": "アコースティックギターを手に歌うシンガーソングライター(資料写真・天野花さん本人ではありません)",
+    "src": "/img/kiji/ea0595.jpg?v=23166c",
+    "og": "/img/kiji/ea0595-og.jpg?v=23166c",
+    "s": "/img/kiji/ea0595-s.jpg?v=23166c",
+    "m": "/img/kiji/ea0595-m.jpg?v=23166c",
+    "caption": "日本橋室町の街並み",
     "credit": "",
-    "file": "commons/Cranberries_Acoustic_Guitar_Female_singer_songwriter_buskerCNE_02.jpg"
+    "file": "ac/31994761.jpg"
    }
   }
  ],
