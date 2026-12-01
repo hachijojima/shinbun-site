@@ -38,7 +38,26 @@
       eds[u] = eds[u] || fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
       return eds[u].then((ed) => [ed.top, ...(ed.side || []), ...(ed.shorts || [])].find((a) => a && a.id === c.id) || Promise.reject(new Error("no article")));
     };
-    return { load, list, byId, isSaved, toggle, body };
+    const tk = {};
+    const toku = (c) => {
+      tk[c.url] = tk[c.url] || fetch(c.url).then((r) => { if (!r.ok) throw new Error(r.status); return r.text(); }).then((t) => {
+        const doc = new DOMParser().parseFromString(t, "text/html"), art = doc.querySelector("article.kiji");
+        if (!art) throw new Error("no article");
+        art.querySelectorAll("script,.hd,.kp,button").forEach((x) => x.remove());
+        art.querySelectorAll(".chizu").forEach((m) => {
+          const f = m.closest("figure") || m, ch = f.querySelector(".ch"), n = doc.createElement("p");
+          n.className = "nomap";
+          n.innerHTML = `地図「${esc(ch ? ch.textContent : "")}」は<a href="${esc(c.url)}">特集のページ</a>で見られます。`;
+          f.replaceWith(n);
+        });
+        const src = [...doc.querySelectorAll("details.tatami")].find((d) => /出典/.test(d.querySelector("summary")?.textContent || ""));
+        art.querySelectorAll("details.tatami").forEach((d) => d.remove());
+        art.querySelectorAll("img").forEach((i) => { i.loading = "lazy"; });
+        return { html: art.innerHTML, src: src ? src.outerHTML : "" };
+      });
+      return tk[c.url];
+    };
+    return { load, list, byId, isSaved, toggle, body, toku };
   })();
 
   
@@ -191,7 +210,16 @@
   const rd = $("#rd"), rdIn = $("#rd-in"), rdBar = $("#rd-bar");
   const R = { open: false, c: null };
   const para = (t) => `<p>${esc(t)}</p>`;
+  const fillToku = (c, t) => {
+    const im = c.img;
+    rdIn.innerHTML = `<p class="meta"><span class="g">特集</span><span>${hiduke(c.date)} 更新</span></p>` +
+      `<h2 class="rh tk-h" id="rd-h" tabindex="-1">${esc(c.h)}</h2>` +
+      (im ? `<figure class="rf"><img src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>` : "") +
+      `<div class="rb tk">${t ? t.html : '<p class="wait">本文を読み込んでいます…</p>'}</div>` + (t && t.src ? `<div class="src tk-src">${t.src}</div>` : "") +
+      `<div class="rend"><a class="more" href="${esc(c.url)}">特集のページで開く</a><button type="button" class="act" data-next>次へ</button></div>`;
+  };
   const fill = (c, a) => {
+    if (c.k === "toku") return fillToku(c, a);
     const im = c.img || (a && a.photo && a.photo.src ? { src: a.photo.src, alt: a.photo.caption || c.h } : null);
     const src = (a && a.sources) || [];
     rdIn.innerHTML = `<p class="meta"><span class="g">${esc(c.g)}</span><span>${hiduke(c.date)}</span></p>` +
@@ -205,14 +233,13 @@
   rd.addEventListener("scroll", prog, { passive: true });
   const openRd = (c, push = true) => {
     if (!c) return;
-    if (c.k === "toku") { sw.classList.add("leave"); location.href = c.url; return; }
     R.open = true; R.c = c;
     fill(c, null); rd.scrollTop = 0; prog();
     rd.hidden = false; rd.style.transform = ""; void rd.offsetWidth;
     sw.classList.add("reading"); rd.setAttribute("aria-hidden", "false");
     if (push) history.pushState({ rd: c.id }, "", location.href.split("#")[0] + "#read");
-    Feed.body(c).then((a) => { if (R.c === c) { fill(c, a); prog(); } })
-      .catch(() => { if (R.c === c) $(".rb", rdIn).innerHTML = `<p class="wait">本文を読み込めませんでした。<a href="${esc(c.url)}">記事のページ</a>でお読みください。</p>`; });
+    (c.k === "toku" ? Feed.toku(c) : Feed.body(c)).then((a) => { if (R.c === c) { fill(c, a); prog(); } })
+      .catch(() => { if (R.c === c) $(".rb", rdIn).innerHTML = `<p class="wait">本文を読み込めませんでした。<a href="${esc(c.url)}">${c.k === "toku" ? "特集" : "記事"}のページ</a>でお読みください。</p>`; });
     setTimeout(() => { const h = $("#rd-h"); if (h) h.focus({ preventScroll: true }); }, 60);
   };
   const closeRd = (pop = false) => {
@@ -228,9 +255,15 @@
   
   const swipe = (el, onMove, onEnd) => {
     let x0 = 0, y0 = 0, t0 = 0, ax = "";
-    el.addEventListener("touchstart", (e) => { if (e.touches.length !== 1) return; x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); ax = ""; }, { passive: true });
+    el.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) return;
+      const sc = e.target.closest && e.target.closest(".tw,.narabi");   
+      if (sc && sc.scrollWidth > sc.clientWidth) { ax = "n"; return; }
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now(); ax = "";
+    }, { passive: true });
     el.addEventListener("touchmove", (e) => {
       const dx = e.touches[0].clientX - x0, dy = e.touches[0].clientY - y0;
+      if (ax === "n") return;
       if (!ax && Math.hypot(dx, dy) > 10) ax = Math.abs(dx) > Math.abs(dy) * 1.2 ? "x" : "y";
       if (ax === "x") { e.preventDefault(); onMove(dx); }
     }, { passive: false });
@@ -244,7 +277,7 @@
   swipe(feed, (dx) => {
     if (dx >= 0) return;
     const c = st.list[st.cur];
-    if (!c || c.k === "toku") { $$(".card.on").forEach((x) => (x.style.transform = `translateX(${dx / 3}px)`)); return; }
+    if (!c) return;
     if (!R.c || R.c !== c || rd.hidden) { R.c = c; fill(c, null); rd.hidden = false; }
     rd.style.transition = "none"; rd.style.transform = `translateX(${Math.max(0, W() + dx)}px)`;
   }, (dx, v) => {
