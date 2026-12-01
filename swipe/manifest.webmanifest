@@ -1,0 +1,17 @@
+{
+  "name": "八丈島新聞 SWIPE.",
+  "short_name": "SWIPE.",
+  "description": "ニュースを、めくろう。八丈島新聞の記事と特集を、1枚ずつめくって読む。",
+  "lang": "ja",
+  "id": "/swipe/",
+  "start_url": "/swipe/",
+  "scope": "/swipe/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#141617",
+  "theme_color": "#141617",
+  "icons": [
+    {"src": "/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "/android-chrome-512x512.png", "sizes": "512x512", "type": "image/png", "purpose": "any"}
+  ]
+}

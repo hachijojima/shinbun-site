@@ -341,6 +341,7 @@
 
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !sheet.hidden) { openSheet(false); $("#b-g").focus(); return; }
+    if (e.key === "Escape" && !aSheet.hidden) { openApp(false); bApp.focus(); return; }
     if (R.open) { if (e.key === "Escape" || e.key === "ArrowLeft") { e.preventDefault(); closeRd(); } return; }
     if (e.key === "ArrowRight" && !e.altKey && sheet.hidden) { e.preventDefault(); openRd(st.list[st.cur]); return; }
     if (e.altKey || e.ctrlKey || e.metaKey || !sheet.hidden) return;
@@ -373,6 +374,24 @@
   const tab = q.get("tab");
   st.tab = ["osusume", "shinchaku", "tokushu", "saved"].includes(tab) ? tab : "osusume";
   st.g = ["町政", "くらし", "産業", "教育", "文化"].includes(q.get("g")) ? q.get("g") : "";
+  
+  const bApp = $("#b-app"), aSheet = $("#asheet");
+  const app = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const ios = /iP(hone|ad|od)/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  let ask = null;
+  if (!app && ios) bApp.hidden = false;
+  addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); ask = e; if (!app) bApp.hidden = false; });
+  addEventListener("appinstalled", () => { bApp.hidden = true; aSheet.hidden = true; say("ホーム画面に置きました"); });
+  const openApp = (on) => { aSheet.hidden = !on; bApp.setAttribute("aria-expanded", String(on)); if (on) $("#a-ok").focus(); };
+  bApp.addEventListener("click", async (e) => {
+    e.stopPropagation();
+    if (ask) { ask.prompt(); const r = await ask.userChoice; ask = null; if (r.outcome === "accepted") bApp.hidden = true; return; }
+    openApp(aSheet.hidden);
+  });
+  $("#a-ok").addEventListener("click", () => { openApp(false); bApp.focus(); });
+  document.addEventListener("click", (e) => { if (!aSheet.hidden && !e.target.closest("#asheet,#b-app")) openApp(false); });
+  if ("serviceWorker" in navigator) addEventListener("load", () => navigator.serviceWorker.register("/swipe/sw.js", { scope: "/swipe/" }).catch(() => {}));
+
   const hint = () => {
     try { if (localStorage.getItem("swipe.hint")) return; localStorage.setItem("swipe.hint", "1"); } catch (e) { return; }
     setTimeout(() => say("上へめくって次へ。左へ払うと本文"), 900);

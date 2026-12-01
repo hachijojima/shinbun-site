@@ -17,7 +17,12 @@
 <link rel="icon" href="/favicon.ico" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="/swipe/swipe.css?v=99610ee7">
+<link rel="manifest" href="/swipe/manifest.webmanifest">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="SWIPE.">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<link rel="stylesheet" href="/swipe/swipe.css?v=825dd771">
 </head>
 <body>
 <div class="sw" id="sw" data-feed="/swipe/feed.json?v=cbe73cd9">
@@ -27,6 +32,7 @@
       <div class="tools">
         <button type="button" class="ic" id="b-g" aria-haspopup="true" aria-expanded="false" aria-controls="gsheet"><span id="g-name">分野</span></button>
         <button type="button" class="ic" id="b-saved" aria-pressed="false">保存</button>
+        <button type="button" class="ic" id="b-app" aria-haspopup="true" aria-expanded="false" aria-controls="asheet" hidden>アプリ</button>
       </div>
     </div>
     <nav class="tabs" aria-label="並び">
@@ -46,6 +52,15 @@
       <button type="button" data-g="文化" aria-pressed="false">文化</button>
     </div>
   </div>
+  <div class="gsheet" id="asheet" hidden>
+    <p class="at">ホーム画面に置くと、アプリのように全画面で開けます。</p>
+    <ol class="steps">
+      <li>Safari の下か上にある共有ボタン（四角に上向きの矢印）を押す</li>
+      <li>「ホーム画面に追加」を選ぶ</li>
+      <li>右上の「追加」を押す</li>
+    </ol>
+    <button type="button" class="ok" id="a-ok">わかった</button>
+  </div>
   <main class="feed" id="feed" tabindex="-1"></main>
   <aside class="rd" id="rd" role="dialog" aria-modal="true" aria-labelledby="rd-h" aria-hidden="true" hidden>
     <div class="rbar"><button type="button" class="back" id="rd-back" aria-label="カードに戻る">戻る</button><span class="rprog"><i id="rd-bar"></i></span></div>
@@ -54,6 +69,6 @@
   <p class="toast" id="toast" role="status" hidden></p>
   <noscript><p class="nojs">SWIPE. はスクリプトで動きます。<a href="/">八丈島新聞のトップ</a>からお読みください。</p></noscript>
 </div>
-<script src="/swipe/swipe.js?v=114454f5"></script>
+<script src="/swipe/swipe.js?v=7eb75b88"></script>
 </body>
 </html>
