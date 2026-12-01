@@ -14,7 +14,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 a{color:inherit}
 :focus-visible{outline:3px solid var(--ki);outline-offset:2px}
 
-.sw{position:relative;height:100vh;height:100dvh;max-width:460px;margin:0 auto;background:var(--sumi);overflow:hidden}
+.sw{position:fixed;inset:0;max-width:460px;margin:0 auto;background:var(--sumi);overflow:hidden}
 @media (min-width:700px){
   body{background:radial-gradient(ellipse at 50% 30%,#22262a 0,#0b0c0d 70%)}
   .sw{box-shadow:0 0 0 1px #2a2e31,0 30px 80px rgba(0,0,0,.5)}
