@@ -72,16 +72,16 @@
     const im = c.img;
     if (c.t === "discover") {
       el.classList.add("discover");
-      const pic = !im ? "" : im.crop ? `<img class="bg" data-src="${esc(im.src)}" alt="${esc(im.alt)}">`
-        : `<figure class="fig"><img data-src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>`;
+      const pic = !im ? "" : im.crop ? `<img class="bg" data-src="${esc(im.src)}" data-lo="${esc(im.lo || "")}" alt="${esc(im.alt)}">`
+        : `<figure class="fig"><img data-src="${esc(im.src)}" data-lo="${esc(im.lo || "")}" alt="${esc(im.alt)}"></figure>`;
       if (im && !im.crop) el.classList.add("frame");
       el.innerHTML = pic + `<div class="in"><p class="kicker">特集</p>${head(c, "h2")}<p class="d">${esc(c.d)}</p>` +
         `<p class="meta"><span>${hiduke(c.date)} 更新</span></p>${acts(c)}</div>`;
     } else if (c.t === "photo" && im) {
       el.classList.add("photo");
       if (!im.crop) el.classList.add("frame");
-      const pic = im.crop ? `<img class="bg" data-src="${esc(im.src)}" alt="${esc(im.alt)}">`
-        : `<figure class="fig"><img data-src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>`;
+      const pic = im.crop ? `<img class="bg" data-src="${esc(im.src)}" data-lo="${esc(im.lo || "")}" alt="${esc(im.alt)}">`
+        : `<figure class="fig"><img data-src="${esc(im.src)}" data-lo="${esc(im.lo || "")}" alt="${esc(im.alt)}"></figure>`;
       el.innerHTML = pic + `<div class="in">${meta(c)}${head(c, "h2")}<p class="d">${esc(c.d)}</p>${acts(c)}</div>`;
     } else {
       el.classList.add("type", "c" + (st.typeN++ % 4));
@@ -109,7 +109,15 @@
   
   const imgIO = new IntersectionObserver((es) => es.forEach((e) => {
     if (!e.isIntersecting) return;
-    $$("img[data-src]", e.target).forEach((i) => { i.src = i.dataset.src; i.removeAttribute("data-src"); });
+    $$("img[data-src]", e.target).forEach((i) => {
+      const full = i.dataset.src, lo = i.dataset.lo;
+      i.removeAttribute("data-src");
+      if (!lo) { i.src = full; return; }
+      i.src = lo;
+      const f = new Image();
+      f.onload = () => { i.src = full; };
+      f.src = full;
+    });
     imgIO.unobserve(e.target);
   }), { root: feed, rootMargin: "300% 0px" });
 
