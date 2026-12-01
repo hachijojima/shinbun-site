@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-01T08:57:39+09:00",
+ "built": "2026-12-02T02:45:02+09:00",
  "prev": "/2026/10/06/",
  "next": "/2026/10/08/",
  "alerts": [],
@@ -205,16 +205,46 @@
    }
   },
   {
-   "headline": "LeaLea、島内デリバリー",
+   "headline": "LeaLeaが期間限定で出前",
    "body": [
-    "大賀郷のCafe&Dining LeaLeaは6日、八丈島内で期間限定のデリバリーを始めると案内した。一部地域を除き、注文は電話で受け付ける。配達時間とエリアは当日の天候によって変わる場合がある。",
-    "店は大賀郷134-1、大賀郷中学校近くの交差点にあり、電話は04996-9-5171。",
-    "店内営業やテイクアウトに加え、自宅などで食事を受け取れる選択肢を期間限定で増やした形となる。詳しい配達条件は注文時に確認する。"
+    "大賀郷のカフェレストラン「Cafe&Dining LeaLea」は6日、八丈島内への期間限定のデリバリーを始めると店のXで知らせた。注文は電話で受け、一部の地域を除いて島内に届ける。配達の時間とエリアは、その日の天候で変わる場合がある。店は、外出できないが店の料理を食べたいという人に向けたものだと説明している。",
+    "始めたのは天候の悪い日だった。ウェザーニューズによると、台風27号は6日朝に小笠原近海を北上しており、伊豆諸島南部には波浪警報が出ていた。八丈島観光協会によると、この日のANA羽田―八丈島線は1便が条件付きで運航し、2便と3便は欠航した。東京からの船は4日から3日続けて欠航し、最後に八丈島に着いたのは3日だった。",
+    "店は大賀郷中学校近くの交差点に面し、電話は04996-9-5171。いつまで続けるかや配達料などの条件は、注文の電話で確かめる必要がある。",
+    "島内では、行政による出前の試行が過去に1度行われている。東京都総務局は八丈町と連携し、2022年12月1日から23年2月14日まで、出前館に加盟する島内の飲食店や日用品店の商品をアプリやウェブで注文できるようにした。主な移動手段が車の島で、運転できなくなった高齢者や来島者の利便性を高めることが課題とされた。店が払う配達代行手数料と利用者の送料は無料にした。都によると、期間中の注文は1日平均33件で、一定の需要を確認できたとしている。",
+    "都は試行の結果を分析し、次年度以降に島内の事業者が配達を担うための課題を整理するとしていた。ただ、八丈島デジタル活用協議会が2023年度から25年度にかけて行った実証事業は、AIデマンドタクシーやシェアリングモビリティなど交通が中心で、配達は含まれていない。"
    ],
    "sources": [
     {
      "label": "Cafe&Dining LeaLea",
      "url": "https://x.com/CafeLealea/status/2107276800946839713"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2107246033936003504"
+    },
+    {
+     "label": "ウェザーニューズ",
+     "url": "https://weathernews.jp/news/202610/060071/"
+    },
+    {
+     "label": "東京都（シン・トセイ）デリバリー試行の発表",
+     "url": "https://shintosei.metro.tokyo.lg.jp/post_hachijo_digital1124/"
+    },
+    {
+     "label": "東京都（シン・トセイ）2023年1〜3月の進捗報告",
+     "url": "https://shintosei.metro.tokyo.lg.jp/2022_4q_lp02/"
+    },
+    {
+     "label": "東京都総務局行政部 八丈島デジタル活用協議会",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/05gyousei/06hachijodigital.html"
+    },
+    {
+     "label": "出前館",
+     "url": "https://corporate.demae-can.co.jp/pr/news/demaecan/hachijojima2212.html"
+    },
+    {
+     "label": "写真:Meanwell Packaging、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Takeout_Delivery_Driver_on_a_Motorbike.jpg"
     }
    ],
    "label": "産業",
@@ -223,14 +253,15 @@
    "id": "2f2ff1",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/2f2ff1.jpg?v=c99038",
-    "og": "/img/kiji/2f2ff1-og.jpg?v=c99038",
-    "s": "/img/kiji/2f2ff1-s.jpg?v=c99038",
-    "m": "/img/kiji/2f2ff1-m.jpg?v=c99038",
-    "caption": "八丈町立大賀郷中学校",
+    "src": "/img/kiji/2f2ff1.jpg?v=916f63",
+    "og": "/img/kiji/2f2ff1-og.jpg?v=916f63",
+    "s": "/img/kiji/2f2ff1-s.jpg?v=916f63",
+    "m": "/img/kiji/2f2ff1-m.jpg?v=916f63",
+    "caption": "バイクで料理を届ける配達員(資料写真・八丈島での撮影ではない)",
     "credit": "",
-    "file": "own/okago-chu-4.jpg"
-   }
+    "file": "commons/Takeout_Delivery_Driver_on_a_Motorbike.jpg"
+   },
+   "edited": "2026-12-02T02:44:39+09:00"
   }
  ],
  "agenda": [
