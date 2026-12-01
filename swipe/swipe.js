@@ -393,6 +393,18 @@
   if (!app && ios) bApp.hidden = false;
   addEventListener("beforeinstallprompt", (e) => { e.preventDefault(); ask = e; if (!app) bApp.hidden = false; });
   addEventListener("appinstalled", () => { bApp.hidden = true; aSheet.hidden = true; say("ホーム画面に置きました"); });
+  
+  const ua = navigator.userAgent;
+  const naka = /Line\/|Instagram|FBAN|FBAV|Twitter|GSA\//.test(ua);
+  const v26 = /Version\/(2[6-9]|[3-9]\d)/.test(ua) || /OS (2[6-9]|[3-9]\d)_/.test(ua);
+  $("#a-steps").innerHTML = (naka
+    ? ["右下か右上の「…」などから「ブラウザで開く」「Safariで開く」を選ぶ", "Safari で開いたら、もう一度この「アプリ」を押す"]
+    : v26
+      ? ["画面の<b>いちばん下、右端の「…」</b>を押す（記事の「共有」ではありません）", "「共有」を押す", "下へずらして「ホーム画面に追加」を押し、「追加」"]
+      : ["画面の<b>いちばん下の真ん中、四角に上向きの矢印</b>を押す（記事の「共有」ではありません）", "下へずらして「ホーム画面に追加」を押す", "右上の「追加」を押す"]
+  ).map((x) => `<li>${x}</li>`).join("");
+  aSheet.classList.toggle("ios", ios && !naka);
+  aSheet.classList.toggle("v26", v26);
   const openApp = (on) => { aSheet.hidden = !on; bApp.setAttribute("aria-expanded", String(on)); if (on) $("#a-ok").focus(); };
   bApp.addEventListener("click", async (e) => {
     e.stopPropagation();

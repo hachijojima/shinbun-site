@@ -41,7 +41,7 @@ a{color:inherit}
 .top,.top .ic,.tabs button{transition:color .3s,background .3s,border-color .3s}
 .sw.saved-mode .tabs button{color:rgba(247,245,238,.6);border-color:transparent}
 
-.gsheet{position:absolute;z-index:6;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 52px);padding:14px 14px 16px;
+.gsheet{position:absolute;z-index:9;left:12px;right:12px;top:calc(env(safe-area-inset-top,0px) + 52px);padding:14px 14px 16px;
   background:var(--kinari);color:var(--sumi);border-radius:14px;box-shadow:0 12px 40px rgba(0,0,0,.45)}
 .gt{margin:0 0 10px;font-size:13px;color:#5d615e}
 .chips{display:flex;flex-wrap:wrap;gap:8px}
@@ -72,6 +72,15 @@ a{color:inherit}
 .at{margin:0 0 10px;font-size:15px;font-weight:700;line-height:1.6}
 .steps{margin:0 0 14px;padding-left:1.3em;font-size:15px;line-height:1.8}
 .ok{font-size:15px;font-weight:700;padding:10px 18px;border-radius:99px;background:var(--sumi);color:var(--kinari);min-height:44px}
+.steps b{color:var(--midori)}
+/* iPhone は案内を画面の下に出し、押す Safari のボタン(iOS 26 は右下の「…」、それより前は下の真ん中の共有)へ矢印を向ける */
+#asheet.ios{top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 30px)}
+#asheet .ya{display:none}
+#asheet.ios .ya{display:block;position:absolute;bottom:-26px;left:50%;width:0;height:0;margin-left:-10px;border:10px solid transparent;border-top:16px solid var(--ki);
+  animation:ya 1s ease-in-out infinite}
+#asheet.ios.v26 .ya{left:auto;right:22px}
+@keyframes ya{50%{transform:translateY(6px)}}
+@media (prefers-reduced-motion:reduce){#asheet .ya{animation:none}}
 .ic#b-app{border-color:var(--ki);color:var(--ki)}
 .sw.light .ic#b-app{border-color:var(--midori);color:var(--midori)}
 
