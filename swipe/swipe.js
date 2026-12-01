@@ -67,6 +67,17 @@
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const WEEK = "日月火水木金土";
   const esc = (t) => String(t || "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  
+  const SEG = typeof Intl !== "undefined" && Intl.Segmenter ? new Intl.Segmenter("ja", { granularity: "word" }) : null;
+  const midashi = (t) => {
+    if (!SEG) return esc(t);
+    const o = [];
+    for (const { segment: w } of SEG.segment(String(t || ""))) {
+      const p = o[o.length - 1];
+      if (p && /[ぁ-ゟ、。，」』）!?！？]$/.test(p) && !/^[ぁ-ゟー、。，．・」』）!?！？…]/.test(w)) o.push(w); else if (p) o[o.length - 1] += w; else o.push(w);
+    }
+    return o.map(esc).join("<wbr>");
+  };
   const hiduke = (iso) => {
     if (!iso) return "";
     const d = new Date(iso + "T00:00:00+09:00");
@@ -81,7 +92,7 @@
       `<button type="button" class="act" data-share="${esc(c.id)}">共有</button></div>`;
   };
   const meta = (c) => `<p class="meta"><span class="g">${esc(c.g)}</span><span>${c.k === "toku" ? "更新 " : ""}${hiduke(c.date)}</span></p>`;
-  const head = (c, tag) => `<${tag} class="h"><a href="${esc(c.url)}">${esc(c.h)}</a></${tag}>`;
+  const head = (c, tag) => `<${tag} class="h"><a href="${esc(c.url)}">${midashi(c.h)}</a></${tag}>`;
 
   const card = (c) => {
     const el = document.createElement("article");
@@ -213,7 +224,7 @@
   const fillToku = (c, t) => {
     const im = c.img;
     rdIn.innerHTML = `<p class="meta"><span class="g">特集</span><span>${hiduke(c.date)} 更新</span></p>` +
-      `<h2 class="rh tk-h" id="rd-h" tabindex="-1">${esc(c.h)}</h2>` +
+      `<h2 class="rh tk-h" id="rd-h" tabindex="-1">${midashi(c.h)}</h2>` +
       (im ? `<figure class="rf"><img src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>` : "") +
       `<div class="rb tk">${t ? t.html : '<p class="wait">本文を読み込んでいます…</p>'}</div>` + (t && t.src ? `<div class="src tk-src">${t.src}</div>` : "") +
       `<div class="rend"><a class="more" href="${esc(c.url)}">特集のページで開く</a><button type="button" class="act" data-next>次へ</button></div>`;
@@ -223,7 +234,7 @@
     const im = c.img || (a && a.photo && a.photo.src ? { src: a.photo.src, alt: a.photo.caption || c.h } : null);
     const src = (a && a.sources) || [];
     rdIn.innerHTML = `<p class="meta"><span class="g">${esc(c.g)}</span><span>${hiduke(c.date)}</span></p>` +
-      `<h2 class="rh" id="rd-h" tabindex="-1">${esc(a ? a.headline : c.h)}</h2>` +
+      `<h2 class="rh" id="rd-h" tabindex="-1">${midashi(a ? a.headline : c.h)}</h2>` +
       (im ? `<figure class="rf"><img src="${esc(im.src)}" alt="${esc(im.alt)}"></figure>` : "") +
       `<div class="rb">${a ? (Array.isArray(a.body) ? a.body : [String(a.body || "")]).map(para).join("") : '<p class="wait">本文を読み込んでいます…</p>'}</div>` +
       (src.length ? `<details class="src"><summary>出典</summary><ul>${src.map((x) => `<li><a href="${esc(x.url)}" target="_blank" rel="noopener">${esc(x.label || x.url)}</a></li>`).join("")}</ul></details>` : "") +
