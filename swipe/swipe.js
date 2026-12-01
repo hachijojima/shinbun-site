@@ -327,6 +327,9 @@
       return;
     }
     if (t.dataset.share) { const c = Feed.byId(t.dataset.share); if (c) share(c); return; }
+    if (t.matches(".logo") && !(e.metaKey || e.ctrlKey || e.shiftKey)) {   
+      e.preventDefault(); closeRd(); st.tab = "osusume"; st.g = ""; show(); return;
+    }
     if (t.id === "rd-back") { closeRd(); return; }
     if (t.dataset.next !== undefined) { closeRd(); setTimeout(() => go(st.cur + 1), 340); return; }
     if (t.matches(".card a.more,.card .h a") && !(e.metaKey || e.ctrlKey || e.shiftKey)) {
