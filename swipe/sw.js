@@ -1,5 +1,5 @@
 
-const V = "c6530bae";
+const V = "9a49d60a";
 const SHELL = "swipe-shell-" + V, DATA = "swipe-data", IMG = "swipe-img", IMG_MAX = 200;
 const SHELL_FILES = ["/swipe/", "/swipe/swipe.css?v=e7eb091d", "/swipe/swipe.js?v=1b82a052", "/swipe/manifest.webmanifest",
   "/swipe/icon-192.png", "/swipe/icon-320.png", "/swipe/icon-512.png"];
