@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-01T20:44:47+09:00",
+ "built": "2026-12-02T21:18:34+09:00",
  "prev": "/2026/08/06/",
  "next": "/2026/08/08/",
  "alerts": [],
@@ -63,99 +63,69 @@
  },
  "number": null,
  "top": {
-  "headline": "町と町議会、代替輸送を都に要望",
+  "headline": "支庁の仕事探る展示、きょうから",
   "body": [
-   "八丈町と八丈町議会は3日付で、「東海汽船株式会社に対する行政処分に関する要望書」を東京都へ提出した。町のお知らせページに記載がある。",
-   "乗りものニュースは6日付で、国が東海汽船の行政処分を検討していると報じられたことを受け、町が都に代替輸送の確保などを求めたと伝えた。町は昨年の台風22号・23号の被害から復旧・復興を進めている。乗りものニュースは、災害廃棄物の島外搬出や復旧資材の運搬で海上輸送が逼迫していると書いている。",
-   "7月31日から6日までの7日間で、東京からの船は就航4日、欠航3日だった。船が八丈島に着いた直近の日は3日で、4日から6日は3日続けて欠航した。"
+   "東京都八丈支庁は、設置100周年の企画「キミも支庁職員！支庁のおしごとたんけん展」を7日から9月30日まで、大賀郷の支庁展示ホールで開く。クイズやミッションを解きながら支庁の仕事を探る展示で、参加は無料、申し込みもいらない。支庁が6日にXで告知し、投稿に添えたチラシで期間と会場を示した。",
+   "チラシによると、来場者は展示ホールでワークシートを受け取り、クイズやミッションに挑む。ヒントは展示パネルに隠されていて、すべて解くと「おしごと探検隊」になれる。投稿には「自由研究」「夏休み」のハッシュタグが付いており、夏休み中の子どもの来場を見込んでいる。開館時間は9時から16時30分で、支庁の駐車場を使える。支庁のサイトによると、展示ホールは年中無休だ。ふだんは支庁や島内にある都の機関の取り組みをパネルで紹介し、八丈島と青ヶ島の特産品を並べている。授乳室とキッズスペースもある。",
+   "八丈支庁は八丈町と青ヶ島村を受け持つ都の出先機関だ。支庁のサイトには仕事として、急患ヘリコプター、都税、生活保護、魚食の普及、治山・林道、道路・河川・海岸の整備、空港管理事務所、港湾が挙がっている。八丈町の公式Xも同じ6日、支庁職員の仕事を楽しみながら発見・探検できる催しとして紹介した。",
+   "支庁が公開している沿革によると、八丈島には1900年に東京府八丈島庁が置かれた。最初の庁舎は大賀郷大里にあり、1908年に大賀郷向里へ移った。1926年に島庁が廃止されて八丈支庁が設置され、支庁長が置かれた。1971年には、高台にあって交通が不便だった向里から八丈町役場の近くへ庁舎を移した。現在の新庁舎は2012年4月に一部が完成し、業務を始めた。支庁の広報紙「支庁の風」7月号は、7月1日に100周年を迎えたと伝えている。問い合わせは八丈支庁総務課行政担当、04996-2-1111。"
   ],
-  "figure": null,
   "sources": [
    {
+    "label": "東京都",
+    "url": "https://x.com/ogasawarashicho/status/2085259598659784744"
+   },
+   {
     "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
+    "url": "https://x.com/hachijomachi/status/2085272251642057165"
+   },
+   {
+    "label": "八丈支庁「おしごとたんけん展」チラシ",
+    "url": "https://pbs.twimg.com/media/HPBUjfEWUAEsJTF.jpg?name=orig"
+   },
+   {
+    "label": "東京都八丈支庁「八丈支庁舎の沿革」",
+    "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/shokai_top/enkaku"
+   },
+   {
+    "label": "東京都八丈支庁「八丈支庁の紹介」",
+    "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/shokai_top"
+   },
+   {
+    "label": "東京都八丈支庁「展示ホール」",
+    "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/g-hall.html"
+   },
+   {
+    "label": "東京都八丈支庁 広報紙「支庁の風」2026年7月号",
+    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/a-260701"
+   },
+   {
+    "label": "東京都教育庁八丈出張所の案内",
+    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/guide"
+   },
+   {
+    "label": "写真:さかおり、CC BY-SA 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
    }
   ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260802-6",
-  "followup": true,
-  "id": "cb2c8a",
+  "label": "文化",
+  "audience": "両方",
+  "thread_id": "t20260807-28",
+  "edited": "2026-11-30T02:43:36+09:00",
+  "id": "82c395",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/cb2c8a.jpg?v=ece1db",
-   "og": "/img/kiji/cb2c8a-og.jpg?v=ece1db",
-   "s": "/img/kiji/cb2c8a-s.jpg?v=ece1db",
-   "m": "/img/kiji/cb2c8a-m.jpg?v=ece1db",
-   "caption": "災害",
+   "src": "/img/kiji/82c395.jpg?v=7af798",
+   "og": "/img/kiji/82c395-og.jpg?v=7af798",
+   "s": "/img/kiji/82c395-s.jpg?v=7af798",
+   "m": "/img/kiji/82c395-m.jpg?v=7af798",
+   "caption": "東京都八丈支庁の庁舎(八丈町、資料写真)",
    "credit": "",
-   "file": "ac/3700830.jpg"
+   "file": "commons/Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
   }
  },
  "side": [],
  "shorts": [
-  {
-   "headline": "支庁の仕事探る展示、きょうから",
-   "body": [
-    "東京都八丈支庁は、設置100周年の企画「キミも支庁職員！支庁のおしごとたんけん展」を7日から9月30日まで、大賀郷の支庁展示ホールで開く。クイズやミッションを解きながら支庁の仕事を探る展示で、参加は無料、申し込みもいらない。支庁が6日にXで告知し、投稿に添えたチラシで期間と会場を示した。",
-    "チラシによると、来場者は展示ホールでワークシートを受け取り、クイズやミッションに挑む。ヒントは展示パネルに隠されていて、すべて解くと「おしごと探検隊」になれる。投稿には「自由研究」「夏休み」のハッシュタグが付いており、夏休み中の子どもの来場を見込んでいる。開館時間は9時から16時30分で、支庁の駐車場を使える。支庁のサイトによると、展示ホールは年中無休だ。ふだんは支庁や島内にある都の機関の取り組みをパネルで紹介し、八丈島と青ヶ島の特産品を並べている。授乳室とキッズスペースもある。",
-    "八丈支庁は八丈町と青ヶ島村を受け持つ都の出先機関だ。支庁のサイトには仕事として、急患ヘリコプター、都税、生活保護、魚食の普及、治山・林道、道路・河川・海岸の整備、空港管理事務所、港湾が挙がっている。八丈町の公式Xも同じ6日、支庁職員の仕事を楽しみながら発見・探検できる催しとして紹介した。",
-    "支庁が公開している沿革によると、八丈島には1900年に東京府八丈島庁が置かれた。最初の庁舎は大賀郷大里にあり、1908年に大賀郷向里へ移った。1926年に島庁が廃止されて八丈支庁が設置され、支庁長が置かれた。1971年には、高台にあって交通が不便だった向里から八丈町役場の近くへ庁舎を移した。現在の新庁舎は2012年4月に一部が完成し、業務を始めた。支庁の広報紙「支庁の風」7月号は、7月1日に100周年を迎えたと伝えている。問い合わせは八丈支庁総務課行政担当、04996-2-1111。"
-   ],
-   "sources": [
-    {
-     "label": "東京都",
-     "url": "https://x.com/ogasawarashicho/status/2085259598659784744"
-    },
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2085272251642057165"
-    },
-    {
-     "label": "八丈支庁「おしごとたんけん展」チラシ",
-     "url": "https://pbs.twimg.com/media/HPBUjfEWUAEsJTF.jpg?name=orig"
-    },
-    {
-     "label": "東京都八丈支庁「八丈支庁舎の沿革」",
-     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/shokai_top/enkaku"
-    },
-    {
-     "label": "東京都八丈支庁「八丈支庁の紹介」",
-     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/shokai_top"
-    },
-    {
-     "label": "東京都八丈支庁「展示ホール」",
-     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/g-hall.html"
-    },
-    {
-     "label": "東京都八丈支庁 広報紙「支庁の風」2026年7月号",
-     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/a-260701"
-    },
-    {
-     "label": "東京都教育庁八丈出張所の案内",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/guide"
-    },
-    {
-     "label": "写真:さかおり、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20260807-28",
-   "id": "82c395",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/82c395.jpg?v=7af798",
-    "og": "/img/kiji/82c395-og.jpg?v=7af798",
-    "s": "/img/kiji/82c395-s.jpg?v=7af798",
-    "m": "/img/kiji/82c395-m.jpg?v=7af798",
-    "caption": "東京都八丈支庁の庁舎(八丈町、資料写真)",
-    "credit": "",
-    "file": "commons/Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
-   },
-   "edited": "2026-11-30T02:43:36+09:00"
-  },
   {
    "headline": "島内外約80人の合同バンド、23日",
    "body": [
@@ -231,6 +201,7 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20260807-30",
+   "edited": "2026-12-01T20:44:30+09:00",
    "id": "0ccd0a",
    "photo": {
     "type": "img",
@@ -241,8 +212,7 @@
     "caption": "八丈町役場の中",
     "credit": "",
     "file": "own/yakuba-naka-1.jpg"
-   },
-   "edited": "2026-12-01T20:44:30+09:00"
+   }
   },
   {
    "headline": "汐間道路が通行可に、登龍は継続",
@@ -271,6 +241,98 @@
     "caption": "八丈島「登龍峠石碑」",
     "credit": "",
     "file": "ac/5026664.jpg"
+   }
+  },
+  {
+   "headline": "山梨の少年海洋道中、日程変更",
+   "body": [
+    "山梨県の中学生が八丈島で自然体験をする「やまなし少年海洋道中」の一行が、島での2日目にくさや製造の長田商店を見学した。八丈町が6日、公式Xで伝えた。37回目の今年は、山梨県教育委員会の募集要項で日程が「例年から大幅に変更」され、民宿泊を取り入れ、帰りは船から飛行機に替わる。",
+    "町の投稿によると、生徒たちは初めて見るくさや作りに見入り、最後にみんなでくさやを食べた。県の事業報告によると、2024年度はマルタ水産の工場を訪ねたが、海水温の上昇でムロアジがまったく捕れない日が続き、魚をさばく体験はできなかった。長田商店は2025年度から協力しており、昨年は工場の案内と試食を受けた。昨年の見学は島を離れる前日だったが、今年の要項では4日の「海洋の日」に、漁船クルージングやスノーケリングと同じ日に組まれた。",
+    "日程の変わり方は大きい。予定どおり8泊9日で実施した2024年度は、垂戸のベースキャンプでテントに5泊し、班ごとに島を一周する「サバイバル踏破」で1泊野営した。最後の夜は三根小学校の体育館に泊まり、底土港から船で帰った。今年の現地研修は8月2日から8日までの6泊7日で、島に着いてからの2泊は民宿に泊まり、テント泊は2泊に減る。島内を歩く「八丈島ウォーク」の夜は体育館に泊まり、8日にベースキャンプを片付けて飛行機で山梨へ戻る。",
+    "事業は山梨県教育委員会が主体となり、実行委員会が運営する。募集要項によると、対象は県内の中学生32人で、原則男女16人ずつ。参加者が払う費用は8万2000円。県は5月1日、実行委員会と税込み210万5000円で業務委託契約を結んだ。指導者には県職員や教員、過去に参加した大学生のほか、八丈町教育委員会の職員、島の山梨県人会や漁協の関係者も加わる。",
+    "八丈町によると、山梨の子どもたちとの交流は1988年に始まった。広報はちじょう2009年9月号によると、22回目のこの年は50人が来島した。島の子どもも山梨を訪ねており、町の島外体験学習派遣事業では、2016年の28回目に小学6年生18人と中学1、2年生5人が山梨県立八ヶ岳少年自然の家でキャンプをし、山梨の中学生と交流した。今年の海洋道中は19日に同じ施設で事後研修会を開く予定で、要項はその内容に「八丈島小中学生との再交流」を挙げている。"
+   ],
+   "added": [
+    {
+     "fact": "令和8年度の募集要項は日程を「例年の日程から大幅に変更」とし、宿泊数・民宿泊・帰りの飛行機を変更点に挙げた。現地研修は8月2日〜8日の6泊7日で、8月3日・4日は民宿泊、5日・7日はテント泊、6日は体育館泊、8日に飛行機で山梨着。くさや工場見学は4日「海洋の日」に組まれた",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/youkou.pdf"
+    },
+    {
+     "fact": "募集要項によると、対象は山梨県内の中学生32人（原則男女各16人）、参加者負担金は8万2000円。指導者には八丈町教育委員会職員、八丈島山梨県人会関係者、八丈島漁協関係者らが含まれ、8月19日に八ヶ岳少年自然の家で開く事後研修会には「八丈島小中学生との再交流」を予定",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/youkou.pdf"
+    },
+    {
+     "fact": "令和7年度（第36回）の事業報告によると、長田商店は同年度から協力するようになり、くさや工場の案内と試食を受けた。見学は8月8日で、離島の前日だった",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/r7kaiyodochu-jigyohokoku.pdf"
+    },
+    {
+     "fact": "令和6年度（第35回）は8月1日〜9日の8泊9日を予定どおり実施した。くさや工場見学はマルタ水産で、海水温の上昇でムロアジがまったく捕れない日が続いたため、魚をさばく体験はできなかった。ベースキャンプは垂戸で、最後の夜は三根小学校の体育館に泊まり、底土港から乗船した",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/r6kaiyodochu-jigyohokoku.pdf"
+    },
+    {
+     "fact": "山梨県は2026年5月1日、実行委員会と税込み210万5000円で業務委託の随意契約を結んだ",
+     "url": "https://www.pref.yamanashi.jp/documents/120849/r8kaiyoudouchu-zuiikeiyaku.pdf"
+    },
+    {
+     "fact": "八丈町は2022年8月2日の投稿で、山梨の子どもたちとの交流は昭和63年（1988年）から続いていると伝えた",
+     "url": "https://x.com/hachijomachi/status/1554275089105158145"
+    },
+    {
+     "fact": "広報はちじょう2009年9月号によると、22回目の海洋道中は8月2日〜9日に行われ、山梨県から中学生50人が来島した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23144917/hachijo0909.pdf"
+    },
+    {
+     "fact": "広報はちじょう2016年10月号によると、第28回八丈町島外体験学習派遣事業として、小学6年生18人と中学1、2年生5人が8月15日〜19日に山梨県立八ヶ岳少年自然の家で3泊4日のキャンプをし、山梨県の中学生との交流会にも参加した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23135942/hachijo1610.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2085270889839632867"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/2084522586847998442"
+    },
+    {
+     "label": "山梨県教育委員会 令和8年度「やまなし少年海洋道中」募集要項",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/youkou.pdf"
+    },
+    {
+     "label": "山梨県 令和7年度「やまなし少年海洋道中」事業報告",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/r7kaiyodochu-jigyohokoku.pdf"
+    },
+    {
+     "label": "山梨県 令和6年度「やまなし少年海洋道中」事業報告",
+     "url": "https://www.pref.yamanashi.jp/documents/82572/r6kaiyodochu-jigyohokoku.pdf"
+    },
+    {
+     "label": "山梨県社会教育課 随意契約結果表",
+     "url": "https://www.pref.yamanashi.jp/documents/120849/r8kaiyoudouchu-zuiikeiyaku.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2009年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23144917/hachijo0909.pdf"
+    },
+    {
+     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260807-563",
+   "id": "f97a20",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f97a20.jpg?v=7fa58c",
+    "og": "/img/kiji/f97a20-og.jpg?v=7fa58c",
+    "s": "/img/kiji/f97a20-s.jpg?v=7fa58c",
+    "m": "/img/kiji/f97a20-m.jpg?v=7fa58c",
+    "caption": "八丈島で売られるくさやの干物(資料写真)",
+    "credit": "",
+    "file": "commons/Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
    }
   }
  ],
@@ -306,16 +368,16 @@
  "ichimen_week": [
   {
    "date": "2026-08-06",
-   "url": "/2026/08/06/5d49e3/",
+   "url": "/2026/08/06/f1efca/",
    "headlines": [
-    "東京からの船、6日朝着も欠航"
+    "ミス八丈島、新名称を募集へ"
    ]
   },
   {
    "date": "2026-08-05",
-   "url": "/2026/08/05/852755/",
+   "url": "/2026/08/05/7c2ceb/",
    "headlines": [
-    "台風13号で東京発の船欠航"
+    "納涼花火大会、11日夜に"
    ]
   },
   {
@@ -341,9 +403,9 @@
   },
   {
    "date": "2026-08-01",
-   "url": "/2026/08/01/5dc629/",
+   "url": "/2026/08/01/01dcfd/",
    "headlines": [
-    "町の避難指示、29日昼に解除"
+    "いまみれん、20日にメジャーへ"
    ]
   }
  ],

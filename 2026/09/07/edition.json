@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-24T10:47:10+09:00",
+ "built": "2026-12-02T21:26:47+09:00",
  "prev": "/2026/09/06/",
  "next": "/2026/09/08/",
  "alerts": [],
@@ -158,36 +158,6 @@
    }
   },
   {
-   "headline": "移住ガイドに子育て情報",
-   "body": [
-    "八丈町は、移住ガイドブックを公開した。名称は「あなたらしい暮らしを見つけるGUIDE BOOK」。親子留学型離島留学の開始に伴い、子育て世帯向けの情報を大幅に加えた。",
-    "ガイドブックには移住者の声、島での子育て、学校情報を載せている。町公式サイトの移住・定住ガイドのページに置かれている。PDF「八丈町移住ガイドブック2026_web.pdf」（12.1MB）で読める。同じページから、定住支援金、親子留学型離島留学、島外生徒受入事業（ホームステイ）、おしごと掲示板のページにも移れる。",
-    "町は2024年9月20日に、子育てのガイドブックができたと知らせた。10月24日には、移住・定住ガイドブックの最新版を移住情報ポータル「八丈物語」に加えていた。親子留学型離島留学は2026年4月に始まった。町は4日に、ガイドブックのリニューアルを知らせていた。",
-    "問い合わせは町企画財政課企画係（04996-2-1120）。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260906/"
-    }
-   ],
-   "label": "町政",
-   "audience": "島民",
-   "thread_id": "t20260905-22",
-   "followup": true,
-   "id": "b45a88",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/b45a88.jpg?v=64b14a",
-    "og": "/img/kiji/b45a88-og.jpg?v=64b14a",
-    "s": "/img/kiji/b45a88-s.jpg?v=64b14a",
-    "m": "/img/kiji/b45a88-m.jpg?v=64b14a",
-    "caption": "八丈町立若草保育園",
-    "credit": "",
-    "file": "own/wakakusa-hoikuen-1.jpg"
-   }
-  },
-  {
    "headline": "腰痛・転倒予防の講演会27日",
    "body": [
     "八丈町は27日14時30分から16時まで、保健福祉センターで腰痛や肩こり、転倒予防をめざす健康法の講演会を開く。令和8年度八丈町健康づくり講演会「からだとこころの健康づくり フェルデンクライス健康法」で、予約は要らない。",
@@ -223,6 +193,89 @@
     "caption": "八丈町保健福祉センター",
     "credit": "",
     "file": "own/hoken-fukushi-2.jpg"
+   }
+  },
+  {
+   "headline": "島旅DAY、雨の2日目も開催",
+   "body": [
+    "東京都と東京観光財団が5、6日に日本橋室町のCOREDO室町テラスで開いた「東京島旅DAY～八丈島・青ヶ島まだまだ復幸中～」は、雨の中で2日目の催しも開かれた。出展した八丈島のあしたば加工工場は6日朝のXで、天候が心配された初日を霧雨程度で終えたと報告し、来場者に感謝を伝えた。",
+    "初日の午後には、八丈島出身のアコースティックデュオ、MIZのミニライブがあった。2日目の6日は、八丈町が昼にXで伝えたところによると、ミス八丈島の山下玲佳さんが出演して、司会者とやり取りしながら島のクイズ大会を進めた。都の特設サイトで6日に予定されていた黄八丈のワークショップも開かれた。6日の会場は雨だったが、大屋根とテントの下で催しが続いていたと、来場者がブログで伝えている。催しは昨年10月の台風で被災した両島の復興支援を掲げ、両島の全蔵元の焼酎を試飲・販売した。",
+    "島では同じ6日、記録的な大雨になった。気象庁の観測によると、八丈島の6日の降水量は359.5ミリだった。1906年の統計開始以来7番目の多さで、台風22号が接近した昨年10月9日の337.5ミリを上回った。ウェザーニューズによると、8時30分までの6時間に降った雨は240.5ミリで、9月の観測史上最多となった。9時の時点では、八丈町に大雨警報とレベル4土砂災害危険警報が出ていた。"
+   ],
+   "added": [
+    {
+     "fact": "都の特設サイトの番組表では、MIZは八丈島出身のアコースティックユニットで、ミニライブは5日15時から。黄八丈のワークショップは6日に予定され、パネルアートと万華鏡を作る内容。ミス八丈島によるクイズは両日に組まれていた",
+     "url": "https://shima.metro.tokyo.lg.jp/fukko-chuu/tokyo-shimatabi-day/"
+    },
+    {
+     "fact": "都の報道発表では、クイズステージに出演するミス八丈島は山下玲佳さん",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/08/2026081907"
+    },
+    {
+     "fact": "6日の会場は雨の中、大屋根とテントの下で催しを続けていた（来場者のブログ、6日11時40分）",
+     "url": "https://ysb-weblog.com/2026/09/06/11/40/10/37967/"
+    },
+    {
+     "fact": "気象庁八丈島の6日の降水量は359.5ミリで、最大1時間降水量は84.0ミリ",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=9&day=&view="
+    },
+    {
+     "fact": "6日の359.5ミリは、八丈島で1906年に統計を始めてから日降水量の7位にあたり、2025年10月9日の337.5ミリ（10位）を上回る",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "fact": "8時30分までの6時間雨量240.5ミリは9月の観測史上1位。9時の時点で八丈島にレベル3大雨警報とレベル4土砂災害危険警報（ウェザーニューズ、6日9時53分）",
+     "url": "https://weathernews.jp/news/202609/060121/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2096393317177340133"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2096440769347547501"
+    },
+    {
+     "label": "東京都",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/08/2026081907"
+    },
+    {
+     "label": "東京都「八丈島・青ヶ島、復幸中！」東京島旅DAY特設ページ",
+     "url": "https://shima.metro.tokyo.lg.jp/fukko-chuu/tokyo-shimatabi-day/"
+    },
+    {
+     "label": "来場者のブログ",
+     "url": "https://ysb-weblog.com/2026/09/06/11/40/10/37967/"
+    },
+    {
+     "label": "気象庁 八丈島 2026年9月の日ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=9&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 観測史上の順位",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "label": "写真:Wpcpey、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260905-20",
+   "followup": true,
+   "id": "7c1eae",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7c1eae.jpg?v=5e606a",
+    "og": "/img/kiji/7c1eae-og.jpg?v=5e606a",
+    "s": "/img/kiji/7c1eae-s.jpg?v=5e606a",
+    "m": "/img/kiji/7c1eae-m.jpg?v=5e606a",
+    "caption": "COREDO室町テラスの入る日本橋室町三井タワー",
+    "credit": "",
+    "file": "commons/Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
    }
   }
  ],
@@ -294,16 +347,16 @@
  "ichimen_week": [
   {
    "date": "2026-09-06",
-   "url": "/2026/09/06/157a24/",
+   "url": "/2026/09/06/cc7dd3/",
    "headlines": [
-    "末吉の洞輪沢温泉が臨時休業"
+    "八高祭、定時制が作品展示"
    ]
   },
   {
    "date": "2026-09-05",
-   "url": "/2026/09/05/f2698f/",
+   "url": "/2026/09/05/60bccb/",
    "headlines": [
-    "八高祭6日、分教室カフェも"
+    "八丈島移住ガイドブック刷新"
    ]
   },
   {

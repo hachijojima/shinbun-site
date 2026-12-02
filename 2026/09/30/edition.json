@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-28T18:50:18+09:00",
+ "built": "2026-12-02T21:28:35+09:00",
  "prev": "/2026/09/29/",
  "next": "/2026/10/01/",
  "alerts": [],
@@ -63,49 +63,32 @@
  },
  "number": null,
  "top": {
-  "headline": "台風26号で休演・休業へ",
+  "headline": "島寿司デリが27日で営業終了",
   "body": [
-   "台風26号の接近を受け、八丈島では30日から休業や休演の動きが出ている。八丈服部屋敷は30日と10月1日の樫立踊り・八丈太鼓を休演し、店舗も休業する。樫立の千両も30日を臨時休業とする。",
-   "大賀郷小は、町立小中学校共通の「台風26号に係る対応について」を保護者へ案内し、学校現場でも接近への備えが始まった。",
-   "ウェザーニュースは、30日から伊豆諸島で雨や風が強まり、大雨や強風、高波に警戒が必要としている。東京都も大島、三宅島、八丈島などに情報連絡要員を派遣した。"
+   "島寿司deli（sasaosouべんとう）が27日をもって営業を終えた。同店が29日に伝えた。「三年間ありがとうございました」と、食べた人への感謝を述べている。",
+   "同店は7月6日、9月末で閉店すると知らせていた。9月は11日と12日を休み、20日は予約でいっぱいになり受け付けを中止した。",
+   "同店は2024年1月13日から、毎週金土日の朝のみ島寿司弁当を売り始めた。予約は前日17時までとした。2月からは島のり弁当（650円）も加えた。12月には大人数の集まり向けに大皿での提供を始めた。",
+   "2025年10月には、支援や調査の方々から日替わり弁当の依頼があり、4人前以上で受けた。11月14日に島寿司デリを復活し、宿に配達する業者向けの朝食と夕食も受けた。"
   ],
-  "figure": null,
   "sources": [
    {
-    "label": "八丈服部屋敷",
-    "url": "https://x.com/hattoriyashiki"
-   },
-   {
-    "label": "千両",
-    "url": "https://x.com/senryo_8jo"
-   },
-   {
-    "label": "大賀郷小",
-    "url": "https://okago-es.8jo.ed.jp/n/n87989ea993a9"
-   },
-   {
-    "label": "ウェザーニュース",
-    "url": "https://weathernews.jp/news/202609/290321/"
-   },
-   {
-    "label": "東京都防災",
-    "url": "https://x.com/tokyo_bousai/status/2104928173058048201"
+    "label": "島寿司deli",
+    "url": "https://x.com/shimazushi_deli/status/2104852871162614107"
    }
   ],
-  "label": "くらし",
+  "label": "産業",
   "audience": "両方",
-  "thread_id": "t20260929-100",
-  "followup": true,
-  "id": "5f40dd",
+  "thread_id": "t20260930-104",
+  "id": "cc6c23",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/5f40dd.jpg?v=6cb43a",
-   "og": "/img/kiji/5f40dd-og.jpg?v=6cb43a",
-   "s": "/img/kiji/5f40dd-s.jpg?v=6cb43a",
-   "m": "/img/kiji/5f40dd-m.jpg?v=6cb43a",
-   "caption": "服部屋敷",
+   "src": "/img/kiji/cc6c23.jpg?v=0a53c2",
+   "og": "/img/kiji/cc6c23-og.jpg?v=0a53c2",
+   "s": "/img/kiji/cc6c23-s.jpg?v=0a53c2",
+   "m": "/img/kiji/cc6c23-m.jpg?v=0a53c2",
+   "caption": "八丈島の島寿司",
    "credit": "",
-   "file": "own/hattori-yashiki-2.jpg"
+   "file": "ac/28448499.jpg"
   }
  },
  "side": [],
@@ -138,35 +121,6 @@
     "caption": "八丈島の焼酎",
     "credit": "",
     "file": "own/shochu-7.jpg"
-   }
-  },
-  {
-   "headline": "島寿司デリが27日で営業終了",
-   "body": [
-    "島寿司deli（sasaosouべんとう）が27日をもって営業を終えた。同店が29日に伝えた。「三年間ありがとうございました」と、食べた人への感謝を述べている。",
-    "同店は7月6日、9月末で閉店すると知らせていた。9月は11日と12日を休み、20日は予約でいっぱいになり受け付けを中止した。",
-    "同店は2024年1月13日から、毎週金土日の朝のみ島寿司弁当を売り始めた。予約は前日17時までとした。2月からは島のり弁当（650円）も加えた。12月には大人数の集まり向けに大皿での提供を始めた。",
-    "2025年10月には、支援や調査の方々から日替わり弁当の依頼があり、4人前以上で受けた。11月14日に島寿司デリを復活し、宿に配達する業者向けの朝食と夕食も受けた。"
-   ],
-   "sources": [
-    {
-     "label": "島寿司deli",
-     "url": "https://x.com/shimazushi_deli/status/2104852871162614107"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20260930-104",
-   "id": "cc6c23",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/cc6c23.jpg?v=0a53c2",
-    "og": "/img/kiji/cc6c23-og.jpg?v=0a53c2",
-    "s": "/img/kiji/cc6c23-s.jpg?v=0a53c2",
-    "m": "/img/kiji/cc6c23-m.jpg?v=0a53c2",
-    "caption": "八丈島の島寿司",
-    "credit": "",
-    "file": "ac/28448499.jpg"
    }
   },
   {
@@ -204,6 +158,51 @@
     "caption": "八丈島空港のANA機",
     "credit": "",
     "file": "commons/2F_______ANA____.jpg"
+   }
+  },
+  {
+   "headline": "台風26号で休演・休業へ",
+   "body": [
+    "台風26号の接近を受け、八丈島では30日から休業や休演の動きが出ている。八丈服部屋敷は30日と10月1日の樫立踊り・八丈太鼓を休演し、店舗も休業する。樫立の千両も30日を臨時休業とする。",
+    "大賀郷小は、町立小中学校共通の「台風26号に係る対応について」を保護者へ案内し、学校現場でも接近への備えが始まった。",
+    "ウェザーニュースは、30日から伊豆諸島で雨や風が強まり、大雨や強風、高波に警戒が必要としている。東京都も大島、三宅島、八丈島などに情報連絡要員を派遣した。"
+   ],
+   "sources": [
+    {
+     "label": "八丈服部屋敷",
+     "url": "https://x.com/hattoriyashiki"
+    },
+    {
+     "label": "千両",
+     "url": "https://x.com/senryo_8jo"
+    },
+    {
+     "label": "大賀郷小",
+     "url": "https://okago-es.8jo.ed.jp/n/n87989ea993a9"
+    },
+    {
+     "label": "ウェザーニュース",
+     "url": "https://weathernews.jp/news/202609/290321/"
+    },
+    {
+     "label": "東京都防災",
+     "url": "https://x.com/tokyo_bousai/status/2104928173058048201"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260929-100",
+   "followup": true,
+   "id": "5f40dd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5f40dd.jpg?v=6cb43a",
+    "og": "/img/kiji/5f40dd-og.jpg?v=6cb43a",
+    "s": "/img/kiji/5f40dd-s.jpg?v=6cb43a",
+    "m": "/img/kiji/5f40dd-m.jpg?v=6cb43a",
+    "caption": "服部屋敷",
+    "credit": "",
+    "file": "own/hattori-yashiki-2.jpg"
    }
   },
   {
