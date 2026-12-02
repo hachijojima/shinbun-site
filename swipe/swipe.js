@@ -182,13 +182,26 @@
       history.replaceState(null, "", "/swipe/" + (q.toString() ? "?" + q : ""));
     }, 150);
   };
+  
+  const ga = (n, p) => { try { if (window.gtag) gtag("event", n, p); } catch (x) {} };
+  const seen = new Set();
+  let seenT = 0;
+  const looked = (i) => {
+    clearTimeout(seenT);
+    seenT = setTimeout(() => {
+      const c = st.list[i];
+      if (!c || st.cur !== i || seen.has(c.id)) return;
+      seen.add(c.id);
+      ga("swipe_card", { card_id: c.id, card_kind: c.k, genre: c.g, position: i + 1, tab: st.tab });
+    }, 600);
+  };
   const nowIO = new IntersectionObserver((es) => es.forEach((e) => {
     if (!e.isIntersecting) return;
     $$(".card.on", feed).forEach((x) => x !== e.target && x.classList.remove("on"));
     e.target.classList.add("on");
     sw.classList.toggle("light", e.target.matches(".type.c1,.type.c2,.photo.frame"));
     const i = $$(".card", feed).indexOf(e.target);
-    if (i >= 0 && i < st.list.length) { st.cur = i; saveUrl(); }
+    if (i >= 0 && i < st.list.length) { st.cur = i; saveUrl(); looked(i); }
     if (i >= st.shown - 4) more(12);
   }), { root: feed, threshold: 0.6 });
 
@@ -267,6 +280,7 @@
   const openRd = (c, push = true) => {
     if (!c) return;
     R.open = true; R.c = c;
+    ga("swipe_read", { card_id: c.id, card_kind: c.k, genre: c.g });
     fill(c, null); rd.scrollTop = 0; prog();
     rd.hidden = false; rd.style.transform = ""; void rd.offsetWidth;
     sw.classList.add("reading"); rd.setAttribute("aria-hidden", "false");
@@ -443,6 +457,7 @@
     setTimeout(() => say("上へめくって次へ。左へ払うと本文"), 900);
   };
   if (location.hash === "#read") history.replaceState(null, "", location.href.split("#")[0]);
+  if (q.get("from") === "share" && q.get("id")) ga("swipe_share_open", { card_id: q.get("id") });
   Feed.load(sw.dataset.feed).then(() => { show(q.get("id")); hint(); })
     .catch(() => { feed.innerHTML = '<article class="card end on"><div class="in"><p class="big">読み込めませんでした。</p><p>通信の具合を確かめて、もう一度開いてください。</p><a class="more" href="/swipe/">読み直す</a></div></article>'; });
 })();
