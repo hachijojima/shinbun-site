@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T21:38:33+09:00",
+ "built": "2026-12-03T08:43:07+09:00",
  "prev": "/2026/11/10/",
  "next": "/2026/11/12/",
  "alerts": [
@@ -295,10 +295,12 @@
    }
   },
   {
-   "headline": "大賀郷小、がん教育の授業",
+   "headline": "大賀郷小、がんとエネルギー学ぶ",
    "body": [
-    "八丈町立大賀郷小学校は9日、創立150周年記念事業として、5・6年生を対象にがん教育の特別授業を開いた。講師はがん看護専門看護師。児童は、がんという病気の仕組みや予防、健康な生活、命の大切さについて学んだ。",
-    "大賀郷小は今年度、150周年に合わせて児童の体験や学びを広げる特別企画を重ねている。"
+    "八丈町立大賀郷小学校の5・6年生が9日、がん看護専門看護師の伊久美知佳さんを講師に招き、がんについて学ぶ特別授業を受けた。6日には、石油や天然ガスを開発するENEOS Xplora株式会社の社員から、エネルギーと地球温暖化について学んだ。二つとも創立150周年の記念事業で、同校がウェブサイトで報告した。",
+    "同校の報告では、9日の授業はクイズや話し合いを交えて進んだ。児童はがんという病気とその予防、健康な生活の大切さを学び、自分だけでなく周りの人の命や健康を大切にすることを考えた。専門看護師は日本看護協会が認定する資格で、看護系大学院の修士課程で専門分野を学び、実務経験を積んだ看護師が審査を経て取得する。",
+    "6日の授業のテーマは「石油と地球の未来～生活を支えているエネルギーを知ろう～」。講師は八丈島を訪れ、暮らしを支える石油や天然ガスの役割と、地球温暖化やカーボンニュートラルに向けた取り組みを話した。ENEOS XploraはENEOSグループで石油・天然ガスの探鉱・開発・生産を担う会社で、2025年1月にJX石油開発から社名を改めた。",
+    "同校は10月26日に二つの授業を告知し、保護者だけでなく地域の人も参観できるとしていた。"
    ],
    "sources": [
     {
@@ -306,8 +308,20 @@
      "url": "https://okago-es.8jo.ed.jp/n/n72b27284b932"
     },
     {
-     "label": "文部科学省",
-     "url": "https://www.mext.go.jp/a_menu/kenko/hoken/1370005.htm"
+     "label": "八丈町立大賀郷小学校「創立150周年記念事業 命の大切さを学ぶ『がん教育』」",
+     "url": "https://okago-es.8jo.ed.jp/n/n28b6406b5701"
+    },
+    {
+     "label": "八丈町立大賀郷小学校「創立150周年記念事業 ENEOS石油と地球の未来」",
+     "url": "https://okago-es.8jo.ed.jp/n/nbfccfbeef39d"
+    },
+    {
+     "label": "日本看護協会「専門看護師」",
+     "url": "https://www.nurse.or.jp/nursing/qualification/vision/cns/index.html"
+    },
+    {
+     "label": "ENEOSホールディングス「石油・天然ガス開発事業」",
+     "url": "https://www.hd.eneos.co.jp/business/oilgas_exploration_production/"
     }
    ],
    "label": "教育",
@@ -317,14 +331,15 @@
    "id": "0de8e3",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/0de8e3.jpg?v=0b5c6f",
-    "og": "/img/kiji/0de8e3-og.jpg?v=0b5c6f",
-    "s": "/img/kiji/0de8e3-s.jpg?v=0b5c6f",
-    "m": "/img/kiji/0de8e3-m.jpg?v=0b5c6f",
+    "src": "/img/kiji/0de8e3.jpg?v=c9dbed",
+    "og": "/img/kiji/0de8e3-og.jpg?v=c9dbed",
+    "s": "/img/kiji/0de8e3-s.jpg?v=c9dbed",
+    "m": "/img/kiji/0de8e3-m.jpg?v=c9dbed",
     "caption": "八丈町立大賀郷小学校",
     "credit": "",
-    "file": "own/okago-sho-1.jpg"
-   }
+    "file": "own/okago-sho-3.jpg"
+   },
+   "edited": "2026-12-03T08:42:50+09:00"
   },
   {
    "headline": "三根小で教育実習生が研究授業",
