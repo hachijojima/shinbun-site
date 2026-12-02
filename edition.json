@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T08:55:46+09:00",
+ "built": "2026-12-02T10:25:54+09:00",
  "prev": "/2026/12/01/",
  "next": null,
  "alerts": [],
@@ -593,6 +593,10 @@
     {
      "label": "写真:CNEcija12345、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cranberries_Acoustic_Guitar_Female_singer_songwriter_buskerCNE_02.jpg"
+    },
+    {
+     "label": "写真:株式会社レコチョクのプレスリリース(PR TIMES)",
+     "url": "https://prtimes.jp/main/html/rd/p/000001188.000002747.html"
     }
    ],
    "label": "文化",
@@ -601,13 +605,13 @@
    "id": "ea0595",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/ea0595.jpg?v=23166c",
-    "og": "/img/kiji/ea0595-og.jpg?v=23166c",
-    "s": "/img/kiji/ea0595-s.jpg?v=23166c",
-    "m": "/img/kiji/ea0595-m.jpg?v=23166c",
-    "caption": "日本橋室町の街並み",
+    "src": "/img/kiji/ea0595.jpg?v=92e60a",
+    "og": "/img/kiji/ea0595-og.jpg?v=92e60a",
+    "s": "/img/kiji/ea0595-s.jpg?v=92e60a",
+    "m": "/img/kiji/ea0595-m.jpg?v=92e60a",
+    "caption": "天野花さん(2019年のアーティスト写真)",
     "credit": "",
-    "file": "ac/31994761.jpg"
+    "file": "press/prt/000001188.000002747-8.jpg"
    }
   }
  ],
