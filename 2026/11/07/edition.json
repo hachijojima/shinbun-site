@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T08:46:30+09:00",
+ "built": "2026-12-02T12:43:58+09:00",
  "prev": "/2026/11/06/",
  "next": "/2026/11/08/",
  "alerts": [
@@ -221,35 +221,52 @@
  "side": [],
  "shorts": [
   {
-   "headline": "支庁100周年 風景の島民投票",
+   "headline": "残したい風景、支庁が島民投票",
    "body": [
-    "八丈支庁が100周年記念の島民投票「100年後に残したい八丈島・青ヶ島の風景」を開いている。支庁職員が八丈島と青ヶ島から3作品ずつ選び、島民の投票で大賞を決める。大賞は八丈支庁展示ホールに大型パネルとして展示される。",
-    "八丈町によると、候補の写真は八丈支庁展示ホールに掲示している。"
+    "設置から100年を迎えた東京都八丈支庁が、職員が「100年後に残したい」と選んだ八丈島と青ヶ島の風景写真を公開し、島民の投票を受け付けている。両島から3作品ずつ、計6作品が候補で、投票で大賞を決める。大賞は大賀郷の支庁展示ホールに大型パネルとして飾る。都の島しょ地域の公式Xが5日に告知した。",
+    "候補の写真は展示ホールに掲示している。八丈町も6日に公式Xで、支庁で投票を募っていると紹介した。支庁のサイトによると、展示ホールは年中無休で9時から16時30分まで開いており、入館は無料。告知には投票の締め切りが書かれていないため、日程は展示ホールを受け持つ支庁総務課（04996-2-1111）に問い合わせる。",
+    "八丈支庁は八丈島と青ヶ島を受け持つ都の出先機関で、1926年に置かれた。支庁の広報紙「支庁の風」7月号は、7月1日に100周年を迎えたと伝え、本間和人支庁長があいさつを載せた。支庁は8月にも、同じ展示ホールで9月30日まで「キミも支庁職員！支庁のおしごとたんけん展」を開くと告知し、100周年を掲げて支庁の仕事を紹介した。"
    ],
    "sources": [
     {
-     "label": "東京都",
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2118613933691187537"
+    },
+    {
+     "label": "東京都島しょ（八丈支庁）公式X 11月5日",
      "url": "https://x.com/ogasawarashicho/status/2118244451738927393"
     },
     {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2118613933691187537"
+     "label": "東京都八丈支庁「支庁の風」第145号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/a-260701"
+    },
+    {
+     "label": "東京都八丈支庁 展示ホール",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/g-hall.html"
+    },
+    {
+     "label": "東京都島しょ（八丈支庁）公式X 8月6日",
+     "url": "https://x.com/ogasawarashicho/status/2085259598659784744"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
     }
    ],
    "label": "文化",
    "audience": "両方",
    "thread_id": "t20261107-48",
    "id": "9d59cc",
-   "edited": "2026-11-07T19:58:09+09:00",
+   "edited": "2026-12-02T12:43:42+09:00",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/9d59cc.jpg?v=50753b",
-    "og": "/img/kiji/9d59cc-og.jpg?v=50753b",
-    "s": "/img/kiji/9d59cc-s.jpg?v=50753b",
-    "m": "/img/kiji/9d59cc-m.jpg?v=50753b",
-    "caption": "東京都八丈支庁",
+    "src": "/img/kiji/9d59cc.jpg?v=7af798",
+    "og": "/img/kiji/9d59cc-og.jpg?v=7af798",
+    "s": "/img/kiji/9d59cc-s.jpg?v=7af798",
+    "m": "/img/kiji/9d59cc-m.jpg?v=7af798",
+    "caption": "東京都八丈支庁の庁舎(八丈町大賀郷)",
     "credit": "",
-    "file": "own/shicho-1.jpg"
+    "file": "commons/Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
    }
   },
   {
