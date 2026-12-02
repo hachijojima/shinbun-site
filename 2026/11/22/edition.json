@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T10:43:51+09:00",
+ "built": "2026-12-02T19:36:02+09:00",
  "prev": "/2026/11/21/",
  "next": "/2026/11/23/",
  "alerts": [
@@ -332,7 +332,17 @@
    "audience": "島民",
    "thread_id": "t20261122-304",
    "id": "62349e",
-   "edited": "2026-12-02T10:43:48+09:00"
+   "edited": "2026-12-02T10:43:48+09:00",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/62349e.jpg?v=164b00",
+    "og": "/img/kiji/62349e-og.jpg?v=164b00",
+    "s": "/img/kiji/62349e-s.jpg?v=164b00",
+    "m": "/img/kiji/62349e-m.jpg?v=164b00",
+    "caption": "「これより中之郷」の標識",
+    "credit": "",
+    "file": "own/hyoshiki-nakanogo-1.jpg"
+   }
   }
  ],
  "agenda": [
