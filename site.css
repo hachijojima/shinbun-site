@@ -226,6 +226,10 @@ tr.uchi td{color:var(--ink-2)}tr.uchi td.w{padding-left:2em}tfoot td,tr.sum td{f
 .card .ch,.tobira>a>b{font-size:var(--fs-s);font-weight:700;line-height:var(--lh-t);color:var(--tamamushi)}
 .card .ch::after,.tobira>a>b::after{content:" ›"}
 .card .cs,.tobira>a>span{font-size:var(--fs-ui);line-height:var(--lh-b);color:var(--ink-2)}
+/* 特集のカード:題は2行まで、説明は3行まで(合わせて5行まで)。収まらない分は … */
+.cards .ch,.cards .cs{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
+.cards .ch{-webkit-line-clamp:2;line-clamp:2}
+.cards .cs{-webkit-line-clamp:3;line-clamp:3}
 /* カードの並び:扉は2列、中身のあるカード(.card)は幅いっぱい。間は縦 --sp-m・横 --sh */
 .tobira,.cards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--sp-m) var(--sh)}
 .tobira>.card{grid-column:1/-1}
