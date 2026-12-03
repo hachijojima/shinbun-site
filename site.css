@@ -261,7 +261,7 @@ i.r1{background:#b8912f}i.r2{background:#8e9499}i.r3{background:#a5673f}
 /* 順位の印つき(はちしん指数など):印・名前・棒・数 */
 .rank.jun>li{grid-template-columns:20px minmax(0,8em) minmax(0,1fr) auto;column-gap:var(--sp-s);padding:var(--sp-xs) 0}
 .rank.jun .nm{font-size:var(--fs-s);font-weight:700;white-space:nowrap}.rank.jun .nm a{text-decoration:underline;text-underline-offset:.2em;text-decoration-thickness:1px}
-.rank.jun .c{font-size:var(--fs-s);font-weight:700}.rank .c.z{color:var(--ink-3)}
+.rank.jun .c{font-size:var(--fs-s);font-weight:700}
 .rank .c{text-align:right;font-weight:700;font-size:var(--fs-b);white-space:nowrap;font-feature-settings:"tnum"}.rank .c small{font-size:var(--fs-m)}
 @media (max-width:560px){.rank>li{grid-template-columns:minmax(0,1fr) auto}.rank .bar{grid-column:1/-1;grid-row:2}
   .rank.jun>li{grid-template-columns:20px minmax(0,1fr) auto;row-gap:var(--sp-xs)}.rank.jun .bar{grid-column:2/-1}}
@@ -372,7 +372,7 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 .kusa i.k0{background:radial-gradient(circle,var(--hair) 1.6px,transparent 2px)}
 .kusa i.k1{border:1.5px solid var(--ink)}
 .kusa i.k2{border:1.5px solid var(--ink);background:radial-gradient(circle,transparent 1.7px,var(--ink) 2px,var(--ink) 3.1px,transparent 3.4px)}
-.giin .d{text-align:right;font-weight:700;line-height:var(--lh-1);font-feature-settings:"tnum";white-space:nowrap}.giin .d.z{color:var(--ink-3)}
+.giin .d{text-align:right;font-weight:700;line-height:var(--lh-1);font-feature-settings:"tnum";white-space:nowrap}
 .giin .pt{grid-area:p;font-size:var(--fs-h)}.giin .dy{grid-area:d;font-size:var(--fs-s)}
 .giin .w{grid-area:w;padding-left:calc(20px + var(--sp-s));min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:var(--fs-b);line-height:var(--lh-t)}
 .giin .w time{margin-left:.3em;font-size:var(--fs-m);font-weight:400;color:var(--ink-3)}
@@ -444,7 +444,9 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 @media (max-width:640px){.mvp .tg{flex-direction:column;align-items:flex-start;gap:var(--sp-xs)}}
 .mvp .tag{font-size:var(--fs-m);font-weight:700;background:var(--tamamushi);color:#fff;padding:1px var(--sp-s)}
 .mvp .mz{font-size:var(--fs-s)}
-.card .ch.wk::after{content:none}.card .ch.wk span{color:var(--ink)}
+.card .ch.wk::after{content:none}
+/* 議員のページの MVP のカード:右下に「はちしん指数とは」 */
+.mvpw{position:relative}.mvpw>.hsl{position:absolute;right:var(--sh);bottom:var(--sp-m);font-size:var(--fs-ui);text-decoration:underline;text-underline-offset:.15em}.card .ch.wk span{color:var(--ink)}
 .ichiran p b{font-weight:700;color:var(--ink)}
 /* 畳み:出典・凡例。ページの最後に1つ */
 /* 灰の線は別のものとの境目にだけ引く。畳みが線を持つのは、ページの段(main・.col)に独立して置かれるときだけ。
