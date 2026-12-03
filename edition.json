@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-03T09:39:50+09:00",
+ "built": "2026-12-03T09:59:06+09:00",
  "prev": "/2026/12/02/",
  "next": null,
  "alerts": [],
@@ -247,6 +247,10 @@
    {
     "label": "東京都環境局 広報連載「洋上風力と歩む伊豆諸島のあした」第2回",
     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-2nd-01"
+   },
+   {
+    "label": "写真:Simonjon、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "url": "https://commons.wikimedia.org/wiki/File:Goto_Islands_floating_offshore_wind_turbine.jpg"
    }
   ],
   "label": "町政",
@@ -255,13 +259,13 @@
   "id": "c3eb2a",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/c3eb2a.jpg?v=0188cb",
-   "og": "/img/kiji/c3eb2a-og.jpg?v=0188cb",
-   "s": "/img/kiji/c3eb2a-s.jpg?v=0188cb",
-   "m": "/img/kiji/c3eb2a-m.jpg?v=0188cb",
-   "caption": "八丈町商工会の研修室",
+   "src": "/img/kiji/c3eb2a.jpg?v=a77915",
+   "og": "/img/kiji/c3eb2a-og.jpg?v=a77915",
+   "s": "/img/kiji/c3eb2a-s.jpg?v=a77915",
+   "m": "/img/kiji/c3eb2a-m.jpg?v=a77915",
+   "caption": "長崎県五島市沖の浮体式洋上風力発電設備(資料写真。八丈町沖の設備ではない)",
    "credit": "",
-   "file": "own/shokokai-kenshu-1.jpg"
+   "file": "commons/Goto_Islands_floating_offshore_wind_turbine.jpg"
   },
   "edited": "2026-12-03T06:20:39+09:00"
  },
