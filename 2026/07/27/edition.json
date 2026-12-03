@@ -1,0 +1,432 @@
+{
+ "date": "2026-07-27",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-04T08:51:41+09:00",
+ "prev": "/2026/07/26/",
+ "next": "/2026/08/01/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-07-27T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "晴れ",
+    "main": "晴れ",
+    "hachijo": "晴れ",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 26,
+    "max": 33
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:50",
+  "sunset": "18:45",
+  "moon": 12.3,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "2:42",
+     134
+    ],
+    [
+     "17:20",
+     137
+    ]
+   ],
+   "low": [
+    [
+     "9:58",
+     38
+    ],
+    [
+     "22:26",
+     105
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": {
+  "status": "就航予定",
+  "reason": "",
+  "url": "https://www.ana.co.jp/fs/dom/jp/",
+  "at": null
+ },
+ "number": null,
+ "top": {
+  "headline": "樫立の千両、創業65年に",
+  "body": [
+   "樫立の食堂「千両」が26日、創業65年を迎えた。店は同日夜のXへの投稿で、この日が創業日だと同級生が教えてくれたと感謝をつづり、「創業65周年」と記した。1961年にかき氷店として始まり、いまは手打ちのそばやうどん、定食を出す樫立の老舗だ。",
+   "創業の年と日付は、店の外の資料とも合う。八丈島観光協会の観光サイトは千両を「昭和36年創業の老舗定食屋」と紹介し、店の始まりはシロップから煮込んで作るかき氷屋だったと伝えている。2022年8月に公開されたウェブ記事は、同年7月26日に千両が創業61周年を迎えたと書いており、2010年の個人ブログも創業を1961年としている。",
+   "観光協会のサイトによると、そばとうどんは店で手打ちし、かき氷は今も季節を問わず出す看板商品だ。同サイトは、客の要望をメニューにすることが多いというおかみの話を紹介し、夏季限定の裏メニュー「冷やし中華のカツ乗せ」を一番人気に挙げている。店は今年、10日から冷やし中華と冷たいつゆの麺を出し始めた。"
+  ],
+  "figure": {
+   "type": "place",
+   "name": "八丈町樫立 千両"
+  },
+  "sources": [
+   {
+    "label": "千両",
+    "url": "https://x.com/senryo_8jo/status/2081369481172115702"
+   },
+   {
+    "label": "八丈島観光協会「HELLO!HACHIJOJIMA」",
+    "url": "https://www.hachijo.gr.jp/model-plan/idea/012/"
+   },
+   {
+    "label": "chibooop「もともとはかき氷店、今は地元で大人気のお蕎麦屋さん千両」",
+    "url": "https://chibooop.com/1383/"
+   },
+   {
+    "label": "楽天ブログ「千両＠八丈島 で『天ざる』」",
+    "url": "https://plaza.rakuten.co.jp/livemachine2/diary/201002070001/"
+   }
+  ],
+  "label": "くらし",
+  "audience": "両方",
+  "thread_id": "t20260727-91",
+  "id": "2e1171",
+  "photo": {
+   "type": "img",
+   "src": "/img/kiji/2e1171.jpg?v=0e6318",
+   "og": "/img/kiji/2e1171-og.jpg?v=0e6318",
+   "s": "/img/kiji/2e1171-s.jpg?v=0e6318",
+   "m": "/img/kiji/2e1171-m.jpg?v=0e6318",
+   "caption": "樫立向里温泉ふれあいの湯",
+   "credit": "",
+   "file": "ac/34536112.jpg"
+  }
+ },
+ "side": [],
+ "shorts": [
+  {
+   "headline": "うみかぜ椎茸、DASHで使われる",
+   "body": [
+    "中之郷の大竜ファームが26日夜にXへ投稿し、同日放送の日本テレビ「ザ！鉄腕！DASH!！」で、「笑点」60周年を祝う巨大お好み焼きに同ファームの「うみかぜ椎茸」が使われたと伝えた。同ファームは2025年10月の台風22・23号で農場が被災し、通信販売で全商品の販売を再開したのは6月17日だった。",
+    "日本テレビの告知を伝えた芸能ニュースサイトの25日の記事によると、この日は放送60周年の「笑点」と「DASH」が組んだ特別企画を放送する予定だった。城島茂さんが「笑点」の大喜利に座布団運びとして出演する。「DASH」では、新宿の屋上で笑点メンバーとDASHのメンバーがコンロづくりや火起こしから手がけ、巨大なお好み焼きづくりに挑む内容だった。同ファームの投稿は「DASH」の放送枠中の19時50分だった。",
+    "本紙が23日に報じたとおり、同ファームは台風で大きな被害を受けた。TOKYO MXの2月の報道によると、2カ所あった農場のうち1カ所が全壊し、もう1カ所も断水で菌床がすべて使えなくなった。クラウドファンディングで集めた資金で菌床を入れ替え、1月に出荷を再開したが、農場は生産を始めた10年前の規模まで縮小している。",
+    "同ファームのサイトのお知らせによると、1月21日に通販サイトを再開し、その際、原材料や資材の値上がりを理由に一部商品の価格を改めた。その後、収穫量が減ったため通信販売を休止した。6月1日には、収穫量を調整している時期で、注文が想定を上回っていると説明していた。6月11日に数量限定の生椎茸のB品に絞って販売を再開し、6月17日に全商品の販売を再開した。",
+    "ただ、再建はまだ途中だ。同ファームは3日のXへの投稿で、椎茸の生産が落ち着いて続けるめどが立てば次に進むとしたうえで、壊れた農場の再建は「かなり大きな投資」になり、現状は厳しいと書いていた。"
+   ],
+   "sources": [
+    {
+     "label": "島内からの投稿 1件",
+     "url": ""
+    },
+    {
+     "label": "大竜ファーム X投稿",
+     "url": "https://x.com/dairyu0317/status/2081331312485597694"
+    },
+    {
+     "label": "WEBザテレビジョン",
+     "url": "https://thetv.jp/news/detail/1427255/"
+    },
+    {
+     "label": "大竜ファーム お知らせ「ＥＣサイト再開のお知らせ」",
+     "url": "https://www.dairyu-farm.com/news-detail/168"
+    },
+    {
+     "label": "大竜ファーム お知らせ「収獲体験についてのご案内」",
+     "url": "https://www.dairyu-farm.com/news-detail/170"
+    },
+    {
+     "label": "大竜ファーム お知らせ「オンライン販売一部再開のお知らせ」",
+     "url": "https://www.dairyu-farm.com/news-detail/171"
+    },
+    {
+     "label": "大竜ファーム お知らせ「全商品販売再開のお知らせ」",
+     "url": "https://www.dairyu-farm.com/news-detail/172"
+    },
+    {
+     "label": "写真:Fumikas Sagisavas、CC0(Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Fresh_shiitake_mushrooms.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260723-79",
+   "followup": true,
+   "id": "d015e1",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d015e1.jpg?v=1f2df1",
+    "og": "/img/kiji/d015e1-og.jpg?v=1f2df1",
+    "s": "/img/kiji/d015e1-s.jpg?v=1f2df1",
+    "m": "/img/kiji/d015e1-m.jpg?v=1f2df1",
+    "caption": "生シイタケ(資料写真。記事の大竜ファーム産ではありません)",
+    "credit": "",
+    "file": "commons/Fresh_shiitake_mushrooms.jpg"
+   }
+  },
+  {
+   "headline": "八丈混声合唱団、三宅島で共演",
+   "body": [
+    "八丈混声合唱団が25日、三宅島の夏の催し「第31回ふれあいらんど三宅島マリンスコーレ21フェスティバル」の舞台に立った。三宅島のアカコッコ合唱団との「友好演奏」で、八丈島と小笠原からも歌い手が加わり、ステージいっぱいに並んで歌ったという。「八丈民芸やました」のXアカウントが26日、参加した側として伝えた。",
+    "催しのポスターによると、会場は三宅島の阿古漁港船客待合所の駐車場で、25日は17時から21時まで、26日は16時から21時までの2日間の日程だった。主催は実行委員会で、三宅村と東京都三宅支庁が後援し、三宅村商工会が事業主体を務める。都の島しょ地域のXアカウントは開催前、島民のバンド演奏や郷土芸能の披露があり、模擬店も数多く並ぶと案内していた。",
+    "八丈混声合唱団は、作曲家・團伊玖磨の作品を歌い継いでいる島の合唱団だ。團は1963年に樫立に仕事場を構え、創作の拠点とした。合唱団が過去の公演として紹介しているのは、2015年11月の「筑後川IN八丈島2015」や、2017年4月に八丈町多目的ホールおじゃれで杉の森混声合唱団と開いた公演などだ。2024年9月に團の生誕100年を記念して八丈島文化協会などが開いた「筑後川IN八丈島2024」には協力団体として加わった。"
+   ],
+   "sources": [
+    {
+     "label": "島内からの投稿 2件",
+     "url": ""
+    },
+    {
+     "label": "八丈民芸やました",
+     "url": "https://x.com/yamasita8jo/status/2081209681452970489"
+    },
+    {
+     "label": "三宅島観光協会「第31回ふれあいらんど三宅島マリンスコーレ21フェスティバル開催！」",
+     "url": "https://www.miyakejima.gr.jp/info/marin-schole21-festival/"
+    },
+    {
+     "label": "東京都 島しょ地域のXアカウント",
+     "url": "https://x.com/i/status/2080125861286600788"
+    },
+    {
+     "label": "八丈混声合唱団・「筑後川IN八丈島2024」特設ページ",
+     "url": "https://8jochorus.ki8jo.com/"
+    },
+    {
+     "label": "八丈混声合唱団「過去の公演」",
+     "url": "https://8jochorus.ki8jo.com/category/archive/"
+    }
+   ],
+   "label": "文化",
+   "audience": "島民",
+   "thread_id": "t20260727-92",
+   "id": "247361",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/247361.jpg?v=6b4418",
+    "og": "/img/kiji/247361-og.jpg?v=6b4418",
+    "s": "/img/kiji/247361-s.jpg?v=6b4418",
+    "m": "/img/kiji/247361-m.jpg?v=6b4418",
+    "caption": "アカコッコ",
+    "credit": "",
+    "file": "ac/27558686.jpg"
+   }
+  },
+  {
+   "headline": "町議12人の任期、10月24日まで",
+   "body": [
+    "八丈町議会議員12人の任期は10月24日に満了する。任期満了による選挙は、満了日の前30日以内に行うと公職選挙法が定めている。秋の町議選の投票日は、この期間のどこかに置かれる。NPO法人八丈島花の会は26日、独自に描いた構想を争点にして立候補する人を募る投稿をした。",
+    "前回の町議選は2022年10月16日に投票された。定数12に15人が立候補し、現職8人と新人4人が当選した。投票率は67.57%で、選挙戦となった2014年の78.67%を11.1ポイント下回った。当選した12人の任期は、同年10月25日から4年間である。",
+    "定数は2018年の改選まで14だった。2018年は立候補者が定数と同じ14人で、無投票だった。町議会は2021年6月に定数を12に減らす条例改正を可決し、2022年の選挙から適用した。今回は、定数12で行う2回目の選挙になる。",
+    "花の会は投稿で、自らの構想を「妄想」とも呼んだ。そのうえで「秋には町議員選挙が予定されていますが、どなたかこの構想を具体的な争点として立候補しませんか」と呼びかけた。"
+   ],
+   "sources": [
+    {
+     "label": "島内からの投稿 1件",
+     "url": ""
+    },
+    {
+     "label": "政治山",
+     "url": "https://seijiyama.jp/article/news/el20221017-13.html"
+    },
+    {
+     "label": "選挙ドットコム",
+     "url": "https://go2senkyo.com/local/senkyo/16777"
+    },
+    {
+     "label": "八丈島新聞 特集「町議会の改革」",
+     "url": "https://shinbun.hachijojima.jp/features/assembly-reform/"
+    },
+    {
+     "label": "e-Gov法令検索 公職選挙法",
+     "url": "https://laws.e-gov.go.jp/law/325AC1000000100"
+    },
+    {
+     "label": "NPO法人八丈島花の会",
+     "url": "https://x.com/"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260727-93",
+   "id": "29074b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/29074b.jpg?v=6f58c5",
+    "og": "/img/kiji/29074b-og.jpg?v=6f58c5",
+    "s": "/img/kiji/29074b-s.jpg?v=6f58c5",
+    "m": "/img/kiji/29074b-m.jpg?v=6f58c5",
+    "caption": "選挙+投票箱",
+    "credit": "",
+    "file": "ac/3607816.jpg"
+   }
+  },
+  {
+   "headline": "島唐辛子ピクルス、浅草で提供",
+   "body": [
+    "大賀郷の「ヤバイ島唐辛子屋さん」は26日、東京・浅草のハンバーガー店「Wagyu to Worldwide 東京浅草」が同店の島唐辛子ピクルスを扱うことになったと、Xで伝えた。この店では八丈島乳業の「八丈島ジャージーカフェ」ブランドのソフトクリームも夏の期間限定で売られている。島の2つの事業者の品が、同じ都内の店で出されることになった。",
+    "投稿によると、ピクルスには店を営む松岡千晶さんが自分で育てた島唐辛子を使っている。松岡さんは「都内の飲食店で提供されるなんて夢みたい」と書き、26日にさっそく店へ食べに行ったという。松岡さんは19日に公開された文春オンラインのインタビューで、2025年10月の台風で畑の島唐辛子の4割を失い、その後は加工場を借りられずにいると語っていた。",
+    "店は台東区駒形2丁目にあり、隅田川沿いで神戸牛などのハンバーガーを出している。ソフトクリームの販売開始日について、八丈島乳業は21日、24日にプレオープンし、25日の隅田川花火大会に合わせて正式に開く予定だとXで告知した。その約16分後には、グランドオープンを8月1日とし、9月末までの夏期限定の予定だと投稿していた。23日には「明日から浅草ジャージーカフェが夏期限定オープン」と案内している。店のウェブサイトも「7月24日ソフトオープン」と告知している。24日に販売を先に始め、8月1日にグランドオープンして9月末まで営業する予定だ。"
+   ],
+   "sources": [
+    {
+     "label": "ヤバイ島唐辛子屋さん",
+     "url": "https://x.com/yabatou8/status/2081278750294155503"
+    },
+    {
+     "label": "八丈島乳業",
+     "url": "https://x.com/milk8jo/status/2080444379492491614"
+    },
+    {
+     "label": "Wagyu to Worldwide 浅草ジャージーカフェの告知",
+     "url": "https://wagyutoworldwide.jp/ja/promotions/summer-only-asakusa-jersey-cafe-opens-july-24"
+    },
+    {
+     "label": "TableCheck Wagyu to Worldwide 浅草店",
+     "url": "https://www.tablecheck.com/wagyutoworldwideasakusa"
+    },
+    {
+     "label": "文春オンライン",
+     "url": "https://bunshun.jp/articles/-/89261?page=3"
+    },
+    {
+     "label": "写真:Joydeep、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Capsicum_frutescens,_Burdwan,_West_Bengal,_India_03_05_2013.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260722-75",
+   "followup": true,
+   "id": "7870ac",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7870ac.jpg?v=a95d98",
+    "og": "/img/kiji/7870ac-og.jpg?v=a95d98",
+    "s": "/img/kiji/7870ac-s.jpg?v=a95d98",
+    "m": "/img/kiji/7870ac-m.jpg?v=a95d98",
+    "caption": "キダチトウガラシ(島唐辛子と同じ種類のとうがらし)",
+    "credit": "",
+    "file": "commons/Capsicum_frutescens_Burdwan_West_Bengal_India_03_05_2013.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-08-01",
+   "end": null,
+   "text": "朝ヨガ（屋外）",
+   "url": "https://x.com/inti_yoga/status/2083295034947080282"
+  },
+  {
+   "date": "2026-08-01",
+   "end": "2026-08-02",
+   "text": "百徳布を縫い合わせる催し",
+   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
+  }
+ ],
+ "letters": [],
+ "corrections": [],
+ "column": null,
+ "kyoku": {
+  "artist": "Aphex Twin",
+  "title": "Windowlicker",
+  "text": "Aphex Twinの『Windowlicker』では、声らしい音が何度も不自然な形にねじれる。滑らかなR&Bを思わせる瞬間があっても、すぐに足場が崩される。人の身体で踊れるリズムと、人の身体を外れた音が同じ場所でせめぎ合う。何度聴いても声の形がつかめず、それなのに妙に人懐っこい。怖さと悪戯っぽさが同じ機械から生まれています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/81/20/73/812073f2-c437-fd1d-636d-6be5a4432747/0801061910532.png/300x300bb.jpg",
+   "album": "Windowlicker - EP",
+   "url": "https://music.apple.com/us/album/windowlicker/281953326?i=281953327&uo=4"
+  }
+ },
+ "ronten": null,
+ "weekly": [],
+ "ichimen_week": [
+  {
+   "date": "2026-07-26",
+   "url": "/2026/07/26/e8a708/",
+   "headlines": [
+    "八丈島3チームそろって8強入り"
+   ]
+  },
+  {
+   "date": "2026-07-25",
+   "url": "/2026/07/25/37cb3d/",
+   "headlines": [
+    "被災事業者支援金、9月末まで"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "url": "/2026/07/24/6d913a/",
+   "headlines": [
+    "町の島内健診に928人が来場"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "url": "/2026/07/23/3fcce9/",
+   "headlines": [
+    "八丈病院、耳鼻科を23・24日診療"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "url": "/2026/07/21/b6fca8/",
+   "headlines": [
+    "ネリ出荷やや増、値はなお高め"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ダイビング客がジンベエザメ撮影"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月27日(火)",
+   "pic": "",
+   "hi": "31",
+   "lo": "26",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月27日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "33",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "9652066a95ed"
+}
