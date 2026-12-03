@@ -136,7 +136,7 @@
      "url": "https://shinbun.hachijojima.jp/2026/08/26/8b52e9/"
     },
     {
-     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_(ashitaba),_close-up_of_the_leaves_(SaatPilot).jpg"
     }
    ],
@@ -376,5 +376,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e96e87495e28"
+ "chrome": "49b88906b973"
 }
