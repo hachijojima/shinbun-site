@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-04T05:10:11+09:00",
+ "built": "2026-12-04T06:20:48+09:00",
  "prev": "/2026/12/03/",
  "next": null,
  "alerts": [
@@ -221,7 +221,7 @@
     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/11/28135353/R812itishitu-2.pdf"
    },
    {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
     "url": "https://www.tecforce.jp/202510/index.html"
    }
   ],
@@ -382,7 +382,7 @@
      "url": "https://x.com/tokyo8jouhs/status/1729773711442473086"
     },
     {
-     "label": "写真:急戦穴熊、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:急戦穴熊、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_high_school.JPG"
     }
    ],
