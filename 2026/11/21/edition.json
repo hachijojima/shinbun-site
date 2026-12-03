@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-02T21:40:28+09:00",
+ "built": "2026-12-04T02:41:42+09:00",
  "prev": "/2026/11/20/",
  "next": "/2026/11/22/",
  "alerts": [
@@ -324,16 +324,32 @@
    }
   },
   {
-   "headline": "三根小5年が精米作業",
+   "headline": "三根小5年、育てた米を精米",
    "body": [
-    "八丈町立三根小学校の5年生が、自分たちで育てて収穫した米の精米作業に取り組んだ。",
-    "児童は手作業と機械の違いを確かめながら、籾や玄米が普段食べる白米になるまでの工程を体験した。12月2日には精米した米を実際に調理する予定。",
-    "田植えや栽培、収穫で終わらず、「育てる→収穫する→精米する→食べる」までを一続きで経験する学習になっている。"
+    "八丈町立三根小学校の5年生が20日、春から育てて10月に収穫した米を精米した。同校によると、きれいに精米できるよう、まず手作業をしてから精米機にかけた。12月2日には、この米を使った「もちもちクッキング」を予定している。",
+    "米は、三根の和泉親水公園にある体験農園で、大賀郷小と三原小の5年生と合同で育てた。長野県木島平村から贈られた種籾の苗を5月27日に植え、10月8日に鎌で刈り取って脱穀もした。三根小によると、地域の大澤幸一さんが田植えを指導し、その後も水の管理や肥料やり、草取りを担った。",
+    "5年生の米作りは長く続いている。三根小は広報はちじょう2020年11月号で、伊豆諸島では珍しく稲作が行われてきた島の伝統を引き継ぐため、町内の小学校の5年生が合同で米作りを10年以上続けていると紹介した。その年も、三根小の5年生は収穫した米で餅つきをする予定だった。"
    ],
    "sources": [
     {
      "label": "三根小",
      "url": "https://mitsune-es.8jo.ed.jp/n/n7342e12a6a85"
+    },
+    {
+     "label": "八丈町立三根小学校「10/8(木) ３校合同稲刈り・５年生」",
+     "url": "https://note.com/mitsune_es/n/neddd0d672033"
+    },
+    {
+     "label": "八丈町立三根小学校「5/27（水） 田植え・５年生」",
+     "url": "https://note.com/mitsune_es/n/n875b811665b0"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2020年11月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23131507/hachijo2011.pdf"
+    },
+    {
+     "label": "写真:katorisi、CC BY 2.5(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Rice-polishing-machine,katori-city,japan.JPG"
     }
    ],
    "label": "教育",
@@ -342,14 +358,15 @@
    "id": "5532be",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/5532be.jpg?v=a780bf",
-    "og": "/img/kiji/5532be-og.jpg?v=a780bf",
-    "s": "/img/kiji/5532be-s.jpg?v=a780bf",
-    "m": "/img/kiji/5532be-m.jpg?v=a780bf",
-    "caption": "稲穂",
+    "src": "/img/kiji/5532be.jpg?v=e275f9",
+    "og": "/img/kiji/5532be-og.jpg?v=e275f9",
+    "s": "/img/kiji/5532be-s.jpg?v=e275f9",
+    "m": "/img/kiji/5532be-m.jpg?v=e275f9",
+    "caption": "精米機(茨城県香取市)。写真は資料写真で、三根小で使われた機械ではない。",
     "credit": "",
-    "file": "ac/35322727.jpg"
-   }
+    "file": "commons/Rice-polishing-machine_katori-city_japan.jpg"
+   },
+   "edited": "2026-12-04T02:41:21+09:00"
   }
  ],
  "agenda": [
