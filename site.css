@@ -226,6 +226,8 @@ tr.uchi td{color:var(--ink-2)}tr.uchi td.w{padding-left:2em}tfoot td,tr.sum td{f
 .card .ch,.tobira>a>b{font-size:var(--fs-s);font-weight:700;line-height:var(--lh-t);color:var(--tamamushi)}
 .card .ch::after,.tobira>a>b::after{content:" ›"}
 .card .cs,.tobira>a>span{font-size:var(--fs-ui);line-height:var(--lh-b);color:var(--ink-2)}
+/* 特集のカードの写真は、カードの上と左右の枠まで(内側の余白を打ち消す) */
+.cards .card>.kp{margin:calc(var(--sp-m) * -1) calc(var(--sh) * -1) 0}
 /* 特集のカード:題は2行まで、説明は3行まで。題が1行のカード(.ch1、chrome.CARDS_JS が付ける)は説明を4行まで。合わせて5行まで。収まらない分は … */
 .cards .ch,.cards .cs{display:-webkit-box;-webkit-box-orient:vertical;overflow:hidden}
 .cards .ch{-webkit-line-clamp:2;line-clamp:2}
