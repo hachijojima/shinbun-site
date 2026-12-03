@@ -240,7 +240,7 @@ tr.uchi td{color:var(--ink-2)}tr.uchi td.w{padding-left:2em}tfoot td,tr.sum td{f
 .num small,.tobira>a>span small{font-size:var(--fs-ui)}
 
 /* 単位:数字のすぐ後ろ。数字と同じ色・太さで一段小さく、数字との間は 2px */
-:is(.atama .n,.num,.tobira>a>span,.hero b,.hero,.rank .c,.mvp .pt,.shiki i) small{font-weight:700;margin:0 0 0 2px;letter-spacing:0;color:inherit}
+:is(.atama .n,.num,.tobira>a>span,.hero b,.hero,.rank .c,.shiki i) small{font-weight:700;margin:0 0 0 2px;letter-spacing:0;color:inherit}
 /* 数字の並び:2〜4つの数(見出しの大きさ) */
 .hero{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--sp-s)}
 .hero b{font-size:var(--fs-h);font-weight:700;line-height:var(--lh-1);font-feature-settings:"tnum";letter-spacing:-.02em}
@@ -440,17 +440,13 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 .mvp .mh{font-weight:700;font-size:var(--fs-ui);letter-spacing:.06em;color:var(--tamamushi)}.mvp .mh span{margin-left:.8em;color:var(--ink)}
 .mvp .mb{display:flex;flex-wrap:wrap;align-items:center;gap:var(--sp-xs) var(--sp-s)}
 .mvp .mk{display:inline-flex;flex-direction:column;align-items:center;line-height:var(--lh-1)}
-.mvp .crown{display:block;width:44px;height:33px}
-.mvp .mk b{font-size:var(--fs-m);font-weight:700;color:#b8912f;margin-top:var(--sp-xs)}
+.mvp .crown{display:block;width:auto;height:calc(var(--fs-kan) * .62)}   /* 王冠と MVP の字で、名前の字の高さに合わせる */
+.mvp .mk b{font-size:calc(var(--fs-kan) * .24);font-weight:700;color:#b8912f;margin-top:var(--sp-xs)}
 .mvp .nm{font-size:var(--fs-kan);font-weight:700;line-height:var(--lh-1)}
-.mvp .pt{font-size:var(--fs-s);font-weight:700;font-feature-settings:"tnum"}.mvp .pt small{font-size:var(--fs-m)}
-.mvp .tg{display:inline-flex;flex-wrap:wrap;gap:var(--sp-xs)}
-@media (max-width:640px){.mvp .tg{flex-direction:column;align-items:flex-start;gap:var(--sp-xs)}}
-.mvp .tag{font-size:var(--fs-m);font-weight:700;background:var(--tamamushi);color:#fff;padding:1px var(--sp-s)}
 .mvp .mz{font-size:var(--fs-s)}
 .card .ch.wk::after{content:none}
 /* 議員のページの MVP のカード:カードの外の右下に「はちしん指数とは」 */
-.mvpw{display:flex;flex-direction:column;gap:var(--sp-xs)}.card .ch.wk span{color:var(--ink)}
+.mvpw{display:flex;flex-direction:column;gap:var(--sp-xs)}.hsm{display:flex;flex-direction:column;gap:var(--sh)}.card .ch.wk span{color:var(--ink)}
 .ichiran p b{font-weight:700;color:var(--ink)}
 /* 畳み:出典・凡例。ページの最後に1つ */
 /* 灰の線は別のものとの境目にだけ引く。畳みが線を持つのは、ページの段(main・.col)に独立して置かれるときだけ。
