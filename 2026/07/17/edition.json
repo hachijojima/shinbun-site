@@ -200,7 +200,7 @@
      "url": "https://x.com/i/status/2076453863897596279"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Sanpoport_seen_from_above.jpg"
     }
    ],
@@ -545,5 +545,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

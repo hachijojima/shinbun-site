@@ -115,7 +115,7 @@
     "url": "https://www.shimajiman.metro.tokyo.lg.jp/02_shop/info_171/"
    },
    {
-    "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Daibo Taku、CC BY 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(13).jpg"
    }
   ],
@@ -519,9 +519,9 @@
   },
   {
    "date": "2026-08-25",
-   "url": "/2026/08/25/69bff8/",
+   "url": "/2026/08/25/c2d2a9/",
    "headlines": [
-    "青ヶ島航路、うねりで2日欠航"
+    "欠航の取消料、8宿中6宿が免除"
    ]
   },
   {
@@ -566,5 +566,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

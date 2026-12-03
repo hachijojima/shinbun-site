@@ -124,7 +124,7 @@
     "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
    },
    {
-    "label": "写真:Wie146、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Wie146、CC BY-SA 3.0",
     "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
    }
   ],
@@ -577,5 +577,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

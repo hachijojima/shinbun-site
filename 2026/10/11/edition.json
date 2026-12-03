@@ -227,7 +227,7 @@
      "url": "https://hachijohospital.jp/wp-content/uploads/2025/03/R0602hospital.pdf"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Hachijyo_Hospital.jpg"
     }
    ],
@@ -394,5 +394,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

@@ -258,7 +258,7 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47678&year=&month=&day=&view="
     },
     {
-     "label": "写真:Wpcpey、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Wpcpey、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
     }
    ],
@@ -429,5 +429,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

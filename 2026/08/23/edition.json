@@ -346,7 +346,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161409/20250905.pdf#page=28"
     },
     {
-     "label": "写真:ja:User:Sanjo、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ja:User:Sanjo、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Disaster_Prevention_Radio_Soo_City.jpg"
     }
    ],
@@ -428,7 +428,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27105512/h240525.pdf"
     },
     {
-     "label": "写真:KQuhen、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:KQuhen、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
     }
    ],
@@ -605,5 +605,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }

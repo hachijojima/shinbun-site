@@ -271,9 +271,9 @@
  "ichimen_week": [
   {
    "date": "2026-08-01",
-   "url": "/2026/08/01/5dc629/",
+   "url": "/2026/08/01/01dcfd/",
    "headlines": [
-    "町の避難指示、29日昼に解除"
+    "いまみれん、20日にメジャーへ"
    ]
   }
  ],
@@ -311,5 +311,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "e948facab943"
+ "chrome": "77f43a04b765"
 }
