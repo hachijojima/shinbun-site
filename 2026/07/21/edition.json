@@ -1,0 +1,471 @@
+{
+ "date": "2026-07-21",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-04T02:17:43+09:00",
+ "prev": "/2026/07/20/",
+ "next": "/2026/08/01/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-07-21T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "晴れ 時々 雨",
+    "main": "晴れ 時々 雨",
+    "hachijo": "晴れ 時々 雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 26,
+    "max": 31
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:46",
+  "sunset": "18:48",
+  "moon": 6.3,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "10:00",
+     112
+    ],
+    [
+     "21:29",
+     135
+    ]
+   ],
+   "low": [
+    [
+     "3:49",
+     68
+    ],
+    [
+     "15:10",
+     83
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": {
+  "status": "就航予定",
+  "reason": "",
+  "url": "https://www.ana.co.jp/fs/dom/jp/",
+  "at": null
+ },
+ "number": null,
+ "top": {
+  "headline": "ネリ出荷やや増、値はなお高め",
+  "body": [
+   "6月の記録的な日照不足で不作と伝えられたネリ（既報）は、7月中旬に入って出荷が増え始めた。樫立の伊勢崎富次朗商店は20日、農協の市場でネリとパッションフルーツの出荷が「少し増え」、夏らしい市場になってきたと伝えた。同じ日にネリの入荷を知らせたスーパーあさぬまは、値段は「まだ少し高い」としている。",
+   "一方、居酒屋大吉丸は20日の投稿で、今年は「台風の影響、日照不足、いきなりの猛暑」が重なって島野菜が不作だと農家から聞いたと伝え、明日葉、ネリ、きゅうりの名を挙げた。店が農家から聞いた話で、不作の度合いを示す数字はない。JA八丈島が毎月公表している市況は切葉が対象で、野菜の出荷量や単価は含まれていない。",
+   "天候は7月に入って大きく変わった。気象庁の八丈島の観測では、日照時間は1〜10日が33.7時間で平年の1.1倍、11〜20日は64.7時間で平年の1.4倍だった。6月は平年の56％にとどまり、1907年以降の6月で2番目に少なかった。気温は、上旬の平均が23.1度で平年より1.0度低かったが、中旬は26.2度で平年を0.9度上回り、上旬から3.1度上がった。14日には最高気温31.7度を観測し、今年初めて30度を超えた。6月までの今年の最高は26.6度だった。19日も30.1度まで上がった。中旬の雨は計8ミリで、平年の約1割だった。",
+   "島の農業は昨年10月の台風被害を引きずっている。都がまとめた2025年12月18日時点の速報値では、台風22号・23号による八丈町の農業被害は16.2億円に上った。このうちハウスなどの栽培施設は342件で8億7700万円、農作物は11.7ヘクタールで3億8800万円だった。JA八丈島は6月26日に開いた通常総代会の報告で、昨年の台風から「未だに農業復興が出来ていない」うちに次々と台風が来ており、厳しい状況にあるとした。都は認定農業者などを対象に、ハウスなどの再建費の5分の4以内を補助している。"
+  ],
+  "figure": null,
+  "sources": [
+   {
+    "label": "伊勢崎富次朗商店",
+    "url": "https://x.com/tomijiro8jo/status/2078972736408576473"
+   },
+   {
+    "label": "スーパーあさぬま",
+    "url": "https://x.com/umikaze8jo/status/2079056640553488394"
+   },
+   {
+    "label": "気象庁 八丈島 2026年7月の日別値",
+    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=7&day=&view="
+   },
+   {
+    "label": "気象庁 八丈島の旬別平年値",
+    "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_10d.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+   },
+   {
+    "label": "気象庁 八丈島 2026年の月ごとの値",
+    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=&day=&view="
+   },
+   {
+    "label": "気象庁 八丈島 6月の日照時間の年ごとの値",
+    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
+   },
+   {
+    "label": "東京都産業労働局 台風第22、23号被害状況【八丈・青ヶ島】",
+    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2025-12-19-154522-446"
+   },
+   {
+    "label": "東京都 農業用ハウス・農業インフラ等再建支援",
+    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121707"
+   },
+   {
+    "label": "写真:Michael Wolf、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+    "url": "https://commons.wikimedia.org/wiki/File:Abelmoschus_manihot_05.jpg"
+   }
+  ],
+  "label": "産業",
+  "audience": "島民",
+  "thread_id": "t20260705-22",
+  "followup": true,
+  "id": "b6fca8",
+  "photo": {
+   "type": "img",
+   "src": "/img/kiji/b6fca8.jpg?v=965e85",
+   "og": "/img/kiji/b6fca8-og.jpg?v=965e85",
+   "s": "/img/kiji/b6fca8-s.jpg?v=965e85",
+   "m": "/img/kiji/b6fca8-m.jpg?v=965e85",
+   "caption": "ネリ(トロロアオイ、Abelmoschus manihot)。資料写真",
+   "credit": "",
+   "file": "commons/Abelmoschus_manihot_05.jpg"
+  }
+ },
+ "side": [],
+ "shorts": [
+  {
+   "headline": "島の海水温、2週間で3度上昇",
+   "body": [
+    "八丈島周辺の海水温が7月に入って急に上がった。気象庁の速報値によると、八丈島沿岸の海域の平均水温は5日の25.15度から19日には28.05度になった。2週間で2.9度上がり、平年を下回っていた水温が平年より1度高くなった。島のダイビング店は「2週間前は23℃」「もう29℃」とXで伝えている。",
+    "気象庁は八丈島を囲む沿岸の海域について、1日ごとの平均海面水温を出している。19日の平年値（1991〜2020年の平均）は27.01度だ。5日は平年を0.38度下回っていたが、19日は1.04度上回った。平年なら同じ2週間で上がるのは1.48度で、今年はその約2倍の速さで上がった。本紙が16日に伝えたように、6月下旬は平年を最大1度下回っていた。ただし19日の値は、2021〜25年の同じ日の平均27.56度を0.5度上回るものの、この5年間の最高値28.53度には届いていない。",
+    "島の港で実際に測った水温も同じ動きをしている。東京都島しょ農林水産総合センター八丈事業所の「八丈海洋ニュース」によると、神湊港で毎朝9時に測る水温は3日が23.8度で、平年より0.3度高い程度だった。10日には26.7度、17日には26.9度に上がり、平年との差は2.2〜2.3度に広がった。島の周りの海面水温は、3日には23〜24度台だったが、17日には26〜28度台になった。黒潮は17日時点で御前埼沖から御蔵島付近を通り、房総半島沖へ流れている。",
+    "ダイビング店の投稿は、こうした観測より高い値を伝えている。ダイビングスズミは21日未明、水温とともに透明度も上がったと投稿し、魚の動きは「のんびり気味」と書いた。コンカラーも20日、ナズマドで潜ったときの水温を29度と記している。いずれも店が潜った地点で読み取った値で、港の定時観測や海域の平均とは測った場所も方法も違う。一方、釣具店の神港つり具が18日朝に潜った海は水温25.5度で濁りが強く、場所によって海の様子には差がある。同店は20日、貸し竿のサビキ釣りでムロアジが釣れ始めたとも伝えた。"
+   ],
+   "sources": [
+    {
+     "label": "神港つり具",
+     "url": "https://x.com/kaminato_/status/2079116218171334826"
+    },
+    {
+     "label": "気象庁「八丈島沿岸の海面水温」日別データ",
+     "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area309.txt"
+    },
+    {
+     "label": "気象庁「八丈島沿岸の海面水温」平年値・過去5年統計値",
+     "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/txt/area309-stat.txt"
+    },
+    {
+     "label": "気象庁「八丈島沿岸の海面水温」",
+     "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan309.html"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」7月3日",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/07/03/index.html"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」7月10日",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/07/10/index.html"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」7月17日",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/07/17/index.html"
+    },
+    {
+     "label": "ダイビングスズミ",
+     "url": "https://x.com/dbsuzumi/status/2079224371303092719"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260721-72",
+   "id": "bea61b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/bea61b.jpg?v=dcb3d2",
+    "og": "/img/kiji/bea61b-og.jpg?v=dcb3d2",
+    "s": "/img/kiji/bea61b-s.jpg?v=dcb3d2",
+    "m": "/img/kiji/bea61b-m.jpg?v=dcb3d2",
+    "caption": "透明度の高い八丈島の海と八丈小島",
+    "credit": "",
+    "file": "ac/34740566.jpg"
+   }
+  },
+  {
+   "headline": "七転び八起き、台風で傷んだ厨房を交換",
+   "body": [
+    "焼き鳥とたこ焼きのキッチンカーを島で営む「七転び八起き」が、台風で傷んだ車のキッチン部分を交換する。22日の船に車を載せ、8月6日までに島へ戻す予定だ。店が20日にXで明らかにした。修理を終えた後は、週1回の出店をめざすという。",
+    "店のXによると、台風22号が島を襲った2025年10月9日、キッチンカーは販売口の扉が外れ、屋根に穴が開いた。店はキッチンカーの営業を当面休むと伝えた。台風23号が来る前の11日には、島内の赤松自動車修理工場が車を預かった。17日には、同工場と大工の協力で応急処置を終えたと報告している。今回は、その後も使ってきたキッチン部分そのものを新しくする。",
+    "店主の村田美奈子さんは、2025年秋にクラウドファンディングで支援を募った。募集ページでは、島で育ち飲食業を28年続けてきたこと、キッチンカーは2020年に始めたことを紹介し、「今回の台風でキッチンカーが破損」したと書いている。目標の60万円に対し、26人から36万円が集まった。12月には、常連客の申し出を受けて借りる店舗の契約を9日に済ませたと報告した。",
+    "交換を前に、キッチンカーは18、19日の八丈島夏まつりにも出店した。店によると、焼き鳥の屋台もキッチンカーも早々に売り切れた。店は8月8日を節目の日に挙げ、「令和8年8月8日」に合わせた記念の企画を考えている。",
+    "東京都は、2025年10月の台風22号・23号で被災した八丈町と青ヶ島村の中小企業などを対象に、「地域企業再建支援事業費補助金」を設けている。被災した施設や設備、業務用車両を元に戻す費用などについて、5000万円を上限に5分の4を補助する。都の申請マニュアルは、受付を12月末ごろに終える見込みとしている。八丈島観光協会の案内によると、事業者向けの都の相談会は22日と8月5日、19日に八丈支庁で開かれる。予約制で、都産業労働局商工部調整課（03-5320-4744）が受け付ける。"
+   ],
+   "sources": [
+    {
+     "label": "七転び八起き",
+     "url": "https://x.com/murata7koro8oki/status/2079081807266607406"
+    },
+    {
+     "label": "For Good クラウドファンディング「キッチンカーと賃貸店舗で、台風の被害に苦しむ八丈島を食を通して応援したい！」",
+     "url": "https://for-good.net/project/1002850"
+    },
+    {
+     "label": "八丈島観光協会 店舗紹介「七転び八起き」",
+     "url": "https://www.hachijo.gr.jp/restaurant/7korobi8oki/"
+    },
+    {
+     "label": "GO TOKYO 八丈島夏まつり",
+     "url": "https://www.gotokyo.org/tc/spot/ev060/index.html"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2076904317886611764"
+    },
+    {
+     "label": "東京都産業労働局 地域企業再建支援事業費補助金 申請マニュアル",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/shinseimanual-pdf"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260721-73",
+   "id": "c9c142",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c9c142.jpg?v=e688f1",
+    "og": "/img/kiji/c9c142-og.jpg?v=e688f1",
+    "s": "/img/kiji/c9c142-s.jpg?v=e688f1",
+    "m": "/img/kiji/c9c142-m.jpg?v=e688f1",
+    "caption": "キッチンカー",
+    "credit": "",
+    "file": "ac/28760389.jpg"
+   }
+  },
+  {
+   "headline": "明日葉コーラ、夏まつりで復活",
+   "body": [
+    "2025年10月の台風22号で工場が全壊したあしたば加工工場は、18、19日の八丈島夏まつりの飲食ブースで、1年近く品切れだった「明日葉コーラ」を出し、復活させた。新商品の八丈フルーツレモンジュースも出した。同社は20日にXで「昨年より多くのお客様に提供できました」と報告した。",
+    "第54回となる今年の夏まつりは、八丈町役場庁舎の特設会場で開かれた。同社は8日、Xに「今月下旬、復活。」とだけ書き、コーラの復活を予告していた。20日の投稿はその予告どおり、祭りの会場で出したことを伝えている。瓶入りシロップの通販をいつ再開するかは、まだ示していない。",
+    "明日葉コーラは、明日葉の粉末に青ヶ島の「ひんぎゃの水塩」、レモン果汁、香辛料を合わせたシロップで、炭酸水などで4倍に薄めて飲む。同社の通販サイトによると、製造はクラフトコーラを手がけるUMAMICOLAが担い、2024年1月の「にっぽんの宝物東京八丈島大会2023-2024」で特別賞を受けた。販売ページは2025年8月1日付で在庫切れを知らせており、10月に工場が被災したときにはすでに品切れだった。",
+    "八丈フルーツレモンは、島で育てる菊池レモンを木になったまま完熟させて収穫するもので、2014年にこの名前が決まった。東京都八丈支庁によると、ふつうのレモンの3倍ほどにあたる300グラム前後まで大きくなり、皮も生で食べられる。",
+    "工場の再建はまだ見通せていない。同社は今年の明日葉の加工を見送り、事務所と販売の機能を三根の仮拠点「結ノ葉」に移した。11日に出した支援者向けの報告では、壊れた建屋の解体が始まるのは来年の見込みで、工事に半年ほどかかるため、2027年3月からの収穫期にも工場の再建は間に合わないとした。そのなかでも同社は新しい商品を出し続けている。6月29日には、大賀郷の合同会社百寶堂と組んだ明日葉うどん・そばなどの新発売を知らせ、明日葉うどんは客船「飛鳥Ⅱ」の夕食にも出た。"
+   ],
+   "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2079132078168580528"
+    },
+    {
+     "label": "あしたば加工工場 通販サイト",
+     "url": "https://ashitaba-hachijo.com/?pid=185912276"
+    },
+    {
+     "label": "八丈島観光協会「八丈島夏まつり2026」",
+     "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+    },
+    {
+     "label": "東京都八丈支庁『八丈島水産だより』2014年9月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4847_suisan2014_09"
+    },
+    {
+     "label": "あしたば加工工場 活動報告Vol.28",
+     "url": "https://for-good.net/project/1002849/activity/detail/15971"
+    },
+    {
+     "label": "八丈島新聞 7月10日付",
+     "url": "https://shinbun.hachijojima.jp/2026/07/10/0df6f8/"
+    },
+    {
+     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_(ashitaba),_plant_in_the_garden_(SaatPilot).jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260703-13",
+   "followup": true,
+   "id": "f864c1",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f864c1.jpg?v=ec6e31",
+    "og": "/img/kiji/f864c1-og.jpg?v=ec6e31",
+    "s": "/img/kiji/f864c1-s.jpg?v=ec6e31",
+    "m": "/img/kiji/f864c1-m.jpg?v=ec6e31",
+    "caption": "資料写真:明日葉(Angelica keiskei)の株。庭で育つ様子",
+    "credit": "",
+    "file": "commons/Angelica_keiskei__ashitaba___plant_in_the_garden__SaatPilot_.jpg"
+   }
+  },
+  {
+   "headline": "夏まつり閉幕、八丈太鼓と共演も",
+   "body": [
+    "18、19日に八丈町役場庁舎の特設会場で開かれた第54回八丈島夏まつりは、2日間の日程を終えた。初日の舞台では、八丈島出身の2人が所属するバンドMONO NO AWAREが、八丈太鼓を加えた編成で曲「水が湧いた」を演奏した。",
+    "バンドが18日夜にXで公開した曲目によると、演奏したのは「明日晴れたら」「井戸育ち」「東京」など7曲。6曲目の「水が湧いた」を「八丈太鼓ver.」として演奏し、「マイムマイム」で締めた。19日の最後に登場した爆風スランプのサンプラザ中野くんとパッパラー河合さんについては、会場にいた観客が、代表曲「Runner」で八丈太鼓と共演したとXに書いている。中野くんは2006年にも島の夏祭りで「Runner」を島の太鼓と合わせて演奏したと、自身のコラムで振り返っていた。",
+    "19日は昼前に小雨が降ったが、2日目も予定どおり16時に始まった。町の公式Xは夕方、会場が開いていることを伝え、抽選券を持つ人に抽選会を忘れないよう呼びかけた。夜見世に出店した人たちもXで2日間を振り返っている。お好み焼きを焼いた出店者は、初日は「あっという間に」売り切れたと書いた。西野園芸はアマーロサワー、生ビール、八丈島焼酎を出し、「沢山のお客様に飲んでいただきました」と投稿した。",
+    "八丈町商工会は19日、夏まつりのアンケートについての案内をホームページに載せた。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光協会",
+     "url": "https://www.hachijo.gr.jp/newsrelease/%e7%ac%ac54%e5%9b%9e-%e5%85%ab%e4%b8%88%e5%b3%b6%e5%a4%8f%e3%81%be%e3%81%a4%e3%82%8a%e3%80%807-18%e5%9c%9f%ef%bd%9e19%e6%97%a5/"
+    },
+    {
+     "label": "おうちカフェなないろ",
+     "url": "https://x.com/himitsukichi8jo/status/2078999000452387204"
+    },
+    {
+     "label": "八丈島観光協会「第54回 八丈島夏まつり」",
+     "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+    },
+    {
+     "label": "MONO NO AWARE",
+     "url": "https://x.com/i/status/2078487632968040785"
+    },
+    {
+     "label": "来場者の投稿",
+     "url": "https://x.com/i/status/2078821692445729269"
+    },
+    {
+     "label": "ロベレニくん",
+     "url": "https://x.com/i/status/2078745691590098999"
+    },
+    {
+     "label": "出店者の投稿",
+     "url": "https://x.com/i/status/2078656675561845007"
+    },
+    {
+     "label": "西野園芸",
+     "url": "https://x.com/i/status/2078936894768095662"
+    },
+    {
+     "label": "写真:タワーレコード株式会社のプレスリリース(PR TIMES)",
+     "url": "https://prtimes.jp/main/html/rd/p/000001177.000025445.html"
+    }
+   ],
+   "label": "文化",
+   "audience": "島民",
+   "thread_id": "t20260702-10",
+   "followup": true,
+   "id": "1c967b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1c967b.jpg?v=9e64bb",
+    "og": "/img/kiji/1c967b-og.jpg?v=9e64bb",
+    "s": "/img/kiji/1c967b-s.jpg?v=9e64bb",
+    "m": "/img/kiji/1c967b-m.jpg?v=9e64bb",
+    "caption": "MONO NO AWARE",
+    "credit": "",
+    "file": "press/prt/000001177.000025445-a.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "八丈学講座「夏のリース」(ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
+  },
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ2026(大賀郷園地)",
+   "url": "https://x.com/hachijomachi/status/2077347827119001756"
+  },
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "第7回八丈島空港滑走路マラソン大会",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  }
+ ],
+ "letters": [],
+ "corrections": [],
+ "column": null,
+ "kyoku": {
+  "artist": "Sérgio Sampaio",
+  "title": "Eu Quero É Botar Meu Bloco na Rua",
+  "text": "街へ出よう、とSérgio Sampaioの声が呼びかけます。「Eu Quero É Botar Meu Bloco na Rua」には、ブラジルの祝祭の明るさと、簡単には晴れない個人の苛立ちが同時に入っている。みんなと同じ道を歩くことと、同じ考えを持つことは別です。賑やかなリズムの上に少し尖った声が乗ると、その違いがはっきり聞こえる。踊る人たちの間に、ひとりの意志が残っています。"
+ },
+ "ronten": null,
+ "weekly": [],
+ "ichimen_week": [
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ダイビング客がジンベエザメ撮影"
+   ]
+  },
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "url": "/2026/07/17/ff6c00/",
+   "headlines": [
+    "海保の事故ゼロ運動始まる"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "url": "/2026/07/16/654045/",
+   "headlines": [
+    "ムロアジ減る 都評価も低位"
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "url": "/2026/07/15/800336/",
+   "headlines": [
+    "町議会臨時会、2契約を原案可決"
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "url": "/2026/07/14/53ae3d/",
+   "headlines": [
+    "研究会が光るキノコBOXで展示"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月21日(水)",
+   "pic": "",
+   "hi": "30",
+   "lo": "24",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月21日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "31",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "9652066a95ed"
+}
