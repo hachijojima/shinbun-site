@@ -414,6 +414,7 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 .kurashi .fune{display:flex;justify-content:space-between;gap:var(--sp-s)}.kurashi .fune span{min-width:0;overflow:hidden;text-overflow:ellipsis}.kurashi .fune b{flex:none}
 .kurashi .ev{overflow:hidden;text-overflow:ellipsis}.kurashi .ev time{color:var(--ink-2);margin-right:var(--sp-xs)}
 .note .nw{white-space:nowrap}
+.note.hiraki b{color:var(--ink);font-weight:700}   /* 議員の投稿の分類:2pt の分類(実行・活動・地域)は黒の太字 */
 /* きょうの一曲 */
 .kk{display:flex;gap:var(--sp-s);align-items:flex-start}
 .kk img{display:block;width:96px;height:96px;object-fit:contain;flex:none;background:var(--photo)}
