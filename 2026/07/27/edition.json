@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-04T08:51:41+09:00",
+ "built": "2026-12-04T09:41:47+09:00",
  "prev": "/2026/07/26/",
  "next": "/2026/07/28/",
  "alerts": [],
@@ -97,13 +97,13 @@
   "id": "2e1171",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/2e1171.jpg?v=0e6318",
-   "og": "/img/kiji/2e1171-og.jpg?v=0e6318",
-   "s": "/img/kiji/2e1171-s.jpg?v=0e6318",
-   "m": "/img/kiji/2e1171-m.jpg?v=0e6318",
-   "caption": "樫立向里温泉ふれあいの湯",
+   "src": "/img/kiji/2e1171.jpg?v=05bec8",
+   "og": "/img/kiji/2e1171-og.jpg?v=05bec8",
+   "s": "/img/kiji/2e1171-s.jpg?v=05bec8",
+   "m": "/img/kiji/2e1171-m.jpg?v=05bec8",
+   "caption": "「これより樫立」の標識",
    "credit": "",
-   "file": "ac/34536112.jpg"
+   "file": "own/hyoshiki-kashitate-1.jpg"
   }
  },
  "side": [],
@@ -147,7 +147,7 @@
      "url": "https://www.dairyu-farm.com/news-detail/172"
     },
     {
-     "label": "写真:Fumikas Sagisavas、CC0(Wikimedia Commons)",
+     "label": "写真:Fumikas Sagisavas、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Fresh_shiitake_mushrooms.jpg"
     }
    ],
@@ -293,7 +293,7 @@
      "url": "https://bunshun.jp/articles/-/89261?page=3"
     },
     {
-     "label": "写真:Joydeep、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Joydeep、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Capsicum_frutescens,_Burdwan,_West_Bengal,_India_03_05_2013.jpg"
     }
    ],
@@ -367,9 +367,9 @@
   },
   {
    "date": "2026-07-23",
-   "url": "/2026/07/23/3fcce9/",
+   "url": "/2026/07/23/790756/",
    "headlines": [
-    "八丈病院、耳鼻科を23・24日診療"
+    "漁業就業体験の申込、8月4日まで延長"
    ]
   },
   {
