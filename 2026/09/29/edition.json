@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-27T23:04:02+09:00",
+ "built": "2026-12-04T20:44:30+09:00",
  "prev": "/2026/09/28/",
  "next": "/2026/09/30/",
  "alerts": [],
@@ -162,20 +162,44 @@
    }
   },
   {
-   "headline": "八丈島ブース、すみだまつりに",
+   "headline": "すみだまつりに今年も八丈島ブース",
    "body": [
-    "八丈島観光協会によると、10月3、4日に東京・墨田区で開かれる「第51回すみだまつり・第56回こどもまつり」に、八丈島の物産ブースが出展する。",
-    "会場は錦糸公園、ひがしんアリーナ、楽天地ビルなど。両日とも10時に始まり、すみだまつりは17時、こどもまつりは16時まで。入場は無料。",
-    "会場では物産展や模擬店、行政・企業のPR、スポーツ体験、子ども向け企画などを実施する。ステージでは音楽や芸能、下町寄席なども予定されている。島外で八丈島の特産品を紹介する機会となる。"
+    "東京都墨田区で10月3、4日に開かれる「第51回すみだまつり・第56回こどもまつり」に、今年も八丈島ブースが出る。島で明日葉を加工する「あしたば加工工場」が28日にXで伝えた。八丈島観光協会も、島外の催しの一覧に「すみだまつり物産展」を載せている。",
+    "すみだまつりは、すみだまつり実行委員会と墨田区、墨田区観光協会が主催する区内最大の催しで、すみだ経済新聞によると例年28万人が訪れる。墨田区観光協会によると、今年は両日とも10時から17時まで（こどもまつりは16時まで）、錦糸公園やひがしんアリーナ、楽天地ビルなどで開かれ、入場は無料。まつりの公式サイトによると、物産展は錦糸公園のふれあい広場で開かれ、墨田区とゆかりのある都市が郷土の品を持ち寄る。",
+    "都内の区のまつりに八丈島ブースを出す取り組みは長く続いている。八丈町の広報誌「広報はちじょう」は2008年4月号で、前年度に続いて都内各区のまつりなど島外の催しに八丈島ブースを出すと案内した。町は2023年にも公式Xで、すみだまつり・こどもまつりに八丈島が出展していると紹介している。同じ錦糸公園では2025年5月と2026年6月に「東京島酒と八丈島ふれあい祭り」も開かれ、すみだ経済新聞によると、八丈島の焼酎「八重椿」「情け嶋」の試飲や島の特産品の販売があった。"
    ],
    "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2104333760590422168"
+    },
+    {
+     "label": "墨田区観光協会",
+     "url": "https://visit-sumida.jp/event/sumidamatsuri51kodomomaturi56/"
+    },
+    {
+     "label": "すみだまつり公式サイト",
+     "url": "https://sumidamatsuri.com/event/"
+    },
     {
      "label": "八丈島観光協会",
      "url": "https://www.hachijo.gr.jp/2026?post_type=events"
     },
     {
-     "label": "墨田区観光協会",
-     "url": "https://visit-sumida.jp/event/sumidamatsuri51kodomomaturi56/"
+     "label": "八丈町「広報はちじょう」2008年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150141/hachijo0804.pdf"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/1708256762078679240"
+    },
+    {
+     "label": "すみだ経済新聞",
+     "url": "https://sumida.keizai.biz/headline/1333/"
+    },
+    {
+     "label": "写真:Lombroso、Public domain(Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kinshi_Park_(2007.09.16).jpg"
     }
    ],
    "label": "産業",
@@ -184,14 +208,15 @@
    "id": "be6890",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/be6890.jpg?v=c9a62f",
-    "og": "/img/kiji/be6890-og.jpg?v=c9a62f",
-    "s": "/img/kiji/be6890-s.jpg?v=c9a62f",
-    "m": "/img/kiji/be6890-m.jpg?v=c9a62f",
-    "caption": "八丈太鼓",
+    "src": "/img/kiji/be6890.jpg?v=3d2878",
+    "og": "/img/kiji/be6890-og.jpg?v=3d2878",
+    "s": "/img/kiji/be6890-s.jpg?v=3d2878",
+    "m": "/img/kiji/be6890-m.jpg?v=3d2878",
+    "caption": "会場となる錦糸公園(東京都墨田区、2007年撮影の資料写真)",
     "credit": "",
-    "file": "own/hachijo-taiko-2.jpg"
-   }
+    "file": "commons/Kinshi_Park__2007.09.16_.jpg"
+   },
+   "edited": "2026-12-04T20:44:07+09:00"
   },
   {
    "headline": "大賀郷中、SNS道徳で役割演技",
