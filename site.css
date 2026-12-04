@@ -299,8 +299,7 @@ p.ch small,.mi small{margin-left:.5em;font-size:var(--fs-m);font-weight:400;colo
 .hs{font-weight:400;color:var(--ink-3)}
 .ten2{font-weight:700;color:var(--ink)}
 /* 月の一覧:年ごとに1行。いまの月は玉虫色 */
-.tsuki{font-size:var(--fs-ui)}.tsuki p{display:flex;flex-wrap:wrap;gap:0 var(--sp-s);padding:var(--sp-s) 0;border-bottom:var(--line)}
-.tsuki b{width:4em}.tsuki a{text-decoration:underline;text-underline-offset:.15em}.tsuki a[aria-current]{color:var(--tamamushi);font-weight:700}
+.tsuki{font-size:var(--fs-ui);padding:var(--sp-s) 0}.tsuki select{font:inherit;padding:4px var(--sp-s);border:var(--line);border-radius:0;background:#fff;color:inherit}
 .okuri,.gou{display:flex;justify-content:space-between;gap:var(--sp-s);padding-top:var(--sh);border-top:var(--line);font-size:var(--fs-ui)}
 .fold-b{display:block;background:none;border:0;padding:var(--sp-s) 0 0;cursor:pointer;font:inherit;font-size:var(--fs-ui);text-align:left;color:inherit;text-decoration:underline;text-underline-offset:.15em}
 details>summary{cursor:pointer;font-size:var(--fs-ui);font-weight:700}
