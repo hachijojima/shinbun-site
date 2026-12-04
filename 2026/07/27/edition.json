@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-04T09:41:47+09:00",
+ "built": "2026-12-04T09:44:53+09:00",
  "prev": "/2026/07/26/",
  "next": "/2026/07/28/",
  "alerts": [],
@@ -206,13 +206,13 @@
    "id": "247361",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/247361.jpg?v=6b4418",
-    "og": "/img/kiji/247361-og.jpg?v=6b4418",
-    "s": "/img/kiji/247361-s.jpg?v=6b4418",
-    "m": "/img/kiji/247361-m.jpg?v=6b4418",
-    "caption": "アカコッコ",
+    "src": "/img/kiji/247361.jpg?v=1392ba",
+    "og": "/img/kiji/247361-og.jpg?v=1392ba",
+    "s": "/img/kiji/247361-s.jpg?v=1392ba",
+    "m": "/img/kiji/247361-m.jpg?v=1392ba",
+    "caption": "三宅島 三池港",
     "credit": "",
-    "file": "ac/27558686.jpg"
+    "file": "ac/34536387.jpg"
    }
   },
   {
@@ -304,13 +304,13 @@
    "id": "7870ac",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/7870ac.jpg?v=a95d98",
-    "og": "/img/kiji/7870ac-og.jpg?v=a95d98",
-    "s": "/img/kiji/7870ac-s.jpg?v=a95d98",
-    "m": "/img/kiji/7870ac-m.jpg?v=a95d98",
-    "caption": "キダチトウガラシ(島唐辛子と同じ種類のとうがらし)",
+    "src": "/img/kiji/7870ac.jpg?v=4ab64d",
+    "og": "/img/kiji/7870ac-og.jpg?v=4ab64d",
+    "s": "/img/kiji/7870ac-s.jpg?v=4ab64d",
+    "m": "/img/kiji/7870ac-m.jpg?v=4ab64d",
+    "caption": "東京浅草+六区花道+東京スカイツリー",
     "credit": "",
-    "file": "commons/Capsicum_frutescens_Burdwan_West_Bengal_India_03_05_2013.jpg"
+    "file": "ac/35544466.jpg"
    }
   }
  ],
