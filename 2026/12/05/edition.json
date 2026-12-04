@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-05T05:10:10+09:00",
+ "built": "2026-12-05T06:25:01+09:00",
  "prev": "/2026/12/04/",
  "next": null,
  "alerts": [],
@@ -215,7 +215,7 @@
     "url": "https://shinbun.hachijojima.jp/2026/10/09/"
    },
    {
-    "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:Ishuty、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
    }
   ],
@@ -226,13 +226,13 @@
   "id": "6029d0",
   "photo": {
    "type": "img",
-   "src": "/img/kiji/6029d0.jpg?v=fd823b",
-   "og": "/img/kiji/6029d0-og.jpg?v=fd823b",
-   "s": "/img/kiji/6029d0-s.jpg?v=fd823b",
-   "m": "/img/kiji/6029d0-m.jpg?v=fd823b",
-   "caption": "東海汽船の橘丸(2014年竣工、伊豆七島航路)",
+   "src": "/img/kiji/6029d0.jpg?v=77bd17",
+   "og": "/img/kiji/6029d0-og.jpg?v=77bd17",
+   "s": "/img/kiji/6029d0-s.jpg?v=77bd17",
+   "m": "/img/kiji/6029d0-m.jpg?v=77bd17",
+   "caption": "芝浦埠頭のコンテナとレインボーブリッジ",
    "credit": "",
-   "file": "commons/Tachibana_maru__2014_.jpg"
+   "file": "ac/26593808.jpg"
   }
  },
  "side": [],
@@ -352,7 +352,7 @@
      "url": "https://www.hachijo.gr.jp/blogs/whale-watching_hachijojima/"
     },
     {
-     "label": "写真:Charles J. Sharp、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Charles J. Sharp、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Humpback_whale_(Megaptera_novaeangliae)_blowing_Eyjafjordur.jpg"
     }
    ],
@@ -403,7 +403,7 @@
      "url": "https://go2senkyo.com/seijika/20842/posts/1241503"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
