@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-27T07:42:37+09:00",
+ "built": "2026-12-05T20:42:03+09:00",
  "prev": "/2026/10/28/",
  "next": "/2026/10/30/",
  "alerts": [],
@@ -289,17 +289,32 @@
    }
   },
   {
-   "headline": "ヘリ路線の乗務員、NHK番組に",
+   "headline": "NHK国際放送が愛らんどシャトル紹介",
    "body": [
-    "NHK WORLD-JAPANの番組「On the Wings」が18日、東京愛らんどシャトルを取り上げた。エピソード名は「Oshima to Hachijojima Airport」。東京都島しょ振興公社が20日更新のお知らせで伝えた。",
-    "番組は、離島での生活を支える乗務員の姿を、伊豆諸島の風景を背景に伝えた。東京愛らんどシャトルは「日本で唯一の定期ヘリ・コミューター路線」と紹介された。番組はNHK WORLD-JAPANの公式サイトで視聴できる。",
-    "東京愛らんどシャトルは1993年8月25日に運航を始めた。八丈島空港発着で1日1往復し、青ヶ島、八丈島、御蔵島、三宅島、大島、利島を結ぶ。機材は3機。レオナルドAW139は2022年12月12日、シコルスキーS-76C++は2009年6月1日に就航した。S-76C+は2001年6月11日に就航した。累計の搭乗者数は2024年11月11日に50万人に達した。",
-    "予約と運賃は、東京愛らんどシャトルの公式サイト（tohoair-tal.jp）で案内されている。"
+    "NHKの国際放送NHK WORLD-JAPANは18日、空の旅を扱う番組「On the Wings」で、八丈島空港を拠点に伊豆諸島を結ぶヘリコプターの定期便「東京愛らんどシャトル」を取り上げた。回の題名は「Oshima to Hachijojima Airport」。シャトルの路線を管理する東京都島しょ振興公社が20日に公式サイトで伝えた。公社によると、日本で唯一の定期ヘリ・コミューター路線として紹介され、離島の暮らしを支える乗務員の姿が描かれた。",
+    "「On the Wings」は2022年に始まった1回15分のシリーズで、各地の空港を訪ね、機内から見える景色や土地の見どころ、パイロットや乗務員の仕事を海外の視聴者に伝えている。番組データベースのTVmazeに載っている番組紹介文も「日本で唯一の定期ヘリ便」「離島を結ぶ乗務員」を見どころとして挙げている。出演した乗務員の名前や担当業務は、公社の告知には書かれていない。",
+    "東京愛らんどシャトルは東邦航空が運航し、八丈島を中心に青ヶ島・御蔵島・三宅島・大島・利島の6島を結んでいる。公社によると、1993年8月25日に運航を始め、2024年11月11日に累計の搭乗者が50万人に達した。公社は、番組をNHK WORLD-JAPANの公式サイトで視聴できると案内している。"
    ],
    "sources": [
     {
-     "label": "東京都島しょ振興公社",
+     "label": "告知",
      "url": "https://www.tokyoislands-net.jp/news/21996/"
+    },
+    {
+     "label": "東京都島しょ振興公社「東京愛らんどシャトル」",
+     "url": "https://www.tokyoislands-net.jp/corporation/works/shuttles/"
+    },
+    {
+     "label": "NHK WORLD-JAPAN「On the Wings」番組ページ",
+     "url": "https://www3.nhk.or.jp/nhkworld/en/shows/5209034/"
+    },
+    {
+     "label": "TVmaze「On the Wings」エピソード情報",
+     "url": "https://www.tvmaze.com/episodes/3791998/on-the-wings-2026-10-18-oshima-to-hachijojima-airport"
+    },
+    {
+     "label": "東京愛らんどシャトル",
+     "url": "https://tohoair-tal.jp/"
     }
    ],
    "label": "くらし",
@@ -308,14 +323,15 @@
    "id": "33db1d",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/33db1d.jpg?v=f55cf5",
-    "og": "/img/kiji/33db1d-og.jpg?v=f55cf5",
-    "s": "/img/kiji/33db1d-s.jpg?v=f55cf5",
-    "m": "/img/kiji/33db1d-m.jpg?v=f55cf5",
-    "caption": "八丈島 八丈島空港",
+    "src": "/img/kiji/33db1d.jpg?v=20fc50",
+    "og": "/img/kiji/33db1d-og.jpg?v=20fc50",
+    "s": "/img/kiji/33db1d-s.jpg?v=20fc50",
+    "m": "/img/kiji/33db1d-m.jpg?v=20fc50",
+    "caption": "ヘリコプター",
     "credit": "",
-    "file": "ac/31961186.jpg"
-   }
+    "file": "ac/25718550.jpg"
+   },
+   "edited": "2026-12-05T20:41:46+09:00"
   }
  ],
  "agenda": [
