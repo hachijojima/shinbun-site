@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-07T05:10:12+09:00",
+ "built": "2026-12-07T06:22:36+09:00",
  "prev": "/2026/12/06/",
  "next": null,
  "alerts": [
@@ -218,7 +218,7 @@
     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
    },
    {
-    "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+    "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
     "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
    }
   ],
@@ -279,7 +279,7 @@
      "url": "https://www.jcptogidan.gr.jp/report/10871/"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
     }
    ],
@@ -339,7 +339,7 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121704"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
