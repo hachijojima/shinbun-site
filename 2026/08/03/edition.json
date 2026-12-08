@@ -61,40 +61,136 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈島クワガタ、大アゴ小型に",
-  "body": [
-   "八丈島固有のハチジョウノコギリクワガタは、本土のノコギリクワガタより大アゴが小さく進化した。名古屋大学の研究チームが発表した。共同通信が配信した記事が、2日に熊本日日新聞と秋田魁新報のサイトに載った。",
-   "研究チームは、本土のノコギリクワガタと八丈島固有のハチジョウノコギリクワガタを比べた。名古屋大学の6月26日付の資料によると、前者は大アゴが大きく、後者は小さい。伊豆諸島では、本土から遠い島ほど相対的な大アゴが小さくなり、八丈島の集団で最も小さかった。",
-   "八丈島の集団は約14.9万年前から他の集団と隔離され、固有の遺伝的変異をためていた。変異のある遺伝子の一つ、インスリン受容体遺伝子（InR2）の働きを本土のノコギリクワガタで抑えると、大アゴが小さくなった。",
-   "共同通信によると、八丈島は樹液の出る木が少なく、えさを巡る争いが少ないために、武器を捨てる方向に進化したと、研究チームは説いている。",
-   "The Science of Nature（2026年）の研究によると、ハチジョウノコギリクワガタは近縁種と比べて飛翔筋が萎縮している。翅も相対的に小さい。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "www.nagoya-u.ac.jp",
-    "url": "https://www.nagoya-u.ac.jp/researchinfo/result/upload_images/20260626_sci.pdf"
-   }
-  ],
-  "label": "文化",
-  "audience": "両方",
-  "thread_id": "t20260803-11",
-  "id": "5bd733",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/5bd733.jpg?v=a07f6c",
-   "og": "/img/kiji/5bd733-og.jpg?v=a07f6c",
-   "s": "/img/kiji/5bd733-s.jpg?v=a07f6c",
-   "m": "/img/kiji/5bd733-m.jpg?v=a07f6c",
-   "caption": "八丈富士とふれあい牧場",
-   "credit": "",
-   "file": "ac/887874.jpg"
+ "agenda": [],
+ "column": null,
+ "kyoku": {
+  "artist": "竹内まりや",
+  "title": "純愛ラプソディ",
+  "text": "軽い語り口で始まっても、恋をきれいな二人だけの物語へはしない。滑らかなリズムに乗る歌声は、幸福そうに聞こえる瞬間にも少し距離を残す。歌う人が、自分の恋を少し可笑しがっているように聞こえます。明るいポップスの中に言い訳の効かない感情を収める、竹内まりやの巧さがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bf/7d/1bbf7d0d-fe41-4e4b-29d0-7feb373a9e4c/190295078515.jpg/300x300bb.jpg",
+   "album": "Expressions (MOON Version)",
+   "url": "https://music.apple.com/jp/album/%E7%B4%94%E6%84%9B%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3/1541673202?i=1541673410&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-02",
+   "url": "/2026/08/02/d11163/",
+   "headlines": [
+    "東海汽船に停止処分の手続"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "url": "/2026/08/01/01dcfd/",
+   "headlines": [
+    "いまみれん、20日にメジャーへ"
+   ]
+  },
+  {
+   "date": "2026-07-31",
+   "url": "/2026/07/31/aebc24/",
+   "headlines": [
+    "台風13号、来週前半に小笠原接近"
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "url": "/2026/07/30/1ac809/",
+   "headlines": [
+    "ははじま丸、台風で5日間欠航"
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "url": "/2026/07/29/9400f6/",
+   "headlines": [
+    "台風13号発生、町が注意呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-07-28",
+   "url": "/2026/07/28/777524/",
+   "headlines": [
+    "愛らんどリーグ、大賀郷Aが優勝"
+   ]
+  },
+  {
+   "date": "2026-07-27",
+   "url": "/2026/07/27/2e1171/",
+   "headlines": [
+    "樫立の千両、創業65年に"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月3日(火)",
+   "pic": "",
+   "hi": "31",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月3日(月)",
+   "pic": "",
+   "hi": "28",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈島クワガタ、大アゴ小型に",
+   "body": [
+    "八丈島固有のハチジョウノコギリクワガタは、本土のノコギリクワガタより大アゴが小さく進化した。名古屋大学の研究チームが発表した。共同通信が配信した記事が、2日に熊本日日新聞と秋田魁新報のサイトに載った。",
+    "研究チームは、本土のノコギリクワガタと八丈島固有のハチジョウノコギリクワガタを比べた。名古屋大学の6月26日付の資料によると、前者は大アゴが大きく、後者は小さい。伊豆諸島では、本土から遠い島ほど相対的な大アゴが小さくなり、八丈島の集団で最も小さかった。",
+    "八丈島の集団は約14.9万年前から他の集団と隔離され、固有の遺伝的変異をためていた。変異のある遺伝子の一つ、インスリン受容体遺伝子（InR2）の働きを本土のノコギリクワガタで抑えると、大アゴが小さくなった。",
+    "共同通信によると、八丈島は樹液の出る木が少なく、えさを巡る争いが少ないために、武器を捨てる方向に進化したと、研究チームは説いている。",
+    "The Science of Nature（2026年）の研究によると、ハチジョウノコギリクワガタは近縁種と比べて飛翔筋が萎縮している。翅も相対的に小さい。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "www.nagoya-u.ac.jp",
+     "url": "https://www.nagoya-u.ac.jp/researchinfo/result/upload_images/20260626_sci.pdf"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260803-11",
+   "id": "5bd733",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5bd733.jpg?v=a07f6c",
+    "og": "/img/kiji/5bd733-og.jpg?v=a07f6c",
+    "s": "/img/kiji/5bd733-s.jpg?v=a07f6c",
+    "m": "/img/kiji/5bd733-m.jpg?v=a07f6c",
+    "caption": "八丈富士とふれあい牧場",
+    "credit": "",
+    "file": "ac/887874.jpg"
+   }
+  },
   {
    "headline": "お盆期間もスマホで医師相談",
    "body": [
@@ -238,72 +334,5 @@
     "file": "ac/29272139.jpg"
    }
   }
- ],
- "agenda": [],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "竹内まりや",
-  "title": "純愛ラプソディ",
-  "text": "軽い語り口で始まっても、恋をきれいな二人だけの物語へはしない。滑らかなリズムに乗る歌声は、幸福そうに聞こえる瞬間にも少し距離を残す。歌う人が、自分の恋を少し可笑しがっているように聞こえます。明るいポップスの中に言い訳の効かない感情を収める、竹内まりやの巧さがあります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/bf/7d/1bbf7d0d-fe41-4e4b-29d0-7feb373a9e4c/190295078515.jpg/300x300bb.jpg",
-   "album": "Expressions (MOON Version)",
-   "url": "https://music.apple.com/jp/album/%E7%B4%94%E6%84%9B%E3%83%A9%E3%83%97%E3%82%BD%E3%83%87%E3%82%A3/1541673202?i=1541673410&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-02",
-   "url": "/2026/08/02/d11163/",
-   "headlines": [
-    "東海汽船に停止処分の手続"
-   ]
-  },
-  {
-   "date": "2026-08-01",
-   "url": "/2026/08/01/01dcfd/",
-   "headlines": [
-    "いまみれん、20日にメジャーへ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月3日(火)",
-   "pic": "",
-   "hi": "31",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月3日(月)",
-   "pic": "",
-   "hi": "28",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

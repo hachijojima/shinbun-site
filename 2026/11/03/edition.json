@@ -164,179 +164,6 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "三根小と大賀郷小、3日に運動会",
-  "body": [
-   "八丈町立三根小学校と大賀郷小学校は3日、それぞれ運動会を開く。大賀郷小は創立150周年記念の大運動会で、8時30分に始まる。",
-   "大賀郷小によると、校庭が狭く駐車場が少ないことを案内している。体育館は昼食場所として開放する。三根小は保護者に来場を呼びかけ、プログラムをPDFで公開している。三根小は2日、4・5・6年生が会場準備を手伝い、低学年、中学年、高学年の順にリハーサルをした。",
-   "大賀郷小では、児童と教職員の手形が入った150周年の横断幕が完成した。生活委員会が考えて制作し、運動会のほか、学芸会、開校記念フェスティバルで掲示する。広報はちじょう2026年6月号によると、同校は今年度、創立150周年を迎える。"
-  ],
-  "sources": [
-   {
-    "label": "大賀郷小",
-    "url": "https://okago-es.8jo.ed.jp/n/n85b18c64280d"
-   },
-   {
-    "label": "三根小",
-    "url": "https://mitsune-es.8jo.ed.jp/n/n9a393a91dbf4"
-   },
-   {
-    "label": "広報はちじょう 2026年6月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
-   }
-  ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20261031-21",
-  "followup": true,
-  "id": "e7b7e9",
-  "edited": "2026-11-03T20:02:49+09:00",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/e7b7e9.jpg?v=db0591",
-   "og": "/img/kiji/e7b7e9-og.jpg?v=db0591",
-   "s": "/img/kiji/e7b7e9-s.jpg?v=db0591",
-   "m": "/img/kiji/e7b7e9-m.jpg?v=db0591",
-   "caption": "八丈町立三根小学校",
-   "credit": "",
-   "file": "own/mitsune-sho-4.jpg"
-  }
- },
- "side": [],
- "shorts": [
-  {
-   "headline": "ロベ茂る農地、サツマイモ畑へ",
-   "body": [
-    "大賀郷で、ロベが高さ4.5mほどに育ち、しばらく耕作されていない農地がある。新しく農業を始める人がこの農地を借り、畑に戻す計画を、町農業委員会が8月25日の総会で承認した。町が公開した議事録で分かった。",
-    "事務局の説明によると、農地を借りるのは認定新規就農者で、農地中間管理機構を通して利用権の設定を受ける。計画では、権利の取得後に「未来に残す東京の農地プロジェクト」の再生事業を活用する。事業が終わったら、サツマイモを栽培するという。",
-    "総会に先立つ8月18日、大賀郷地域の推進委員が事務局や農業委員と現地を確かめた。4.5mほどのロベが並んでいたと総会で報告した。",
-    "総会は町役場大会議室で開かれ、委員13人が出席した。この計画への質疑はなく、異議なしの声が多数で承認された。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/15140245/R080825.pdf"
-    }
-   ],
-   "label": "産業",
-   "audience": "島民",
-   "thread_id": "t20261103-34",
-   "edited": "2026-11-03T17:03:34+09:00",
-   "id": "90f1fd",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/90f1fd.jpg?v=1eaa61",
-    "og": "/img/kiji/90f1fd-og.jpg?v=1eaa61",
-    "s": "/img/kiji/90f1fd-s.jpg?v=1eaa61",
-    "m": "/img/kiji/90f1fd-m.jpg?v=1eaa61",
-    "caption": "フェニックスロベレニー",
-    "credit": "",
-    "file": "ac/27447099.jpg"
-   }
-  },
-  {
-   "headline": "藍ヶ江漁港が車両通行止め",
-   "body": [
-    "中之郷の藍ヶ江漁港が2日、波が高く危険なため車両通行止めとなった。東京都 島しょによると、港に近づくと危険なため、歩行者も立ち入れない。",
-    "通行止めの解除の目処は、2日の時点で未定とされた。"
-   ],
-   "sources": [
-    {
-     "label": "東京都",
-     "url": "https://x.com/ogasawarashicho/status/2117145221829996912"
-    }
-   ],
-   "label": "くらし",
-   "audience": "両方",
-   "thread_id": "t20261103-28",
-   "id": "9092bc",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/9092bc.jpg?v=828c62",
-    "og": "/img/kiji/9092bc-og.jpg?v=828c62",
-    "s": "/img/kiji/9092bc-s.jpg?v=828c62",
-    "m": "/img/kiji/9092bc-m.jpg?v=828c62",
-    "caption": "藍ヶ江漁港",
-    "credit": "",
-    "file": "own/aigae-gyoko-2.jpg"
-   }
-  },
-  {
-   "headline": "発酵中フェス、来場1,090人",
-   "body": [
-    "八丈町によると、1日に大賀郷の町役場多目的ホール「おじゃれ」で発酵中フェス2026が開かれた。来場者数は合計1,090人だった。",
-    "フェスは10時から17時まで開き、入場は無料だった。町が主催し、東京七島酒造組合八丈島支部と八丈島水産加工業協同組合が共催した。島焼酎は4つの蔵元が杯売りをし、当日限定の4蔵ブレンド焼酎も売った。くさやは島内の加工場が集まり、食べ比べや新しい食べ方の提案をした。ステージではトークライブと検定クイズを行った。VR体験と焼酎診断アプリ「I♡焼酎診断」もあった。八丈島歴史民俗資料館の学芸員によるパネル展示「出張はちれき」もあった。",
-    "エンケルとハレによると、会場でくさや液由来の乳酸菌と明日葉由来の乳酸菌でつくったヨーグルトドリンク「くさヨ」を売った。売り切れはしなかったという。買った人からは、いつから売るのか、どこで買えるのかと尋ねる声があったという。",
-    "八丈町議会は9月7日に「2杯目は八丈島焼酎にしようを推進する条例」を可決し、条例は1日に施行された。フェスは施行日に合わせた初めての開催だった。広報はちじょう2026年10月号によると、島焼酎とくさやを中心に食を楽しむ体験イベントとして開くとしていた。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2117171577704087915"
-    },
-    {
-     "label": "エンケルとハレ",
-     "url": "https://x.com/enkel_to_hare/status/2117117900482039965"
-    },
-    {
-     "label": "広報はちじょう 2026年10月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261030-15",
-   "followup": true,
-   "id": "7ee3f6",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/7ee3f6.jpg?v=df4759",
-    "og": "/img/kiji/7ee3f6-og.jpg?v=df4759",
-    "s": "/img/kiji/7ee3f6-s.jpg?v=df4759",
-    "m": "/img/kiji/7ee3f6-m.jpg?v=df4759",
-    "caption": "八丈島の焼酎",
-    "credit": "",
-    "file": "own/shochu-10.jpg"
-   }
-  },
-  {
-   "headline": "FDAチャーター機、八丈島に到着",
-   "body": [
-    "フジドリームエアラインズ（FDA）のチャーター便が2日、中部国際空港から八丈島空港に到着した。秋のチャーター運航の初便で、11月28日までおおむね隔日で運航する計画。",
-    "八丈島の定期航空路は羽田線が中心で、チャーター便は中部圏など本土各地から羽田を経由せず直接来島できる機会になる。団体旅行を中心に新しい発地からの送客を図る取り組み。",
-    "到着時の八丈島は気温24度。"
-   ],
-   "sources": [
-    {
-     "label": "八丈島空港ターミナルビル",
-     "url": "https://x.com/HAT_info_8jo/status/2117128328750751997"
-    },
-    {
-     "label": "フジドリームエアラインズ",
-     "url": "https://x.com/FDA_fujidream/status/2117195354831794194"
-    },
-    {
-     "label": "写真:Contri、CC BY-SA 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:FDA_Fuji_Dream_Airlines_Embraer_ERJ-175_(JA05FJ).jpg"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20261103-29",
-   "id": "cd4291",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/cd4291.jpg?v=e955b0",
-    "og": "/img/kiji/cd4291-og.jpg?v=e955b0",
-    "s": "/img/kiji/cd4291-s.jpg?v=e955b0",
-    "m": "/img/kiji/cd4291-m.jpg?v=e955b0",
-    "caption": "フジドリームエアラインズ(FDA)の機体",
-    "credit": "",
-    "file": "commons/FDA_Fuji_Dream_Airlines_Embraer_ERJ-175_JA05FJ_.jpg"
-   }
-  }
- ],
  "agenda": [
   {
    "date": "2026-11-03",
@@ -375,8 +202,6 @@
    "url": "https://www.tokyo-park.or.jp/park/hachijo/news/kokkome/2026/2026_11.html"
   }
  ],
- "letters": [],
- "corrections": [],
  "column": {
   "name": "島のたより",
   "title": "金木犀の場所",
@@ -396,8 +221,6 @@
    "url": "https://music.apple.com/jp/album/%E7%95%B0%E9%82%A6%E4%BA%BA/1565889558?i=1565889562&uo=4"
   }
  },
- "ronten": null,
- "weekly": [],
  "ichimen_week": [
   {
    "date": "2026-11-02",
@@ -535,7 +358,7 @@
    "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
   }
  ],
- "chrome": "9652066a95ed",
+ "chrome": "86813a51f49e",
  "hyakunen": {
   "then": {
    "ago": "100年前",
@@ -554,5 +377,176 @@
    "rn": ""
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- }
+ },
+ "articles": [
+  {
+   "headline": "三根小と大賀郷小、3日に運動会",
+   "body": [
+    "八丈町立三根小学校と大賀郷小学校は3日、それぞれ運動会を開く。大賀郷小は創立150周年記念の大運動会で、8時30分に始まる。",
+    "大賀郷小によると、校庭が狭く駐車場が少ないことを案内している。体育館は昼食場所として開放する。三根小は保護者に来場を呼びかけ、プログラムをPDFで公開している。三根小は2日、4・5・6年生が会場準備を手伝い、低学年、中学年、高学年の順にリハーサルをした。",
+    "大賀郷小では、児童と教職員の手形が入った150周年の横断幕が完成した。生活委員会が考えて制作し、運動会のほか、学芸会、開校記念フェスティバルで掲示する。広報はちじょう2026年6月号によると、同校は今年度、創立150周年を迎える。"
+   ],
+   "sources": [
+    {
+     "label": "大賀郷小",
+     "url": "https://okago-es.8jo.ed.jp/n/n85b18c64280d"
+    },
+    {
+     "label": "三根小",
+     "url": "https://mitsune-es.8jo.ed.jp/n/n9a393a91dbf4"
+    },
+    {
+     "label": "広報はちじょう 2026年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20261031-21",
+   "followup": true,
+   "id": "e7b7e9",
+   "edited": "2026-11-03T20:02:49+09:00",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e7b7e9.jpg?v=db0591",
+    "og": "/img/kiji/e7b7e9-og.jpg?v=db0591",
+    "s": "/img/kiji/e7b7e9-s.jpg?v=db0591",
+    "m": "/img/kiji/e7b7e9-m.jpg?v=db0591",
+    "caption": "八丈町立三根小学校",
+    "credit": "",
+    "file": "own/mitsune-sho-4.jpg"
+   }
+  },
+  {
+   "headline": "ロベ茂る農地、サツマイモ畑へ",
+   "body": [
+    "大賀郷で、ロベが高さ4.5mほどに育ち、しばらく耕作されていない農地がある。新しく農業を始める人がこの農地を借り、畑に戻す計画を、町農業委員会が8月25日の総会で承認した。町が公開した議事録で分かった。",
+    "事務局の説明によると、農地を借りるのは認定新規就農者で、農地中間管理機構を通して利用権の設定を受ける。計画では、権利の取得後に「未来に残す東京の農地プロジェクト」の再生事業を活用する。事業が終わったら、サツマイモを栽培するという。",
+    "総会に先立つ8月18日、大賀郷地域の推進委員が事務局や農業委員と現地を確かめた。4.5mほどのロベが並んでいたと総会で報告した。",
+    "総会は町役場大会議室で開かれ、委員13人が出席した。この計画への質疑はなく、異議なしの声が多数で承認された。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/15140245/R080825.pdf"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20261103-34",
+   "edited": "2026-11-03T17:03:34+09:00",
+   "id": "90f1fd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/90f1fd.jpg?v=1eaa61",
+    "og": "/img/kiji/90f1fd-og.jpg?v=1eaa61",
+    "s": "/img/kiji/90f1fd-s.jpg?v=1eaa61",
+    "m": "/img/kiji/90f1fd-m.jpg?v=1eaa61",
+    "caption": "フェニックスロベレニー",
+    "credit": "",
+    "file": "ac/27447099.jpg"
+   }
+  },
+  {
+   "headline": "藍ヶ江漁港が車両通行止め",
+   "body": [
+    "中之郷の藍ヶ江漁港が2日、波が高く危険なため車両通行止めとなった。東京都 島しょによると、港に近づくと危険なため、歩行者も立ち入れない。",
+    "通行止めの解除の目処は、2日の時点で未定とされた。"
+   ],
+   "sources": [
+    {
+     "label": "東京都",
+     "url": "https://x.com/ogasawarashicho/status/2117145221829996912"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261103-28",
+   "id": "9092bc",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9092bc.jpg?v=828c62",
+    "og": "/img/kiji/9092bc-og.jpg?v=828c62",
+    "s": "/img/kiji/9092bc-s.jpg?v=828c62",
+    "m": "/img/kiji/9092bc-m.jpg?v=828c62",
+    "caption": "藍ヶ江漁港",
+    "credit": "",
+    "file": "own/aigae-gyoko-2.jpg"
+   }
+  },
+  {
+   "headline": "発酵中フェス、来場1,090人",
+   "body": [
+    "八丈町によると、1日に大賀郷の町役場多目的ホール「おじゃれ」で発酵中フェス2026が開かれた。来場者数は合計1,090人だった。",
+    "フェスは10時から17時まで開き、入場は無料だった。町が主催し、東京七島酒造組合八丈島支部と八丈島水産加工業協同組合が共催した。島焼酎は4つの蔵元が杯売りをし、当日限定の4蔵ブレンド焼酎も売った。くさやは島内の加工場が集まり、食べ比べや新しい食べ方の提案をした。ステージではトークライブと検定クイズを行った。VR体験と焼酎診断アプリ「I♡焼酎診断」もあった。八丈島歴史民俗資料館の学芸員によるパネル展示「出張はちれき」もあった。",
+    "エンケルとハレによると、会場でくさや液由来の乳酸菌と明日葉由来の乳酸菌でつくったヨーグルトドリンク「くさヨ」を売った。売り切れはしなかったという。買った人からは、いつから売るのか、どこで買えるのかと尋ねる声があったという。",
+    "八丈町議会は9月7日に「2杯目は八丈島焼酎にしようを推進する条例」を可決し、条例は1日に施行された。フェスは施行日に合わせた初めての開催だった。広報はちじょう2026年10月号によると、島焼酎とくさやを中心に食を楽しむ体験イベントとして開くとしていた。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2117171577704087915"
+    },
+    {
+     "label": "エンケルとハレ",
+     "url": "https://x.com/enkel_to_hare/status/2117117900482039965"
+    },
+    {
+     "label": "広報はちじょう 2026年10月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261030-15",
+   "followup": true,
+   "id": "7ee3f6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7ee3f6.jpg?v=df4759",
+    "og": "/img/kiji/7ee3f6-og.jpg?v=df4759",
+    "s": "/img/kiji/7ee3f6-s.jpg?v=df4759",
+    "m": "/img/kiji/7ee3f6-m.jpg?v=df4759",
+    "caption": "八丈島の焼酎",
+    "credit": "",
+    "file": "own/shochu-10.jpg"
+   }
+  },
+  {
+   "headline": "FDAチャーター機、八丈島に到着",
+   "body": [
+    "フジドリームエアラインズ（FDA）のチャーター便が2日、中部国際空港から八丈島空港に到着した。秋のチャーター運航の初便で、11月28日までおおむね隔日で運航する計画。",
+    "八丈島の定期航空路は羽田線が中心で、チャーター便は中部圏など本土各地から羽田を経由せず直接来島できる機会になる。団体旅行を中心に新しい発地からの送客を図る取り組み。",
+    "到着時の八丈島は気温24度。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島空港ターミナルビル",
+     "url": "https://x.com/HAT_info_8jo/status/2117128328750751997"
+    },
+    {
+     "label": "フジドリームエアラインズ",
+     "url": "https://x.com/FDA_fujidream/status/2117195354831794194"
+    },
+    {
+     "label": "写真:Contri、CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:FDA_Fuji_Dream_Airlines_Embraer_ERJ-175_(JA05FJ).jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20261103-29",
+   "id": "cd4291",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/cd4291.jpg?v=e955b0",
+    "og": "/img/kiji/cd4291-og.jpg?v=e955b0",
+    "s": "/img/kiji/cd4291-s.jpg?v=e955b0",
+    "m": "/img/kiji/cd4291-m.jpg?v=e955b0",
+    "caption": "フジドリームエアラインズ(FDA)の機体",
+    "credit": "",
+    "file": "commons/FDA_Fuji_Dream_Airlines_Embraer_ERJ-175_JA05FJ_.jpg"
+   }
+  }
+ ]
 }

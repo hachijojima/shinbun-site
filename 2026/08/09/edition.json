@@ -57,66 +57,175 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "花の会の介護人手調査 秋に公表",
-  "body": [
-   "大賀郷のNPO法人八丈島花の会は8日、伊豆諸島と小笠原の介護事業者に行った人手不足のアンケートについて、集計と分析、提言までまとまったと明らかにした。来週、協力した事業者に報告書を送る。結果は秋のシンポジウムで公表する予定。",
-   "アンケートは今春、島々の20を超える介護サービス事業者に行った。花の会によると、集計結果は秋に淑徳大学の結城康博教授を招いて開くシンポジウムで発表する予定。結城教授は同大学総合福祉学部の教授で、社会福祉学を専門とする。外国人の介護従事者や、ホームヘルパーの観察項目についての共同研究に加わってきた。",
-   "八丈島の介護は、限られた事業所が支えている。都によると、2024年1月1日現在の町の人口は6,795人。このうち65歳以上は2,734人で、40.2%を占める。島内には特別養護老人ホームが1カ所（定員100人）ある。ほかに訪問介護と通所系が4カ所ずつ、居宅介護支援事業所が2カ所、短期入所が1カ所（20人）ある。",
-   "介護の仕事を始めるための資格を、島内で取る機会は途切れていた。基礎の資格を取る介護職員初任者研修は、町が委託して開いてきた。2023年度は委託先の人手不足で中止になり、2024年度も開かれなかった。島内の介護事業所の人手不足は、2023年12月の八丈町議会定例会の一般質問でも取り上げられた。",
-   "研修が島内で再び開かれたのは今年だ。都は「介護人材の裾野拡大」を掲げ、2025年度から島しょ9町村で無料の初任者研修を始めた。2025年度は三宅村と八丈町で開いた。八丈町では1月25日から3月15日までのうち15日間行われた。",
-   "花の会は2024年5月1日に都の認証を受けたNPO法人で、代表は中村則子さん。認知症や障害があっても誰もが安心して暮らせる「地域共生の町」を目指している。保健・医療・福祉やまちづくりの分野で活動している。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈島花の会",
-    "url": "https://x.com/8johana2417/status/2085838643491667994"
-   },
-   {
-    "label": "東京都生活文化局",
-    "url": "https://www.seikatubunka1.metro.tokyo.lg.jp/houjin/npo_houjin/list/ledger/0014508.html"
-   },
-   {
-    "label": "東京都保健医療局",
-    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
-   },
-   {
-    "label": "東京都福祉局",
-    "url": "https://www.fukushi.metro.tokyo.lg.jp/ja/kourei/hoken/shoninshakenshu-islands"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094928/r060225.pdf"
-   },
-   {
-    "label": "八丈町議会",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/25165815/20230401.pdf#page=55"
-   },
-   {
-    "label": "研究者・研究課題総覧",
-    "url": "https://nrid.nii.ac.jp/ja/nrid/1000010458622"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260809-35",
-  "id": "182816",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/182816.jpg?v=e0af0d",
-   "og": "/img/kiji/182816-og.jpg?v=e0af0d",
-   "s": "/img/kiji/182816-s.jpg?v=e0af0d",
-   "m": "/img/kiji/182816-m.jpg?v=e0af0d",
-   "caption": "八丈町役場の中",
-   "credit": "",
-   "file": "own/yakuba-naka-3.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-11",
+   "end": null,
+   "text": "八丈島納涼花火大会",
+   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
   },
-  "edited": "2026-12-01T10:13:44+09:00"
+  {
+   "date": "2026-08-13",
+   "end": "2026-08-15",
+   "text": "各地区の盆踊り",
+   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "ミツメ",
+  "title": "オブジェ",
+  "text": "物をじっと眺める時間に似た遅さを持つ。音数を抑えたバンドの演奏は、目立つ変化を急がず、声も景色を説明しすぎない。何かの意味を発見した瞬間に曲が終わるわけではない。同じ物を別の角度から見るたび、その輪郭が変わる。繰り返しの中へ小さな差を残す、ミツメらしい演奏です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/60/8c/5f/608c5fe4-443f-7205-379d-d4a017416282/4538182624258_cov.jpg/300x300bb.jpg",
+   "album": "A Long Day",
+   "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7/1101053878?i=1101053945&uo=4"
+  }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-08",
+   "url": "/2026/08/08/966f26/",
+   "headlines": [
+    "花火大会ステージに八丈太鼓"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "url": "/2026/08/07/82c395/",
+   "headlines": [
+    "支庁の仕事探る展示、きょうから"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "url": "/2026/08/06/f1efca/",
+   "headlines": [
+    "ミス八丈島、新名称を募集へ"
+   ]
+  },
+  {
+   "date": "2026-08-05",
+   "url": "/2026/08/05/7c2ceb/",
+   "headlines": [
+    "花火大会の無料バス、予約は7日まで"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "url": "/2026/08/04/a051f9/",
+   "headlines": [
+    "東海汽船処分で都に代替輸送要望"
+   ]
+  },
+  {
+   "date": "2026-08-03",
+   "url": "/2026/08/03/5bd733/",
+   "headlines": [
+    "八丈島クワガタ、大アゴ小型に"
+   ]
+  },
+  {
+   "date": "2026-08-02",
+   "url": "/2026/08/02/d11163/",
+   "headlines": [
+    "東海汽船に停止処分の手続"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月9日(月)",
+   "pic": "",
+   "hi": "29",
+   "lo": "21",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月9日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "花の会の介護人手調査 秋に公表",
+   "body": [
+    "大賀郷のNPO法人八丈島花の会は8日、伊豆諸島と小笠原の介護事業者に行った人手不足のアンケートについて、集計と分析、提言までまとまったと明らかにした。来週、協力した事業者に報告書を送る。結果は秋のシンポジウムで公表する予定。",
+    "アンケートは今春、島々の20を超える介護サービス事業者に行った。花の会によると、集計結果は秋に淑徳大学の結城康博教授を招いて開くシンポジウムで発表する予定。結城教授は同大学総合福祉学部の教授で、社会福祉学を専門とする。外国人の介護従事者や、ホームヘルパーの観察項目についての共同研究に加わってきた。",
+    "八丈島の介護は、限られた事業所が支えている。都によると、2024年1月1日現在の町の人口は6,795人。このうち65歳以上は2,734人で、40.2%を占める。島内には特別養護老人ホームが1カ所（定員100人）ある。ほかに訪問介護と通所系が4カ所ずつ、居宅介護支援事業所が2カ所、短期入所が1カ所（20人）ある。",
+    "介護の仕事を始めるための資格を、島内で取る機会は途切れていた。基礎の資格を取る介護職員初任者研修は、町が委託して開いてきた。2023年度は委託先の人手不足で中止になり、2024年度も開かれなかった。島内の介護事業所の人手不足は、2023年12月の八丈町議会定例会の一般質問でも取り上げられた。",
+    "研修が島内で再び開かれたのは今年だ。都は「介護人材の裾野拡大」を掲げ、2025年度から島しょ9町村で無料の初任者研修を始めた。2025年度は三宅村と八丈町で開いた。八丈町では1月25日から3月15日までのうち15日間行われた。",
+    "花の会は2024年5月1日に都の認証を受けたNPO法人で、代表は中村則子さん。認知症や障害があっても誰もが安心して暮らせる「地域共生の町」を目指している。保健・医療・福祉やまちづくりの分野で活動している。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈島花の会",
+     "url": "https://x.com/8johana2417/status/2085838643491667994"
+    },
+    {
+     "label": "東京都生活文化局",
+     "url": "https://www.seikatubunka1.metro.tokyo.lg.jp/houjin/npo_houjin/list/ledger/0014508.html"
+    },
+    {
+     "label": "東京都保健医療局",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
+    },
+    {
+     "label": "東京都福祉局",
+     "url": "https://www.fukushi.metro.tokyo.lg.jp/ja/kourei/hoken/shoninshakenshu-islands"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094928/r060225.pdf"
+    },
+    {
+     "label": "八丈町議会",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/25165815/20230401.pdf#page=55"
+    },
+    {
+     "label": "研究者・研究課題総覧",
+     "url": "https://nrid.nii.ac.jp/ja/nrid/1000010458622"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260809-35",
+   "id": "182816",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/182816.jpg?v=e0af0d",
+    "og": "/img/kiji/182816-og.jpg?v=e0af0d",
+    "s": "/img/kiji/182816-s.jpg?v=e0af0d",
+    "m": "/img/kiji/182816-m.jpg?v=e0af0d",
+    "caption": "八丈町役場の中",
+    "credit": "",
+    "file": "own/yakuba-naka-3.jpg"
+   },
+   "edited": "2026-12-01T10:13:44+09:00"
+  },
   {
    "headline": "空港駐車場、増設後も満車相次ぐ",
    "body": [
@@ -297,151 +406,5 @@
    },
    "edited": "2026-12-03T10:42:11+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-11",
-   "end": null,
-   "text": "八丈島納涼花火大会",
-   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
-  },
-  {
-   "date": "2026-08-13",
-   "end": "2026-08-15",
-   "text": "各地区の盆踊り",
-   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "ミツメ",
-  "title": "オブジェ",
-  "text": "物をじっと眺める時間に似た遅さを持つ。音数を抑えたバンドの演奏は、目立つ変化を急がず、声も景色を説明しすぎない。何かの意味を発見した瞬間に曲が終わるわけではない。同じ物を別の角度から見るたび、その輪郭が変わる。繰り返しの中へ小さな差を残す、ミツメらしい演奏です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/60/8c/5f/608c5fe4-443f-7205-379d-d4a017416282/4538182624258_cov.jpg/300x300bb.jpg",
-   "album": "A Long Day",
-   "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7/1101053878?i=1101053945&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-08-03",
-   "headline": "八丈島クワガタ、大アゴ小型に",
-   "url": "/2026/08/03/"
-  },
-  {
-   "date": "2026-08-04",
-   "headline": "東海汽船の処分で都に要望書",
-   "url": "/2026/08/04/"
-  },
-  {
-   "date": "2026-08-05",
-   "headline": "台風13号で東京発の船欠航",
-   "url": "/2026/08/05/"
-  },
-  {
-   "date": "2026-08-06",
-   "headline": "ミス八丈島、新名称を募集へ",
-   "url": "/2026/08/06/"
-  },
-  {
-   "date": "2026-08-07",
-   "headline": "町と町議会、代替輸送を都に要望",
-   "url": "/2026/08/07/"
-  },
-  {
-   "date": "2026-08-08",
-   "headline": "花火大会ステージに八丈太鼓",
-   "url": "/2026/08/08/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-08-08",
-   "url": "/2026/08/08/966f26/",
-   "headlines": [
-    "花火大会ステージに八丈太鼓"
-   ]
-  },
-  {
-   "date": "2026-08-07",
-   "url": "/2026/08/07/82c395/",
-   "headlines": [
-    "支庁の仕事探る展示、きょうから"
-   ]
-  },
-  {
-   "date": "2026-08-06",
-   "url": "/2026/08/06/f1efca/",
-   "headlines": [
-    "ミス八丈島、新名称を募集へ"
-   ]
-  },
-  {
-   "date": "2026-08-05",
-   "url": "/2026/08/05/7c2ceb/",
-   "headlines": [
-    "納涼花火大会、11日夜に"
-   ]
-  },
-  {
-   "date": "2026-08-04",
-   "url": "/2026/08/04/a051f9/",
-   "headlines": [
-    "東海汽船処分で都に代替輸送要望"
-   ]
-  },
-  {
-   "date": "2026-08-03",
-   "url": "/2026/08/03/5bd733/",
-   "headlines": [
-    "八丈島クワガタ、大アゴ小型に"
-   ]
-  },
-  {
-   "date": "2026-08-02",
-   "url": "/2026/08/02/d11163/",
-   "headlines": [
-    "東海汽船に停止処分の手続"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月9日(月)",
-   "pic": "",
-   "hi": "29",
-   "lo": "21",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月9日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

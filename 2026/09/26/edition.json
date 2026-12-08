@@ -61,38 +61,183 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "住宅修理補助、30日に期限",
-  "body": [
-   "八丈町は、令和7年の台風第22号・第23号で被害を受けた住宅の修理費補助について、申請の受け付けを30日で締め切る。相談は原則29日まで。町が知らせた。",
-   "対象は、一部損壊の住宅と、準半壊のうち工事代金を支払い済みで応急修理の対象外となる住宅。準半壊で工事代金が未払いの場合は応急修理の対象になるため、この補助は使えない。対象者は、いま自分で住んでいる自己所有の住宅の補修工事を行う人。",
-   "補助の対象は、屋根、壁、開口部など、日常生活に欠かせない部分の最小限度の修理。工事がすでに終わっている場合も対象にできる。補助額は対象工事費の2分の1で、上限は35万8千円。補助金は課税対象（雑収入）になる。町は、期限ぎりぎりの相談では書類の準備が間に合わないおそれがあるとして、早めの相談を呼びかけている。",
-   "問い合わせは町建築課管財係（電話04996-2-1124）。開庁は平日8時30分から17時15分。町は3月17日、一部損壊住宅の修理費補助の申請受付期間を6月30日まで延長すると知らせていた。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2103280825651581143"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260926-89",
-  "id": "d7428e",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/d7428e.jpg?v=85198b",
-   "og": "/img/kiji/d7428e-og.jpg?v=85198b",
-   "s": "/img/kiji/d7428e-s.jpg?v=85198b",
-   "m": "/img/kiji/d7428e-m.jpg?v=85198b",
-   "caption": "住まいの相談",
-   "credit": "",
-   "file": "ac/35498049.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-26",
+   "end": "2026-09-27",
+   "text": "サーフィン大会タコスカップ",
+   "url": "https://x.com/hachijomachi/status/2103321090319597637"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会(フェルデンクライス)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "コーヒーハウスLLの朝ヨガ会",
+   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話と体験「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小の創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小の2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "樫立踊りと八丈太鼓の披露",
+   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "UA",
+  "title": "スカートの砂",
+  "text": "UAの声が伸びると、歌の表面にざらりとした感触が残ります。言葉がゆったり伸びる瞬間と、リズムが身体を押してくる瞬間が交互に訪れる。砂は払えば消えるようで、いつまでも服の隅に残っているものでもある。そこから余計な物語を作らなくても、UAの声が持つ奔放さだけで景色が変わる。整いきらない気持ちも、そのまま声の中へ入っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/d2/c3/mzi.nlbydsgu.tif/300x300bb.jpg",
+   "album": "turbo",
+   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%88%E3%81%AE%E7%A0%82-radio-mix/111172527?i=111172013&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-25",
+   "url": "/2026/09/25/05a2a8/",
+   "headlines": [
+    "台風被害、家屋は税務課へ"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "url": "/2026/09/24/95601e/",
+   "headlines": [
+    "橘丸が6日ぶりに入港"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月26日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "28",
+   "lo": "23",
+   "rn": "雨 5.7mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月26日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "25",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "住宅修理補助、30日に期限",
+   "body": [
+    "八丈町は、令和7年の台風第22号・第23号で被害を受けた住宅の修理費補助について、申請の受け付けを30日で締め切る。相談は原則29日まで。町が知らせた。",
+    "対象は、一部損壊の住宅と、準半壊のうち工事代金を支払い済みで応急修理の対象外となる住宅。準半壊で工事代金が未払いの場合は応急修理の対象になるため、この補助は使えない。対象者は、いま自分で住んでいる自己所有の住宅の補修工事を行う人。",
+    "補助の対象は、屋根、壁、開口部など、日常生活に欠かせない部分の最小限度の修理。工事がすでに終わっている場合も対象にできる。補助額は対象工事費の2分の1で、上限は35万8千円。補助金は課税対象（雑収入）になる。町は、期限ぎりぎりの相談では書類の準備が間に合わないおそれがあるとして、早めの相談を呼びかけている。",
+    "問い合わせは町建築課管財係（電話04996-2-1124）。開庁は平日8時30分から17時15分。町は3月17日、一部損壊住宅の修理費補助の申請受付期間を6月30日まで延長すると知らせていた。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2103280825651581143"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260926-89",
+   "id": "d7428e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d7428e.jpg?v=85198b",
+    "og": "/img/kiji/d7428e-og.jpg?v=85198b",
+    "s": "/img/kiji/d7428e-s.jpg?v=85198b",
+    "m": "/img/kiji/d7428e-m.jpg?v=85198b",
+    "caption": "住まいの相談",
+    "credit": "",
+    "file": "ac/35498049.jpg"
+   }
+  },
   {
    "headline": "こころみクリニックで接種開始",
    "body": [
@@ -277,156 +422,5 @@
     "file": "ac/29886239.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-26",
-   "end": "2026-09-27",
-   "text": "サーフィン大会タコスカップ",
-   "url": "https://x.com/hachijomachi/status/2103321090319597637"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会(フェルデンクライス)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "コーヒーハウスLLの朝ヨガ会",
-   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話と体験「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小の創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小の2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "樫立踊りと八丈太鼓の披露",
-   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "UA",
-  "title": "スカートの砂",
-  "text": "UAの声が伸びると、歌の表面にざらりとした感触が残ります。言葉がゆったり伸びる瞬間と、リズムが身体を押してくる瞬間が交互に訪れる。砂は払えば消えるようで、いつまでも服の隅に残っているものでもある。そこから余計な物語を作らなくても、UAの声が持つ奔放さだけで景色が変わる。整いきらない気持ちも、そのまま声の中へ入っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/1b/d2/c3/mzi.nlbydsgu.tif/300x300bb.jpg",
-   "album": "turbo",
-   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%88%E3%81%AE%E7%A0%82-radio-mix/111172527?i=111172013&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-25",
-   "url": "/2026/09/25/05a2a8/",
-   "headlines": [
-    "台風被害、家屋は税務課へ"
-   ]
-  },
-  {
-   "date": "2026-09-24",
-   "url": "/2026/09/24/95601e/",
-   "headlines": [
-    "橘丸が6日ぶりに入港"
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月26日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "28",
-   "lo": "23",
-   "rn": "雨 5.7mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月26日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "25",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

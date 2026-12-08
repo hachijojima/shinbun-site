@@ -61,59 +61,168 @@
   "url": "https://x.com/ANA_flight_info/status/2066081961362211104",
   "at": "2026-06-14T17:55:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "地熱の仮噴気作業、きょう2回目",
-  "body": [
-   "中之郷で計画が進む八丈島地熱発電利用事業で、八丈町は15日8時から17時まで、発電所の建設予定地で井戸から蒸気が出るかを確かめる「仮噴気作業」を行う。町が仮噴気の作業日を告知したのは13日に続いて2回目となる。作業中は、敷地に隣接する道路で交通規制が敷かれる。",
-   "町は14日夕方、公式Xで「地熱掘削に伴う仮噴気作業」として日時を告知し、防災行政無線でも翌日の交通規制を知らせた。13日の作業も、同じ8時から17時までとして告知していた。町は広報はちじょう2月号で、蒸気を取り出す生産井2本を1月から掘っており、掘り終えた後に、井戸が噴気するかを確かめる仮噴気を2日程度行うと説明していた。",
-   "計画中の発電所は硫化水素を外に出さない設計だが、町は2月号で、仮噴気中は住宅地でも硫化水素のにおいが出る可能性があるとしている。掘削と仮噴気の期間中は、現場で硫化水素の濃度を常に測り、周辺の地点でも定期的に測っている。結果は役場の企画財政課窓口と各出張所に置いたファイルで見られる。問い合わせ先は町企画財政課企画係（電話2-1120）と、事業者のオリックス事業開発部の地熱担当（電話03-6777-3538）。",
-   "生産井を追加で掘っているのは、発電に必要な蒸気を確保するためだと町は説明している。建設予定地では2022年6月22日から約2週間、井戸から蒸気を噴き出させる噴気試験を行っており、町は終了時にも防災無線で知らせていた。町とオリックスが2017年3月に結んだ協定では、出力4,444キロワットの発電所を試運転を含めて2022年度に動かす計画だったが、その時期はすでに過ぎている。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2066086994627948928"
-   },
-   {
-    "label": "八丈町公式X",
-    "url": "https://x.com/i/web/status/2066068339403944355"
-   },
-   {
-    "label": "八丈町 広報はちじょう2026年2月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
-   },
-   {
-    "label": "八丈町防災行政無線",
-    "url": "https://x.com/i/web/status/1539378882880495617"
-   },
-   {
-    "label": "八丈町 八丈島地熱発電利用事業 協定の締結について",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/keikakuseisaku/chinetsu-jigyou/kyoutei-teiketsu/"
-   },
-   {
-    "label": "写真:Alpsdake、CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Nakao_Geothermal_Power_Plant.jpg"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260613-39",
-  "followup": true,
-  "id": "594f4f",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/594f4f.jpg?v=ce1836",
-   "og": "/img/kiji/594f4f-og.jpg?v=ce1836",
-   "s": "/img/kiji/594f4f-s.jpg?v=ce1836",
-   "m": "/img/kiji/594f4f-m.jpg?v=ce1836",
-   "caption": "地熱発電所のイメージ。岐阜県高山市の中尾地熱発電所(資料写真、八丈島の施設ではない)",
-   "credit": "",
-   "file": "commons/Nakao_Geothermal_Power_Plant.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-16",
+   "end": "2026-07-06",
+   "text": "バーニーズ ニューヨーク銀座×「にっぽんの宝物」ポップアップへの参加の情報解禁",
+   "url": "https://x.com/ashitabaya8jo/status/2064814373219315924"
+  },
+  {
+   "date": "2026-06-16",
+   "end": "2026-07-06",
+   "text": "明日葉茶パウダーがバーニーズニューヨーク銀座本店のポップアップに出品",
+   "url": "https://x.com/ashitabaya8jo/status/2065596489565708404"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "弘田三枝子",
+  "title": "渚のうわさ",
+  "text": "弘田三枝子の声が弾むと、夏の小さな噂話まで大事件になります。夏の風景の中で、誰が何を言ったのかという小さな騒ぎが、いつの間にか大きな出来事になる。人の話を信じたい気持ちと疑う気持ち。歌声が軽いからこそ、そのあいだにある落ち着かなさまで楽しく聞こえる。歌謡曲のしゃれた遊び心があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/e8/e1/2c/e8e12c06-4929-687e-1d86-c17b2b88ecd3/COCP-39369.jpg/300x300bb.jpg",
+   "album": "弘田三枝子 グレイテスト・ヒッツ Go Go MICO",
+   "url": "https://music.apple.com/jp/album/%E6%B8%9A%E3%81%AE%E3%81%86%E3%82%8F%E3%81%95/1063696439?i=1063696447&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-14",
+   "url": "/2026/06/14/4cb6b8/",
+   "headlines": [
+    "夏まつり、夜店とスタッフ募集"
+   ]
+  },
+  {
+   "date": "2026-06-13",
+   "url": "/2026/06/13/871df8/",
+   "headlines": [
+    "明日葉工場、今年の加工を断念"
+   ]
+  },
+  {
+   "date": "2026-06-12",
+   "url": "/2026/06/12/9f37f0/",
+   "headlines": [
+    "台風後初の災害復旧契約を審議"
+   ]
+  },
+  {
+   "date": "2026-06-11",
+   "url": "/2026/06/11/3ef569/",
+   "headlines": [
+    "登龍道路の通行止め続く"
+   ]
+  },
+  {
+   "date": "2026-06-10",
+   "url": "/2026/06/10/a85a0e/",
+   "headlines": [
+    "町議会あす開会、7人が一般質問"
+   ]
+  },
+  {
+   "date": "2026-06-09",
+   "url": "/2026/06/09/e756b2/",
+   "headlines": [
+    "津波注意報、八丈島で観測値なし"
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "url": "/2026/06/08/668bce/",
+   "headlines": [
+    "橘丸5日ぶり入港、次の便は欠航"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月15日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "16",
+   "rn": "雨 2.4mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月15日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "20",
+   "lo": "17",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "地熱の仮噴気作業、きょう2回目",
+   "body": [
+    "中之郷で計画が進む八丈島地熱発電利用事業で、八丈町は15日8時から17時まで、発電所の建設予定地で井戸から蒸気が出るかを確かめる「仮噴気作業」を行う。町が仮噴気の作業日を告知したのは13日に続いて2回目となる。作業中は、敷地に隣接する道路で交通規制が敷かれる。",
+    "町は14日夕方、公式Xで「地熱掘削に伴う仮噴気作業」として日時を告知し、防災行政無線でも翌日の交通規制を知らせた。13日の作業も、同じ8時から17時までとして告知していた。町は広報はちじょう2月号で、蒸気を取り出す生産井2本を1月から掘っており、掘り終えた後に、井戸が噴気するかを確かめる仮噴気を2日程度行うと説明していた。",
+    "計画中の発電所は硫化水素を外に出さない設計だが、町は2月号で、仮噴気中は住宅地でも硫化水素のにおいが出る可能性があるとしている。掘削と仮噴気の期間中は、現場で硫化水素の濃度を常に測り、周辺の地点でも定期的に測っている。結果は役場の企画財政課窓口と各出張所に置いたファイルで見られる。問い合わせ先は町企画財政課企画係（電話2-1120）と、事業者のオリックス事業開発部の地熱担当（電話03-6777-3538）。",
+    "生産井を追加で掘っているのは、発電に必要な蒸気を確保するためだと町は説明している。建設予定地では2022年6月22日から約2週間、井戸から蒸気を噴き出させる噴気試験を行っており、町は終了時にも防災無線で知らせていた。町とオリックスが2017年3月に結んだ協定では、出力4,444キロワットの発電所を試運転を含めて2022年度に動かす計画だったが、その時期はすでに過ぎている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2066086994627948928"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/i/web/status/2066068339403944355"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
+    },
+    {
+     "label": "八丈町防災行政無線",
+     "url": "https://x.com/i/web/status/1539378882880495617"
+    },
+    {
+     "label": "八丈町 八丈島地熱発電利用事業 協定の締結について",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/keikakuseisaku/chinetsu-jigyou/kyoutei-teiketsu/"
+    },
+    {
+     "label": "写真:Alpsdake、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Nakao_Geothermal_Power_Plant.jpg"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260613-39",
+   "followup": true,
+   "id": "594f4f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/594f4f.jpg?v=ce1836",
+    "og": "/img/kiji/594f4f-og.jpg?v=ce1836",
+    "s": "/img/kiji/594f4f-s.jpg?v=ce1836",
+    "m": "/img/kiji/594f4f-m.jpg?v=ce1836",
+    "caption": "地熱発電所のイメージ。岐阜県高山市の中尾地熱発電所(資料写真、八丈島の施設ではない)",
+    "credit": "",
+    "file": "commons/Nakao_Geothermal_Power_Plant.jpg"
+   }
+  },
   {
    "headline": "八丈高、夏の初戦は大森学園",
    "body": [
@@ -332,120 +441,5 @@
     "file": "ac/27267130.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-16",
-   "end": "2026-07-06",
-   "text": "バーニーズ ニューヨーク銀座×「にっぽんの宝物」ポップアップへの参加の情報解禁",
-   "url": "https://x.com/ashitabaya8jo/status/2064814373219315924"
-  },
-  {
-   "date": "2026-06-16",
-   "end": "2026-07-06",
-   "text": "明日葉茶パウダーがバーニーズニューヨーク銀座本店のポップアップに出品",
-   "url": "https://x.com/ashitabaya8jo/status/2065596489565708404"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "弘田三枝子",
-  "title": "渚のうわさ",
-  "text": "弘田三枝子の声が弾むと、夏の小さな噂話まで大事件になります。夏の風景の中で、誰が何を言ったのかという小さな騒ぎが、いつの間にか大きな出来事になる。人の話を信じたい気持ちと疑う気持ち。歌声が軽いからこそ、そのあいだにある落ち着かなさまで楽しく聞こえる。歌謡曲のしゃれた遊び心があります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music7/v4/e8/e1/2c/e8e12c06-4929-687e-1d86-c17b2b88ecd3/COCP-39369.jpg/300x300bb.jpg",
-   "album": "弘田三枝子 グレイテスト・ヒッツ Go Go MICO",
-   "url": "https://music.apple.com/jp/album/%E6%B8%9A%E3%81%AE%E3%81%86%E3%82%8F%E3%81%95/1063696439?i=1063696447&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-14",
-   "url": "/2026/06/14/4cb6b8/",
-   "headlines": [
-    "夏まつり、夜店とスタッフ募集"
-   ]
-  },
-  {
-   "date": "2026-06-13",
-   "url": "/2026/06/13/871df8/",
-   "headlines": [
-    "明日葉工場、今年の加工を断念"
-   ]
-  },
-  {
-   "date": "2026-06-12",
-   "url": "/2026/06/12/9f37f0/",
-   "headlines": [
-    "台風後初の災害復旧契約を審議"
-   ]
-  },
-  {
-   "date": "2026-06-11",
-   "url": "/2026/06/11/3ef569/",
-   "headlines": [
-    "登龍道路の通行止め続く"
-   ]
-  },
-  {
-   "date": "2026-06-10",
-   "url": "/2026/06/10/a85a0e/",
-   "headlines": [
-    "町議会あす開会、7人が一般質問"
-   ]
-  },
-  {
-   "date": "2026-06-09",
-   "url": "/2026/06/09/e756b2/",
-   "headlines": [
-    "津波注意報、八丈島で観測値なし"
-   ]
-  },
-  {
-   "date": "2026-06-08",
-   "url": "/2026/06/08/668bce/",
-   "headlines": [
-    "橘丸5日ぶり入港、次の便は欠航"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月15日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "16",
-   "rn": "雨 2.4mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月15日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "20",
-   "lo": "17",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

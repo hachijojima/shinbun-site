@@ -61,44 +61,241 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町議選、きょう投開票",
+ "agenda": [
+  {
+   "date": "2026-10-19",
+   "end": null,
+   "text": "服部屋敷のショメ節",
+   "url": "https://x.com/hattoriyashiki/status/2111744090702491810"
+  },
+  {
+   "date": "2026-10-19",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の披露",
+   "url": "https://x.com/hattoriyashiki/status/2111955487407431792"
+  },
+  {
+   "date": "2026-10-20",
+   "end": null,
+   "text": "ショメ節の舞台",
+   "url": "https://x.com/hattoriyashiki/status/2112106490869727672"
+  },
+  {
+   "date": "2026-10-20",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の移動披露",
+   "url": "https://x.com/hattoriyashiki/status/2112317882730221995"
+  },
+  {
+   "date": "2026-10-22",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の移動(大阪トンネル→服部屋敷)",
+   "url": "https://x.com/hattoriyashiki/status/2113042650479862193"
+  },
+  {
+   "date": "2026-10-24",
+   "end": "2026-10-25",
+   "text": "ショメ節の催し(25日は店のみ営業)",
+   "url": "https://x.com/hattoriyashiki/status/2113918424401273081"
+  },
+  {
+   "date": "2026-10-24",
+   "end": null,
+   "text": "講演会「天然記念物の鳥たち」",
+   "url": "https://x.com/8jo_vc/status/2113905421979455887"
+  },
+  {
+   "date": "2026-10-24",
+   "end": null,
+   "text": "大賀郷中学校の音楽会",
+   "url": "https://okago-jhs.8jo.ed.jp/n/n648dd1195f6c"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "近所の神社を歩く",
   "body": [
-   "八丈町議会議員選挙が、きょう18日に投開票される。投票は午前7時から午後6時までで、開票は午後8時から役場の大会議室で始まる。",
-   "投票所は三根公民館、八丈町役場、樫立公民館、中之郷公民館、末吉公民館の5か所。一般の人も開票を見学できる。入場券のはがきをなくしても、選挙人名簿に登録されていれば、受付で申し出て投票できる。",
-   "広報はちじょう2026年3月号によると、任期満了に伴う選挙で、選挙すべき人数は12人。",
-   "町は選挙管理委員会からのお願いとして、投稿への注意を呼びかけた。町によると、SNSなどへの投稿は、内容や目的しだいで、特定の候補者に票を求める「選挙運動」にあたることがある。写真や画像も、投開票日のきょうは新しく投稿したり更新したりしないよう求めている。問い合わせは八丈町選挙管理委員会事務局（04996-2-1121）。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2111255470363357368"
-   },
-   {
-    "label": "広報はちじょう 2026年3月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20261003-15",
-  "followup": true,
-  "id": "35a122",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/35a122.jpg?v=aa8014",
-   "og": "/img/kiji/35a122-og.jpg?v=aa8014",
-   "s": "/img/kiji/35a122-s.jpg?v=aa8014",
-   "m": "/img/kiji/35a122-m.jpg?v=aa8014",
-   "caption": "八丈町中之郷出張所・中之郷公民館",
-   "credit": "",
-   "file": "own/nakanogo-shucchojo-2.jpg"
+   "いつも通り過ぎる角を曲がると、小さな神社がある。由緒を読んだこともなく、観光案内に載っているかどうかも知らない。それでも木の下に立つと、通りの音が少し遠くなる。",
+   "有名な場所へ出かけなくても、[近所の神社](https://note.com/uchu0216/n/n5b999ecb762e)で過ごす時間には、その人なりの意味がある。特別な力が働くと決める必要はないし、何かを感じ取らなければ失敗というわけでもない。鳥居の横にある木や、掃き清められた道を見るだけでもよい。",
+   "身近な場所ほど、存在を知っていることと、よく見たことがあることは違う。車で通ると気づかなかった段差、季節によって変わる木陰。歩く速さに合わせて、見えるものの数も変わる。",
+   "遠くへ行かなければ新しい景色に出会えないと思った日は、近所の角を一つ余計に曲がってみる。長い旅でなくても、知らない場所は案外残っている。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Sonic Youth",
+  "title": "Kool Thing",
+  "text": "キム・ゴードンの声は挑発的ですが、怒りを単純な叫びにしてはいません。Sonic Youthの歪んだギターが会話へ割り込むように鳴り、格好よさや憧れの裏側にある力関係までざらつかせる。ラップやポップカルチャーへの視線も交差する、妙に落ち着かない曲です。誰が誰を「クール」と呼ぶのか。その言葉を使う側の立場まで問われているように聞こえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/b5/df/ecb5dfa7-e50f-d44e-eef0-9a4c38abc76f/00602547570017.rgb.jpg/300x300bb.jpg",
+   "album": "Goo",
+   "url": "https://music.apple.com/us/album/kool-thing/1440838993?i=1440839413&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-17",
+   "url": "/2026/10/17/a43f89/",
+   "headlines": [
+    "性暴力防止法、学校の対応案内"
+   ]
+  },
+  {
+   "date": "2026-10-16",
+   "url": "/2026/10/16/23ef9e/",
+   "headlines": [
+    "義援金・補助金、全世帯へ通知"
+   ]
+  },
+  {
+   "date": "2026-10-15",
+   "url": "/2026/10/15/30d910/",
+   "headlines": [
+    "八丈町議選、12議席に15人"
+   ]
+  },
+  {
+   "date": "2026-10-14",
+   "url": "/2026/10/14/0adb3b/",
+   "headlines": [
+    "町議選が告示、18日投開票"
+   ]
+  },
+  {
+   "date": "2026-10-13",
+   "url": "/2026/10/13/ed42a4/",
+   "headlines": [
+    "八丈高チームが明日葉料理で入賞"
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "url": "/2026/10/12/41f324/",
+   "headlines": [
+    "太陽光パネル 島外へ運ぶ道なく"
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "url": "/2026/10/11/9567c7/",
+   "headlines": [
+    "台風から1年の日に八丈島焼酎祭"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-17T23:59:51+09:00",
+   "url": "https://x.com/ito_man1223/status/2111472262989902318",
+   "what": "まちづくりの考え集",
+   "kind": "意見",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-17",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">意見 まちづくりの考え集</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-10-17T23:30:46+09:00",
+   "url": "https://x.com/norikoba1014/status/2111464946097934416",
+   "what": "お礼",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-17",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 お礼</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-10-17T04:27:09+09:00",
+   "url": "https://x.com/greenblue8jo/status/2111177143145336942",
+   "what": "菌ちゃん農法",
+   "kind": "意見",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-17",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">意見 菌ちゃん農法</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月18日(月)",
+   "pic": "",
+   "hi": "22",
+   "lo": "18",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月18日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "25",
+   "lo": "19",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町議選、きょう投開票",
+   "body": [
+    "八丈町議会議員選挙が、きょう18日に投開票される。投票は午前7時から午後6時までで、開票は午後8時から役場の大会議室で始まる。",
+    "投票所は三根公民館、八丈町役場、樫立公民館、中之郷公民館、末吉公民館の5か所。一般の人も開票を見学できる。入場券のはがきをなくしても、選挙人名簿に登録されていれば、受付で申し出て投票できる。",
+    "広報はちじょう2026年3月号によると、任期満了に伴う選挙で、選挙すべき人数は12人。",
+    "町は選挙管理委員会からのお願いとして、投稿への注意を呼びかけた。町によると、SNSなどへの投稿は、内容や目的しだいで、特定の候補者に票を求める「選挙運動」にあたることがある。写真や画像も、投開票日のきょうは新しく投稿したり更新したりしないよう求めている。問い合わせは八丈町選挙管理委員会事務局（04996-2-1121）。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2111255470363357368"
+    },
+    {
+     "label": "広報はちじょう 2026年3月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261003-15",
+   "followup": true,
+   "id": "35a122",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/35a122.jpg?v=aa8014",
+    "og": "/img/kiji/35a122-og.jpg?v=aa8014",
+    "s": "/img/kiji/35a122-s.jpg?v=aa8014",
+    "m": "/img/kiji/35a122-m.jpg?v=aa8014",
+    "caption": "八丈町中之郷出張所・中之郷公民館",
+    "credit": "",
+    "file": "own/nakanogo-shucchojo-2.jpg"
+   }
+  },
   {
    "headline": "花の会、25日に町長と防災懇談会",
    "body": [
@@ -229,239 +426,5 @@
     "file": "ac/31823967.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-19",
-   "end": null,
-   "text": "服部屋敷のショメ節",
-   "url": "https://x.com/hattoriyashiki/status/2111744090702491810"
-  },
-  {
-   "date": "2026-10-19",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の披露",
-   "url": "https://x.com/hattoriyashiki/status/2111955487407431792"
-  },
-  {
-   "date": "2026-10-20",
-   "end": null,
-   "text": "ショメ節の舞台",
-   "url": "https://x.com/hattoriyashiki/status/2112106490869727672"
-  },
-  {
-   "date": "2026-10-20",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の移動披露",
-   "url": "https://x.com/hattoriyashiki/status/2112317882730221995"
-  },
-  {
-   "date": "2026-10-22",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の移動(大阪トンネル→服部屋敷)",
-   "url": "https://x.com/hattoriyashiki/status/2113042650479862193"
-  },
-  {
-   "date": "2026-10-24",
-   "end": "2026-10-25",
-   "text": "ショメ節の催し(25日は店のみ営業)",
-   "url": "https://x.com/hattoriyashiki/status/2113918424401273081"
-  },
-  {
-   "date": "2026-10-24",
-   "end": null,
-   "text": "講演会「天然記念物の鳥たち」",
-   "url": "https://x.com/8jo_vc/status/2113905421979455887"
-  },
-  {
-   "date": "2026-10-24",
-   "end": null,
-   "text": "大賀郷中学校の音楽会",
-   "url": "https://okago-jhs.8jo.ed.jp/n/n648dd1195f6c"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "近所の神社を歩く",
-  "body": [
-   "いつも通り過ぎる角を曲がると、小さな神社がある。由緒を読んだこともなく、観光案内に載っているかどうかも知らない。それでも木の下に立つと、通りの音が少し遠くなる。",
-   "有名な場所へ出かけなくても、[近所の神社](https://note.com/uchu0216/n/n5b999ecb762e)で過ごす時間には、その人なりの意味がある。特別な力が働くと決める必要はないし、何かを感じ取らなければ失敗というわけでもない。鳥居の横にある木や、掃き清められた道を見るだけでもよい。",
-   "身近な場所ほど、存在を知っていることと、よく見たことがあることは違う。車で通ると気づかなかった段差、季節によって変わる木陰。歩く速さに合わせて、見えるものの数も変わる。",
-   "遠くへ行かなければ新しい景色に出会えないと思った日は、近所の角を一つ余計に曲がってみる。長い旅でなくても、知らない場所は案外残っている。"
-  ]
- },
- "kyoku": {
-  "artist": "Sonic Youth",
-  "title": "Kool Thing",
-  "text": "キム・ゴードンの声は挑発的ですが、怒りを単純な叫びにしてはいません。Sonic Youthの歪んだギターが会話へ割り込むように鳴り、格好よさや憧れの裏側にある力関係までざらつかせる。ラップやポップカルチャーへの視線も交差する、妙に落ち着かない曲です。誰が誰を「クール」と呼ぶのか。その言葉を使う側の立場まで問われているように聞こえます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ec/b5/df/ecb5dfa7-e50f-d44e-eef0-9a4c38abc76f/00602547570017.rgb.jpg/300x300bb.jpg",
-   "album": "Goo",
-   "url": "https://music.apple.com/us/album/kool-thing/1440838993?i=1440839413&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-10-12",
-   "headline": "あさぬま、生鮮入荷なし",
-   "url": "/2026/10/12/"
-  },
-  {
-   "date": "2026-10-13",
-   "headline": "八丈高チームが明日葉料理で入賞",
-   "url": "/2026/10/13/"
-  },
-  {
-   "date": "2026-10-14",
-   "headline": "町議選が告示 18日投票へ",
-   "url": "/2026/10/14/"
-  },
-  {
-   "date": "2026-10-15",
-   "headline": "町議選に15人が立候補",
-   "url": "/2026/10/15/"
-  },
-  {
-   "date": "2026-10-16",
-   "headline": "義援金と補助金の通知、全世帯へ",
-   "url": "/2026/10/16/"
-  },
-  {
-   "date": "2026-10-17",
-   "headline": "国立公園90周年、24日に展示",
-   "url": "/2026/10/17/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-10-17",
-   "url": "/2026/10/17/a43f89/",
-   "headlines": [
-    "性暴力防止法、学校の対応案内"
-   ]
-  },
-  {
-   "date": "2026-10-16",
-   "url": "/2026/10/16/23ef9e/",
-   "headlines": [
-    "義援金・補助金、全世帯へ通知"
-   ]
-  },
-  {
-   "date": "2026-10-15",
-   "url": "/2026/10/15/30d910/",
-   "headlines": [
-    "八丈町議選、12議席に15人"
-   ]
-  },
-  {
-   "date": "2026-10-14",
-   "url": "/2026/10/14/0adb3b/",
-   "headlines": [
-    "町議選が告示、18日投開票"
-   ]
-  },
-  {
-   "date": "2026-10-13",
-   "url": "/2026/10/13/ed42a4/",
-   "headlines": [
-    "八丈高チームが明日葉料理で入賞"
-   ]
-  },
-  {
-   "date": "2026-10-12",
-   "url": "/2026/10/12/41f324/",
-   "headlines": [
-    "太陽光パネル 島外へ運ぶ道なく"
-   ]
-  },
-  {
-   "date": "2026-10-11",
-   "url": "/2026/10/11/9567c7/",
-   "headlines": [
-    "台風から1年の日に八丈島焼酎祭"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-17T23:59:51+09:00",
-   "url": "https://x.com/ito_man1223/status/2111472262989902318",
-   "what": "まちづくりの考え集",
-   "kind": "意見",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-17",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">意見 まちづくりの考え集</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-10-17T23:30:46+09:00",
-   "url": "https://x.com/norikoba1014/status/2111464946097934416",
-   "what": "お礼",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-17",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 お礼</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-17T04:27:09+09:00",
-   "url": "https://x.com/greenblue8jo/status/2111177143145336942",
-   "what": "菌ちゃん農法",
-   "kind": "意見",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-17",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">意見 菌ちゃん農法</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月18日(月)",
-   "pic": "",
-   "hi": "22",
-   "lo": "18",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月18日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "25",
-   "lo": "19",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

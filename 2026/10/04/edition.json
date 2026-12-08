@@ -53,38 +53,156 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "8人、約14キロ流され救助",
+ "agenda": [
+  {
+   "date": "2026-10-09",
+   "end": null,
+   "text": "寄での郷土料理の催し",
+   "url": "https://x.com/sasaosou/status/2106178855216218308"
+  },
+  {
+   "date": "2026-10-10",
+   "end": "2026-10-12",
+   "text": "島婚in八丈島",
+   "url": "https://hachisho.princia.net/news/view/397"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "夜景の一つひとつは窓",
   "body": [
-   "3日に八丈島沖で一時行方不明となったダイバー8人は、潜水地点から北東へ約14キロ離れた海上で発見され、全員が救助された。客7人とインストラクター1人は11時30分ごろ潜水を始め、予定時刻を過ぎても浮上しなかったため、船長が118番通報した。",
-   "潜ったのは大越鼻灯台の西約8.6キロの海域。巡視船や航空機が捜索し、17時30分ごろまでに8人をヘリコプターで救助した。全員が病院へ搬送されたが、命に別条はないという。",
-   "下田海上保安部は、潮流などで流された可能性があるとみて経緯を調べている。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20261003de54066"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261004-16",
-  "id": "6f7de1",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/6f7de1.jpg?v=bdfd22",
-   "og": "/img/kiji/6f7de1-og.jpg?v=bdfd22",
-   "s": "/img/kiji/6f7de1-s.jpg?v=bdfd22",
-   "m": "/img/kiji/6f7de1-m.jpg?v=bdfd22",
-   "caption": "海の中/八丈島",
-   "credit": "",
-   "file": "ac/4272244.jpg"
+   "高い場所から街を見ると、建物は光の模様になる。一本の道路を動く車、並んだ窓、暗い屋上。地上では別々だった暮らしが、遠景の中では隣り合って見える。夜景は、ものの距離を変える。",
+   "悩みを抱えた人物が[街を見下ろす小品](https://note.com/not4u/n/ne49e468397c3)には、遠くへ来れば自分の問題も小さくなるのではないかという期待がある。しかし窓の一つひとつには、仕事を終えた人やまだ起きている人がいる。上から見た景色が小さくしているのは、問題そのものではなく、見た目の大きさだけだ。",
+   "それでも展望台へ出かける人がいる。手の届く範囲しか見えなくなった日には、遠景が必要なこともあるからだ。解決ではなく、考え直すための距離である。",
+   "帰りのエレベーターで、再び街へ下りていく。さっきまで模様だった光の中に、自分の帰る窓もある。"
+  ]
+ },
+ "kyoku": {
+  "artist": "SHINee",
+  "title": "Ring Ding Dong",
+  "text": "意味を追うより先に耳へ飛び込む掛け声と、勢いのよいビートが武器です。気づくと同じフレーズを口ずさんでしまう、ポップスの魔法があります。難しい内容を語る歌だけが、人の記憶に残るわけではありません。歩く速さを変えたり、疲れた日の肩を動かしたりする数秒にも、音楽の役割があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6c/44/90/6c449066-229a-775c-9f9d-5ece1be8adc6/asset.jpg/300x300bb.jpg",
+   "album": "2009, Year Of Us - EP",
+   "url": "https://music.apple.com/jp/album/ring-ding-dong/854916066?i=854916106&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-03",
+   "url": "/2026/10/03/ebb7da/",
+   "headlines": [
+    "橘丸、9日から20日間使用停止"
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "url": "/2026/10/02/0cc87f/",
+   "headlines": [
+    "災害ごみ、5日から南原へ"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "url": "/2026/10/01/bab712/",
+   "headlines": [
+    "9月の雨843ミリ、歴代5位"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "url": "/2026/09/30/cc6c23/",
+   "headlines": [
+    "島寿司デリが27日で営業終了"
+   ]
+  },
+  {
+   "date": "2026-09-29",
+   "url": "/2026/09/29/dc592e/",
+   "headlines": [
+    "台風26号に備え町が呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "url": "/2026/09/28/c32071/",
+   "headlines": [
+    "能登聲祭、最初の練習会は八丈島"
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "url": "/2026/09/27/f9b197/",
+   "headlines": [
+    "町の医療証 10月1日に更新"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月4日(月)",
+   "pic": "",
+   "hi": "24",
+   "lo": "20",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月4日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "25",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "8人、約14キロ流され救助",
+   "body": [
+    "3日に八丈島沖で一時行方不明となったダイバー8人は、潜水地点から北東へ約14キロ離れた海上で発見され、全員が救助された。客7人とインストラクター1人は11時30分ごろ潜水を始め、予定時刻を過ぎても浮上しなかったため、船長が118番通報した。",
+    "潜ったのは大越鼻灯台の西約8.6キロの海域。巡視船や航空機が捜索し、17時30分ごろまでに8人をヘリコプターで救助した。全員が病院へ搬送されたが、命に別条はないという。",
+    "下田海上保安部は、潮流などで流された可能性があるとみて経緯を調べている。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20261003de54066"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261004-16",
+   "id": "6f7de1",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6f7de1.jpg?v=bdfd22",
+    "og": "/img/kiji/6f7de1-og.jpg?v=bdfd22",
+    "s": "/img/kiji/6f7de1-s.jpg?v=bdfd22",
+    "m": "/img/kiji/6f7de1-m.jpg?v=bdfd22",
+    "caption": "海の中/八丈島",
+    "credit": "",
+    "file": "ac/4272244.jpg"
+   }
+  },
   {
    "headline": "大賀郷小、運動会の紅白決定",
    "body": [
@@ -213,145 +331,5 @@
     "file": "own/yakuba-12.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-09",
-   "end": null,
-   "text": "寄での郷土料理の催し",
-   "url": "https://x.com/sasaosou/status/2106178855216218308"
-  },
-  {
-   "date": "2026-10-10",
-   "end": "2026-10-12",
-   "text": "島婚in八丈島",
-   "url": "https://hachisho.princia.net/news/view/397"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "夜景の一つひとつは窓",
-  "body": [
-   "高い場所から街を見ると、建物は光の模様になる。一本の道路を動く車、並んだ窓、暗い屋上。地上では別々だった暮らしが、遠景の中では隣り合って見える。夜景は、ものの距離を変える。",
-   "悩みを抱えた人物が[街を見下ろす小品](https://note.com/not4u/n/ne49e468397c3)には、遠くへ来れば自分の問題も小さくなるのではないかという期待がある。しかし窓の一つひとつには、仕事を終えた人やまだ起きている人がいる。上から見た景色が小さくしているのは、問題そのものではなく、見た目の大きさだけだ。",
-   "それでも展望台へ出かける人がいる。手の届く範囲しか見えなくなった日には、遠景が必要なこともあるからだ。解決ではなく、考え直すための距離である。",
-   "帰りのエレベーターで、再び街へ下りていく。さっきまで模様だった光の中に、自分の帰る窓もある。"
-  ]
- },
- "kyoku": {
-  "artist": "SHINee",
-  "title": "Ring Ding Dong",
-  "text": "意味を追うより先に耳へ飛び込む掛け声と、勢いのよいビートが武器です。気づくと同じフレーズを口ずさんでしまう、ポップスの魔法があります。難しい内容を語る歌だけが、人の記憶に残るわけではありません。歩く速さを変えたり、疲れた日の肩を動かしたりする数秒にも、音楽の役割があります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/6c/44/90/6c449066-229a-775c-9f9d-5ece1be8adc6/asset.jpg/300x300bb.jpg",
-   "album": "2009, Year Of Us - EP",
-   "url": "https://music.apple.com/jp/album/ring-ding-dong/854916066?i=854916106&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-10-01",
-   "headline": "台風26号、八丈島の南を北東へ",
-   "url": "/2026/10/01/"
-  },
-  {
-   "date": "2026-10-02",
-   "headline": "災害廃棄物の受入先、南原へ",
-   "url": "/2026/10/02/"
-  },
-  {
-   "date": "2026-10-03",
-   "headline": "橘丸、9日から20日間停止へ",
-   "url": "/2026/10/03/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-10-03",
-   "url": "/2026/10/03/ebb7da/",
-   "headlines": [
-    "橘丸、9日から20日間使用停止"
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "url": "/2026/10/02/0cc87f/",
-   "headlines": [
-    "災害ごみ、5日から南原へ"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "url": "/2026/10/01/bab712/",
-   "headlines": [
-    "9月の雨843ミリ、歴代5位"
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "url": "/2026/09/30/cc6c23/",
-   "headlines": [
-    "島寿司デリが27日で営業終了"
-   ]
-  },
-  {
-   "date": "2026-09-29",
-   "url": "/2026/09/29/dc592e/",
-   "headlines": [
-    "台風26号に備え町が呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-28",
-   "url": "/2026/09/28/c32071/",
-   "headlines": [
-    "能登聲祭、最初の練習会は八丈島"
-   ]
-  },
-  {
-   "date": "2026-09-27",
-   "url": "/2026/09/27/f9b197/",
-   "headlines": [
-    "町の医療証 10月1日に更新"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月4日(月)",
-   "pic": "",
-   "hi": "24",
-   "lo": "20",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月4日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "25",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -52,41 +52,174 @@
  },
  "unko": null,
  "sora": null,
- "number": null,
- "top": {
-  "headline": "大賀郷中2年が3日間の職場体験",
-  "body": [
-   "八丈町立大賀郷中学校の2年生が3日間、学校を離れて島内の事業所で職場体験をした。同校は11日、受け入れた事業所に感謝を伝えた。学校へ戻った生徒は疲れた様子を見せながらも、教科の授業や部活動とは違う経験を重ねたという。",
-   "生徒は6月から準備を進めていた。多くの生徒にとって初めてとなる履歴書を書き、自分の性格や長所、中学校生活で力を入れていることを振り返ったうえで、受け入れ先への連絡や訪問の準備を進めた。",
-   "実際に働く3日間だけでなく、自分を言葉で説明し、地域の事業所へ出向くところから始まった職場体験となった。"
-  ],
-  "sources": [
-   {
-    "label": "大賀郷中",
-    "url": "https://okago-jhs.8jo.ed.jp/n/n31e401d34f2e"
-   },
-   {
-    "label": "広報はちじょう 2008年8月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150130/hachijo0808.pdf"
-   }
-  ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20260921-72",
-  "id": "6791c5",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/6791c5.jpg?v=c99038",
-   "og": "/img/kiji/6791c5-og.jpg?v=c99038",
-   "s": "/img/kiji/6791c5-s.jpg?v=c99038",
-   "m": "/img/kiji/6791c5-m.jpg?v=c99038",
-   "caption": "八丈町立大賀郷中学校",
-   "credit": "",
-   "file": "own/okago-chu-4.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-23",
+   "end": "2026-12-21",
+   "text": "しまぽ通貨 第2・第3期の販売",
+   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
+  },
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会(フェルデンクライス)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "朝のヨガ(コーヒーハウスLL)",
+   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話と体験「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "imase",
+  "title": "Have a nice day",
+  "text": "肩の力を抜いた歌声と軽いビートで、何でもない一日を少し明るくします。幸福を大きく宣言するより、街を歩くときの小さな弾みを大事にしている。音は洒落ていても、近寄りがたさがない。予定通りにいかない日だって、最後にひとついいことがあれば十分かもしれません。そんな気分をくれるポップソングです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/d8/8c/b8d88c20-c0df-fee6-0166-44db0afa3353/21UM1IM50112.rgb.jpg/300x300bb.jpg",
+   "album": "Have a nice day - Single",
+   "url": "https://music.apple.com/jp/album/have-a-nice-day/1598758500?i=1598758504&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月21日(火)",
+   "pic": "",
+   "hi": "26",
+   "lo": "21",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月21日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "大賀郷中2年が3日間の職場体験",
+   "body": [
+    "八丈町立大賀郷中学校の2年生が3日間、学校を離れて島内の事業所で職場体験をした。同校は11日、受け入れた事業所に感謝を伝えた。学校へ戻った生徒は疲れた様子を見せながらも、教科の授業や部活動とは違う経験を重ねたという。",
+    "生徒は6月から準備を進めていた。多くの生徒にとって初めてとなる履歴書を書き、自分の性格や長所、中学校生活で力を入れていることを振り返ったうえで、受け入れ先への連絡や訪問の準備を進めた。",
+    "実際に働く3日間だけでなく、自分を言葉で説明し、地域の事業所へ出向くところから始まった職場体験となった。"
+   ],
+   "sources": [
+    {
+     "label": "大賀郷中",
+     "url": "https://okago-jhs.8jo.ed.jp/n/n31e401d34f2e"
+    },
+    {
+     "label": "広報はちじょう 2008年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150130/hachijo0808.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260921-72",
+   "id": "6791c5",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6791c5.jpg?v=c99038",
+    "og": "/img/kiji/6791c5-og.jpg?v=c99038",
+    "s": "/img/kiji/6791c5-s.jpg?v=c99038",
+    "m": "/img/kiji/6791c5-m.jpg?v=c99038",
+    "caption": "八丈町立大賀郷中学校",
+    "credit": "",
+    "file": "own/okago-chu-4.jpg"
+   }
+  },
   {
    "headline": "ＫＭ総合事務所が記帳の求人",
    "body": [
@@ -235,144 +368,5 @@
     "file": "ac/24702422.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-23",
-   "end": "2026-12-21",
-   "text": "しまぽ通貨 第2・第3期の販売",
-   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
-  },
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会(フェルデンクライス)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "朝のヨガ(コーヒーハウスLL)",
-   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話と体験「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "imase",
-  "title": "Have a nice day",
-  "text": "肩の力を抜いた歌声と軽いビートで、何でもない一日を少し明るくします。幸福を大きく宣言するより、街を歩くときの小さな弾みを大事にしている。音は洒落ていても、近寄りがたさがない。予定通りにいかない日だって、最後にひとついいことがあれば十分かもしれません。そんな気分をくれるポップソングです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b8/d8/8c/b8d88c20-c0df-fee6-0166-44db0afa3353/21UM1IM50112.rgb.jpg/300x300bb.jpg",
-   "album": "Have a nice day - Single",
-   "url": "https://music.apple.com/jp/album/have-a-nice-day/1598758500?i=1598758504&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月21日(火)",
-   "pic": "",
-   "hi": "26",
-   "lo": "21",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月21日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

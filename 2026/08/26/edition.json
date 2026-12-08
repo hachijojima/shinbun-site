@@ -61,74 +61,183 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "東海汽船、代替輸送策は検討中",
-  "body": [
-   "東海汽船株式会社は25日付で、船員の酒気帯び乗務などの一連の事案と今後の対応を説明する文書をまとめた。八丈町は同日、この文書を町の対応をまとめたページに載せた。文書によると、行政処分で運航に影響が出る場合に備え、同社は代替輸送策を検討している。ただし、どの航路でいつ、何を運ぶかといった具体策は書かれていない。処分の内容も「確定していない」とした。",
-   "文書は、国の行政手続きと社内調査の対象になっている事案として3件を挙げた。大型客船の船員による酒気帯び乗務、ジェットフォイルでのアルコール検査の肩代わり、大型客船が舷門を閉じないまま運航した事案だ。21日には、行政手続法に基づく聴聞が開かれた。聴聞は、行政が不利益な処分を出す前に相手の言い分を聞く手続きだ。同社は、処分が正式に決まれば、その内容に沿って速やかに対応するとしている。外部の専門家でつくる特別調査委員会は、関係者への聞き取りやアンケート、書類の確認を進めている。同社は調査結果を受けて、安全管理と飲酒管理、社内の報告・監督の仕組みを見直すとした。",
-   "代替輸送について、東海汽船は7月31日の発表で、国や都、各町村と連携して影響を最小限に抑えるとしていた。今回の文書は一歩進めて、代替輸送策の検討に触れた。そのうえで、具体的な影響が分かった時点で速やかに知らせるとしている。島の側は、具体的な備えを繰り返し求めてきた。町と町議会は3日、災害廃棄物の島外搬出や復旧資材の輸送にこの航路が欠かせないとして、都に代替輸送の確保を要望した。20日には東京都島嶼町村会と東京都島嶼町村議会議長会が、運航体制が変わる場合はできるだけ早く関係自治体に知らせ、代替輸送について国や都と十分に協議するよう同社に求めている。",
-   "20日の要望書によると、国土交通省は7月31日付で、事業停止命令と、運航管理者・安全統括管理者の解任を命じる処分の手続きに入ると通告した。要望書は、国が長年の不適切な事案と2024年の安全対策の不備を受けた処分の後の再発を問題視しており、厳しい処分が想定されると記している。26日朝の時点で、処分の内容と時期は公表されていない。竹芝からの船は、17日から25日まで毎日八丈島に着いた。"
-  ],
-  "added": [
-   {
-    "fact": "東海汽船は8月25日付の説明文書で、行政処分で運航に影響が出る場合に備えて代替輸送策を検討中だと記した。具体策は示さず、具体的な影響が分かれば速やかに知らせるとした",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
-   },
-   {
-    "fact": "同文書は、21日の聴聞の後も処分の内容は確定していないとした。特別調査委員会が関係者への聞き取り、アンケート、書類確認を進めていることも記した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
-   },
-   {
-    "fact": "8月20日の島嶼町村会・議長会の要望書は、国が長年の不適切事案と令和6年（2024年）の安全対策不備を受けた処分の後の再発を問題視しており、厳しい処分が想定されると記している。また、運航体制が変わる場合の早期の情報提供と、国・都との代替輸送の協議を同社に求めた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21093256/tokaikisen_R080820.pdf"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2092160825901678960"
-   },
-   {
-    "label": "八丈町「東海汽船株式会社の不適切事案に関する八丈町の対応について」",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
-   },
-   {
-    "label": "東海汽船株式会社「当社における一連の事案に関するご説明と今後の対応について」",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
-   },
-   {
-    "label": "東京都島嶼町村会・東京都島嶼町村議会議長会の要望書",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21093256/tokaikisen_R080820.pdf"
-   },
-   {
-    "label": "八丈町・八丈町議会の東京都への要望書",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
-   },
-   {
-    "label": "東海汽船株式会社 7月31日",
-    "url": "https://www.tokaikisen.co.jp/news/803612/"
-   }
-  ],
-  "label": "町政",
-  "audience": "両方",
-  "thread_id": "t20260802-6",
-  "followup": true,
-  "id": "cff3a5",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/cff3a5.jpg?v=f10a9f",
-   "og": "/img/kiji/cff3a5-og.jpg?v=f10a9f",
-   "s": "/img/kiji/cff3a5-s.jpg?v=f10a9f",
-   "m": "/img/kiji/cff3a5-m.jpg?v=f10a9f",
-   "caption": "竹芝桟橋",
-   "credit": "",
-   "file": "ac/2019977.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-28",
+   "end": null,
+   "text": "港の工事見学会（神湊・底土港）",
+   "url": "https://x.com/ogasawarashicho/status/2090698597444505825"
+  },
+  {
+   "date": "2026-09-01",
+   "end": "2026-11-30",
+   "text": "再生へのあゆみ展（歴史民俗資料館）",
+   "url": "https://x.com/hachijomachi/status/2094261393843278220"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "William Onyeabor",
+  "title": "Atomic Bomb",
+  "text": "原子爆弾という物騒な言葉を、William Onyeaborはシンセサイザーと踊れるリズムの中で繰り返します。機械の音が少し不器用に弾み、歌声はまるで街の広場から聞こえてくるようです。ナイジェリアで作られたこの電子音楽には、未来を夢見る気持ちと、未来への怖さが一緒にあります。賑やかな音ほど、題名があとから気になります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/12/ba/7412ba9b-30df-20e9-fef7-221899c47d5f/680899007924.jpg/300x300bb.jpg",
+   "album": "World Psychedelic Classics 5:Who Is",
+   "url": "https://music.apple.com/jp/album/atomic-bomb/1815453373?i=1815453375&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-25",
+   "url": "/2026/08/25/c2d2a9/",
+   "headlines": [
+    "欠航の取消料、8宿中6宿が免除"
+   ]
+  },
+  {
+   "date": "2026-08-24",
+   "url": "/2026/08/24/ec9442/",
+   "headlines": [
+    "東海汽船の聴聞開催、処分は未定"
+   ]
+  },
+  {
+   "date": "2026-08-23",
+   "url": "/2026/08/23/f66f3b/",
+   "headlines": [
+    "八丈の海も高温、平年差3.4℃"
+   ]
+  },
+  {
+   "date": "2026-08-22",
+   "url": "/2026/08/22/f98c27/",
+   "headlines": [
+    "離島甲子園、八丈島から優秀選手"
+   ]
+  },
+  {
+   "date": "2026-08-21",
+   "url": "/2026/08/21/b9597e/",
+   "headlines": [
+    "底土港護岸、24日に21m延伸予定"
+   ]
+  },
+  {
+   "date": "2026-08-20",
+   "url": "/2026/08/20/97bbce/",
+   "headlines": [
+    "空の日催しに白バイ演技走行"
+   ]
+  },
+  {
+   "date": "2026-08-19",
+   "url": "/2026/08/19/49156a/",
+   "headlines": [
+    "離島甲子園、八丈島は初戦敗退"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月26日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "31",
+   "lo": "23",
+   "rn": "雨 8.7mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月26日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "32",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船、代替輸送策は検討中",
+   "body": [
+    "東海汽船株式会社は25日付で、船員の酒気帯び乗務などの一連の事案と今後の対応を説明する文書をまとめた。八丈町は同日、この文書を町の対応をまとめたページに載せた。文書によると、行政処分で運航に影響が出る場合に備え、同社は代替輸送策を検討している。ただし、どの航路でいつ、何を運ぶかといった具体策は書かれていない。処分の内容も「確定していない」とした。",
+    "文書は、国の行政手続きと社内調査の対象になっている事案として3件を挙げた。大型客船の船員による酒気帯び乗務、ジェットフォイルでのアルコール検査の肩代わり、大型客船が舷門を閉じないまま運航した事案だ。21日には、行政手続法に基づく聴聞が開かれた。聴聞は、行政が不利益な処分を出す前に相手の言い分を聞く手続きだ。同社は、処分が正式に決まれば、その内容に沿って速やかに対応するとしている。外部の専門家でつくる特別調査委員会は、関係者への聞き取りやアンケート、書類の確認を進めている。同社は調査結果を受けて、安全管理と飲酒管理、社内の報告・監督の仕組みを見直すとした。",
+    "代替輸送について、東海汽船は7月31日の発表で、国や都、各町村と連携して影響を最小限に抑えるとしていた。今回の文書は一歩進めて、代替輸送策の検討に触れた。そのうえで、具体的な影響が分かった時点で速やかに知らせるとしている。島の側は、具体的な備えを繰り返し求めてきた。町と町議会は3日、災害廃棄物の島外搬出や復旧資材の輸送にこの航路が欠かせないとして、都に代替輸送の確保を要望した。20日には東京都島嶼町村会と東京都島嶼町村議会議長会が、運航体制が変わる場合はできるだけ早く関係自治体に知らせ、代替輸送について国や都と十分に協議するよう同社に求めている。",
+    "20日の要望書によると、国土交通省は7月31日付で、事業停止命令と、運航管理者・安全統括管理者の解任を命じる処分の手続きに入ると通告した。要望書は、国が長年の不適切な事案と2024年の安全対策の不備を受けた処分の後の再発を問題視しており、厳しい処分が想定されると記している。26日朝の時点で、処分の内容と時期は公表されていない。竹芝からの船は、17日から25日まで毎日八丈島に着いた。"
+   ],
+   "added": [
+    {
+     "fact": "東海汽船は8月25日付の説明文書で、行政処分で運航に影響が出る場合に備えて代替輸送策を検討中だと記した。具体策は示さず、具体的な影響が分かれば速やかに知らせるとした",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
+    },
+    {
+     "fact": "同文書は、21日の聴聞の後も処分の内容は確定していないとした。特別調査委員会が関係者への聞き取り、アンケート、書類確認を進めていることも記した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
+    },
+    {
+     "fact": "8月20日の島嶼町村会・議長会の要望書は、国が長年の不適切事案と令和6年（2024年）の安全対策不備を受けた処分の後の再発を問題視しており、厳しい処分が想定されると記している。また、運航体制が変わる場合の早期の情報提供と、国・都との代替輸送の協議を同社に求めた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21093256/tokaikisen_R080820.pdf"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2092160825901678960"
+    },
+    {
+     "label": "八丈町「東海汽船株式会社の不適切事案に関する八丈町の対応について」",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
+    },
+    {
+     "label": "東海汽船株式会社「当社における一連の事案に関するご説明と今後の対応について」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/25165414/tokaikisen_R080825.pdf"
+    },
+    {
+     "label": "東京都島嶼町村会・東京都島嶼町村議会議長会の要望書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21093256/tokaikisen_R080820.pdf"
+    },
+    {
+     "label": "八丈町・八丈町議会の東京都への要望書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
+    },
+    {
+     "label": "東海汽船株式会社 7月31日",
+     "url": "https://www.tokaikisen.co.jp/news/803612/"
+    }
+   ],
+   "label": "町政",
+   "audience": "両方",
+   "thread_id": "t20260802-6",
+   "followup": true,
+   "id": "cff3a5",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/cff3a5.jpg?v=f10a9f",
+    "og": "/img/kiji/cff3a5-og.jpg?v=f10a9f",
+    "s": "/img/kiji/cff3a5-s.jpg?v=f10a9f",
+    "m": "/img/kiji/cff3a5-m.jpg?v=f10a9f",
+    "caption": "竹芝桟橋",
+    "credit": "",
+    "file": "ac/2019977.jpg"
+   }
+  },
   {
    "headline": "空港のひさし解体、9月1日着工",
    "body": [
@@ -411,120 +520,5 @@
     "file": "ac/1980846.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-28",
-   "end": null,
-   "text": "港の工事見学会（神湊・底土港）",
-   "url": "https://x.com/ogasawarashicho/status/2090698597444505825"
-  },
-  {
-   "date": "2026-09-01",
-   "end": "2026-11-30",
-   "text": "再生へのあゆみ展（歴史民俗資料館）",
-   "url": "https://x.com/hachijomachi/status/2094261393843278220"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "William Onyeabor",
-  "title": "Atomic Bomb",
-  "text": "原子爆弾という物騒な言葉を、William Onyeaborはシンセサイザーと踊れるリズムの中で繰り返します。機械の音が少し不器用に弾み、歌声はまるで街の広場から聞こえてくるようです。ナイジェリアで作られたこの電子音楽には、未来を夢見る気持ちと、未来への怖さが一緒にあります。賑やかな音ほど、題名があとから気になります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/74/12/ba/7412ba9b-30df-20e9-fef7-221899c47d5f/680899007924.jpg/300x300bb.jpg",
-   "album": "World Psychedelic Classics 5:Who Is",
-   "url": "https://music.apple.com/jp/album/atomic-bomb/1815453373?i=1815453375&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-25",
-   "url": "/2026/08/25/c2d2a9/",
-   "headlines": [
-    "欠航の取消料、8宿中6宿が免除"
-   ]
-  },
-  {
-   "date": "2026-08-24",
-   "url": "/2026/08/24/ec9442/",
-   "headlines": [
-    "東海汽船の聴聞開催、処分は未定"
-   ]
-  },
-  {
-   "date": "2026-08-23",
-   "url": "/2026/08/23/f66f3b/",
-   "headlines": [
-    "八丈の海も高温、平年差3.4℃"
-   ]
-  },
-  {
-   "date": "2026-08-22",
-   "url": "/2026/08/22/f98c27/",
-   "headlines": [
-    "離島甲子園、八丈島から優秀選手"
-   ]
-  },
-  {
-   "date": "2026-08-21",
-   "url": "/2026/08/21/b9597e/",
-   "headlines": [
-    "底土港護岸、24日に21m延伸予定"
-   ]
-  },
-  {
-   "date": "2026-08-20",
-   "url": "/2026/08/20/97bbce/",
-   "headlines": [
-    "空の日催しに白バイ演技走行"
-   ]
-  },
-  {
-   "date": "2026-08-19",
-   "url": "/2026/08/19/49156a/",
-   "headlines": [
-    "離島甲子園、八丈島は初戦敗退"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月26日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "31",
-   "lo": "23",
-   "rn": "雨 8.7mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月26日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "32",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

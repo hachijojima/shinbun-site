@@ -61,42 +61,145 @@
   "url": "https://x.com/ANA_flight_info/status/2095066701763080338",
   "at": "2026-09-02T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "災害ごみ処理、完了を28年3月に",
-  "body": [
-   "八丈町は2日、令和7年台風第22号・23号の災害廃棄物について、第3版の災害廃棄物等処理実行計画を公表した。処理の完了時期は、令和8年12月末から令和10年3月末に見直された。",
-   "町によると、工程が予定より進まず、目標としていた令和8年12月末の完了が難しくなった。処理を早める方法も検討したという。台風第23号は2025年10月13日、八丈島から約46キロを通った。",
-   "計画の本体（PDF、1.8MB）と概要版（PDF、613KB）は、町のページで公開している。問い合わせは町住民課環境係（電話04996-2-1123）。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902-3/"
-   },
-   {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
-    "url": "https://www.tecforce.jp/202510/index.html"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260903-11",
-  "id": "786be3",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/786be3.jpg?v=24a782",
-   "og": "/img/kiji/786be3-og.jpg?v=24a782",
-   "s": "/img/kiji/786be3-s.jpg?v=24a782",
-   "m": "/img/kiji/786be3-m.jpg?v=24a782",
-   "caption": "台風で倒れた木を調べる職員(八丈町、2025年11月)",
-   "credit": "",
-   "file": "commons/tecforce-202510-H001.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-05",
+   "end": "2026-09-06",
+   "text": "都立八丈高校の八高祭",
+   "url": "https://x.com/tokyo8jouhs/status/2094680584543228289"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Houy Meas & Dara Chom Chan",
+  "title": "Nek Na Min Rom (Who Isn't Dancing)",
+  "text": "「Nek Na Min Rom」は、カンボジアの歌手Houy MeasとDara Chom Chanによる録音です。題名は「踊らないのは誰？」と問いかけるような意味を持ち、演奏には人々を輪へ誘う軽やかさがあります。古い録音を聴くとき、その後に起きた歴史だけで曲を見ないことも大切です。ここには確かに、誰かと踊り、楽しんでいた人たちの時間が残っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/5e/0d/415e0d17-0b77-7c04-3b71-9366cad59f84/cover.jpg/300x300bb.jpg",
+   "album": "Cambodian Nuggets",
+   "url": "https://music.apple.com/jp/album/nek-na-min-rom-who-isnt-dancing/1465637962?i=1465638220&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-02",
+   "url": "/2026/09/02/5ec605/",
+   "headlines": [
+    "八丈高の八高祭、6日公開"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "url": "/2026/09/01/6ca429/",
+   "headlines": [
+    "シルバーパス、PASMOへ"
+   ]
+  },
+  {
+   "date": "2026-08-31",
+   "url": "/2026/08/31/4382c9/",
+   "headlines": [
+    "宵酔処らいす 30日で営業終了"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "url": "/2026/08/30/e85141/",
+   "headlines": [
+    "樫立踊りと太鼓、9月5日再開へ"
+   ]
+  },
+  {
+   "date": "2026-08-29",
+   "url": "/2026/08/29/2ad14f/",
+   "headlines": [
+    "東海汽船に安全責任者の解任命令"
+   ]
+  },
+  {
+   "date": "2026-08-28",
+   "url": "/2026/08/28/5ad32b/",
+   "headlines": [
+    "農業研修生3人募集 来春入所"
+   ]
+  },
+  {
+   "date": "2026-08-27",
+   "url": "/2026/08/27/2f3a95/",
+   "headlines": [
+    "台風被災の富士中体育館、解体中"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月3日(金)",
+   "pic": "",
+   "hi": "30",
+   "lo": "26",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月3日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "災害ごみ処理、完了を28年3月に",
+   "body": [
+    "八丈町は2日、令和7年台風第22号・23号の災害廃棄物について、第3版の災害廃棄物等処理実行計画を公表した。処理の完了時期は、令和8年12月末から令和10年3月末に見直された。",
+    "町によると、工程が予定より進まず、目標としていた令和8年12月末の完了が難しくなった。処理を早める方法も検討したという。台風第23号は2025年10月13日、八丈島から約46キロを通った。",
+    "計画の本体（PDF、1.8MB）と概要版（PDF、613KB）は、町のページで公開している。問い合わせは町住民課環境係（電話04996-2-1123）。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902-3/"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260903-11",
+   "id": "786be3",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/786be3.jpg?v=24a782",
+    "og": "/img/kiji/786be3-og.jpg?v=24a782",
+    "s": "/img/kiji/786be3-s.jpg?v=24a782",
+    "m": "/img/kiji/786be3-m.jpg?v=24a782",
+    "caption": "台風で倒れた木を調べる職員(八丈町、2025年11月)",
+    "credit": "",
+    "file": "commons/tecforce-202510-H001.jpg"
+   }
+  },
   {
    "headline": "富士中運動会12日、真夏日に練習",
    "body": [
@@ -253,114 +356,5 @@
     "file": "ac/28821682.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-05",
-   "end": "2026-09-06",
-   "text": "都立八丈高校の八高祭",
-   "url": "https://x.com/tokyo8jouhs/status/2094680584543228289"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Houy Meas & Dara Chom Chan",
-  "title": "Nek Na Min Rom (Who Isn't Dancing)",
-  "text": "「Nek Na Min Rom」は、カンボジアの歌手Houy MeasとDara Chom Chanによる録音です。題名は「踊らないのは誰？」と問いかけるような意味を持ち、演奏には人々を輪へ誘う軽やかさがあります。古い録音を聴くとき、その後に起きた歴史だけで曲を見ないことも大切です。ここには確かに、誰かと踊り、楽しんでいた人たちの時間が残っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/41/5e/0d/415e0d17-0b77-7c04-3b71-9366cad59f84/cover.jpg/300x300bb.jpg",
-   "album": "Cambodian Nuggets",
-   "url": "https://music.apple.com/jp/album/nek-na-min-rom-who-isnt-dancing/1465637962?i=1465638220&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-02",
-   "url": "/2026/09/02/5ec605/",
-   "headlines": [
-    "八丈高の八高祭、6日公開"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "url": "/2026/09/01/6ca429/",
-   "headlines": [
-    "シルバーパス、PASMOへ"
-   ]
-  },
-  {
-   "date": "2026-08-31",
-   "url": "/2026/08/31/4382c9/",
-   "headlines": [
-    "宵酔処らいす 30日で営業終了"
-   ]
-  },
-  {
-   "date": "2026-08-30",
-   "url": "/2026/08/30/e85141/",
-   "headlines": [
-    "樫立踊りと太鼓、9月5日再開へ"
-   ]
-  },
-  {
-   "date": "2026-08-29",
-   "url": "/2026/08/29/2ad14f/",
-   "headlines": [
-    "東海汽船に安全責任者の解任命令"
-   ]
-  },
-  {
-   "date": "2026-08-28",
-   "url": "/2026/08/28/5ad32b/",
-   "headlines": [
-    "農業研修生3人募集 来春入所"
-   ]
-  },
-  {
-   "date": "2026-08-27",
-   "url": "/2026/08/27/2f3a95/",
-   "headlines": [
-    "台風被災の富士中体育館、解体中"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月3日(金)",
-   "pic": "",
-   "hi": "30",
-   "lo": "26",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月3日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

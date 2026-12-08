@@ -61,58 +61,147 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "菜々屋が8か月ぶり再開",
-  "body": [
-   "2025年10月の台風22号で店舗が大きく壊れ、休業していた大賀郷の町中華「菜々屋」が5日、約8か月ぶりに営業を再開した。店は前日の夜にXで再開を告知し、NHKも5日に再開を伝えた。当面はテイクアウトを休み、店内での提供に集中するという。",
-   "菜々屋は八丈島空港に近い大通り沿いの店で、店主の土方克哉さんによると、1998年から親子2代で営んできた。土方さんは被災後、支援を募るクラウドファンディングのページで、店が「台風でほぼ全壊」したと説明していた。4日の告知でも「台風で飛ばされた菜々屋」と被害を振り返っている。",
-   "支援は、認定NPO法人離島経済新聞社とクラウドファンディングサイト「For Good」が設けた八丈島・青ヶ島の緊急支援プログラムの一つとして募った。目標の275万円に対して295人から410万5500円が集まり、2025年12月18日に締め切った。店の活動報告によると、12月上旬に木部の交換が始まり、中旬には骨組みの多くが新しくなった。募集ページでは、再開後も価格を維持し、島の人が日常を取り戻す助けになりたいとしていた。",
-   "店は4日の告知で「船もなかなか来ませんが」としながらも、「もう開けずにはいられません」と記した。NHKによると、5日は再開を待っていた島の人たちが早速店を訪れた。"
-  ],
-  "sources": [
-   {
-    "label": "島内からの投稿 7件",
-    "url": ""
-   },
-   {
-    "label": "NHK「去年の台風被害の東京・八丈島の飲食店 約８か月ぶり営業再開」",
-    "url": "https://news.web.nhk/newsweb/na/nb-1000129223"
-   },
-   {
-    "label": "菜々屋のX",
-    "url": "https://x.com/nanaya8jo/status/2062490759220314587"
-   },
-   {
-    "label": "For Good「【台風】島民に愛されるラーメンを1日でも早く提供して、八丈島を元気にしたい！」",
-    "url": "https://for-good.net/project/1002847"
-   },
-   {
-    "label": "For Good・離島経済新聞社「令和7年10月台風被害による八丈島・青ヶ島の緊急支援プログラム」",
-    "url": "https://origin.for-good.net/features/support_20251023"
-   },
-   {
-    "label": "食べログ 菜々屋",
-    "url": "https://tabelog.com/tokyo/A1331/A133101/13157519/dtlmap/"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260606-17",
-  "id": "a67d11",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/a67d11.jpg?v=e8103e",
-   "og": "/img/kiji/a67d11-og.jpg?v=e8103e",
-   "s": "/img/kiji/a67d11-s.jpg?v=e8103e",
-   "m": "/img/kiji/a67d11-m.jpg?v=e8103e",
-   "caption": "八丈島空港 (東京都八丈町)",
-   "credit": "",
-   "file": "ac/1640815.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-13",
+   "end": "2026-06-14",
+   "text": "酒漫才ライブ・焼酎ミニ講座",
+   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "カルメン・マキ＆OZ",
+  "title": "私は風",
+  "text": "カルメン・マキの声は、一曲の中で幾度も姿を変えます。静かな始まりからギターとドラムが熱を増し、やがて歌唱もその勢いに乗って大きく広がる。風は手でつかめないけれど、確かに周囲のものを動かします。自由であることの孤独と高揚を、ひとつの感情へ収めない。音量が増したあとにも最初の細い声の気配が残る、長いロックの旅です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/85/57/5d/85575de1-4702-7740-714e-830e27120fca/00602498911037.rgb.jpg/300x300bb.jpg",
+   "album": "カルメン.マキ&OZ",
+   "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AF%E9%A2%A8/1442973622?i=1442973635&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-05",
+   "url": "/2026/06/05/967ccc/",
+   "headlines": [
+    "八丈町が世田谷区民まつりに出店"
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "url": "/2026/06/04/fe75c9/",
+   "headlines": [
+    "都の台風復旧補助、3月末で交付37件"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "url": "/2026/06/03/10c9c4/",
+   "headlines": [
+    "町、土砂災害警戒区域に避難指示"
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "url": "/2026/06/02/3b6ebd/",
+   "headlines": [
+    "台風6号、きょう深夜に接近の見込み"
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "url": "/2026/06/01/65245e/",
+   "headlines": [
+    "台風6号、3日に伊豆諸島接近の予報"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月6日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "19",
+   "lo": "16",
+   "rn": "雨 30.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月6日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "菜々屋が8か月ぶり再開",
+   "body": [
+    "2025年10月の台風22号で店舗が大きく壊れ、休業していた大賀郷の町中華「菜々屋」が5日、約8か月ぶりに営業を再開した。店は前日の夜にXで再開を告知し、NHKも5日に再開を伝えた。当面はテイクアウトを休み、店内での提供に集中するという。",
+    "菜々屋は八丈島空港に近い大通り沿いの店で、店主の土方克哉さんによると、1998年から親子2代で営んできた。土方さんは被災後、支援を募るクラウドファンディングのページで、店が「台風でほぼ全壊」したと説明していた。4日の告知でも「台風で飛ばされた菜々屋」と被害を振り返っている。",
+    "支援は、認定NPO法人離島経済新聞社とクラウドファンディングサイト「For Good」が設けた八丈島・青ヶ島の緊急支援プログラムの一つとして募った。目標の275万円に対して295人から410万5500円が集まり、2025年12月18日に締め切った。店の活動報告によると、12月上旬に木部の交換が始まり、中旬には骨組みの多くが新しくなった。募集ページでは、再開後も価格を維持し、島の人が日常を取り戻す助けになりたいとしていた。",
+    "店は4日の告知で「船もなかなか来ませんが」としながらも、「もう開けずにはいられません」と記した。NHKによると、5日は再開を待っていた島の人たちが早速店を訪れた。"
+   ],
+   "sources": [
+    {
+     "label": "島内からの投稿 7件",
+     "url": ""
+    },
+    {
+     "label": "NHK「去年の台風被害の東京・八丈島の飲食店 約８か月ぶり営業再開」",
+     "url": "https://news.web.nhk/newsweb/na/nb-1000129223"
+    },
+    {
+     "label": "菜々屋のX",
+     "url": "https://x.com/nanaya8jo/status/2062490759220314587"
+    },
+    {
+     "label": "For Good「【台風】島民に愛されるラーメンを1日でも早く提供して、八丈島を元気にしたい！」",
+     "url": "https://for-good.net/project/1002847"
+    },
+    {
+     "label": "For Good・離島経済新聞社「令和7年10月台風被害による八丈島・青ヶ島の緊急支援プログラム」",
+     "url": "https://origin.for-good.net/features/support_20251023"
+    },
+    {
+     "label": "食べログ 菜々屋",
+     "url": "https://tabelog.com/tokyo/A1331/A133101/13157519/dtlmap/"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260606-17",
+   "id": "a67d11",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a67d11.jpg?v=e8103e",
+    "og": "/img/kiji/a67d11-og.jpg?v=e8103e",
+    "s": "/img/kiji/a67d11-s.jpg?v=e8103e",
+    "m": "/img/kiji/a67d11-m.jpg?v=e8103e",
+    "caption": "八丈島空港 (東京都八丈町)",
+    "credit": "",
+    "file": "ac/1640815.jpg"
+   }
+  },
   {
    "headline": "橘丸が4晩連続で欠航",
    "body": [
@@ -299,100 +388,5 @@
     "file": "own/yakuba-10.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-13",
-   "end": "2026-06-14",
-   "text": "酒漫才ライブ・焼酎ミニ講座",
-   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "カルメン・マキ＆OZ",
-  "title": "私は風",
-  "text": "カルメン・マキの声は、一曲の中で幾度も姿を変えます。静かな始まりからギターとドラムが熱を増し、やがて歌唱もその勢いに乗って大きく広がる。風は手でつかめないけれど、確かに周囲のものを動かします。自由であることの孤独と高揚を、ひとつの感情へ収めない。音量が増したあとにも最初の細い声の気配が残る、長いロックの旅です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/85/57/5d/85575de1-4702-7740-714e-830e27120fca/00602498911037.rgb.jpg/300x300bb.jpg",
-   "album": "カルメン.マキ&OZ",
-   "url": "https://music.apple.com/jp/album/%E7%A7%81%E3%81%AF%E9%A2%A8/1442973622?i=1442973635&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-05",
-   "url": "/2026/06/05/fc88c7/",
-   "headlines": [
-    "橘丸3晩連続欠航、特売も休止"
-   ]
-  },
-  {
-   "date": "2026-06-04",
-   "url": "/2026/06/04/fe75c9/",
-   "headlines": [
-    "都の台風復旧補助、3月末で交付37件"
-   ]
-  },
-  {
-   "date": "2026-06-03",
-   "url": "/2026/06/03/10c9c4/",
-   "headlines": [
-    "町、土砂災害警戒区域に避難指示"
-   ]
-  },
-  {
-   "date": "2026-06-02",
-   "url": "/2026/06/02/3b6ebd/",
-   "headlines": [
-    "台風6号、きょう深夜に接近の見込み"
-   ]
-  },
-  {
-   "date": "2026-06-01",
-   "url": "/2026/06/01/65245e/",
-   "headlines": [
-    "台風6号、3日に伊豆諸島接近の予報"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月6日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "19",
-   "lo": "16",
-   "rn": "雨 30.3mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月6日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "18",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

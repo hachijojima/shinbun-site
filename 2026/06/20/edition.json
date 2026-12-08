@@ -61,67 +61,200 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "みはらしの湯、きょう営業再開",
-  "body": [
-   "八丈町は19日夕、給湯管の破損で11日から臨時休業していた末吉温泉「みはらしの湯」が、20日から営業すると「防災八丈」の名で知らせた。休業は11日から19日までの9日間だった。同じ末吉の町営浴場、洞輪沢温泉は排水設備の故障で18日から休んだままだ。町は洞輪沢温泉の休業期間を「しばらくの間」としている。",
-   "町のホームページにある臨時休業の案内は19日時点の内容で、みはらしの湯をまだ休業中としている。営業の知らせは、その後19日18時15分の防災放送で出た。休業中は、樫立の「ふれあいの湯」と中之郷の「やすらぎの湯」が定休日も休まず営業していた。みはらしの湯の営業時間は10時30分から21時30分まで（入場は21時まで）で、定休日は火曜日だ。",
-   "みはらしの湯は、配管の不具合による休業が続いている。町の防災放送によると、昨年は6月24日から7月1日まで給湯管の工事で休み、7月29日にも給水管の修繕で1日休んだ。今年は2月20日に給湯管の破損で休業し、翌21日に再開している。今回を合わせると、湯や水の配管による休業は約1年で4回になる。今回の休業は、そのうち工事を予定して休んだ昨年6月を除いて最も長かった。",
-   "洞輪沢温泉は、5月14日にも給湯設備の故障で休み、19日に再開したばかりだった。中之郷の裏見ヶ滝温泉と尾越温泉スタンドは、給湯用配管の工事のため18日の1日だけ休業すると告知されていた。19日に町と八丈島観光協会が出した臨時休業の案内に、この2施設は載っていない。"
-  ],
-  "figure": {
-   "type": "place",
-   "name": "末吉温泉みはらしの湯"
+ "agenda": [
+  {
+   "date": "2026-06-22",
+   "end": "2026-07-03",
+   "text": "スマホ教室(各地域の公民館等)",
+   "url": "https://x.com/HachijoTown/status/2066804660074418676"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260611/"
-   },
-   {
-    "label": "八丈町（防災八丈）みはらしの湯の営業再開",
-    "url": "https://x.com/HachijoTown/status/2067898933896946175"
-   },
-   {
-    "label": "八丈町（防災八丈）みはらしの湯の臨時休業",
-    "url": "https://x.com/HachijoTown/status/2064896651085730201"
-   },
-   {
-    "label": "八丈町（防災八丈）洞輪沢温泉の臨時休業",
-    "url": "https://x.com/HachijoTown/status/2067397289623327187"
-   },
-   {
-    "label": "八丈町（防災八丈）2025年6月の給湯管工事による休業",
-    "url": "https://x.com/HachijoTown/status/1937288308264140961"
-   },
-   {
-    "label": "八丈町（防災八丈）2025年7月の給水管修繕による休業",
-    "url": "https://x.com/HachijoTown/status/1949971883098878130"
-   },
-   {
-    "label": "八丈町（防災八丈）2026年2月の営業再開",
-    "url": "https://x.com/HachijoTown/status/2024986171109970382"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260612-35",
-  "followup": true,
-  "id": "d8196b",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/d8196b.jpg?v=a14acd",
-   "og": "/img/kiji/d8196b-og.jpg?v=a14acd",
-   "s": "/img/kiji/d8196b-s.jpg?v=a14acd",
-   "m": "/img/kiji/d8196b-m.jpg?v=a14acd",
-   "caption": "八丈島灯台",
-   "credit": "",
-   "file": "ac/3186774.jpg"
+  {
+   "date": "2026-06-23",
+   "end": null,
+   "text": "養和会の演芸大会",
+   "url": "https://x.com/yowakai_hachijo/status/2073975782075257342"
+  },
+  {
+   "date": "2026-06-23",
+   "end": null,
+   "text": "木の絵合わせ(ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2066015602360393843"
+  },
+  {
+   "date": "2026-06-25",
+   "end": null,
+   "text": "蔵元の宿 八重椿のワークショップ",
+   "url": "https://x.com/yaetsubaki_yado/status/2064895902691864975"
+  },
+  {
+   "date": "2026-06-27",
+   "end": null,
+   "text": "おさかな朝市",
+   "url": "https://x.com/hachijomachi/status/2063027589250445564"
+  },
+  {
+   "date": "2026-06-27",
+   "end": null,
+   "text": "着生植物の観察(八丈学講座)",
+   "url": "https://x.com/8jo_vc/status/2066764351797854300"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Dr. John",
+  "title": "Right Place Wrong Time",
+  "text": "正しい場所にいたのに、時機が悪かった。そんな嘆きを、Dr. Johnは愚痴のまま終わらせません。「Right Place Wrong Time」では、ピアノとホーンが少しずつ跳ね、失敗した日の話までファンクのリズムになります。うまくいかないことを深刻に反省するだけなら、こんなに身体は動かないでしょう。皮肉を言いながら踊ってしまう、ニューオーリンズらしい知恵が聞こえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/3c/4e/8e3c4e07-f6bb-3b6f-ef4e-7802e02870e1/842474175538.jpg/300x300bb.jpg",
+   "album": "Funky Grooves",
+   "url": "https://music.apple.com/jp/album/right-place-wrong-time/1373640070?i=1373641706&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-19",
+   "url": "/2026/06/19/843acc/",
+   "headlines": [
+    "空の便、今月3度目の終日欠航"
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "url": "/2026/06/18/082188/",
+   "headlines": [
+    "植物公園温室の補修シート、強風で剥がれ"
+   ]
+  },
+  {
+   "date": "2026-06-17",
+   "url": "/2026/06/17/371164/",
+   "headlines": [
+    "裏見ヶ滝温泉が今月2度目の休業"
+   ]
+  },
+  {
+   "date": "2026-06-16",
+   "url": "/2026/06/16/fe7a99/",
+   "headlines": [
+    "空の便が終日欠航、船も2晩連続"
+   ]
+  },
+  {
+   "date": "2026-06-15",
+   "url": "/2026/06/15/594f4f/",
+   "headlines": [
+    "地熱の仮噴気作業、きょう2回目"
+   ]
+  },
+  {
+   "date": "2026-06-14",
+   "url": "/2026/06/14/4cb6b8/",
+   "headlines": [
+    "夏まつり、夜店とスタッフ募集"
+   ]
+  },
+  {
+   "date": "2026-06-13",
+   "url": "/2026/06/13/871df8/",
+   "headlines": [
+    "明日葉工場、今年の加工を断念"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月20日(日)",
+   "pic": "",
+   "hi": "25",
+   "lo": "16",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月20日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "25",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "みはらしの湯、きょう営業再開",
+   "body": [
+    "八丈町は19日夕、給湯管の破損で11日から臨時休業していた末吉温泉「みはらしの湯」が、20日から営業すると「防災八丈」の名で知らせた。休業は11日から19日までの9日間だった。同じ末吉の町営浴場、洞輪沢温泉は排水設備の故障で18日から休んだままだ。町は洞輪沢温泉の休業期間を「しばらくの間」としている。",
+    "町のホームページにある臨時休業の案内は19日時点の内容で、みはらしの湯をまだ休業中としている。営業の知らせは、その後19日18時15分の防災放送で出た。休業中は、樫立の「ふれあいの湯」と中之郷の「やすらぎの湯」が定休日も休まず営業していた。みはらしの湯の営業時間は10時30分から21時30分まで（入場は21時まで）で、定休日は火曜日だ。",
+    "みはらしの湯は、配管の不具合による休業が続いている。町の防災放送によると、昨年は6月24日から7月1日まで給湯管の工事で休み、7月29日にも給水管の修繕で1日休んだ。今年は2月20日に給湯管の破損で休業し、翌21日に再開している。今回を合わせると、湯や水の配管による休業は約1年で4回になる。今回の休業は、そのうち工事を予定して休んだ昨年6月を除いて最も長かった。",
+    "洞輪沢温泉は、5月14日にも給湯設備の故障で休み、19日に再開したばかりだった。中之郷の裏見ヶ滝温泉と尾越温泉スタンドは、給湯用配管の工事のため18日の1日だけ休業すると告知されていた。19日に町と八丈島観光協会が出した臨時休業の案内に、この2施設は載っていない。"
+   ],
+   "figure": {
+    "type": "place",
+    "name": "末吉温泉みはらしの湯"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260611/"
+    },
+    {
+     "label": "八丈町（防災八丈）みはらしの湯の営業再開",
+     "url": "https://x.com/HachijoTown/status/2067898933896946175"
+    },
+    {
+     "label": "八丈町（防災八丈）みはらしの湯の臨時休業",
+     "url": "https://x.com/HachijoTown/status/2064896651085730201"
+    },
+    {
+     "label": "八丈町（防災八丈）洞輪沢温泉の臨時休業",
+     "url": "https://x.com/HachijoTown/status/2067397289623327187"
+    },
+    {
+     "label": "八丈町（防災八丈）2025年6月の給湯管工事による休業",
+     "url": "https://x.com/HachijoTown/status/1937288308264140961"
+    },
+    {
+     "label": "八丈町（防災八丈）2025年7月の給水管修繕による休業",
+     "url": "https://x.com/HachijoTown/status/1949971883098878130"
+    },
+    {
+     "label": "八丈町（防災八丈）2026年2月の営業再開",
+     "url": "https://x.com/HachijoTown/status/2024986171109970382"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260612-35",
+   "followup": true,
+   "id": "d8196b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d8196b.jpg?v=a14acd",
+    "og": "/img/kiji/d8196b-og.jpg?v=a14acd",
+    "s": "/img/kiji/d8196b-s.jpg?v=a14acd",
+    "m": "/img/kiji/d8196b-m.jpg?v=a14acd",
+    "caption": "八丈島灯台",
+    "credit": "",
+    "file": "ac/3186774.jpg"
+   }
+  },
   {
    "headline": "19日夜にシロアリの羽アリが大群",
    "body": [
@@ -159,7 +292,7 @@
      "url": "https://www.nies.go.jp/biodiversity/invasive/DB/detail/60190.html"
     },
     {
-     "label": "写真:PJeganathan、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:PJeganathan、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Winged_Termite_swam_from_Valparai_JEG0082.jpg"
     }
    ],
@@ -319,144 +452,5 @@
     "file": "own/hattori-yashiki-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-22",
-   "end": "2026-07-03",
-   "text": "スマホ教室(各地域の公民館等)",
-   "url": "https://x.com/HachijoTown/status/2066804660074418676"
-  },
-  {
-   "date": "2026-06-23",
-   "end": null,
-   "text": "養和会の演芸大会",
-   "url": "https://x.com/yowakai_hachijo/status/2073975782075257342"
-  },
-  {
-   "date": "2026-06-23",
-   "end": null,
-   "text": "木の絵合わせ(ビジターセンター)",
-   "url": "https://x.com/8jo_vc/status/2066015602360393843"
-  },
-  {
-   "date": "2026-06-25",
-   "end": null,
-   "text": "蔵元の宿 八重椿のワークショップ",
-   "url": "https://x.com/yaetsubaki_yado/status/2064895902691864975"
-  },
-  {
-   "date": "2026-06-27",
-   "end": null,
-   "text": "おさかな朝市",
-   "url": "https://x.com/hachijomachi/status/2063027589250445564"
-  },
-  {
-   "date": "2026-06-27",
-   "end": null,
-   "text": "着生植物の観察(八丈学講座)",
-   "url": "https://x.com/8jo_vc/status/2066764351797854300"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Dr. John",
-  "title": "Right Place Wrong Time",
-  "text": "正しい場所にいたのに、時機が悪かった。そんな嘆きを、Dr. Johnは愚痴のまま終わらせません。「Right Place Wrong Time」では、ピアノとホーンが少しずつ跳ね、失敗した日の話までファンクのリズムになります。うまくいかないことを深刻に反省するだけなら、こんなに身体は動かないでしょう。皮肉を言いながら踊ってしまう、ニューオーリンズらしい知恵が聞こえます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/8e/3c/4e/8e3c4e07-f6bb-3b6f-ef4e-7802e02870e1/842474175538.jpg/300x300bb.jpg",
-   "album": "Funky Grooves",
-   "url": "https://music.apple.com/jp/album/right-place-wrong-time/1373640070?i=1373641706&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-19",
-   "url": "/2026/06/19/843acc/",
-   "headlines": [
-    "空の便、今月3度目の終日欠航"
-   ]
-  },
-  {
-   "date": "2026-06-18",
-   "url": "/2026/06/18/082188/",
-   "headlines": [
-    "植物公園温室の補修シート、強風で剥がれ"
-   ]
-  },
-  {
-   "date": "2026-06-17",
-   "url": "/2026/06/17/371164/",
-   "headlines": [
-    "裏見ヶ滝温泉が今月2度目の休業"
-   ]
-  },
-  {
-   "date": "2026-06-16",
-   "url": "/2026/06/16/fe7a99/",
-   "headlines": [
-    "空の便が終日欠航、船も2晩連続"
-   ]
-  },
-  {
-   "date": "2026-06-15",
-   "url": "/2026/06/15/594f4f/",
-   "headlines": [
-    "地熱の仮噴気作業、きょう2回目"
-   ]
-  },
-  {
-   "date": "2026-06-14",
-   "url": "/2026/06/14/4cb6b8/",
-   "headlines": [
-    "夏まつり、夜店とスタッフ募集"
-   ]
-  },
-  {
-   "date": "2026-06-13",
-   "url": "/2026/06/13/871df8/",
-   "headlines": [
-    "明日葉工場、今年の加工を断念"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月20日(日)",
-   "pic": "",
-   "hi": "25",
-   "lo": "16",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月20日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "25",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

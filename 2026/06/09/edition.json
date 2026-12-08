@@ -57,60 +57,163 @@
   "url": "https://x.com/ANA_flight_info/status/2063901344331862306",
   "at": "2026-06-08T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "津波注意報、八丈島で観測値なし",
-  "body": [
-   "フィリピン付近で8日朝に起きた地震を受け、八丈島を含む伊豆諸島に津波注意報が出た。注意報は16時50分に解除された。気象庁は伊豆諸島への到達を13時と予想していたが、解除のころまでに発表された津波の観測値に八丈島の2地点は入っていなかった。それでも島では、都が汐間道路を8時間45分通行止めにし、八重根港も閉じた。",
-   "気象庁によると、地震は8時38分ごろに起きた。規模は太平洋津波警報センターの速報値でM8.2、気象庁の速報の解析ではモーメントマグニチュード7.7だった。気象庁は9時5分、茨城県から沖縄県にかけての太平洋沿岸と伊豆諸島、小笠原諸島に津波注意報を出した。伊豆諸島で予想した津波の高さは1メートルだった。",
-   "ウェザーニューズが気象庁の発表をもとにまとめた16時52分までの観測値では、国内で最も高かったのは宮崎港の0.3メートルだった。小笠原の父島二見では0.2メートルを観測した。伊豆諸島で記録があったのは、三宅島阿古で14時58分に観測した「微弱」の1地点だけだった。八丈島には気象庁の八重根と海上保安庁の神湊の2つの観測点があるが、どちらもこの一覧に載っていない。気象庁は、これ以上津波が大きくならないと判断して注意報を解除したと説明した。一方で、海面の変動は1日程度続く可能性が高いとして、海に入る作業や釣りに注意するよう求めている。",
-   "島では朝から海沿いの立ち入りが止まった。町は「防災八丈」として9時45分と10時45分に、海岸に近づかないよう呼びかけた。都によると、汐間道路は津波注意報のため9時から通行止めとし、17時45分に解除した。八重根港は車両の通行も歩行者の立ち入りも止めた。中之郷の藍ヶ江漁港も、波浪警報と津波注意報を理由に車両通行止めにした。両港の解除は17時28分に告知された。底土港では東海汽船八丈島営業所の八丈マリンサービスが窓口を一時閉め、待合所の近くに立ち入らないよう求めた。この日は波浪警報も出ており、島のダイビング店は両方の影響で海に入れなかったと伝えた。",
-   "八丈島では、海外の地震による津波が過去に観測されている。同じミンダナオ島付近で2023年12月2日に起きた地震では、津波注意報が2日23時56分から3日9時まで約9時間続いた。このとき八重根で観測した0.4メートルは、国内で最も高い値だった。2025年7月30日のカムチャツカ半島付近の地震では、伊豆諸島に津波警報が出た。八重根で1.0メートル、神湊で40センチを観測している。今回の注意報は7時間45分続き、2023年と同じ程度の長さだったが、8日夕までの発表に八丈島の観測値はなかった。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260608-02/"
-   },
-   {
-    "label": "気象庁 報道発表",
-    "url": "https://www.jma.go.jp/jma/press/2606/08a/kaisetsu202606081030.pdf"
-   },
-   {
-    "label": "気象庁 報道発表第2報",
-    "url": "https://www.jma.go.jp/jma/press/2606/08b/kaisetsu202606081330.pdf"
-   },
-   {
-    "label": "気象庁 報道発表第3報",
-    "url": "https://www.jma.go.jp/jma/press/2606/08d/kaisetsu202606081700.pdf"
-   },
-   {
-    "label": "ウェザーニュース",
-    "url": "https://weathernews.jp/news/202606/080081/"
-   },
-   {
-    "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
-    "url": "https://commons.wikimedia.org/wiki/File:Yaene_fishing_port_in_Hachijojima_02.jpg"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260609-25",
-  "id": "e756b2",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/e756b2.jpg?v=8aea78",
-   "og": "/img/kiji/e756b2-og.jpg?v=8aea78",
-   "s": "/img/kiji/e756b2-s.jpg?v=8aea78",
-   "m": "/img/kiji/e756b2-m.jpg?v=8aea78",
-   "caption": "八丈島の八重根港(資料写真)",
-   "credit": "",
-   "file": "commons/Yaene_fishing_port_in_Hachijojima_02.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-13",
+   "end": "2026-06-14",
+   "text": "酒漫才ライブ・焼酎ミニ講座",
+   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Seu Jorge",
+  "title": "Burguesinha",
+  "text": "ブルジョワのお嬢さんという言葉には、憧れも皮肉も入ります。Seu Jorge「Burguesinha」は、軽快なリズムと少しざらついた声で、都会の生活を歌います。人の暮らしぶりを眺めるとき、羨ましさと可笑しさは案外近い。明るく聴こえるサンバに、その街の複雑な表情まで残っているのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/6d/1a/626d1a3f-15a0-5723-eb90-ee36640c48b9/8445162677134.jpg/300x300bb.jpg",
+   "album": "América Brasil",
+   "url": "https://music.apple.com/us/album/burguesinha/1628676267?i=1628676707&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-08",
+   "url": "/2026/06/08/668bce/",
+   "headlines": [
+    "橘丸5日ぶり入港、次の便は欠航"
+   ]
+  },
+  {
+   "date": "2026-06-07",
+   "url": "/2026/06/07/681a08/",
+   "headlines": [
+    "第70代ミス八丈島に山下玲佳さん"
+   ]
+  },
+  {
+   "date": "2026-06-06",
+   "url": "/2026/06/06/a67d11/",
+   "headlines": [
+    "菜々屋が8か月ぶり再開"
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "url": "/2026/06/05/967ccc/",
+   "headlines": [
+    "八丈町が世田谷区民まつりに出店"
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "url": "/2026/06/04/fe75c9/",
+   "headlines": [
+    "都の台風復旧補助、3月末で交付37件"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "url": "/2026/06/03/10c9c4/",
+   "headlines": [
+    "町、土砂災害警戒区域に避難指示"
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "url": "/2026/06/02/3b6ebd/",
+   "headlines": [
+    "台風6号、きょう深夜に接近の見込み"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月9日(水)",
+   "pic": "",
+   "hi": "25",
+   "lo": "15",
+   "rn": "雨 0.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月9日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "23",
+   "lo": "17",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "津波注意報、八丈島で観測値なし",
+   "body": [
+    "フィリピン付近で8日朝に起きた地震を受け、八丈島を含む伊豆諸島に津波注意報が出た。注意報は16時50分に解除された。気象庁は伊豆諸島への到達を13時と予想していたが、解除のころまでに発表された津波の観測値に八丈島の2地点は入っていなかった。それでも島では、都が汐間道路を8時間45分通行止めにし、八重根港も閉じた。",
+    "気象庁によると、地震は8時38分ごろに起きた。規模は太平洋津波警報センターの速報値でM8.2、気象庁の速報の解析ではモーメントマグニチュード7.7だった。気象庁は9時5分、茨城県から沖縄県にかけての太平洋沿岸と伊豆諸島、小笠原諸島に津波注意報を出した。伊豆諸島で予想した津波の高さは1メートルだった。",
+    "ウェザーニューズが気象庁の発表をもとにまとめた16時52分までの観測値では、国内で最も高かったのは宮崎港の0.3メートルだった。小笠原の父島二見では0.2メートルを観測した。伊豆諸島で記録があったのは、三宅島阿古で14時58分に観測した「微弱」の1地点だけだった。八丈島には気象庁の八重根と海上保安庁の神湊の2つの観測点があるが、どちらもこの一覧に載っていない。気象庁は、これ以上津波が大きくならないと判断して注意報を解除したと説明した。一方で、海面の変動は1日程度続く可能性が高いとして、海に入る作業や釣りに注意するよう求めている。",
+    "島では朝から海沿いの立ち入りが止まった。町は「防災八丈」として9時45分と10時45分に、海岸に近づかないよう呼びかけた。都によると、汐間道路は津波注意報のため9時から通行止めとし、17時45分に解除した。八重根港は車両の通行も歩行者の立ち入りも止めた。中之郷の藍ヶ江漁港も、波浪警報と津波注意報を理由に車両通行止めにした。両港の解除は17時28分に告知された。底土港では東海汽船八丈島営業所の八丈マリンサービスが窓口を一時閉め、待合所の近くに立ち入らないよう求めた。この日は波浪警報も出ており、島のダイビング店は両方の影響で海に入れなかったと伝えた。",
+    "八丈島では、海外の地震による津波が過去に観測されている。同じミンダナオ島付近で2023年12月2日に起きた地震では、津波注意報が2日23時56分から3日9時まで約9時間続いた。このとき八重根で観測した0.4メートルは、国内で最も高い値だった。2025年7月30日のカムチャツカ半島付近の地震では、伊豆諸島に津波警報が出た。八重根で1.0メートル、神湊で40センチを観測している。今回の注意報は7時間45分続き、2023年と同じ程度の長さだったが、8日夕までの発表に八丈島の観測値はなかった。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260608-02/"
+    },
+    {
+     "label": "気象庁 報道発表",
+     "url": "https://www.jma.go.jp/jma/press/2606/08a/kaisetsu202606081030.pdf"
+    },
+    {
+     "label": "気象庁 報道発表第2報",
+     "url": "https://www.jma.go.jp/jma/press/2606/08b/kaisetsu202606081330.pdf"
+    },
+    {
+     "label": "気象庁 報道発表第3報",
+     "url": "https://www.jma.go.jp/jma/press/2606/08d/kaisetsu202606081700.pdf"
+    },
+    {
+     "label": "ウェザーニュース",
+     "url": "https://weathernews.jp/news/202606/080081/"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Yaene_fishing_port_in_Hachijojima_02.jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260609-25",
+   "id": "e756b2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e756b2.jpg?v=8aea78",
+    "og": "/img/kiji/e756b2-og.jpg?v=8aea78",
+    "s": "/img/kiji/e756b2-s.jpg?v=8aea78",
+    "m": "/img/kiji/e756b2-m.jpg?v=8aea78",
+    "caption": "八丈島の八重根港(資料写真)",
+    "credit": "",
+    "file": "commons/Yaene_fishing_port_in_Hachijojima_02.jpg"
+   }
+  },
   {
    "headline": "登龍道路が土砂崩れで通行止め",
    "body": [
@@ -210,7 +313,7 @@
      "url": "https://www.data.jma.go.jp/miyazaki/shosai/pdf/rinji/jishin/20260608_Philippines2.pdf"
     },
     {
-     "label": "写真:支線亭賀毛女、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:支線亭賀毛女、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Salvia-Maru_3rd.jpg"
     }
    ],
@@ -291,7 +394,7 @@
      "url": "https://travel.watch.impress.co.jp/docs/news/2069371.html"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -310,114 +413,5 @@
     "file": "commons/Tachibana_maru__2014_.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-13",
-   "end": "2026-06-14",
-   "text": "酒漫才ライブ・焼酎ミニ講座",
-   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Seu Jorge",
-  "title": "Burguesinha",
-  "text": "ブルジョワのお嬢さんという言葉には、憧れも皮肉も入ります。Seu Jorge「Burguesinha」は、軽快なリズムと少しざらついた声で、都会の生活を歌います。人の暮らしぶりを眺めるとき、羨ましさと可笑しさは案外近い。明るく聴こえるサンバに、その街の複雑な表情まで残っているのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/6d/1a/626d1a3f-15a0-5723-eb90-ee36640c48b9/8445162677134.jpg/300x300bb.jpg",
-   "album": "América Brasil",
-   "url": "https://music.apple.com/us/album/burguesinha/1628676267?i=1628676707&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-08",
-   "url": "/2026/06/08/668bce/",
-   "headlines": [
-    "橘丸5日ぶり入港、次の便は欠航"
-   ]
-  },
-  {
-   "date": "2026-06-07",
-   "url": "/2026/06/07/681a08/",
-   "headlines": [
-    "第70代ミス八丈島に山下玲佳さん"
-   ]
-  },
-  {
-   "date": "2026-06-06",
-   "url": "/2026/06/06/a67d11/",
-   "headlines": [
-    "菜々屋が8か月ぶり再開"
-   ]
-  },
-  {
-   "date": "2026-06-05",
-   "url": "/2026/06/05/967ccc/",
-   "headlines": [
-    "八丈町が世田谷区民まつりに出店"
-   ]
-  },
-  {
-   "date": "2026-06-04",
-   "url": "/2026/06/04/fe75c9/",
-   "headlines": [
-    "都の台風復旧補助、3月末で交付37件"
-   ]
-  },
-  {
-   "date": "2026-06-03",
-   "url": "/2026/06/03/10c9c4/",
-   "headlines": [
-    "町、土砂災害警戒区域に避難指示"
-   ]
-  },
-  {
-   "date": "2026-06-02",
-   "url": "/2026/06/02/3b6ebd/",
-   "headlines": [
-    "台風6号、きょう深夜に接近の見込み"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月9日(水)",
-   "pic": "",
-   "hi": "25",
-   "lo": "15",
-   "rn": "雨 0.3mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月9日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "23",
-   "lo": "17",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

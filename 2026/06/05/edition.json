@@ -61,72 +61,154 @@
   "url": "https://x.com/ANA_flight_info/status/2062451794316271775",
   "at": "2026-06-04T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "八丈町が世田谷区民まつりに出店",
-  "body": [
-   "八丈町は6、7の両日、東京都世田谷区で開かれる第47回せたがやふるさと区民まつりに出店し、島焼酎やパッションフルーツジュース、明日葉茶を売る。町が5月29日に公式Xで知らせた。会場はJRA馬事公苑とけやき広場で、時間は両日とも11時から21時まで。",
-   "昨年の第46回は8月2、3日に開かれた。区の広報紙「区のおしらせ せたがや」5月15日号によると、今年は馬事公苑がアジア競技大会の馬術競技会場に使われるため、6月に前倒しする。来年は酷暑の影響が深刻になっていることから、9月に開く。",
-   "町が出店するのは、区と交流のある全国の自治体が特産品を売る「ふるさと物産展」だ。同号によると、今年は全国30自治体が参加する。まつりの公式サイトにある出店一覧では、八丈町の品として、地理的表示「東京島酒」に認定された八丈焼酎、パッションフルーツジュース、明日葉粉末（お茶）が挙がっている。東京島酒は、伊豆諸島などの島で造る焼酎の地理的表示で、国税庁が2024年3月13日に指定した。",
-   "7日には、都港湾局も伊豆諸島への小型機が発着する調布飛行場のターミナル（調布市）で島しょ物産展を開く。時間は10時から17時ごろまで。伊豆・小笠原諸島の特産品や旬のパッションフルーツを売り、試食・試飲のコーナーや、移住・定住の相談を受けるブースも設ける。都は、天候によってはパッションフルーツを入荷できない場合があるとしている。"
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-06-06",
-   "end": "2026-06-07",
-   "label": "せたがやふるさと区民まつり"
-  },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2060284594856042575"
-   },
-   {
-    "label": "東京都",
-    "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
-   },
-   {
-    "label": "世田谷区「区のおしらせ せたがや」2026年5月15日号",
-    "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20260515/p01.html"
-   },
-   {
-    "label": "世田谷区「区のおしらせ せたがや」2025年7月15日号",
-    "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20250715/p01.html"
-   },
-   {
-    "label": "せたがやふるさと区民まつり公式サイト",
-    "url": "https://setagaya-matsuri.com/47th/localtown/localtown_products/"
-   },
-   {
-    "label": "国税庁",
-    "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/240313_tokyo_besshi01.htm"
-   },
-   {
-    "label": "東京都港湾局「島しょ物産展開催のお知らせ」",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026051517"
-   },
-   {
-    "label": "写真:八丈町のプレスリリース(PR TIMES)",
-    "url": "https://prtimes.jp/main/html/rd/p/000000003.000176638.html"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260605-673",
-  "id": "967ccc",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/967ccc.jpg?v=142013",
-   "og": "/img/kiji/967ccc-og.jpg?v=142013",
-   "s": "/img/kiji/967ccc-s.jpg?v=142013",
-   "m": "/img/kiji/967ccc-m.jpg?v=142013",
-   "caption": "八丈島の島焼酎",
-   "credit": "",
-   "file": "press/prt/000000003.000176638-04.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-05",
+   "end": null,
+   "text": "第70代ミス八丈島発表（オンライン配信）",
+   "url": "https://x.com/hachijomachi/status/2061660739434365193"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Zeebra",
+  "title": "Perfect Queen",
+  "text": "韻の着地をきっちり決めながら、声には遊びがある。大げさに褒める言葉より、それをさらりと言い切る声が聴きどころです。余裕のある拍の取り方は、自分の技術を誇示するためだけではない。誰かを目の前にして少し格好をつける、その楽しさまでラップの中へ入っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/bd/b7/d0/mzi.exjuzrvl.jpg/300x300bb.jpg",
+   "album": "TOKYO'S FINEST",
+   "url": "https://music.apple.com/jp/album/perfect-queen/254886504?i=254888206&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-04",
+   "url": "/2026/06/04/fe75c9/",
+   "headlines": [
+    "都の台風復旧補助、3月末で交付37件"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "url": "/2026/06/03/10c9c4/",
+   "headlines": [
+    "町、土砂災害警戒区域に避難指示"
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "url": "/2026/06/02/3b6ebd/",
+   "headlines": [
+    "台風6号、きょう深夜に接近の見込み"
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "url": "/2026/06/01/65245e/",
+   "headlines": [
+    "台風6号、3日に伊豆諸島接近の予報"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月5日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "20",
+   "lo": "16",
+   "rn": "雨 3.7mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月5日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "20",
+   "lo": "17",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈町が世田谷区民まつりに出店",
+   "body": [
+    "八丈町は6、7の両日、東京都世田谷区で開かれる第47回せたがやふるさと区民まつりに出店し、島焼酎やパッションフルーツジュース、明日葉茶を売る。町が5月29日に公式Xで知らせた。会場はJRA馬事公苑とけやき広場で、時間は両日とも11時から21時まで。",
+    "昨年の第46回は8月2、3日に開かれた。区の広報紙「区のおしらせ せたがや」5月15日号によると、今年は馬事公苑がアジア競技大会の馬術競技会場に使われるため、6月に前倒しする。来年は酷暑の影響が深刻になっていることから、9月に開く。",
+    "町が出店するのは、区と交流のある全国の自治体が特産品を売る「ふるさと物産展」だ。同号によると、今年は全国30自治体が参加する。まつりの公式サイトにある出店一覧では、八丈町の品として、地理的表示「東京島酒」に認定された八丈焼酎、パッションフルーツジュース、明日葉粉末（お茶）が挙がっている。東京島酒は、伊豆諸島などの島で造る焼酎の地理的表示で、国税庁が2024年3月13日に指定した。",
+    "7日には、都港湾局も伊豆諸島への小型機が発着する調布飛行場のターミナル（調布市）で島しょ物産展を開く。時間は10時から17時ごろまで。伊豆・小笠原諸島の特産品や旬のパッションフルーツを売り、試食・試飲のコーナーや、移住・定住の相談を受けるブースも設ける。都は、天候によってはパッションフルーツを入荷できない場合があるとしている。"
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-06-06",
+    "end": "2026-06-07",
+    "label": "せたがやふるさと区民まつり"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2060284594856042575"
+    },
+    {
+     "label": "東京都",
+     "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
+    },
+    {
+     "label": "世田谷区「区のおしらせ せたがや」2026年5月15日号",
+     "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20260515/p01.html"
+    },
+    {
+     "label": "世田谷区「区のおしらせ せたがや」2025年7月15日号",
+     "url": "https://www.city.setagaya.lg.jp/kuhou/oshirase20250715/p01.html"
+    },
+    {
+     "label": "せたがやふるさと区民まつり公式サイト",
+     "url": "https://setagaya-matsuri.com/47th/localtown/localtown_products/"
+    },
+    {
+     "label": "国税庁",
+     "url": "https://www.nta.go.jp/taxes/sake/hyoji/chiri/240313_tokyo_besshi01.htm"
+    },
+    {
+     "label": "東京都港湾局「島しょ物産展開催のお知らせ」",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026051517"
+    },
+    {
+     "label": "写真:八丈町のプレスリリース",
+     "url": "https://prtimes.jp/main/html/rd/p/000000003.000176638.html"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260605-673",
+   "id": "967ccc",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/967ccc.jpg?v=142013",
+    "og": "/img/kiji/967ccc-og.jpg?v=142013",
+    "s": "/img/kiji/967ccc-s.jpg?v=142013",
+    "m": "/img/kiji/967ccc-m.jpg?v=142013",
+    "caption": "八丈島の島焼酎",
+    "credit": "",
+    "file": "press/prt/000000003.000176638-04.jpg"
+   }
+  },
   {
    "headline": "台風6号の家屋調査、連絡が前提",
    "body": [
@@ -328,93 +410,5 @@
     "file": "own/hachijo-koko-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-05",
-   "end": null,
-   "text": "第70代ミス八丈島発表（オンライン配信）",
-   "url": "https://x.com/hachijomachi/status/2061660739434365193"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Zeebra",
-  "title": "Perfect Queen",
-  "text": "韻の着地をきっちり決めながら、声には遊びがある。大げさに褒める言葉より、それをさらりと言い切る声が聴きどころです。余裕のある拍の取り方は、自分の技術を誇示するためだけではない。誰かを目の前にして少し格好をつける、その楽しさまでラップの中へ入っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/bd/b7/d0/mzi.exjuzrvl.jpg/300x300bb.jpg",
-   "album": "TOKYO'S FINEST",
-   "url": "https://music.apple.com/jp/album/perfect-queen/254886504?i=254888206&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-04",
-   "url": "/2026/06/04/fe75c9/",
-   "headlines": [
-    "都の台風復旧補助、3月末で交付37件"
-   ]
-  },
-  {
-   "date": "2026-06-03",
-   "url": "/2026/06/03/10c9c4/",
-   "headlines": [
-    "町、土砂災害警戒区域に避難指示"
-   ]
-  },
-  {
-   "date": "2026-06-02",
-   "url": "/2026/06/02/3b6ebd/",
-   "headlines": [
-    "台風6号、きょう深夜に接近の見込み"
-   ]
-  },
-  {
-   "date": "2026-06-01",
-   "url": "/2026/06/01/65245e/",
-   "headlines": [
-    "台風6号、3日に伊豆諸島接近の予報"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月5日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "20",
-   "lo": "16",
-   "rn": "雨 3.7mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月5日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "20",
-   "lo": "17",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

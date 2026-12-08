@@ -61,90 +61,217 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "ムロアジ減る 都評価も低位",
-  "body": [
-   "八丈島のダイビング店ダイビングスズミは15日、ムロアジに出会うことが以前より減り、キビナゴの群れや、洞窟・アーチにいたキンメモドキの群れも見なくなったとXに投稿した。ムロアジはくさやの原料になる。東京都が4月にまとめた資源評価も、2025年漁期の資源水準を前年の「中位」から「低位」に下げている。",
-   "都の資源評価が対象とする魚はクサヤモロだ。都島しょ農林水産総合センター八丈事業所は、島のムロアジとしてこの魚を紹介している。島では8〜12月に棒受け網でとる。都は、棒受け網の船1隻が1日に揚げた量を資源量の目安にしている。2025年漁期は338.4キロで、最も多かった2018年の1104.8キロの3分の1に届かず、「低位」と判定された。2024年漁期は605.3キロで「中位」、2023年漁期は322キロで「低位」だった。最も少なかったのは2022年の138.1キロで、その後は上下しているため、直近5年の動きは「横ばい」とされた。伊豆諸島海域の水揚げ量は2007年の364トンから減り、2022年は10トンだった。ただ、水揚げ量は需要に合わせて調整される。操業する船の数も減っている。",
-   "島の海の様子については、ほかにも投稿があった。島の釣具店、神港つり具は6月30日、水温23.6度の沖で大ムロ50、ササムロ20などを確認したと報告した。7月2日に深場に潜った際の報告では、餌になる小魚について「ベイト系は皆無」と書いた。一方、島のダイビングガイドのA World beyond imaginationは13日、以前は多く見られたものの近年は少なくなっていたカモハラギンポの幼魚を、再び確認したと投稿した。",
-   "ダイビングスズミは、魚が減った原因を黒潮大蛇行ではないかと推測した。気象庁は2025年8月、2017年8月から続いた大蛇行が同年4月に終息したと発表している。続いた期間は7年9か月で、1965年以降で最も長かった。海洋研究開発機構の黒潮予測によると、6月下旬の黒潮は八丈島の北側を通る「接岸流路」をとっていた。都の資源評価は、クサヤモロは主に黒潮の影響が強い三宅島から青ヶ島の沿岸にすむとしている。一方、八丈事業所は2014年、毎年7〜8月に島へ来る小型のムロアジがどこから来るのかは分かっていないとしていた。これらの資料は、黒潮の流れ方と島のムロアジの増減との関係までは示していない。",
-   "水温は6月に平年を下回っていた。気象庁が八丈島沿岸の海域でまとめている日別の海面水温（速報値）は、6月17〜25日が22.8〜23.7度だった。1991〜2020年の平年を0.6〜1.0度下回り、2021〜25年のどの年の同じ日よりも低かった。7月に入って上がり、10日は25.9度、12、13日は平年を0.1〜0.2度上回った。ダイビングスズミは10日の水温を26度と記している。同店は9日、夏の高水温でヒレナガカンパチが見られなくなる時期が来るとも書いていた。"
-  ],
-  "added": [
-   {
-    "fact": "東京都の資源評価（2026年4月）は、伊豆諸島海域のクサヤモロの2025年漁期の資源水準と動向を「低位・横ばい」とした。棒受け網の1日1隻あたり水揚げ量は338.4キロで、最大だった2018年の1104.8キロの3分の1未満。水揚げ量は2007年の364トンから2022年は10トンに減った。操業隻数も減っている",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2026-04-08-160023-920"
-   },
-   {
-    "fact": "前年の評価（2025年4月）は、2024年漁期を1日1隻あたり605.3キロで「中位・減少」としていた",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/7_-"
-   },
-   {
-    "fact": "2024年4月の評価は、2023年漁期を322キロで「低位・減少」とし、棒受け網の水揚げ量は需要に応じて調整されると記していた",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e511151ab13661225be5103c36cfc0d7_1"
-   },
-   {
-    "fact": "気象庁は2025年8月29日、2017年8月から7年9か月続いた黒潮大蛇行が2025年4月に終息したと発表した。期間は1965年以降で最長",
-    "url": "https://www.jma.go.jp/jma/press/2508/29a/20250829_end_of_kuroshioLM.html"
-   },
-   {
-    "fact": "海洋研究開発機構の7月1日発表の黒潮予測は、6月27日時点で黒潮が八丈島の北を流れる接岸流路にあると推定した",
-    "url": "https://www.jamstec.go.jp/aplinfo/kowatch/?p=15894"
-   },
-   {
-    "fact": "気象庁の八丈島沿岸の日別海面水温（速報値）は、6月17〜25日に22.8〜23.7度で、平年（1991〜2020年）を0.6〜1.0度下回り、2021〜25年の同じ日の最低値も下回った。7月12、13日は平年を0.1〜0.2度上回った",
-    "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan309.html"
-   },
-   {
-    "fact": "八丈事業所は2014年の資料で、毎年7〜8月に小ムロが島に来遊するものの、どこから来るのかは分かっていないとしていた",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "ダイビングスズミ",
-    "url": "https://x.com/dbsuzumi/status/2077386721172316439"
-   },
-   {
-    "label": "神港つり具",
-    "url": "https://x.com/kaminato_/status/2072667730743074838"
-   },
-   {
-    "label": "東京都「むろあじ類伊豆諸島周辺海域 評価対象種：クサヤモロ」",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2026-04-08-160023-920"
-   },
-   {
-    "label": "東京都 同資源評価",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/7_-"
-   },
-   {
-    "label": "東京都島しょ農林水産総合センター八丈事業所「八丈島のムロアジ、クサヤモロ」",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
-   },
-   {
-    "label": "写真:Wie146、CC BY-SA 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260716-57",
-  "id": "654045",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/654045.jpg?v=9f96e4",
-   "og": "/img/kiji/654045-og.jpg?v=9f96e4",
-   "s": "/img/kiji/654045-s.jpg?v=9f96e4",
-   "m": "/img/kiji/654045-m.jpg?v=9f96e4",
-   "caption": "市場に並んだムロアジ(クサヤモロ)",
-   "credit": "",
-   "file": "commons/Decapt_macar_121019-29161_tdp.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-18",
+   "end": "2026-07-19",
+   "text": "第54回八丈島夏まつり",
+   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈おさかな朝市",
+   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": "2026-09-23",
+   "text": "底土海水浴場のライフセーバー監視",
+   "url": "https://www.hachijo.gr.jp/blogs/sokodo_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "リードパークリゾートの夏の星空観賞会",
+   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
+  },
+  {
+   "date": "2026-07-19",
+   "end": null,
+   "text": "乙千代ヶ浜プール（13時～16時）",
+   "url": "https://www.hachijo.gr.jp/model-plan/plan/004/#post-3"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Bill Withers",
+  "title": "Grandma's Hands",
+  "text": "祖母の手は、思い出すときもいつも何かをしている手です。Bill Withersの「Grandma's Hands」には、大げさな感傷も複雑な仕掛けもありません。手拍子のようなリズムに、短い思い出が一つずつ重なります。家族の誰かがしてくれたことは、その時には普通のことだったかもしれない。あとになって手の温かさを思い出す、その時間が歌になっています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/93/40/3a9340a1-73f7-5bbb-86a2-15a4ba20acea/884977735840.jpg/300x300bb.jpg",
+   "album": "The Best Of Bill Withers: Lean On Me",
+   "url": "https://music.apple.com/us/album/grandmas-hands/391725408?i=391725483&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-15",
+   "url": "/2026/07/15/800336/",
+   "headlines": [
+    "町議会臨時会、2契約を原案可決"
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "url": "/2026/07/14/53ae3d/",
+   "headlines": [
+    "研究会が光るキノコBOXで展示"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "url": "/2026/07/13/0c8e57/",
+   "headlines": [
+    "愛らんどリーグ、今年も八丈島で"
+   ]
+  },
+  {
+   "date": "2026-07-12",
+   "url": "/2026/07/12/bfec9b/",
+   "headlines": [
+    "末吉の移動販売車、16日始動"
+   ]
+  },
+  {
+   "date": "2026-07-11",
+   "url": "/2026/07/11/be3e94/",
+   "headlines": [
+    "社協のお米配布、全世帯に拡大"
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "url": "/2026/07/10/0df6f8/",
+   "headlines": [
+    "明日葉コーラ、今月下旬に復活へ"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "url": "/2026/07/09/03cbfb/",
+   "headlines": [
+    "地熱の追加掘削、業者確保に難航"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月16日(金)",
+   "pic": "",
+   "hi": "28",
+   "lo": "23",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月16日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ムロアジ減る 都評価も低位",
+   "body": [
+    "八丈島のダイビング店ダイビングスズミは15日、ムロアジに出会うことが以前より減り、キビナゴの群れや、洞窟・アーチにいたキンメモドキの群れも見なくなったとXに投稿した。ムロアジはくさやの原料になる。東京都が4月にまとめた資源評価も、2025年漁期の資源水準を前年の「中位」から「低位」に下げている。",
+    "都の資源評価が対象とする魚はクサヤモロだ。都島しょ農林水産総合センター八丈事業所は、島のムロアジとしてこの魚を紹介している。島では8〜12月に棒受け網でとる。都は、棒受け網の船1隻が1日に揚げた量を資源量の目安にしている。2025年漁期は338.4キロで、最も多かった2018年の1104.8キロの3分の1に届かず、「低位」と判定された。2024年漁期は605.3キロで「中位」、2023年漁期は322キロで「低位」だった。最も少なかったのは2022年の138.1キロで、その後は上下しているため、直近5年の動きは「横ばい」とされた。伊豆諸島海域の水揚げ量は2007年の364トンから減り、2022年は10トンだった。ただ、水揚げ量は需要に合わせて調整される。操業する船の数も減っている。",
+    "島の海の様子については、ほかにも投稿があった。島の釣具店、神港つり具は6月30日、水温23.6度の沖で大ムロ50、ササムロ20などを確認したと報告した。7月2日に深場に潜った際の報告では、餌になる小魚について「ベイト系は皆無」と書いた。一方、島のダイビングガイドのA World beyond imaginationは13日、以前は多く見られたものの近年は少なくなっていたカモハラギンポの幼魚を、再び確認したと投稿した。",
+    "ダイビングスズミは、魚が減った原因を黒潮大蛇行ではないかと推測した。気象庁は2025年8月、2017年8月から続いた大蛇行が同年4月に終息したと発表している。続いた期間は7年9か月で、1965年以降で最も長かった。海洋研究開発機構の黒潮予測によると、6月下旬の黒潮は八丈島の北側を通る「接岸流路」をとっていた。都の資源評価は、クサヤモロは主に黒潮の影響が強い三宅島から青ヶ島の沿岸にすむとしている。一方、八丈事業所は2014年、毎年7〜8月に島へ来る小型のムロアジがどこから来るのかは分かっていないとしていた。これらの資料は、黒潮の流れ方と島のムロアジの増減との関係までは示していない。",
+    "水温は6月に平年を下回っていた。気象庁が八丈島沿岸の海域でまとめている日別の海面水温（速報値）は、6月17〜25日が22.8〜23.7度だった。1991〜2020年の平年を0.6〜1.0度下回り、2021〜25年のどの年の同じ日よりも低かった。7月に入って上がり、10日は25.9度、12、13日は平年を0.1〜0.2度上回った。ダイビングスズミは10日の水温を26度と記している。同店は9日、夏の高水温でヒレナガカンパチが見られなくなる時期が来るとも書いていた。"
+   ],
+   "added": [
+    {
+     "fact": "東京都の資源評価（2026年4月）は、伊豆諸島海域のクサヤモロの2025年漁期の資源水準と動向を「低位・横ばい」とした。棒受け網の1日1隻あたり水揚げ量は338.4キロで、最大だった2018年の1104.8キロの3分の1未満。水揚げ量は2007年の364トンから2022年は10トンに減った。操業隻数も減っている",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2026-04-08-160023-920"
+    },
+    {
+     "fact": "前年の評価（2025年4月）は、2024年漁期を1日1隻あたり605.3キロで「中位・減少」としていた",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/7_-"
+    },
+    {
+     "fact": "2024年4月の評価は、2023年漁期を322キロで「低位・減少」とし、棒受け網の水揚げ量は需要に応じて調整されると記していた",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/e511151ab13661225be5103c36cfc0d7_1"
+    },
+    {
+     "fact": "気象庁は2025年8月29日、2017年8月から7年9か月続いた黒潮大蛇行が2025年4月に終息したと発表した。期間は1965年以降で最長",
+     "url": "https://www.jma.go.jp/jma/press/2508/29a/20250829_end_of_kuroshioLM.html"
+    },
+    {
+     "fact": "海洋研究開発機構の7月1日発表の黒潮予測は、6月27日時点で黒潮が八丈島の北を流れる接岸流路にあると推定した",
+     "url": "https://www.jamstec.go.jp/aplinfo/kowatch/?p=15894"
+    },
+    {
+     "fact": "気象庁の八丈島沿岸の日別海面水温（速報値）は、6月17〜25日に22.8〜23.7度で、平年（1991〜2020年）を0.6〜1.0度下回り、2021〜25年の同じ日の最低値も下回った。7月12、13日は平年を0.1〜0.2度上回った",
+     "url": "https://www.data.jma.go.jp/kaiyou/data/db/kaikyo/series/engan/engan309.html"
+    },
+    {
+     "fact": "八丈事業所は2014年の資料で、毎年7〜8月に小ムロが島に来遊するものの、どこから来るのかは分かっていないとしていた",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "ダイビングスズミ",
+     "url": "https://x.com/dbsuzumi/status/2077386721172316439"
+    },
+    {
+     "label": "神港つり具",
+     "url": "https://x.com/kaminato_/status/2072667730743074838"
+    },
+    {
+     "label": "東京都「むろあじ類伊豆諸島周辺海域 評価対象種：クサヤモロ」",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2026-04-08-160023-920"
+    },
+    {
+     "label": "東京都 同資源評価",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/7_-"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈島のムロアジ、クサヤモロ」",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
+    },
+    {
+     "label": "写真:Wie146、CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260716-57",
+   "id": "654045",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/654045.jpg?v=9f96e4",
+    "og": "/img/kiji/654045-og.jpg?v=9f96e4",
+    "s": "/img/kiji/654045-s.jpg?v=9f96e4",
+    "m": "/img/kiji/654045-m.jpg?v=9f96e4",
+    "caption": "市場に並んだムロアジ(クサヤモロ)",
+    "credit": "",
+    "file": "commons/Decapt_macar_121019-29161_tdp.jpg"
+   }
+  },
   {
    "headline": "八丈島の無線家ハチベーさん死去",
    "body": [
@@ -444,138 +571,5 @@
     "file": "ac/3237880.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-18",
-   "end": "2026-07-19",
-   "text": "第54回八丈島夏まつり",
-   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈おさかな朝市",
-   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": "2026-09-23",
-   "text": "底土海水浴場のライフセーバー監視",
-   "url": "https://www.hachijo.gr.jp/blogs/sokodo_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "リードパークリゾートの夏の星空観賞会",
-   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
-  },
-  {
-   "date": "2026-07-19",
-   "end": null,
-   "text": "乙千代ヶ浜プール（13時～16時）",
-   "url": "https://www.hachijo.gr.jp/model-plan/plan/004/#post-3"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Bill Withers",
-  "title": "Grandma's Hands",
-  "text": "祖母の手は、思い出すときもいつも何かをしている手です。Bill Withersの「Grandma's Hands」には、大げさな感傷も複雑な仕掛けもありません。手拍子のようなリズムに、短い思い出が一つずつ重なります。家族の誰かがしてくれたことは、その時には普通のことだったかもしれない。あとになって手の温かさを思い出す、その時間が歌になっています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3a/93/40/3a9340a1-73f7-5bbb-86a2-15a4ba20acea/884977735840.jpg/300x300bb.jpg",
-   "album": "The Best Of Bill Withers: Lean On Me",
-   "url": "https://music.apple.com/us/album/grandmas-hands/391725408?i=391725483&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-15",
-   "url": "/2026/07/15/800336/",
-   "headlines": [
-    "町議会臨時会、2契約を原案可決"
-   ]
-  },
-  {
-   "date": "2026-07-14",
-   "url": "/2026/07/14/53ae3d/",
-   "headlines": [
-    "研究会が光るキノコBOXで展示"
-   ]
-  },
-  {
-   "date": "2026-07-13",
-   "url": "/2026/07/13/0c8e57/",
-   "headlines": [
-    "愛らんどリーグ、今年も八丈島で"
-   ]
-  },
-  {
-   "date": "2026-07-12",
-   "url": "/2026/07/12/bfec9b/",
-   "headlines": [
-    "末吉の移動販売車、16日始動"
-   ]
-  },
-  {
-   "date": "2026-07-11",
-   "url": "/2026/07/11/be3e94/",
-   "headlines": [
-    "社協のお米配布、全世帯に拡大"
-   ]
-  },
-  {
-   "date": "2026-07-10",
-   "url": "/2026/07/10/0df6f8/",
-   "headlines": [
-    "明日葉コーラ、今月下旬に復活へ"
-   ]
-  },
-  {
-   "date": "2026-07-09",
-   "url": "/2026/07/09/03cbfb/",
-   "headlines": [
-    "地熱の追加掘削、業者確保に難航"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月16日(金)",
-   "pic": "",
-   "hi": "28",
-   "lo": "23",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月16日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -57,55 +57,170 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町の島内健診に928人が来場",
-  "body": [
-   "八丈町は23日、8日から12日までの5日間に町役場の多目的ホール「おじゃれ」で開いた特定健診とがん検診に、928人が来場したと発表した。島内の日程で受けられなかった人には、8月12日から12月25日まで東京・神保町の健診機関で受ける島外健診を案内している。予約は21日から12月4日まで受け付けている。",
-   "今年は会場を「おじゃれ」1カ所にまとめた。町の公式Xによると、2023年は「おじゃれ」に加えて末吉で1日、中之郷で2日開いた。2025年も、7月15日から17日までの3日間は中之郷屋内運動場が会場だった。町は今回の発表で「広くて涼しい環境で、なるべくお待たせしないよう健診の流れを工夫して行いました」と説明している。",
-   "島外健診の対象者は町の健診と同じだ。特定健診と後期高齢者医療制度の健診、肺・大腸・胃のがん検診、肝炎ウイルス検査を受けられる。胃はエックス線か内視鏡で調べ、内視鏡はほかの検査と別の日になる。会場は地下鉄神保町駅が最寄りの「こころとからだの元氣プラザ」で、土日と祝日は受けられない。",
-   "予約は2段階で、まず町に申し込む。窓口は健康診査が住民課医療年金係の2-1123、がん検診と肝炎ウイルス検査は福祉健康課保健係の2-5570。申し込みから3日たった後に、受診する本人が元氣プラザの03-5210-6634に電話して日を決める。町は、健診日のおよそ3週間前までに予約するよう求めている。受診券が手元にない人には郵送する。大腸がん検診を受ける人は、検査容器を前もって受け取っておく必要がある。",
-   "島外健診を受けに行く船や飛行機の運賃は、町の島外医療機関通院交通費補助の対象にならない。島内の日程に来られなかった人が島外で受けると、渡航費は自己負担になる。",
-   "島内健診の結果は8月半ばに郵送する。問い合わせは福祉健康課の保健師、2-5570。"
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-08-12",
-   "end": "2026-12-25",
-   "label": "島外健診の受診期間"
+ "agenda": [
+  {
+   "date": "2026-07-24",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ2026（大賀郷園地）",
+   "url": "https://x.com/hachijomachi/status/2080080451423621409"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260723/"
-   },
-   {
-    "label": "八丈町公式X",
-    "url": "https://x.com/hachijomachi/status/1679667796177993728"
-   },
-   {
-    "label": "八丈町防災行政無線のX転載",
-    "url": "https://x.com/HachijoTown/status/1944687060172099849"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260701-5",
-  "followup": true,
-  "id": "6d913a",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/6d913a.jpg?v=83c20c",
-   "og": "/img/kiji/6d913a-og.jpg?v=83c20c",
-   "s": "/img/kiji/6d913a-s.jpg?v=83c20c",
-   "m": "/img/kiji/6d913a-m.jpg?v=83c20c",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-3.jpg"
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "八丈学講座 夏のリース作り（ビジターセンター）",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
+  },
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "空港滑走路マラソン大会（第7回）",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Chico Buarque",
+  "title": "Apesar de Você",
+  "text": "ある人へ話しかけるような歌の形を借り、政治的な時代の息苦しさへ届く。個人的な不満の歌として聞き流せそうな口調ほど、二人称の相手が誰なのか考えたくなる。陽気さが残る演奏の中で、いつか現在が変わるという希望を捨てない。歌の言葉がどんなふうに遠回りできるかを、解説より先に聴きたくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/c0/e2/51c0e240-a2a1-fc22-2b9f-d271277d37e4/06UMGIM27939.rgb.jpg/300x300bb.jpg",
+   "album": "Chico Buarque",
+   "url": "https://music.apple.com/us/album/apesar-de-voc%C3%AA/1443381722?i=1443382288&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-23",
+   "url": "/2026/07/23/790756/",
+   "headlines": [
+    "漁業就業体験の申込、8月4日まで延長"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "url": "/2026/07/21/b6fca8/",
+   "headlines": [
+    "ネリ出荷やや増、値はなお高め"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ジンベエザメ、相次ぎ目撃"
+   ]
+  },
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "url": "/2026/07/17/ff6c00/",
+   "headlines": [
+    "海保の事故ゼロ運動始まる"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月24日(土)",
+   "pic": "",
+   "hi": "30",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月24日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "32",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町の島内健診に928人が来場",
+   "body": [
+    "八丈町は23日、8日から12日までの5日間に町役場の多目的ホール「おじゃれ」で開いた特定健診とがん検診に、928人が来場したと発表した。島内の日程で受けられなかった人には、8月12日から12月25日まで東京・神保町の健診機関で受ける島外健診を案内している。予約は21日から12月4日まで受け付けている。",
+    "今年は会場を「おじゃれ」1カ所にまとめた。町の公式Xによると、2023年は「おじゃれ」に加えて末吉で1日、中之郷で2日開いた。2025年も、7月15日から17日までの3日間は中之郷屋内運動場が会場だった。町は今回の発表で「広くて涼しい環境で、なるべくお待たせしないよう健診の流れを工夫して行いました」と説明している。",
+    "島外健診の対象者は町の健診と同じだ。特定健診と後期高齢者医療制度の健診、肺・大腸・胃のがん検診、肝炎ウイルス検査を受けられる。胃はエックス線か内視鏡で調べ、内視鏡はほかの検査と別の日になる。会場は地下鉄神保町駅が最寄りの「こころとからだの元氣プラザ」で、土日と祝日は受けられない。",
+    "予約は2段階で、まず町に申し込む。窓口は健康診査が住民課医療年金係の2-1123、がん検診と肝炎ウイルス検査は福祉健康課保健係の2-5570。申し込みから3日たった後に、受診する本人が元氣プラザの03-5210-6634に電話して日を決める。町は、健診日のおよそ3週間前までに予約するよう求めている。受診券が手元にない人には郵送する。大腸がん検診を受ける人は、検査容器を前もって受け取っておく必要がある。",
+    "島外健診を受けに行く船や飛行機の運賃は、町の島外医療機関通院交通費補助の対象にならない。島内の日程に来られなかった人が島外で受けると、渡航費は自己負担になる。",
+    "島内健診の結果は8月半ばに郵送する。問い合わせは福祉健康課の保健師、2-5570。"
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-08-12",
+    "end": "2026-12-25",
+    "label": "島外健診の受診期間"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260723/"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/1679667796177993728"
+    },
+    {
+     "label": "八丈町防災行政無線のX転載",
+     "url": "https://x.com/HachijoTown/status/1944687060172099849"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260701-5",
+   "followup": true,
+   "id": "6d913a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6d913a.jpg?v=83c20c",
+    "og": "/img/kiji/6d913a-og.jpg?v=83c20c",
+    "s": "/img/kiji/6d913a-s.jpg?v=83c20c",
+    "m": "/img/kiji/6d913a-m.jpg?v=83c20c",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-3.jpg"
+   }
+  },
   {
    "headline": "都議の「投影費で復興」を検証",
    "body": [
@@ -151,7 +266,7 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121707"
     },
     {
-     "label": "写真:Asanagi、CC0(Wikimedia Commons)",
+     "label": "写真:Asanagi、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg"
     }
    ],
@@ -262,7 +377,7 @@
      "url": "https://www.okinawatimes.co.jp/articles/-/1513467"
     },
     {
-     "label": "写真:Ciacho5、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ciacho5、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:RescueShowGdansk_07.jpg"
     }
    ],
@@ -326,126 +441,5 @@
     "file": "ac/35120501.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-24",
-   "end": "2026-07-26",
-   "text": "愛らんどリーグ2026（大賀郷園地）",
-   "url": "https://x.com/hachijomachi/status/2080080451423621409"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "八丈学講座 夏のリース作り（ビジターセンター）",
-   "url": "https://x.com/8jo_vc/status/2075409420570501568"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "空港滑走路マラソン大会（第7回）",
-   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Chico Buarque",
-  "title": "Apesar de Você",
-  "text": "ある人へ話しかけるような歌の形を借り、政治的な時代の息苦しさへ届く。個人的な不満の歌として聞き流せそうな口調ほど、二人称の相手が誰なのか考えたくなる。陽気さが残る演奏の中で、いつか現在が変わるという希望を捨てない。歌の言葉がどんなふうに遠回りできるかを、解説より先に聴きたくなります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/c0/e2/51c0e240-a2a1-fc22-2b9f-d271277d37e4/06UMGIM27939.rgb.jpg/300x300bb.jpg",
-   "album": "Chico Buarque",
-   "url": "https://music.apple.com/us/album/apesar-de-voc%C3%AA/1443381722?i=1443382288&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-23",
-   "url": "/2026/07/23/3fcce9/",
-   "headlines": [
-    "八丈病院、耳鼻科を23・24日診療"
-   ]
-  },
-  {
-   "date": "2026-07-22",
-   "url": "/2026/07/22/0c7107/",
-   "headlines": [
-    "漏水毎時30㎥を修理、調査終了"
-   ]
-  },
-  {
-   "date": "2026-07-21",
-   "url": "/2026/07/21/b6fca8/",
-   "headlines": [
-    "ネリ出荷やや増、値はなお高め"
-   ]
-  },
-  {
-   "date": "2026-07-20",
-   "url": "/2026/07/20/0b5d9d/",
-   "headlines": [
-    "ダイビング客がジンベエザメ撮影"
-   ]
-  },
-  {
-   "date": "2026-07-19",
-   "url": "/2026/07/19/dcc134/",
-   "headlines": [
-    "島留学の説明会、参加家庭が減少"
-   ]
-  },
-  {
-   "date": "2026-07-18",
-   "url": "/2026/07/18/3a7054/",
-   "headlines": [
-    "裏見ヶ滝温泉が休業、再開未定"
-   ]
-  },
-  {
-   "date": "2026-07-17",
-   "url": "/2026/07/17/ff6c00/",
-   "headlines": [
-    "海保の事故ゼロ運動始まる"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月24日(土)",
-   "pic": "",
-   "hi": "30",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月24日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "32",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

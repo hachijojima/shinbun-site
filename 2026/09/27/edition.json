@@ -61,46 +61,191 @@
   "url": "https://x.com/ANA_flight_info/status/2103765266328895777",
   "at": "2026-09-26T17:35:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "町の医療証 10月1日に更新",
-  "body": [
-   "八丈町は10月1日から、乳幼児・義務教育就学児・高校生等の医療証を更新する。新しい医療証はうぐいす色で、9月下旬に各家庭へ発送する。町が25日に伝えた。",
-   "古い医療証はうすいだいだい色。福祉健康課厚生係に返却するか、自分で裁断して破棄する。10月中旬までに新しい医療証が届かない場合は、厚生係に問い合わせる。ひとり親等医療証は更新の時期が別で、1月1日に更新する。",
-   "問い合わせ先は福祉健康課厚生係（直通04996-2-5570）。役場代表は04996-2-1121。窓口は大賀郷の役場内で、受付は8時30分から17時15分。土日祝日と12月29日から1月3日は休み。",
-   "広報はちじょう2025年10月号によると、2025年も10月1日に乳幼児・義務教育就学児の医療証を更新した。2024年10月号によると、2024年も10月1日に乳幼児・義務教育・高校生等の医療証を更新した。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260925/"
-   },
-   {
-    "label": "広報はちじょう 2024年10月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121934/hachijo2410.pdf"
-   },
-   {
-    "label": "広報はちじょう 2025年10月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260927-93",
-  "id": "f9b197",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/f9b197.jpg?v=88876c",
-   "og": "/img/kiji/f9b197-og.jpg?v=88876c",
-   "s": "/img/kiji/f9b197-s.jpg?v=88876c",
-   "m": "/img/kiji/f9b197-m.jpg?v=88876c",
-   "caption": "八丈町役場の中",
-   "credit": "",
-   "file": "own/yakuba-naka-2.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会(フェルデンクライス)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "タコスカップ2026 ファイナル",
+   "url": "https://x.com/hachijomachi/status/2103752473001550044"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "「牛で興す八丈島」講話と体験",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小 創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小 2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "樫立踊りと八丈太鼓(披露・行列)",
+   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "中学生の陸上競技記録会(富士中ほか)",
+   "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "ちょんこめ感謝祭",
+   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "早川義夫",
+  "title": "サルビアの花",
+  "text": "別の歌手によるヒットでも知られる作品だが、作り手自身の声には、きれいな失恋歌だけでは済まない迫力がある。叶わなかった恋を丁寧に説明するより、近くへ戻りたいという願いがそのまま言葉になる。声が揺れても整えない。恋を失うことの格好悪さを引き受けたまま歌うから、やさしい花の名が胸に残ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/d8/eb/94d8eb18-dda3-cb3b-a22a-85bc8210ff3c/4547366604627.jpg/300x300bb.jpg",
+   "album": "かっこいいことはなんてかっこ悪いんだろう",
+   "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%AB%E3%83%93%E3%82%A2%E3%81%AE%E8%8A%B1/1674482601?i=1674482899&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-26",
+   "url": "/2026/09/26/d7428e/",
+   "headlines": [
+    "住宅修理補助、30日に期限"
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "url": "/2026/09/25/05a2a8/",
+   "headlines": [
+    "台風被害、家屋は税務課へ"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "url": "/2026/09/24/95601e/",
+   "headlines": [
+    "橘丸が6日ぶりに入港"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月27日(月)",
+   "pic": "",
+   "hi": "29",
+   "lo": "24",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月27日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "28",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町の医療証 10月1日に更新",
+   "body": [
+    "八丈町は10月1日から、乳幼児・義務教育就学児・高校生等の医療証を更新する。新しい医療証はうぐいす色で、9月下旬に各家庭へ発送する。町が25日に伝えた。",
+    "古い医療証はうすいだいだい色。福祉健康課厚生係に返却するか、自分で裁断して破棄する。10月中旬までに新しい医療証が届かない場合は、厚生係に問い合わせる。ひとり親等医療証は更新の時期が別で、1月1日に更新する。",
+    "問い合わせ先は福祉健康課厚生係（直通04996-2-5570）。役場代表は04996-2-1121。窓口は大賀郷の役場内で、受付は8時30分から17時15分。土日祝日と12月29日から1月3日は休み。",
+    "広報はちじょう2025年10月号によると、2025年も10月1日に乳幼児・義務教育就学児の医療証を更新した。2024年10月号によると、2024年も10月1日に乳幼児・義務教育・高校生等の医療証を更新した。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260925/"
+    },
+    {
+     "label": "広報はちじょう 2024年10月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121934/hachijo2410.pdf"
+    },
+    {
+     "label": "広報はちじょう 2025年10月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260927-93",
+   "id": "f9b197",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f9b197.jpg?v=88876c",
+    "og": "/img/kiji/f9b197-og.jpg?v=88876c",
+    "s": "/img/kiji/f9b197-s.jpg?v=88876c",
+    "m": "/img/kiji/f9b197-m.jpg?v=88876c",
+    "caption": "八丈町役場の中",
+    "credit": "",
+    "file": "own/yakuba-naka-2.jpg"
+   }
+  },
   {
    "headline": "タコスカップ、27日ファイナル",
    "body": [
@@ -239,187 +384,5 @@
     "file": "ac/3194390.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会(フェルデンクライス)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "タコスカップ2026 ファイナル",
-   "url": "https://x.com/hachijomachi/status/2103752473001550044"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "「牛で興す八丈島」講話と体験",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小 創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小 2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "樫立踊りと八丈太鼓(披露・行列)",
-   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "中学生の陸上競技記録会(富士中ほか)",
-   "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "ちょんこめ感謝祭",
-   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "早川義夫",
-  "title": "サルビアの花",
-  "text": "別の歌手によるヒットでも知られる作品だが、作り手自身の声には、きれいな失恋歌だけでは済まない迫力がある。叶わなかった恋を丁寧に説明するより、近くへ戻りたいという願いがそのまま言葉になる。声が揺れても整えない。恋を失うことの格好悪さを引き受けたまま歌うから、やさしい花の名が胸に残ります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/94/d8/eb/94d8eb18-dda3-cb3b-a22a-85bc8210ff3c/4547366604627.jpg/300x300bb.jpg",
-   "album": "かっこいいことはなんてかっこ悪いんだろう",
-   "url": "https://music.apple.com/jp/album/%E3%82%B5%E3%83%AB%E3%83%93%E3%82%A2%E3%81%AE%E8%8A%B1/1674482601?i=1674482899&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-09-21",
-   "headline": "大竜ファーム、台風前に収穫",
-   "url": "/2026/09/21/"
-  },
-  {
-   "date": "2026-09-22",
-   "headline": "台風25号が八丈島の近くを通過",
-   "url": "/2026/09/22/"
-  },
-  {
-   "date": "2026-09-23",
-   "headline": "八丈島の停電が全て復旧",
-   "url": "/2026/09/23/"
-  },
-  {
-   "date": "2026-09-24",
-   "headline": "橘丸が6日ぶりに入港",
-   "url": "/2026/09/24/"
-  },
-  {
-   "date": "2026-09-25",
-   "headline": "台風25号の家屋被害、税務課へ",
-   "url": "/2026/09/25/"
-  },
-  {
-   "date": "2026-09-26",
-   "headline": "こころみクリニックで接種開始",
-   "url": "/2026/09/26/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-09-26",
-   "url": "/2026/09/26/d7428e/",
-   "headlines": [
-    "住宅修理補助、30日に期限"
-   ]
-  },
-  {
-   "date": "2026-09-25",
-   "url": "/2026/09/25/05a2a8/",
-   "headlines": [
-    "台風被害、家屋は税務課へ"
-   ]
-  },
-  {
-   "date": "2026-09-24",
-   "url": "/2026/09/24/95601e/",
-   "headlines": [
-    "橘丸が6日ぶりに入港"
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月27日(月)",
-   "pic": "",
-   "hi": "29",
-   "lo": "24",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月27日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "28",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

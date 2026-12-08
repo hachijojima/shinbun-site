@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-08T11:21:35+09:00",
+ "built": "2026-12-08T12:22:39+09:00",
  "prev": "/2026/12/07/",
  "next": null,
  "alerts": [
@@ -192,66 +192,255 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "12月の最高気温、73年ぶり更新",
-  "body": [
-   "八丈島で7日、最高気温24.9度を観測した。1953年12月19日の24.6度を73年ぶりに上回り、1906年の統計開始以来、12月として最も高い気温となった。八丈島空港にある八重見ヶ原の観測点では25.3度を記録し、2003年の統計開始以来、12月で初めての夏日（最高気温25度以上）となった。",
-   "気象庁によると、八丈島では10時50分、八重見ヶ原では10時42分に最高気温を観測した。八丈島の12月の最高気温は、今回の記録に次いで1953年の24.6度、1952年の23.7度、2023年の23.2度となっている。八重見ヶ原の従来の記録は2023年12月16日の23.9度で、今回はこれを1.4度上回った。",
-   "八丈島では12月に入ってから暖かい日が続いている。1日から7日までの最高気温はすべて20度以上で、6日も22.8度と12月の観測史上5位タイを記録した。12月の日最高気温の平年値は15.6度で、7日の最高気温はこれを9.3度上回った。",
-   "一日を通して気温が高く、6日と7日の日最低気温はいずれも19.6度だった。従来の記録だった1993年12月3日と2018年12月4日の19.3度を上回り、12月の日最低気温として観測史上最も高い値となった。12月の日最低気温の平年値は9.9度で、両日ともこれを9.7度上回った。",
-   "全国でも季節外れの暖かさとなり、7日は46地点で12月の最高気温の記録を更新するか、過去の最高値に並んだ。鹿児島県奄美市の名瀬では29.2度を観測した。気象庁の観測値は速報値で、今後修正されることがある。",
-   "八丈島では7日午後から気温が下がり、15時には20.2度となった。夜には雨が強まり、1日の降水量は9ミリだった。東海汽船は現地の港湾状況が悪いとして、7日夜に竹芝を出発し、8日朝に八丈島に到着する予定だった橘丸の便を欠航とした。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "ダイビングスズミ",
-    "url": "https://x.com/dbsuzumi/status/2129941495012819075"
-   },
-   {
-    "label": "あしたば加工工場",
-    "url": "https://x.com/ashitabaya8jo/status/2129769892350210088"
-   },
-   {
-    "label": "気象庁 八丈島 12月の観測史上1〜10位の値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47678&year=&month=12&day=&view="
-   },
-   {
-    "label": "気象庁 毎日の観測史上1位の値 更新状況",
-    "url": "https://www.data.jma.go.jp/stats/data/mdrr/rank_update/d1207.html"
-   },
-   {
-    "label": "気象庁 八丈島 2026年12月の日ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=12&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島 12月7日の1時間ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=12&day=7&view="
-   },
-   {
-    "label": "気象庁 八丈島 2026年11月の日ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=11&day=&view="
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261208-733",
-  "id": "79c95c",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/79c95c.jpg?v=9b881a",
-   "og": "/img/kiji/79c95c-og.jpg?v=9b881a",
-   "s": "/img/kiji/79c95c-s.jpg?v=9b881a",
-   "m": "/img/kiji/79c95c-m.jpg?v=9b881a",
-   "caption": "八丈島の海",
-   "credit": "",
-   "file": "ac/26111712.jpg"
+ "agenda": [
+  {
+   "date": "2026-12-08",
+   "end": null,
+   "text": "服部屋敷の樫立踊り・八丈太鼓",
+   "url": "https://x.com/hattoriyashiki/status/2129863495357440070"
   },
-  "edited": "2026-12-08T06:20:23+09:00"
+  {
+   "date": "2026-12-12",
+   "end": "2026-12-13",
+   "text": "第17回24時間チャレンジ八丈太鼓",
+   "url": "https://x.com/8jyo_ukita/status/2098779543649841173"
+  },
+  {
+   "date": "2026-12-13",
+   "end": null,
+   "text": "第5回八丈方言大会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901-03/"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "ただいまを言う相手",
+  "body": [
+   "「帰る場所」と聞いて思い浮かべるのは家だろうか、それとも誰かの隣だろうか。恋愛の物語に親しんだ人ほど、帰る先を「まだ会っていない一人」に託したくなるのかもしれない。",
+   "友人の指輪を見て「おめでとう」と言う。その同じ人が、帰宅してから[取り残されたような寂しさ](https://note.com/not4u/n/nf931f0792058)を感じることもある。人の幸せを喜ぶ気持ちと、自分の暮らしへの不安は、互いを打ち消すわけではない。祝福した言葉が嘘だったことにもならない。",
+   "生活は、物語の最終回のあとも続く。皿を洗い、洗濯物を干し、誰かの帰宅を待つ夜もあれば、一人で灯りをつける夜もある。どちらかに優劣をつける必要はない。恋人や家族の存在だけを居場所の証明にすると、それがない時間の自分が行方不明になってしまう。玄関の鍵を自分で開け、靴を脱ぎ、いつもの椅子に座る時間も、確かな帰宅の一部だ。",
+   "「ただいま」を声に出す相手がいない日でも、帰ってきた人は確かにいる。玄関に立っている、自分自身である。"
+  ]
  },
- "side": [],
- "shorts": [
+ "kyoku": {
+  "artist": "踊ってばかりの国",
+  "title": "ghost",
+  "text": "有馬和樹らのバンドとは別の、踊ってばかりの国が鳴らす「ghost」。消えそうなものを歌っているのに、演奏する人の体温がしっかり残っています。幽霊という言葉から怖い話を想像するより、そこにいるのに誰にも見えていない人のことを思います。声が音の中へ薄れていく時にも、確かに誰かが歌っている。その矛盾を、きれいに解決しないまま聴いていたいのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/70/b2/ee70b273-f05c-9a68-82a5-ac2193d0319c/4522197132204.jpg/300x300bb.jpg",
+   "album": "光の中に",
+   "url": "https://music.apple.com/jp/album/ghost/1458496431?i=1458496433&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-12-07",
+   "url": "/2026/12/07/8f0104/",
+   "headlines": [
+    "自衛隊の空港利用、年内合意目指す"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "url": "/2026/12/06/4096f8/",
+   "headlines": [
+    "八高野球映画、8日に新宿で上映"
+   ]
+  },
+  {
+   "date": "2026-12-05",
+   "url": "/2026/12/05/6029d0/",
+   "headlines": [
+    "東海汽船、代替輸送の結果を報告"
+   ]
+  },
+  {
+   "date": "2026-12-04",
+   "url": "/2026/12/04/635ff0/",
+   "headlines": [
+    "八丈町、島しょ部で人口最多"
+   ]
+  },
+  {
+   "date": "2026-12-03",
+   "url": "/2026/12/03/c3eb2a/",
+   "headlines": [
+    "八丈沖の洋上風力、なお準備段階"
+   ]
+  },
+  {
+   "date": "2026-12-02",
+   "url": "/2026/12/02/cbaaac/",
+   "headlines": [
+    "町議会、改選後初の論戦"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "url": "/2026/12/01/a02fde/",
+   "headlines": [
+    "町長、船停止で農漁協説明を要請"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-12-01",
+  "people": 6500,
+  "people_diff": 5,
+  "households": 4031,
+  "households_diff": 3,
+  "url": "https://www.town.hachijo.tokyo.jp/"
+ },
+ "giin": [
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-12-07T07:53:14+09:00",
+   "url": "https://x.com/greenblue8jo/status/2129710785404506595",
+   "what": "表記の訂正",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-12-07",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 表記の訂正</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-12-05T23:05:16+09:00",
+   "url": "https://x.com/norikoba1014/status/2129215533623173185",
+   "what": "ハンドメイドマルシェ",
+   "kind": "地域",
+   "duty": true,
+   "when": "3日前",
+   "day": "2026-12-05",
+   "pt": 2,
+   "medal": "🥈",
+   "hs": "<span class=\"hs ten2\">地域 ハンドメイドマルシェ</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-12-03T22:49:07+09:00",
+   "url": "https://x.com/ito_man1223/status/2128486694446133323",
+   "what": "初の定例会の予告",
+   "kind": "活動",
+   "duty": true,
+   "when": "5日前",
+   "day": "2026-12-03",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">活動 初の定例会の予告</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-12-03T15:35:32+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2128377578528653664",
+   "what": "八丈高校へのお祝い",
+   "kind": "話題",
+   "duty": false,
+   "when": "5日前",
+   "day": "2026-12-03",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 八丈高校へのお祝い</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "11月26日",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年12月8日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "3",
+   "rn": "雨 39.4mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年12月8日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "24",
+   "lo": "20",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "12月の最高気温、73年ぶり更新",
+   "body": [
+    "八丈島で7日、最高気温24.9度を観測した。1953年12月19日の24.6度を73年ぶりに上回り、1906年の統計開始以来、12月として最も高い気温となった。八丈島空港にある八重見ヶ原の観測点では25.3度を記録し、2003年の統計開始以来、12月で初めての夏日（最高気温25度以上）となった。",
+    "気象庁によると、八丈島では10時50分、八重見ヶ原では10時42分に最高気温を観測した。八丈島の12月の最高気温は、今回の記録に次いで1953年の24.6度、1952年の23.7度、2023年の23.2度となっている。八重見ヶ原の従来の記録は2023年12月16日の23.9度で、今回はこれを1.4度上回った。",
+    "八丈島では12月に入ってから暖かい日が続いている。1日から7日までの最高気温はすべて20度以上で、6日も22.8度と12月の観測史上5位タイを記録した。12月の日最高気温の平年値は15.6度で、7日の最高気温はこれを9.3度上回った。",
+    "一日を通して気温が高く、6日と7日の日最低気温はいずれも19.6度だった。従来の記録だった1993年12月3日と2018年12月4日の19.3度を上回り、12月の日最低気温として観測史上最も高い値となった。12月の日最低気温の平年値は9.9度で、両日ともこれを9.7度上回った。",
+    "全国でも季節外れの暖かさとなり、7日は46地点で12月の最高気温の記録を更新するか、過去の最高値に並んだ。鹿児島県奄美市の名瀬では29.2度を観測した。気象庁の観測値は速報値で、今後修正されることがある。",
+    "八丈島では7日午後から気温が下がり、15時には20.2度となった。夜には雨が強まり、1日の降水量は9ミリだった。東海汽船は現地の港湾状況が悪いとして、7日夜に竹芝を出発し、8日朝に八丈島に到着する予定だった橘丸の便を欠航とした。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "ダイビングスズミ",
+     "url": "https://x.com/dbsuzumi/status/2129941495012819075"
+    },
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2129769892350210088"
+    },
+    {
+     "label": "気象庁 八丈島 12月の観測史上1〜10位の値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?prec_no=44&block_no=47678&year=&month=12&day=&view="
+    },
+    {
+     "label": "気象庁 毎日の観測史上1位の値 更新状況",
+     "url": "https://www.data.jma.go.jp/stats/data/mdrr/rank_update/d1207.html"
+    },
+    {
+     "label": "気象庁 八丈島 2026年12月の日ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=12&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 12月7日の1時間ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=12&day=7&view="
+    },
+    {
+     "label": "気象庁 八丈島 2026年11月の日ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=11&day=&view="
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261208-733",
+   "id": "79c95c",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/79c95c.jpg?v=9b881a",
+    "og": "/img/kiji/79c95c-og.jpg?v=9b881a",
+    "s": "/img/kiji/79c95c-s.jpg?v=9b881a",
+    "m": "/img/kiji/79c95c-m.jpg?v=9b881a",
+    "caption": "八丈島の海",
+    "credit": "",
+    "file": "ac/26111712.jpg"
+   },
+   "edited": "2026-12-08T06:20:23+09:00"
+  },
   {
    "headline": "24時間太鼓、復興拠点で12日から",
    "body": [
@@ -440,200 +629,5 @@
     "file": "commons/Hachijojima_airport2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-12-08",
-   "end": null,
-   "text": "服部屋敷の樫立踊り・八丈太鼓",
-   "url": "https://x.com/hattoriyashiki/status/2129863495357440070"
-  },
-  {
-   "date": "2026-12-12",
-   "end": "2026-12-13",
-   "text": "第17回24時間チャレンジ八丈太鼓",
-   "url": "https://x.com/8jyo_ukita/status/2098779543649841173"
-  },
-  {
-   "date": "2026-12-13",
-   "end": null,
-   "text": "第5回八丈方言大会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901-03/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "ただいまを言う相手",
-  "body": [
-   "「帰る場所」と聞いて思い浮かべるのは家だろうか、それとも誰かの隣だろうか。恋愛の物語に親しんだ人ほど、帰る先を「まだ会っていない一人」に託したくなるのかもしれない。",
-   "友人の指輪を見て「おめでとう」と言う。その同じ人が、帰宅してから[取り残されたような寂しさ](https://note.com/not4u/n/nf931f0792058)を感じることもある。人の幸せを喜ぶ気持ちと、自分の暮らしへの不安は、互いを打ち消すわけではない。祝福した言葉が嘘だったことにもならない。",
-   "生活は、物語の最終回のあとも続く。皿を洗い、洗濯物を干し、誰かの帰宅を待つ夜もあれば、一人で灯りをつける夜もある。どちらかに優劣をつける必要はない。恋人や家族の存在だけを居場所の証明にすると、それがない時間の自分が行方不明になってしまう。玄関の鍵を自分で開け、靴を脱ぎ、いつもの椅子に座る時間も、確かな帰宅の一部だ。",
-   "「ただいま」を声に出す相手がいない日でも、帰ってきた人は確かにいる。玄関に立っている、自分自身である。"
-  ]
- },
- "kyoku": {
-  "artist": "踊ってばかりの国",
-  "title": "ghost",
-  "text": "有馬和樹らのバンドとは別の、踊ってばかりの国が鳴らす「ghost」。消えそうなものを歌っているのに、演奏する人の体温がしっかり残っています。幽霊という言葉から怖い話を想像するより、そこにいるのに誰にも見えていない人のことを思います。声が音の中へ薄れていく時にも、確かに誰かが歌っている。その矛盾を、きれいに解決しないまま聴いていたいのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/ee/70/b2/ee70b273-f05c-9a68-82a5-ac2193d0319c/4522197132204.jpg/300x300bb.jpg",
-   "album": "光の中に",
-   "url": "https://music.apple.com/jp/album/ghost/1458496431?i=1458496433&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-12-07",
-   "url": "/2026/12/07/8f0104/",
-   "headlines": [
-    "自衛隊の空港利用、年内合意目指す"
-   ]
-  },
-  {
-   "date": "2026-12-06",
-   "url": "/2026/12/06/4096f8/",
-   "headlines": [
-    "八高野球映画、8日に新宿で上映"
-   ]
-  },
-  {
-   "date": "2026-12-05",
-   "url": "/2026/12/05/6029d0/",
-   "headlines": [
-    "東海汽船、代替輸送の結果を報告"
-   ]
-  },
-  {
-   "date": "2026-12-04",
-   "url": "/2026/12/04/635ff0/",
-   "headlines": [
-    "八丈町、島しょ部で人口最多"
-   ]
-  },
-  {
-   "date": "2026-12-03",
-   "url": "/2026/12/03/c3eb2a/",
-   "headlines": [
-    "八丈沖の洋上風力、なお準備段階"
-   ]
-  },
-  {
-   "date": "2026-12-02",
-   "url": "/2026/12/02/cbaaac/",
-   "headlines": [
-    "町議会、改選後初の論戦"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "url": "/2026/12/01/a02fde/",
-   "headlines": [
-    "町長、船停止で農漁協説明を要請"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-12-01",
-  "people": 6500,
-  "people_diff": 5,
-  "households": 4031,
-  "households_diff": 3,
-  "url": "https://www.town.hachijo.tokyo.jp/"
- },
- "giin": [
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-12-07T07:53:14+09:00",
-   "url": "https://x.com/greenblue8jo/status/2129710785404506595",
-   "what": "表記の訂正",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-12-07",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 表記の訂正</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-12-05T23:05:16+09:00",
-   "url": "https://x.com/norikoba1014/status/2129215533623173185",
-   "what": "ハンドメイドマルシェ",
-   "kind": "地域",
-   "duty": true,
-   "when": "3日前",
-   "day": "2026-12-05",
-   "pt": 2,
-   "medal": "🥈",
-   "hs": "<span class=\"hs ten2\">地域 ハンドメイドマルシェ</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-12-03T22:49:07+09:00",
-   "url": "https://x.com/ito_man1223/status/2128486694446133323",
-   "what": "初の定例会の予告",
-   "kind": "活動",
-   "duty": true,
-   "when": "5日前",
-   "day": "2026-12-03",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">活動 初の定例会の予告</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-12-03T15:35:32+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2128377578528653664",
-   "what": "八丈高校へのお祝い",
-   "kind": "話題",
-   "duty": false,
-   "when": "5日前",
-   "day": "2026-12-03",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 八丈高校へのお祝い</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-26T21:09:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2125924816679002479",
-   "what": "ゲートキーパーの会講演",
-   "kind": "地域",
-   "duty": true,
-   "when": "11月26日",
-   "day": "2026-11-26",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年12月8日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "21",
-   "lo": "3",
-   "rn": "雨 39.4mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年12月8日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "24",
-   "lo": "20",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
- },
- "chrome": "9652066a95ed"
+ ]
 }

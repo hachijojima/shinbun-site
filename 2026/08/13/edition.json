@@ -61,106 +61,215 @@
   "url": "https://x.com/ANA_flight_info/status/2087460329034826062",
   "at": "2026-08-12T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "ムロアジ漁 8月に始まる",
-  "body": [
-   "島のムロアジ漁が8月に始まった。東京都八丈支庁の「八丈島水産だより」8月号が伝えた。同号は海のルールとマナーのほか、八丈島漁業協同組合女性部が島外の学校給食向けに作ったキハダマグロのミンチを、温度を記録しながら運んでいることも載せている。",
-   "ムロアジは、島では主にくさやの原料になる。漁は長い竹を使う棒受け網漁で行う。棒受け網漁は、群れを船の周りに寄せて網ですくい上げる漁だ。8月号によると、例年8月の初めは体長20センチほどの小型の魚が中心になる。昨年度は30センチを超える魚が漁期の前半から揚がっていた。",
-   "漁が始まる前の6月と7月は、昨年度に好調だったキンメダイの水揚げが伸びなかった。ハマダイは好調だった。漁師は漁場と魚種を考えて操業していると同号は説明している。",
-   "キハダミンチは、島の近海で獲れたキハダマグロをさばいてミンチにし、真空パックで冷凍したもの。支庁が6月号で新商品として紹介した。協同組合関東給食会と組んで、島外の学校給食に売り込む。女性部は2005年度から、ムロアジやトビウオ、メダイをミンチや切り身にして都内の学校給食に届けてきた。キハダミンチはこの取り組みに加わる新しい品目になる。",
-   "8月号は「安心・安全な商品を！」の運送編として、島から送るまでの流れを載せた。商品は冷凍コンテナに入れ、船とトラックで運ぶ。運ぶ間は、温度を自動で記録する機器「データロガー」を商品と一緒に積み、内地の倉庫に着くまでの温度を管理する。前の7月号では、温度測定や簡易検査の様子を伝えていた。"
-  ],
-  "added": [
-   {
-    "fact": "例年8月初めは体長20センチ程度の小型魚が中心で、昨年度は30センチを超える魚が前半から漁獲されていた（2026年8月号）",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
-   },
-   {
-    "fact": "6・7月は昨年度好調だったキンメダイの水揚げが伸び悩み、ハマダイが好調だった。漁師は漁場や魚種を考えて操業している（2026年8月号）",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
-   },
-   {
-    "fact": "キハダミンチは冷凍コンテナに入れて船とトラックで運び、データロガーを商品と一緒に運んで内地の倉庫までの温度を管理する。協同組合関東給食会と連携（2026年8月号「安心・安全な商品を!運送編」）",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
-   },
-   {
-    "fact": "キハダミンチは近海で獲れたキハダマグロをさばいてミンチにし、真空パックで冷凍した島外の学校給食向けの新商品（2026年6月号）",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_6"
-   },
-   {
-    "fact": "漁協女性部が加工した品は関東給食会と連携して販売していく予定（2026年5月号）",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
-   },
-   {
-    "fact": "7月号の「安心・安全な商品を!」で温度測定・簡易検査の様子を掲載",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_7"
-   },
-   {
-    "fact": "女性部はムロアジ・トビウオ・メダイをミンチや切り身に加工して都内の学校給食に届けており、平成17年度（2005年度）から続いている",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/office-introduction/shigoto_suisan.html"
-   },
-   {
-    "fact": "ムロアジ漁は長い竹を使った棒受け網漁で行う",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4775_suisan2020_08"
-   },
-   {
-    "fact": "八丈ではムロアジは主にくさやの原料になる。棒受け網漁は群れを船の周りに寄せ、網で群れごとすくい上げる",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2025_9"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "東京都",
-    "url": "https://x.com/ogasawarashicho/status/2087441129302020470"
-   },
-   {
-    "label": "八丈島水産だより 2026年8月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
-   },
-   {
-    "label": "八丈島水産だより 2026年7月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_7"
-   },
-   {
-    "label": "八丈島水産だより 2026年6月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_6"
-   },
-   {
-    "label": "八丈島水産だより 2026年5月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
-   },
-   {
-    "label": "八丈島水産だより 2025年9月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2025_9"
-   },
-   {
-    "label": "八丈島水産だより 2020年8月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4775_suisan2020_08"
-   },
-   {
-    "label": "東京都八丈支庁 水産の仕事",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/office-introduction/shigoto_suisan.html"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20260813-49",
-  "id": "a808e6",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/a808e6.jpg?v=a13202",
-   "og": "/img/kiji/a808e6-og.jpg?v=a13202",
-   "s": "/img/kiji/a808e6-s.jpg?v=a13202",
-   "m": "/img/kiji/a808e6-m.jpg?v=a13202",
-   "caption": "むろあじ アジ 魚 群れ 水族館 群衆",
-   "credit": "",
-   "file": "ac/32276103.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-13",
+   "end": "2026-08-15",
+   "text": "各地区の盆踊り(日程は地区ごと)",
+   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
+  },
+  {
+   "date": "2026-08-17",
+   "end": "2026-08-21",
+   "text": "全国離島交流中学生野球大会 八丈島選抜出場",
+   "url": "https://x.com/hachijomachi/status/2085558854709108889"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "SPECIAL OTHERS",
+  "title": "PB",
+  "text": "楽器同士がどこで話を受け渡すのかを聴くと面白い。ギターが短い旋律を置き、別の楽器が違う角度からそれを受け取る。誰か一人だけが主役を続けるのではなく、合奏全体が少しずつ前へ動く。言葉のない曲だからこそ、いつ音を引き、いつ相手へ場所を譲るかという選択がはっきり伝わってきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/2b/ba/0d/mzi.wgircenr.jpg/300x300bb.jpg",
+   "album": "PB",
+   "url": "https://music.apple.com/jp/album/pb/308000501?i=308000503&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-12",
+   "url": "/2026/08/12/c844cb/",
+   "headlines": [
+    "青ヶ島への船、10日間出ず"
+   ]
+  },
+  {
+   "date": "2026-08-11",
+   "url": "/2026/08/11/a5c8cd/",
+   "headlines": [
+    "宵酔処らいす 31日で閉店"
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "url": "/2026/08/10/1cf9e0/",
+   "headlines": [
+    "あしたば加工工場、来夏の復活へ"
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "url": "/2026/08/09/182816/",
+   "headlines": [
+    "花の会の介護人手調査 秋に公表"
+   ]
+  },
+  {
+   "date": "2026-08-08",
+   "url": "/2026/08/08/966f26/",
+   "headlines": [
+    "花火大会ステージに八丈太鼓"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "url": "/2026/08/07/82c395/",
+   "headlines": [
+    "支庁の仕事探る展示、きょうから"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "url": "/2026/08/06/f1efca/",
+   "headlines": [
+    "ミス八丈島、新名称を募集へ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月13日(金)",
+   "pic": "",
+   "hi": "31",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月13日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ムロアジ漁 8月に始まる",
+   "body": [
+    "島のムロアジ漁が8月に始まった。東京都八丈支庁の「八丈島水産だより」8月号が伝えた。同号は海のルールとマナーのほか、八丈島漁業協同組合女性部が島外の学校給食向けに作ったキハダマグロのミンチを、温度を記録しながら運んでいることも載せている。",
+    "ムロアジは、島では主にくさやの原料になる。漁は長い竹を使う棒受け網漁で行う。棒受け網漁は、群れを船の周りに寄せて網ですくい上げる漁だ。8月号によると、例年8月の初めは体長20センチほどの小型の魚が中心になる。昨年度は30センチを超える魚が漁期の前半から揚がっていた。",
+    "漁が始まる前の6月と7月は、昨年度に好調だったキンメダイの水揚げが伸びなかった。ハマダイは好調だった。漁師は漁場と魚種を考えて操業していると同号は説明している。",
+    "キハダミンチは、島の近海で獲れたキハダマグロをさばいてミンチにし、真空パックで冷凍したもの。支庁が6月号で新商品として紹介した。協同組合関東給食会と組んで、島外の学校給食に売り込む。女性部は2005年度から、ムロアジやトビウオ、メダイをミンチや切り身にして都内の学校給食に届けてきた。キハダミンチはこの取り組みに加わる新しい品目になる。",
+    "8月号は「安心・安全な商品を！」の運送編として、島から送るまでの流れを載せた。商品は冷凍コンテナに入れ、船とトラックで運ぶ。運ぶ間は、温度を自動で記録する機器「データロガー」を商品と一緒に積み、内地の倉庫に着くまでの温度を管理する。前の7月号では、温度測定や簡易検査の様子を伝えていた。"
+   ],
+   "added": [
+    {
+     "fact": "例年8月初めは体長20センチ程度の小型魚が中心で、昨年度は30センチを超える魚が前半から漁獲されていた（2026年8月号）",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
+    },
+    {
+     "fact": "6・7月は昨年度好調だったキンメダイの水揚げが伸び悩み、ハマダイが好調だった。漁師は漁場や魚種を考えて操業している（2026年8月号）",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
+    },
+    {
+     "fact": "キハダミンチは冷凍コンテナに入れて船とトラックで運び、データロガーを商品と一緒に運んで内地の倉庫までの温度を管理する。協同組合関東給食会と連携（2026年8月号「安心・安全な商品を!運送編」）",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
+    },
+    {
+     "fact": "キハダミンチは近海で獲れたキハダマグロをさばいてミンチにし、真空パックで冷凍した島外の学校給食向けの新商品（2026年6月号）",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_6"
+    },
+    {
+     "fact": "漁協女性部が加工した品は関東給食会と連携して販売していく予定（2026年5月号）",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
+    },
+    {
+     "fact": "7月号の「安心・安全な商品を!」で温度測定・簡易検査の様子を掲載",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_7"
+    },
+    {
+     "fact": "女性部はムロアジ・トビウオ・メダイをミンチや切り身に加工して都内の学校給食に届けており、平成17年度（2005年度）から続いている",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/office-introduction/shigoto_suisan.html"
+    },
+    {
+     "fact": "ムロアジ漁は長い竹を使った棒受け網漁で行う",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4775_suisan2020_08"
+    },
+    {
+     "fact": "八丈ではムロアジは主にくさやの原料になる。棒受け網漁は群れを船の周りに寄せ、網で群れごとすくい上げる",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2025_9"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "東京都",
+     "url": "https://x.com/ogasawarashicho/status/2087441129302020470"
+    },
+    {
+     "label": "八丈島水産だより 2026年8月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_8"
+    },
+    {
+     "label": "八丈島水産だより 2026年7月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_7"
+    },
+    {
+     "label": "八丈島水産だより 2026年6月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_6"
+    },
+    {
+     "label": "八丈島水産だより 2026年5月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
+    },
+    {
+     "label": "八丈島水産だより 2025年9月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2025_9"
+    },
+    {
+     "label": "八丈島水産だより 2020年8月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/4775_suisan2020_08"
+    },
+    {
+     "label": "東京都八丈支庁 水産の仕事",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/g/office-introduction/shigoto_suisan.html"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260813-49",
+   "id": "a808e6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a808e6.jpg?v=a13202",
+    "og": "/img/kiji/a808e6-og.jpg?v=a13202",
+    "s": "/img/kiji/a808e6-s.jpg?v=a13202",
+    "m": "/img/kiji/a808e6-m.jpg?v=a13202",
+    "caption": "むろあじ アジ 魚 群れ 水族館 群衆",
+    "credit": "",
+    "file": "ac/32276103.jpg"
+   }
+  },
   {
    "headline": "青ヶ島へ13日に臨時便",
    "body": [
@@ -459,120 +568,5 @@
     "file": "ac/28066003.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-13",
-   "end": "2026-08-15",
-   "text": "各地区の盆踊り(日程は地区ごと)",
-   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
-  },
-  {
-   "date": "2026-08-17",
-   "end": "2026-08-21",
-   "text": "全国離島交流中学生野球大会 八丈島選抜出場",
-   "url": "https://x.com/hachijomachi/status/2085558854709108889"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "SPECIAL OTHERS",
-  "title": "PB",
-  "text": "楽器同士がどこで話を受け渡すのかを聴くと面白い。ギターが短い旋律を置き、別の楽器が違う角度からそれを受け取る。誰か一人だけが主役を続けるのではなく、合奏全体が少しずつ前へ動く。言葉のない曲だからこそ、いつ音を引き、いつ相手へ場所を譲るかという選択がはっきり伝わってきます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/2b/ba/0d/mzi.wgircenr.jpg/300x300bb.jpg",
-   "album": "PB",
-   "url": "https://music.apple.com/jp/album/pb/308000501?i=308000503&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-12",
-   "url": "/2026/08/12/c844cb/",
-   "headlines": [
-    "青ヶ島への船、10日間出ず"
-   ]
-  },
-  {
-   "date": "2026-08-11",
-   "url": "/2026/08/11/a5c8cd/",
-   "headlines": [
-    "宵酔処らいす 31日で閉店"
-   ]
-  },
-  {
-   "date": "2026-08-10",
-   "url": "/2026/08/10/1cf9e0/",
-   "headlines": [
-    "あしたば加工工場、来夏の復活へ"
-   ]
-  },
-  {
-   "date": "2026-08-09",
-   "url": "/2026/08/09/182816/",
-   "headlines": [
-    "花の会の介護人手調査 秋に公表"
-   ]
-  },
-  {
-   "date": "2026-08-08",
-   "url": "/2026/08/08/966f26/",
-   "headlines": [
-    "花火大会ステージに八丈太鼓"
-   ]
-  },
-  {
-   "date": "2026-08-07",
-   "url": "/2026/08/07/82c395/",
-   "headlines": [
-    "支庁の仕事探る展示、きょうから"
-   ]
-  },
-  {
-   "date": "2026-08-06",
-   "url": "/2026/08/06/f1efca/",
-   "headlines": [
-    "ミス八丈島、新名称を募集へ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月13日(金)",
-   "pic": "",
-   "hi": "31",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月13日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

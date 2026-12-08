@@ -61,46 +61,161 @@
   "url": "https://x.com/ANA_flight_info/status/2097244801515077929",
   "at": "2026-09-08T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "八丈富士 全面通行止めに",
-  "body": [
-   "八丈島観光協会によると、八丈富士で大雨により土砂が流出し、8日昼前の時点で麓付近から徒歩も車両も全面通行止めになっている。",
-   "気象庁の災害時気象資料は、6日6時40分に八丈町付近で1時間に約110ミリの猛烈な雨を解析したと記している。気象庁によると、八丈島の8日の降水量は2ミリ、最高気温は30.3度、最低気温は25.4度だった。",
-   "八丈富士では2025年12月25日から、富士牧場線（鉢巻道路）の一部区間が土砂流出のため通行止めになった。同協会によると、26日午後に土砂の撤去作業が終わり、通行止めは解除された。"
-  ],
-  "figure": {
-   "type": "place",
-   "name": "八丈富士"
+ "agenda": [
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の意見発表会",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
   },
-  "sources": [
-   {
-    "label": "八丈島観光協会",
-    "url": "https://x.com/Go_Hachijo_JP/status/2097156946432545171"
-   },
-   {
-    "label": "東京管区気象台「2026年9月6日の大雨に関する気象速報」",
-    "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260906_sokuhou.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260907-28",
-  "followup": true,
-  "id": "58a1bd",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/58a1bd.jpg?v=8fe167",
-   "og": "/img/kiji/58a1bd-og.jpg?v=8fe167",
-   "s": "/img/kiji/58a1bd-s.jpg?v=8fe167",
-   "m": "/img/kiji/58a1bd-m.jpg?v=8fe167",
-   "caption": "東京都・八丈町 冬の八丈富士の風景",
-   "credit": "",
-   "file": "ac/29272136.jpg"
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中学校の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
+  },
+  {
+   "date": "2026-09-14",
+   "end": "2027-01-11",
+   "text": "AIデマンドタクシーの実証事業",
+   "url": "https://x.com/hachijodemand"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "OOIOO",
+  "title": "Umo",
+  "text": "声と打楽器が呼び合ううち、見知らぬ集団のリズムが生まれます。整った歌の形を先に決めず、鳴った音に次の音が応える。民族音楽やロックのどれか一つへ分類するより、音そのものの自由な動きを楽しみたい。自分の内側にあった拍が、不意に呼び覚まされます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/9a/ea/mzi.uhaamxmd.jpg/300x300bb.jpg",
+   "album": "OOEYヨOO-EYヨREMIX - EP",
+   "url": "https://music.apple.com/jp/album/umo/208084789?i=208085154&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "url": "/2026/09/07/274a18/",
+   "headlines": [
+    "八丈島で359.5ミリ 避難指示"
+   ]
+  },
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "url": "/2026/09/05/60bccb/",
+   "headlines": [
+    "移住ガイド刷新、島の全学校紹介"
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "url": "/2026/09/04/e6f428/",
+   "headlines": [
+    "しまぽ通貨 第2期は23日に"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "url": "/2026/09/03/786be3/",
+   "headlines": [
+    "災害ごみ処理、完了を28年3月に"
+   ]
+  },
+  {
+   "date": "2026-09-02",
+   "url": "/2026/09/02/5ec605/",
+   "headlines": [
+    "八丈高の八高祭、6日公開"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月9日(木)",
+   "pic": "",
+   "hi": "30",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月9日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "29",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈富士 全面通行止めに",
+   "body": [
+    "八丈島観光協会によると、八丈富士で大雨により土砂が流出し、8日昼前の時点で麓付近から徒歩も車両も全面通行止めになっている。",
+    "気象庁の災害時気象資料は、6日6時40分に八丈町付近で1時間に約110ミリの猛烈な雨を解析したと記している。気象庁によると、八丈島の8日の降水量は2ミリ、最高気温は30.3度、最低気温は25.4度だった。",
+    "八丈富士では2025年12月25日から、富士牧場線（鉢巻道路）の一部区間が土砂流出のため通行止めになった。同協会によると、26日午後に土砂の撤去作業が終わり、通行止めは解除された。"
+   ],
+   "figure": {
+    "type": "place",
+    "name": "八丈富士"
+   },
+   "sources": [
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2097156946432545171"
+    },
+    {
+     "label": "東京管区気象台「2026年9月6日の大雨に関する気象速報」",
+     "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260906_sokuhou.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260907-28",
+   "followup": true,
+   "id": "58a1bd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/58a1bd.jpg?v=8fe167",
+    "og": "/img/kiji/58a1bd-og.jpg?v=8fe167",
+    "s": "/img/kiji/58a1bd-s.jpg?v=8fe167",
+    "m": "/img/kiji/58a1bd-m.jpg?v=8fe167",
+    "caption": "東京都・八丈町 冬の八丈富士の風景",
+    "credit": "",
+    "file": "ac/29272136.jpg"
+   }
+  },
   {
    "headline": "よけごん名乗る営業電話に注意",
    "body": [
@@ -224,126 +339,5 @@
     "file": "ac/25110005.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の意見発表会",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中学校の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
-  },
-  {
-   "date": "2026-09-14",
-   "end": "2027-01-11",
-   "text": "AIデマンドタクシーの実証事業",
-   "url": "https://x.com/hachijodemand"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "OOIOO",
-  "title": "Umo",
-  "text": "声と打楽器が呼び合ううち、見知らぬ集団のリズムが生まれます。整った歌の形を先に決めず、鳴った音に次の音が応える。民族音楽やロックのどれか一つへ分類するより、音そのものの自由な動きを楽しみたい。自分の内側にあった拍が、不意に呼び覚まされます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/c3/9a/ea/mzi.uhaamxmd.jpg/300x300bb.jpg",
-   "album": "OOEYヨOO-EYヨREMIX - EP",
-   "url": "https://music.apple.com/jp/album/umo/208084789?i=208085154&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "url": "/2026/09/07/274a18/",
-   "headlines": [
-    "八丈島で359.5ミリ 避難指示"
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "url": "/2026/09/05/60bccb/",
-   "headlines": [
-    "八丈島移住ガイドブック刷新"
-   ]
-  },
-  {
-   "date": "2026-09-04",
-   "url": "/2026/09/04/e6f428/",
-   "headlines": [
-    "しまぽ通貨 第2期は23日に"
-   ]
-  },
-  {
-   "date": "2026-09-03",
-   "url": "/2026/09/03/786be3/",
-   "headlines": [
-    "災害ごみ処理、完了を28年3月に"
-   ]
-  },
-  {
-   "date": "2026-09-02",
-   "url": "/2026/09/02/5ec605/",
-   "headlines": [
-    "八丈高の八高祭、6日公開"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月9日(木)",
-   "pic": "",
-   "hi": "30",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月9日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "29",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

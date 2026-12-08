@@ -61,47 +61,162 @@
   "url": "https://x.com/ANA_flight_info/status/2099422909274231057",
   "at": "2026-09-14T18:00:01+09:00"
  },
- "number": null,
- "top": {
-  "headline": "AIデマンドタクシー実証運行開始",
-  "body": [
-   "八丈島で14日、AIデマンドタクシーの実証運行が始まった。事前予約に応じてAIが配車する乗り合い型で、島内外を問わず利用できる。通常は8時45分から18時までだが、27日までは20時まで夜間運行する。",
-   "今年度は、島内110か所の目的地まで自宅付近から直接移動でき、乗降ポイント以外でも実証エリア内なら乗り降りできる仕組み。予約はWebと電話で受け付ける。料金は島民パスの有無や年齢、地区をまたぐ回数などで変わる。",
-   "八丈島では2025年度にもAIデマンドタクシーを実証し、3,708人が利用した。東京都によると、アンケートでは社会実装を望む声が多かった。八丈町は地域公共交通計画で、人口減少や高齢化、タクシー減少などを踏まえ、AIデマンドタクシーを将来の交通を支える選択肢の一つに位置付けている。",
-   "今回の実証は2027年1月11日まで。単発の実験ではなく、料金体系や運行体制を含めて継続可能な仕組みにできるかを確かめる段階に入った。"
-  ],
-  "sources": [
-   {
-    "label": "八丈島デマンドタクシー",
-    "url": "https://x.com/hachijodemand/status/2099313402078453858"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/kurashi/koutsu/smartmobility/"
-   },
-   {
-    "label": "東京都",
-    "url": "https://shintosei.metro.tokyo.lg.jp/2025_lp02/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260901-4",
-  "followup": true,
-  "id": "0adfb7",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/0adfb7.jpg?v=bd4257",
-   "og": "/img/kiji/0adfb7-og.jpg?v=bd4257",
-   "s": "/img/kiji/0adfb7-s.jpg?v=bd4257",
-   "m": "/img/kiji/0adfb7-m.jpg?v=bd4257",
-   "caption": "町営バスのバス停",
-   "credit": "",
-   "file": "own/busutei-2.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "八丈島空港 空の日イベント",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "ANAキッズマーシャリング体験",
+   "url": "https://x.com/HAT_info_8jo/status/2097935935698780499"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Sufjan Stevens",
+  "title": "Casimir Pulaski Day",
+  "text": "小さなギターの音と、息に近い声が病室の記憶を運びます。Sufjan Stevensの「Casimir Pulaski Day」では、日々の出来事に祈りの言葉が重なっていく。信じるものがあっても、悲しみに理由が見つかるとは限りません。答えが出なくても、思い出すことだけは続いてしまう。伴奏を大きくしないからこそ、その行き場のなさが長く耳に残ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/9e/a3/479ea382-2686-3ea9-3def-d67d81fb2ee3/mzi.lhtprasx.jpg/300x300bb.jpg",
+   "album": "Illinois",
+   "url": "https://music.apple.com/us/album/casimir-pulaski-day/328074546?i=328074589&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月15日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "30",
+   "lo": "23",
+   "rn": "雨 4.8mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月15日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "23",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "AIデマンドタクシー実証運行開始",
+   "body": [
+    "八丈島で14日、AIデマンドタクシーの実証運行が始まった。事前予約に応じてAIが配車する乗り合い型で、島内外を問わず利用できる。通常は8時45分から18時までだが、27日までは20時まで夜間運行する。",
+    "今年度は、島内110か所の目的地まで自宅付近から直接移動でき、乗降ポイント以外でも実証エリア内なら乗り降りできる仕組み。予約はWebと電話で受け付ける。料金は島民パスの有無や年齢、地区をまたぐ回数などで変わる。",
+    "八丈島では2025年度にもAIデマンドタクシーを実証し、3,708人が利用した。東京都によると、アンケートでは社会実装を望む声が多かった。八丈町は地域公共交通計画で、人口減少や高齢化、タクシー減少などを踏まえ、AIデマンドタクシーを将来の交通を支える選択肢の一つに位置付けている。",
+    "今回の実証は2027年1月11日まで。単発の実験ではなく、料金体系や運行体制を含めて継続可能な仕組みにできるかを確かめる段階に入った。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島デマンドタクシー",
+     "url": "https://x.com/hachijodemand/status/2099313402078453858"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/koutsu/smartmobility/"
+    },
+    {
+     "label": "東京都",
+     "url": "https://shintosei.metro.tokyo.lg.jp/2025_lp02/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260901-4",
+   "followup": true,
+   "id": "0adfb7",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0adfb7.jpg?v=bd4257",
+    "og": "/img/kiji/0adfb7-og.jpg?v=bd4257",
+    "s": "/img/kiji/0adfb7-s.jpg?v=bd4257",
+    "m": "/img/kiji/0adfb7-m.jpg?v=bd4257",
+    "caption": "町営バスのバス停",
+    "credit": "",
+    "file": "own/busutei-2.jpg"
+   }
+  },
   {
    "headline": "NHK、八丈島から3日間放送",
    "body": [
@@ -268,126 +383,5 @@
     "file": "ac/28400283.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "八丈島空港 空の日イベント",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "ANAキッズマーシャリング体験",
-   "url": "https://x.com/HAT_info_8jo/status/2097935935698780499"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Sufjan Stevens",
-  "title": "Casimir Pulaski Day",
-  "text": "小さなギターの音と、息に近い声が病室の記憶を運びます。Sufjan Stevensの「Casimir Pulaski Day」では、日々の出来事に祈りの言葉が重なっていく。信じるものがあっても、悲しみに理由が見つかるとは限りません。答えが出なくても、思い出すことだけは続いてしまう。伴奏を大きくしないからこそ、その行き場のなさが長く耳に残ります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/47/9e/a3/479ea382-2686-3ea9-3def-d67d81fb2ee3/mzi.lhtprasx.jpg/300x300bb.jpg",
-   "album": "Illinois",
-   "url": "https://music.apple.com/us/album/casimir-pulaski-day/328074546?i=328074589&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月15日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "30",
-   "lo": "23",
-   "rn": "雨 4.8mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月15日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "23",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

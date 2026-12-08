@@ -188,38 +188,257 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "橘丸、修理終え東京へ回航",
+ "agenda": [
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "八丈島の民謡 公開練習会(大賀郷)",
+   "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026"
+  },
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "富士中学校の合唱コンクール",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/n28db719f7a29"
+  },
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "三原小学校の大運動会",
+   "url": "https://mihara-es.8jo.ed.jp/n/nab03fe05249e"
+  },
+  {
+   "date": "2026-11-01",
+   "end": null,
+   "text": "クルーズ客船「三井オーシャンサクラ」寄港",
+   "url": "https://www.mitsuioceancruises.com/"
+  },
+  {
+   "date": "2026-11-01",
+   "end": null,
+   "text": "発酵中フェス",
+   "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/"
+  },
+  {
+   "date": "2026-11-03",
+   "end": null,
+   "text": "小学校の運動会(三根・大賀郷)",
+   "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229"
+  },
+  {
+   "date": "2026-11-06",
+   "end": null,
+   "text": "大賀郷小学校 創立150周年記念講演会",
+   "url": "https://okago-es.8jo.ed.jp/n/nbfccfbeef39d"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "祈りに主語を戻す",
   "body": [
-   "東海汽船株式会社によると、大型客船「橘丸」は28日に広島県尾道市の造船所を出渠し、東京に向けて回航を始めた。26日までに修理と必要な検査を終えていた。",
-   "東海汽船は、29日18時15分頃に東京港へ帰港し、同日22時30分東京発の三宅島・御蔵島・八丈島航路の便から復帰する予定と発表していた。回航中の気象・海象により、帰港予定が変わる場合があるという。",
-   "橘丸は9月28日に竹芝桟橋で、船尾の可変ピッチプロペラから潤滑油漏れが確認された。10月21日に尾道市の造船所に入っていた。"
-  ],
-  "sources": [
-   {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/835173/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261030-14",
-  "followup": true,
-  "id": "4ce2d9",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/4ce2d9.jpg?v=041238",
-   "og": "/img/kiji/4ce2d9-og.jpg?v=041238",
-   "s": "/img/kiji/4ce2d9-s.jpg?v=041238",
-   "m": "/img/kiji/4ce2d9-m.jpg?v=041238",
-   "caption": "竹芝埠頭に浮かぶ東海汽船の橘丸1",
-   "credit": "",
-   "file": "ac/26160871.jpg"
+   "「どうかうまくいきますように」と願う。結果を自分で左右できないとき、そう言いたくなるのは自然だ。一方で、自分が明日何をするかまで祈りの中に預けてしまうと、動き出すきっかけを失うこともある。",
+   "[願いの言葉](https://note.com/kami_numa/n/nd40350885aeb)を「合格しますように」から「勉強を続けます」へ替えてみる。神様の返事が変わると証明できるわけではないが、自分が何をするかははっきりする。祈りと計画は同じものではない。それでも語尾を替えるだけで、明日やることが見えてくる。",
+   "ただ、宣言した人が必ず報われるわけでもない。受験や就職には、自分だけでは決められない条件がある。結果が出なかったことを、祈りや言葉のせいにする必要はない。",
+   "手を合わせてから家へ帰り、机を開く。祈りの時間と、鉛筆を動かす時間。どちらも今日の自分のものとして持っておけばよい。"
+  ]
+ },
+ "kyoku": {
+  "artist": "ZARD",
+  "title": "IN MY ARMS TONIGHT",
+  "text": "坂井泉水の声は、どれほど切実な言葉でも押しつけがましく聞こえません。ZARDのこの曲には、夜の静けさの中でようやく口にできる願いがある。会いたいと伝えるのと、会いに来てほしいと頼むのは、少し違います。後者には、自分の寂しさを相手へ預ける怖さもあるから。きらびやかなサウンドの奥に、その小さなためらいが残ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/78/71/1a7871d7-0594-5bd0-52c1-341e0b570e4b/JBCJ-9019.jpg/300x300bb.jpg",
+   "album": "Golden Best ~15th Anniversary~",
+   "url": "https://music.apple.com/jp/album/in-my-arms-tonight/201477355?i=201477660&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-29",
+   "url": "/2026/10/29/d20c8f/",
+   "headlines": [
+    "東海汽船が改善計画の進捗を報告"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "url": "/2026/10/28/5620a7/",
+   "headlines": [
+    "大賀郷小、150周年特別授業"
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "url": "/2026/10/27/2b621d/",
+   "headlines": [
+    "橘丸、28日出渠を目指す"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "url": "/2026/10/26/08c682/",
+   "headlines": [
+    "ホエールツアー、今季予約開始"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "url": "/2026/10/25/35d678/",
+   "headlines": [
+    "八丈高校、アシタバ料理で銅賞"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "url": "/2026/10/24/024e63/",
+   "headlines": [
+    "歴史民俗資料館がグッドデザイン賞"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "url": "/2026/10/23/41ec0a/",
+   "headlines": [
+    "ミス八丈島、観光大使へ改称"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-29T12:38:14+09:00",
+   "url": "https://x.com/ito_man1223/status/2115649381399490921",
+   "what": "ホテル屋上デッキ移動",
+   "kind": "地域",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-29",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 ホテル屋上デッキ移動</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-10-29T08:50:45+09:00",
+   "url": "https://x.com/greenblue8jo/status/2115592133654806616",
+   "what": "底土海岸の様子",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-29",
+   "pt": 1,
+   "medal": "🥈",
+   "hs": "<span class=\"hs\">話題 底土海岸の様子</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-10-28T19:17:20+09:00",
+   "url": "https://x.com/aomi_asa/status/2115387432032256231",
+   "what": "東海汽船アンケート再掲",
+   "kind": "話題",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-10-28",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 東海汽船アンケート再掲</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-10-27T13:54:59+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
+   "what": "雨水貯留の補助",
+   "kind": "意見",
+   "duty": false,
+   "when": "3日前",
+   "day": "2026-10-27",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-10-26T21:32:55+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
+   "what": "樫立大演芸会実行委員会",
+   "kind": "地域",
+   "duty": true,
+   "when": "4日前",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
+  }
+ ],
+ "chrome": "86813a51f49e",
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月30日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "15",
+   "rn": "雨 1.5mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月30日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "25",
+   "lo": "19",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "articles": [
+  {
+   "headline": "橘丸、修理終え東京へ回航",
+   "body": [
+    "東海汽船株式会社によると、大型客船「橘丸」は28日に広島県尾道市の造船所を出渠し、東京に向けて回航を始めた。26日までに修理と必要な検査を終えていた。",
+    "東海汽船は、29日18時15分頃に東京港へ帰港し、同日22時30分東京発の三宅島・御蔵島・八丈島航路の便から復帰する予定と発表していた。回航中の気象・海象により、帰港予定が変わる場合があるという。",
+    "橘丸は9月28日に竹芝桟橋で、船尾の可変ピッチプロペラから潤滑油漏れが確認された。10月21日に尾道市の造船所に入っていた。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/835173/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261030-14",
+   "followup": true,
+   "id": "4ce2d9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/4ce2d9.jpg?v=041238",
+    "og": "/img/kiji/4ce2d9-og.jpg?v=041238",
+    "s": "/img/kiji/4ce2d9-s.jpg?v=041238",
+    "m": "/img/kiji/4ce2d9-m.jpg?v=041238",
+    "caption": "竹芝埠頭に浮かぶ東海汽船の橘丸1",
+    "credit": "",
+    "file": "ac/26160871.jpg"
+   }
+  },
   {
    "headline": "水道料金、12月請求分から再開",
    "body": [
@@ -344,230 +563,5 @@
     "file": "ac/29362291.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "八丈島の民謡 公開練習会(大賀郷)",
-   "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026"
-  },
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "富士中学校の合唱コンクール",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/n28db719f7a29"
-  },
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "三原小学校の大運動会",
-   "url": "https://mihara-es.8jo.ed.jp/n/nab03fe05249e"
-  },
-  {
-   "date": "2026-11-01",
-   "end": null,
-   "text": "クルーズ客船「三井オーシャンサクラ」寄港",
-   "url": "https://www.mitsuioceancruises.com/"
-  },
-  {
-   "date": "2026-11-01",
-   "end": null,
-   "text": "発酵中フェス",
-   "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/"
-  },
-  {
-   "date": "2026-11-03",
-   "end": null,
-   "text": "小学校の運動会(三根・大賀郷)",
-   "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229"
-  },
-  {
-   "date": "2026-11-06",
-   "end": null,
-   "text": "大賀郷小学校 創立150周年記念講演会",
-   "url": "https://okago-es.8jo.ed.jp/n/nbfccfbeef39d"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "祈りに主語を戻す",
-  "body": [
-   "「どうかうまくいきますように」と願う。結果を自分で左右できないとき、そう言いたくなるのは自然だ。一方で、自分が明日何をするかまで祈りの中に預けてしまうと、動き出すきっかけを失うこともある。",
-   "[願いの言葉](https://note.com/kami_numa/n/nd40350885aeb)を「合格しますように」から「勉強を続けます」へ替えてみる。神様の返事が変わると証明できるわけではないが、自分が何をするかははっきりする。祈りと計画は同じものではない。それでも語尾を替えるだけで、明日やることが見えてくる。",
-   "ただ、宣言した人が必ず報われるわけでもない。受験や就職には、自分だけでは決められない条件がある。結果が出なかったことを、祈りや言葉のせいにする必要はない。",
-   "手を合わせてから家へ帰り、机を開く。祈りの時間と、鉛筆を動かす時間。どちらも今日の自分のものとして持っておけばよい。"
-  ]
- },
- "kyoku": {
-  "artist": "ZARD",
-  "title": "IN MY ARMS TONIGHT",
-  "text": "坂井泉水の声は、どれほど切実な言葉でも押しつけがましく聞こえません。ZARDのこの曲には、夜の静けさの中でようやく口にできる願いがある。会いたいと伝えるのと、会いに来てほしいと頼むのは、少し違います。後者には、自分の寂しさを相手へ預ける怖さもあるから。きらびやかなサウンドの奥に、その小さなためらいが残ります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/78/71/1a7871d7-0594-5bd0-52c1-341e0b570e4b/JBCJ-9019.jpg/300x300bb.jpg",
-   "album": "Golden Best ~15th Anniversary~",
-   "url": "https://music.apple.com/jp/album/in-my-arms-tonight/201477355?i=201477660&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-29",
-   "url": "/2026/10/29/d20c8f/",
-   "headlines": [
-    "東海汽船が改善計画の進捗を報告"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "url": "/2026/10/28/5620a7/",
-   "headlines": [
-    "大賀郷小、150周年特別授業"
-   ]
-  },
-  {
-   "date": "2026-10-27",
-   "url": "/2026/10/27/2b621d/",
-   "headlines": [
-    "橘丸、28日出渠を目指す"
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "url": "/2026/10/26/08c682/",
-   "headlines": [
-    "ホエールツアー、今季予約開始"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "url": "/2026/10/25/35d678/",
-   "headlines": [
-    "八丈高校、アシタバ料理で銅賞"
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "url": "/2026/10/24/024e63/",
-   "headlines": [
-    "資料館がグッドデザイン賞に"
-   ]
-  },
-  {
-   "date": "2026-10-23",
-   "url": "/2026/10/23/41ec0a/",
-   "headlines": [
-    "ミス八丈島、観光大使へ改称"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-29T12:38:14+09:00",
-   "url": "https://x.com/ito_man1223/status/2115649381399490921",
-   "what": "ホテル屋上デッキ移動",
-   "kind": "地域",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-29",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 ホテル屋上デッキ移動</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-29T08:50:45+09:00",
-   "url": "https://x.com/greenblue8jo/status/2115592133654806616",
-   "what": "底土海岸の様子",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-29",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 底土海岸の様子</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-28T19:17:20+09:00",
-   "url": "https://x.com/aomi_asa/status/2115387432032256231",
-   "what": "東海汽船アンケート再掲",
-   "kind": "話題",
-   "duty": false,
-   "when": "2日前",
-   "day": "2026-10-28",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 東海汽船アンケート再掲</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-27T13:54:59+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
-   "what": "雨水貯留の補助",
-   "kind": "意見",
-   "duty": false,
-   "when": "3日前",
-   "day": "2026-10-27",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-10-26T21:32:55+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
-   "what": "樫立大演芸会実行委員会",
-   "kind": "地域",
-   "duty": true,
-   "when": "4日前",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
-  }
- ],
- "chrome": "9652066a95ed",
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月30日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "15",
-   "rn": "雨 1.5mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月30日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "25",
-   "lo": "19",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- }
+ ]
 }

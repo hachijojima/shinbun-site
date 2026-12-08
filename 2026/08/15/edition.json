@@ -61,82 +61,197 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "東海汽船処分、21日に聴聞へ",
-  "body": [
-   "八丈町は14日、東海汽船株式会社の不適切事案に対する町の対応をまとめ、公表した。山下奉也町長は10日、都内のほかの島しょ町村長とともに、国土交通省関東運輸局長と面会した。利島村の村山将人村長によると、運輸局は処分の前に開く聴聞の日を21日と説明した。",
-   "東海汽船の竹芝—八丈島航路は、島の暮らしと物流を支えている。町と町議会が3日に小池百合子知事あてに出した要望書は、この航路に触れている。台風22号・23号からの復旧で災害廃棄物の島外搬出と資材の運搬が増え、海上輸送が逼迫しているという。航路が止まれば暮らしと地域経済に深刻な影響が出るとして、代替輸送の確保などを都に求めた。",
-   "10日の面会には、町長らが東京都島嶼町村会として臨んだ。村山村長によると、処分の現状とこれからの手続きを確かめるためだった。聴聞の通知は7月31日に出ている。運輸局の説明では、東海汽船が改善計画を出し、運輸局がその内容を審査する。審査には1〜2か月かかる見込みだという。村山村長は、9月の連休までの繁忙期は船の運航に大きな変わりはないと受け止めている。ただ、手続きと処分の内容しだいで変わりうるとしている。",
-   "東海汽船は7月31日、国交省が一般旅客定期航路事業の停止処分などに向けた手続きを進めていると発表した。根拠の法律は海上運送法。同社は対象の事案として、船員の酒気帯び乗務、アルコール検査の肩代わり、舷門を閉じないままの運航などを挙げた。外部の専門家による調査委員会も設けた。TOKYO MXによると、小池知事は7日の定例会見で事案を「誠に遺憾」とした。そのうえで、島民生活への影響をできるだけ抑えるよう対応したいと述べた。"
-  ],
-  "added": [
-   {
-    "fact": "町の対応のページに、8月10日に八丈町長がほかの東京都島嶼町村長とともに国土交通省関東運輸局長に面会したとの記載",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
-   },
-   {
-    "fact": "利島村の村山将人村長が10日、東京都島嶼町村会として関東運輸局長と面会。聴聞は8月21日の予定、通知は7月31日、改善計画の確認・審査に1〜2か月を要する見込み、9月連休までは運航に大きな変化はないとの受け止め",
-    "url": "http://toshimashito.jp/blog-entry-550.html"
-   },
-   {
-    "fact": "3日の要望書は八丈町長山下奉也と町議会議長山本忠志の連名で、東京都知事小池百合子あて。台風22号・23号からの復旧で海上輸送が逼迫していると記し、代替輸送の確保などを求めた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
-   },
-   {
-    "fact": "東海汽船の7月31日の発表:酒気帯び乗務、アルコール検査の肩代わり、舷門未閉鎖の状態での運航など。国交省が海上運送法に基づき事業停止処分等に向けた手続中。外部専門家の調査委員会を設置",
-    "url": "https://www.tokaikisen.co.jp/news/803612/"
-   },
-   {
-    "fact": "小池知事が8月7日の定例会見で「誠に遺憾」とし、島民生活への影響を抑えるよう対応すると述べた",
-    "url": "https://s.mxtv.jp/tokyomxplus/mx/article/202608101000/detail/"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2088095128624005462"
-   },
-   {
-    "label": "八丈町 東海汽船株式会社の不適切事案に関する町の対応",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
-   },
-   {
-    "label": "八丈町・八丈町議会 東海汽船株式会社に対する行政処分に関する要望",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
-   },
-   {
-    "label": "利島村長ブログ",
-    "url": "http://toshimashito.jp/blog-entry-550.html"
-   },
-   {
-    "label": "東海汽船 ニュースリリース",
-    "url": "https://www.tokaikisen.co.jp/news/803612/"
-   },
-   {
-    "label": "TOKYO MX+",
-    "url": "https://s.mxtv.jp/tokyomxplus/mx/article/202608101000/detail/"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260802-6",
-  "followup": true,
-  "id": "63a61e",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/63a61e.jpg?v=e49e58",
-   "og": "/img/kiji/63a61e-og.jpg?v=e49e58",
-   "s": "/img/kiji/63a61e-s.jpg?v=e49e58",
-   "m": "/img/kiji/63a61e-m.jpg?v=e49e58",
-   "caption": "竹芝で東海汽船の橘丸とレインボーブリッジ",
-   "credit": "",
-   "file": "ac/26160862.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-17",
+   "end": "2026-08-21",
+   "text": "離島交流中学生野球大会 八丈島選抜出場",
+   "url": "https://x.com/hachijomachi/status/2085558854709108889"
+  },
+  {
+   "date": "2026-08-21",
+   "end": null,
+   "text": "末吉応援ミニコンサート(末吉)",
+   "url": "https://x.com/8jobunka/status/2088060046538416621"
+  },
+  {
+   "date": "2026-08-22",
+   "end": null,
+   "text": "八丈島みんなで海あそび2026",
+   "url": "https://x.com/madoca_Okuyama/status/2077725986909765957"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "佐野元春",
+  "title": "約束の橋",
+  "text": "「約束の橋」で佐野元春が歌うのは、確かな未来の保証ではありません。橋はまだ渡りきっておらず、言葉はその途中にいる人へ届こうとする。大きく開けるメロディーは、迷いを消すためでなく、迷いを抱えたまま歩けるように鳴っています。声を張り上げる場面にも、ひとりの人間のために歌っている親密さが残る。年月が経っても色あせにくい希望の形です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/2f/83/4a2f83d8-2218-3310-4025-cc6d2095c7ce/4517331095125.jpg/300x300bb.jpg",
+   "album": "HAYABUSA JET Ι",
+   "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AE%E6%A9%8B-new-recording/1800127828?i=1800128268&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-14",
+   "url": "/2026/08/14/2f58b9/",
+   "headlines": [
+    "島内出産に医師3人・助産師4人"
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "url": "/2026/08/13/a808e6/",
+   "headlines": [
+    "ムロアジ漁 8月に始まる"
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "url": "/2026/08/12/c844cb/",
+   "headlines": [
+    "青ヶ島への船、10日間出ず"
+   ]
+  },
+  {
+   "date": "2026-08-11",
+   "url": "/2026/08/11/a5c8cd/",
+   "headlines": [
+    "宵酔処らいす 31日で閉店"
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "url": "/2026/08/10/1cf9e0/",
+   "headlines": [
+    "あしたば加工工場、来夏の復活へ"
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "url": "/2026/08/09/182816/",
+   "headlines": [
+    "花の会の介護人手調査 秋に公表"
+   ]
+  },
+  {
+   "date": "2026-08-08",
+   "url": "/2026/08/08/966f26/",
+   "headlines": [
+    "花火大会ステージに八丈太鼓"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月15日(日)",
+   "pic": "",
+   "hi": "32",
+   "lo": "27",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月15日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "30",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船処分、21日に聴聞へ",
+   "body": [
+    "八丈町は14日、東海汽船株式会社の不適切事案に対する町の対応をまとめ、公表した。山下奉也町長は10日、都内のほかの島しょ町村長とともに、国土交通省関東運輸局長と面会した。利島村の村山将人村長によると、運輸局は処分の前に開く聴聞の日を21日と説明した。",
+    "東海汽船の竹芝—八丈島航路は、島の暮らしと物流を支えている。町と町議会が3日に小池百合子知事あてに出した要望書は、この航路に触れている。台風22号・23号からの復旧で災害廃棄物の島外搬出と資材の運搬が増え、海上輸送が逼迫しているという。航路が止まれば暮らしと地域経済に深刻な影響が出るとして、代替輸送の確保などを都に求めた。",
+    "10日の面会には、町長らが東京都島嶼町村会として臨んだ。村山村長によると、処分の現状とこれからの手続きを確かめるためだった。聴聞の通知は7月31日に出ている。運輸局の説明では、東海汽船が改善計画を出し、運輸局がその内容を審査する。審査には1〜2か月かかる見込みだという。村山村長は、9月の連休までの繁忙期は船の運航に大きな変わりはないと受け止めている。ただ、手続きと処分の内容しだいで変わりうるとしている。",
+    "東海汽船は7月31日、国交省が一般旅客定期航路事業の停止処分などに向けた手続きを進めていると発表した。根拠の法律は海上運送法。同社は対象の事案として、船員の酒気帯び乗務、アルコール検査の肩代わり、舷門を閉じないままの運航などを挙げた。外部の専門家による調査委員会も設けた。TOKYO MXによると、小池知事は7日の定例会見で事案を「誠に遺憾」とした。そのうえで、島民生活への影響をできるだけ抑えるよう対応したいと述べた。"
+   ],
+   "added": [
+    {
+     "fact": "町の対応のページに、8月10日に八丈町長がほかの東京都島嶼町村長とともに国土交通省関東運輸局長に面会したとの記載",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
+    },
+    {
+     "fact": "利島村の村山将人村長が10日、東京都島嶼町村会として関東運輸局長と面会。聴聞は8月21日の予定、通知は7月31日、改善計画の確認・審査に1〜2か月を要する見込み、9月連休までは運航に大きな変化はないとの受け止め",
+     "url": "http://toshimashito.jp/blog-entry-550.html"
+    },
+    {
+     "fact": "3日の要望書は八丈町長山下奉也と町議会議長山本忠志の連名で、東京都知事小池百合子あて。台風22号・23号からの復旧で海上輸送が逼迫していると記し、代替輸送の確保などを求めた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
+    },
+    {
+     "fact": "東海汽船の7月31日の発表:酒気帯び乗務、アルコール検査の肩代わり、舷門未閉鎖の状態での運航など。国交省が海上運送法に基づき事業停止処分等に向けた手続中。外部専門家の調査委員会を設置",
+     "url": "https://www.tokaikisen.co.jp/news/803612/"
+    },
+    {
+     "fact": "小池知事が8月7日の定例会見で「誠に遺憾」とし、島民生活への影響を抑えるよう対応すると述べた",
+     "url": "https://s.mxtv.jp/tokyomxplus/mx/article/202608101000/detail/"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2088095128624005462"
+    },
+    {
+     "label": "八丈町 東海汽船株式会社の不適切事案に関する町の対応",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
+    },
+    {
+     "label": "八丈町・八丈町議会 東海汽船株式会社に対する行政処分に関する要望",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/14143049/%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A0%AA%E5%BC%8F%E4%BC%9A%E7%A4%BE%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E8%A1%8C%E6%94%BF%E5%87%A6%E5%88%86%E3%81%AB%E9%96%A2%E3%81%99%E3%82%8B%E8%A6%81%E6%9C%9BV6.pdf"
+    },
+    {
+     "label": "利島村長ブログ",
+     "url": "http://toshimashito.jp/blog-entry-550.html"
+    },
+    {
+     "label": "東海汽船 ニュースリリース",
+     "url": "https://www.tokaikisen.co.jp/news/803612/"
+    },
+    {
+     "label": "TOKYO MX+",
+     "url": "https://s.mxtv.jp/tokyomxplus/mx/article/202608101000/detail/"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260802-6",
+   "followup": true,
+   "id": "63a61e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/63a61e.jpg?v=e49e58",
+    "og": "/img/kiji/63a61e-og.jpg?v=e49e58",
+    "s": "/img/kiji/63a61e-s.jpg?v=e49e58",
+    "m": "/img/kiji/63a61e-m.jpg?v=e49e58",
+    "caption": "竹芝で東海汽船の橘丸とレインボーブリッジ",
+    "credit": "",
+    "file": "ac/26160862.jpg"
+   }
+  },
   {
    "headline": "八丈高校図書館 15・16日開放",
    "body": [
@@ -412,126 +527,5 @@
     "file": "ac/28416570.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-17",
-   "end": "2026-08-21",
-   "text": "離島交流中学生野球大会 八丈島選抜出場",
-   "url": "https://x.com/hachijomachi/status/2085558854709108889"
-  },
-  {
-   "date": "2026-08-21",
-   "end": null,
-   "text": "末吉応援ミニコンサート(末吉)",
-   "url": "https://x.com/8jobunka/status/2088060046538416621"
-  },
-  {
-   "date": "2026-08-22",
-   "end": null,
-   "text": "八丈島みんなで海あそび2026",
-   "url": "https://x.com/madoca_Okuyama/status/2077725986909765957"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "佐野元春",
-  "title": "約束の橋",
-  "text": "「約束の橋」で佐野元春が歌うのは、確かな未来の保証ではありません。橋はまだ渡りきっておらず、言葉はその途中にいる人へ届こうとする。大きく開けるメロディーは、迷いを消すためでなく、迷いを抱えたまま歩けるように鳴っています。声を張り上げる場面にも、ひとりの人間のために歌っている親密さが残る。年月が経っても色あせにくい希望の形です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4a/2f/83/4a2f83d8-2218-3310-4025-cc6d2095c7ce/4517331095125.jpg/300x300bb.jpg",
-   "album": "HAYABUSA JET Ι",
-   "url": "https://music.apple.com/jp/album/%E7%B4%84%E6%9D%9F%E3%81%AE%E6%A9%8B-new-recording/1800127828?i=1800128268&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-14",
-   "url": "/2026/08/14/2f58b9/",
-   "headlines": [
-    "島内出産に医師3人・助産師4人"
-   ]
-  },
-  {
-   "date": "2026-08-13",
-   "url": "/2026/08/13/a808e6/",
-   "headlines": [
-    "ムロアジ漁 8月に始まる"
-   ]
-  },
-  {
-   "date": "2026-08-12",
-   "url": "/2026/08/12/c844cb/",
-   "headlines": [
-    "青ヶ島への船、10日間出ず"
-   ]
-  },
-  {
-   "date": "2026-08-11",
-   "url": "/2026/08/11/a5c8cd/",
-   "headlines": [
-    "宵酔処らいす 31日で閉店"
-   ]
-  },
-  {
-   "date": "2026-08-10",
-   "url": "/2026/08/10/1cf9e0/",
-   "headlines": [
-    "あしたば加工工場、来夏の復活へ"
-   ]
-  },
-  {
-   "date": "2026-08-09",
-   "url": "/2026/08/09/182816/",
-   "headlines": [
-    "花の会の介護人手調査 秋に公表"
-   ]
-  },
-  {
-   "date": "2026-08-08",
-   "url": "/2026/08/08/966f26/",
-   "headlines": [
-    "花火大会ステージに八丈太鼓"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月15日(日)",
-   "pic": "",
-   "hi": "32",
-   "lo": "27",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月15日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "30",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

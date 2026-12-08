@@ -61,70 +61,129 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風6号、3日に伊豆諸島接近の予報",
-  "body": [
-   "気象庁によると、台風6号は2日に奄美地方へ最も近づいた後、進路を北東に変え、3日に暴風域を伴って近畿、東海、関東甲信地方に接近する見込みだ。気象庁が予報区ごとに示す「暴風域に入る確率」は、1日3時時点で伊豆諸島が97%だった。八丈島は31日まで穏やかで、空と海の便も通常どおり運航した。",
-   "ウェザーニューズが気象庁の情報をもとにまとめたところでは、台風6号は1日3時、宮古島の南東約260キロを時速15キロで北北西へ進んでいた。中心気圧は975ヘクトパスカル、最大風速は30メートル、最大瞬間風速は45メートルで、1日夜には「強い」勢力になる予報だ。伊豆諸島が暴風域に入る確率は、5月31日21時時点の96%から1ポイント上がった。この確率は伊豆諸島全体を一つの予報区として示したもので、八丈島だけの数値ではない。",
-   "気象庁は5月31日に台風の見通しを発表し、暴風、高波・高潮、土砂災害、低い土地の浸水、河川の増水や氾濫に警戒するよう呼びかけた。ウェザーニューズは、台風が近づく前から前線の雨が1日に西日本と東日本へ広がり、太平洋側を中心に3日間の雨量が400ミリを超える所もあると予想している。",
-   "島では31日、まだ台風の影響は出ていなかった。気象庁八丈島の観測では、31日の降水量は1ミリ、最大瞬間風速は8.4メートルだった。八丈島観光協会によると、ANA羽田―八丈島線は1〜3便とも運航し、東海汽船の30日夜竹芝発（31日朝八丈島着）の便は9時ごろ底土港に入港した。伊豆諸島開発のくろしお丸も、31日は八重根漁港発の臨時便を運航した。",
-   "ANAは31日15時10分、国内線の運航情報を伝えるXで、台風6号の影響により31日午後から2日にかけて多数の空港を発着する便に影響が出るおそれがあると案内した。案内では個別の空港や便を挙げず、最新の情報はANAの国内線運航情報のページで確認するよう求めている。案内の対象期間は2日までで、台風が東日本に近づく3日は含まれていない。",
-   "八丈町は5月28日、防災行政無線で、南の海上で発生した台風6号が発達しながら北上する予報だとして、今後の気象情報に注意するよう呼びかけていた。"
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-06-01",
-   "end": "2026-06-03",
-   "label": "台風6号の接近予報期間"
+ "agenda": [
+  {
+   "date": "2026-06-06",
+   "end": "2026-06-07",
+   "text": "第47回せたがやふるさと区民まつりに八丈町が参加し、物販を出店",
+   "url": "https://x.com/hachijomachi/status/2060284594856042575"
   },
-  "sources": [
-   {
-    "label": "ANA",
-    "url": "https://x.com/ANA_flight_info/status/2060967007693283737"
-   },
-   {
-    "label": "伊豆諸島開発",
-    "url": "https://x.com/izu_shibaura/status/2060896748168761795"
-   },
-   {
-    "label": "気象庁「台風第6号の今後の見通しについて」",
-    "url": "https://www.jma.go.jp/jma/press/2605/31a/typhoon_yokoku.html"
-   },
-   {
-    "label": "ウェザーニューズ「台風6号 6月1日3時」",
-    "url": "https://weathernews.jp/news/202606/010011/"
-   },
-   {
-    "label": "ウェザーニューズ",
-    "url": "https://weathernews.jp/news/202605/310221/"
-   },
-   {
-    "label": "気象庁 過去の気象データ 八丈島 2026年5月",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=5&day=&view="
-   },
-   {
-    "label": "八丈島観光協会",
-    "url": "https://x.com/go_hachijo_jp/status/2060861379486363659"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260601-1",
-  "id": "65245e",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/65245e.jpg?v=eafee6",
-   "og": "/img/kiji/65245e-og.jpg?v=eafee6",
-   "s": "/img/kiji/65245e-s.jpg?v=eafee6",
-   "m": "/img/kiji/65245e-m.jpg?v=eafee6",
-   "caption": "八丈島 底土港",
-   "credit": "",
-   "file": "ac/34536109.jpg"
+  {
+   "date": "2026-06-07",
+   "end": null,
+   "text": "調布飛行場で「島しょ物産展」を開催（伊豆諸島・小笠原諸島の特産品、新中央航空の機体見学も）",
+   "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Fishmans",
+  "title": "MELODY",
+  "text": "Fishmansのリズムは、急いで次へ進もうとしません。低音がしっかり地面を作り、その上を佐藤伸治の声が気ままに漂う。どこかへ行きたいようで、いまいる場所にもう少しいたいようでもある。レゲエやダブを取り込んだ音が、東京の夜の片隅で独自の時間を刻んでいく。時計と気持ちの速度が合わない日に、ふと聴きたくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/4b/04/c34b0404-268f-05ce-4013-54186ac92814/mzi.gywnuhiz.tif/300x300bb.jpg",
+   "album": "1991-1994 ―singles & more―",
+   "url": "https://music.apple.com/jp/album/melody/307999873?i=307999891&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [],
+ "population": {
+  "as_of": "2026-05-01",
+  "people": 6565,
+  "people_diff": 108,
+  "households": 4066,
+  "households_diff": 76,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf",
+  "ido": {
+   "in": 137,
+   "birth": 1,
+   "out": 23,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月1日(火)",
+   "pic": "",
+   "hi": "21",
+   "lo": "16",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月1日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "26",
+   "lo": "17",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風6号、3日に伊豆諸島接近の予報",
+   "body": [
+    "気象庁によると、台風6号は2日に奄美地方へ最も近づいた後、進路を北東に変え、3日に暴風域を伴って近畿、東海、関東甲信地方に接近する見込みだ。気象庁が予報区ごとに示す「暴風域に入る確率」は、1日3時時点で伊豆諸島が97%だった。八丈島は31日まで穏やかで、空と海の便も通常どおり運航した。",
+    "ウェザーニューズが気象庁の情報をもとにまとめたところでは、台風6号は1日3時、宮古島の南東約260キロを時速15キロで北北西へ進んでいた。中心気圧は975ヘクトパスカル、最大風速は30メートル、最大瞬間風速は45メートルで、1日夜には「強い」勢力になる予報だ。伊豆諸島が暴風域に入る確率は、5月31日21時時点の96%から1ポイント上がった。この確率は伊豆諸島全体を一つの予報区として示したもので、八丈島だけの数値ではない。",
+    "気象庁は5月31日に台風の見通しを発表し、暴風、高波・高潮、土砂災害、低い土地の浸水、河川の増水や氾濫に警戒するよう呼びかけた。ウェザーニューズは、台風が近づく前から前線の雨が1日に西日本と東日本へ広がり、太平洋側を中心に3日間の雨量が400ミリを超える所もあると予想している。",
+    "島では31日、まだ台風の影響は出ていなかった。気象庁八丈島の観測では、31日の降水量は1ミリ、最大瞬間風速は8.4メートルだった。八丈島観光協会によると、ANA羽田―八丈島線は1〜3便とも運航し、東海汽船の30日夜竹芝発（31日朝八丈島着）の便は9時ごろ底土港に入港した。伊豆諸島開発のくろしお丸も、31日は八重根漁港発の臨時便を運航した。",
+    "ANAは31日15時10分、国内線の運航情報を伝えるXで、台風6号の影響により31日午後から2日にかけて多数の空港を発着する便に影響が出るおそれがあると案内した。案内では個別の空港や便を挙げず、最新の情報はANAの国内線運航情報のページで確認するよう求めている。案内の対象期間は2日までで、台風が東日本に近づく3日は含まれていない。",
+    "八丈町は5月28日、防災行政無線で、南の海上で発生した台風6号が発達しながら北上する予報だとして、今後の気象情報に注意するよう呼びかけていた。"
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-06-01",
+    "end": "2026-06-03",
+    "label": "台風6号の接近予報期間"
+   },
+   "sources": [
+    {
+     "label": "ANA",
+     "url": "https://x.com/ANA_flight_info/status/2060967007693283737"
+    },
+    {
+     "label": "伊豆諸島開発",
+     "url": "https://x.com/izu_shibaura/status/2060896748168761795"
+    },
+    {
+     "label": "気象庁「台風第6号の今後の見通しについて」",
+     "url": "https://www.jma.go.jp/jma/press/2605/31a/typhoon_yokoku.html"
+    },
+    {
+     "label": "ウェザーニューズ「台風6号 6月1日3時」",
+     "url": "https://weathernews.jp/news/202606/010011/"
+    },
+    {
+     "label": "ウェザーニューズ",
+     "url": "https://weathernews.jp/news/202605/310221/"
+    },
+    {
+     "label": "気象庁 過去の気象データ 八丈島 2026年5月",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=5&day=&view="
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/go_hachijo_jp/status/2060861379486363659"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260601-1",
+   "id": "65245e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/65245e.jpg?v=eafee6",
+    "og": "/img/kiji/65245e-og.jpg?v=eafee6",
+    "s": "/img/kiji/65245e-s.jpg?v=eafee6",
+    "m": "/img/kiji/65245e-m.jpg?v=eafee6",
+    "caption": "八丈島 底土港",
+    "credit": "",
+    "file": "ac/34536109.jpg"
+   }
+  },
   {
    "headline": "台風の廃木材、チャーター船で島外搬出始まる",
    "body": [
@@ -164,7 +223,7 @@
      "url": "https://s.mxtv.jp/mxnews/article/chiiki/17v0jmdg5qavzjw8q.html"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -309,70 +368,5 @@
     "file": "ac/35580748.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-06",
-   "end": "2026-06-07",
-   "text": "第47回せたがやふるさと区民まつりに八丈町が参加し、物販を出店",
-   "url": "https://x.com/hachijomachi/status/2060284594856042575"
-  },
-  {
-   "date": "2026-06-07",
-   "end": null,
-   "text": "調布飛行場で「島しょ物産展」を開催（伊豆諸島・小笠原諸島の特産品、新中央航空の機体見学も）",
-   "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Fishmans",
-  "title": "MELODY",
-  "text": "Fishmansのリズムは、急いで次へ進もうとしません。低音がしっかり地面を作り、その上を佐藤伸治の声が気ままに漂う。どこかへ行きたいようで、いまいる場所にもう少しいたいようでもある。レゲエやダブを取り込んだ音が、東京の夜の片隅で独自の時間を刻んでいく。時計と気持ちの速度が合わない日に、ふと聴きたくなります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c3/4b/04/c34b0404-268f-05ce-4013-54186ac92814/mzi.gywnuhiz.tif/300x300bb.jpg",
-   "album": "1991-1994 ―singles & more―",
-   "url": "https://music.apple.com/jp/album/melody/307999873?i=307999891&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [],
- "population": {
-  "as_of": "2026-05-01",
-  "people": 6565,
-  "people_diff": 108,
-  "households": 4066,
-  "households_diff": 76,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf",
-  "ido": {
-   "in": 137,
-   "birth": 1,
-   "out": 23,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月1日(火)",
-   "pic": "",
-   "hi": "21",
-   "lo": "16",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月1日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "26",
-   "lo": "17",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

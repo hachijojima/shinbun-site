@@ -61,44 +61,162 @@
   "url": "https://x.com/ANA_flight_info/status/2107029273827520926",
   "at": "2026-10-05T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "東海汽船、社長交代へ",
+ "agenda": [
+  {
+   "date": "2026-10-09",
+   "end": null,
+   "text": "寄の郷土料理の催し",
+   "url": "https://x.com/sasaosou/status/2106178855216218308"
+  },
+  {
+   "date": "2026-10-10",
+   "end": "2026-10-12",
+   "text": "島婚in八丈島2026",
+   "url": "https://hachisho.princia.net/news/view/397"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "何年も開かなかった連絡先",
   "body": [
-   "東海汽船は5日、山﨑潤一代表取締役社長が10月31日付で辞任し、11月1日付で倉﨑嘉典常務取締役が新社長に就くと発表した。一連の安全管理上の問題と行政処分について、経営責任を明確にするためとしている。",
-   "同社は同日、役員報酬の自主返納も公表した。新体制では改善計画に沿い、安全管理とコンプライアンス体制の強化、信頼回復を進めるとしている。",
-   "関東運輸局は2日、酒気帯びでの航海当直や検査記録の不実記載などを受け、橘丸など一部船舶の使用停止を命じた。東海汽船は旅客の代替運航ダイヤと貨物の代替輸送を組み、各島への影響を抑える対応を続けている。",
-   "八丈町と町議会も、島の生活航路への影響を踏まえ、東京都や国へ安全確保と交通・物流の維持を求めてきた。今回の社長交代は、運航ダイヤの問題だけでなく、会社の経営体制そのものを立て直す段階に入ったことを示す。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/829703/"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261003-11",
-  "followup": true,
-  "id": "844f61",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/844f61.jpg?v=d33535",
-   "og": "/img/kiji/844f61-og.jpg?v=d33535",
-   "s": "/img/kiji/844f61-s.jpg?v=d33535",
-   "m": "/img/kiji/844f61-m.jpg?v=d33535",
-   "caption": "東海汽船「橘丸」",
-   "credit": "",
-   "file": "ac/4915538.jpg"
+   "昔、進路の相談に乗ってくれた人の名前が連絡先に残っている。もう何年も話していない。あのとき助かったことだけは覚えているのに、その後どうなったかを一度も伝えていなかった、と気づくことがある。",
+   "神様へのお願いより[近況の報告](https://note.com/kami_numa/n/nd7e8a3bb28b4)を大切にする、という発想がある。神様が誰をえこひいきするかを確かめることはできない。ただ、ひとに助けてもらった経験へ置き換えると、言い残した報告はいくつも思い当たる。背中を押してもらったのに、合格したことも転職したことも、当の人には知らせていない。",
+   "もちろん、報告したから次も助けてもらえるという取引ではない。返事を求めず「以前はありがとうございました。あの件はこうなりました」と一通送るだけでよい場合もある。忙しくて応じられない人もいるし、連絡先を失った相手もいる。助けは人脈の広さだけで決まるものではない。",
+   "連絡帳を開いて、用件のない名前を一つ見つける。恩を返す大仕事はできなくても、後日談を知らせることならできるかもしれない。助かった出来事に句点を打つのは、助けた相手とは限らない。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Galaxie 500",
+  "title": "Tugboat",
+  "text": "パーティーにも、友達とのおしゃべりにも、政治の話にも興味がない。ただ誰かのタグボートの船長になりたい。そんな奇妙な願いを、Galaxie 500は頼りなげな声と遅いギターで繰り返します。大きな船を引く小さな船を選ぶところがいい。世界の中心に立つより、たった一人のそばにいることが自分の居場所になる。力の抜けた音が、その切実さを隠しています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/11/7b/ee/mzi.yschbwmy.tif/300x300bb.jpg",
+   "album": "Today",
+   "url": "https://music.apple.com/us/album/tugboat/310812530?i=310812579&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-05",
+   "url": "/2026/10/05/1e47c2/",
+   "headlines": [
+    "防災訓練、地区ごとの給水訓練に"
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "url": "/2026/10/04/6f7de1/",
+   "headlines": [
+    "8人、約14キロ流され救助"
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "url": "/2026/10/03/ebb7da/",
+   "headlines": [
+    "橘丸、9日から20日間使用停止"
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "url": "/2026/10/02/0cc87f/",
+   "headlines": [
+    "災害ごみ、5日から南原へ"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "url": "/2026/10/01/bab712/",
+   "headlines": [
+    "9月の雨843ミリ、歴代5位"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "url": "/2026/09/30/cc6c23/",
+   "headlines": [
+    "島寿司デリが27日で営業終了"
+   ]
+  },
+  {
+   "date": "2026-09-29",
+   "url": "/2026/09/29/dc592e/",
+   "headlines": [
+    "台風26号に備え町が呼びかけ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月6日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "22",
+   "rn": "雨 3.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月6日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "24",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船、社長交代へ",
+   "body": [
+    "東海汽船は5日、山﨑潤一代表取締役社長が10月31日付で辞任し、11月1日付で倉﨑嘉典常務取締役が新社長に就くと発表した。一連の安全管理上の問題と行政処分について、経営責任を明確にするためとしている。",
+    "同社は同日、役員報酬の自主返納も公表した。新体制では改善計画に沿い、安全管理とコンプライアンス体制の強化、信頼回復を進めるとしている。",
+    "関東運輸局は2日、酒気帯びでの航海当直や検査記録の不実記載などを受け、橘丸など一部船舶の使用停止を命じた。東海汽船は旅客の代替運航ダイヤと貨物の代替輸送を組み、各島への影響を抑える対応を続けている。",
+    "八丈町と町議会も、島の生活航路への影響を踏まえ、東京都や国へ安全確保と交通・物流の維持を求めてきた。今回の社長交代は、運航ダイヤの問題だけでなく、会社の経営体制そのものを立て直す段階に入ったことを示す。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/829703/"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260814/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261003-11",
+   "followup": true,
+   "id": "844f61",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/844f61.jpg?v=d33535",
+    "og": "/img/kiji/844f61-og.jpg?v=d33535",
+    "s": "/img/kiji/844f61-s.jpg?v=d33535",
+    "m": "/img/kiji/844f61-m.jpg?v=d33535",
+    "caption": "東海汽船「橘丸」",
+    "credit": "",
+    "file": "ac/4915538.jpg"
+   }
+  },
   {
    "headline": "町のハラスメント指針が施行",
    "body": [
@@ -271,129 +389,5 @@
     "file": "commons/Ukita_Hideie_s_grave_in_Hachijojima_01.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-09",
-   "end": null,
-   "text": "寄の郷土料理の催し",
-   "url": "https://x.com/sasaosou/status/2106178855216218308"
-  },
-  {
-   "date": "2026-10-10",
-   "end": "2026-10-12",
-   "text": "島婚in八丈島2026",
-   "url": "https://hachisho.princia.net/news/view/397"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "何年も開かなかった連絡先",
-  "body": [
-   "昔、進路の相談に乗ってくれた人の名前が連絡先に残っている。もう何年も話していない。あのとき助かったことだけは覚えているのに、その後どうなったかを一度も伝えていなかった、と気づくことがある。",
-   "神様へのお願いより[近況の報告](https://note.com/kami_numa/n/nd7e8a3bb28b4)を大切にする、という発想がある。神様が誰をえこひいきするかを確かめることはできない。ただ、ひとに助けてもらった経験へ置き換えると、言い残した報告はいくつも思い当たる。背中を押してもらったのに、合格したことも転職したことも、当の人には知らせていない。",
-   "もちろん、報告したから次も助けてもらえるという取引ではない。返事を求めず「以前はありがとうございました。あの件はこうなりました」と一通送るだけでよい場合もある。忙しくて応じられない人もいるし、連絡先を失った相手もいる。助けは人脈の広さだけで決まるものではない。",
-   "連絡帳を開いて、用件のない名前を一つ見つける。恩を返す大仕事はできなくても、後日談を知らせることならできるかもしれない。助かった出来事に句点を打つのは、助けた相手とは限らない。"
-  ]
- },
- "kyoku": {
-  "artist": "Galaxie 500",
-  "title": "Tugboat",
-  "text": "パーティーにも、友達とのおしゃべりにも、政治の話にも興味がない。ただ誰かのタグボートの船長になりたい。そんな奇妙な願いを、Galaxie 500は頼りなげな声と遅いギターで繰り返します。大きな船を引く小さな船を選ぶところがいい。世界の中心に立つより、たった一人のそばにいることが自分の居場所になる。力の抜けた音が、その切実さを隠しています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/11/7b/ee/mzi.yschbwmy.tif/300x300bb.jpg",
-   "album": "Today",
-   "url": "https://music.apple.com/us/album/tugboat/310812530?i=310812579&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-05",
-   "url": "/2026/10/05/1e47c2/",
-   "headlines": [
-    "防災訓練、地区ごとの給水訓練に"
-   ]
-  },
-  {
-   "date": "2026-10-04",
-   "url": "/2026/10/04/6f7de1/",
-   "headlines": [
-    "8人、約14キロ流され救助"
-   ]
-  },
-  {
-   "date": "2026-10-03",
-   "url": "/2026/10/03/ebb7da/",
-   "headlines": [
-    "橘丸、9日から20日間使用停止"
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "url": "/2026/10/02/0cc87f/",
-   "headlines": [
-    "災害ごみ、5日から南原へ"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "url": "/2026/10/01/bab712/",
-   "headlines": [
-    "9月の雨843ミリ、歴代5位"
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "url": "/2026/09/30/cc6c23/",
-   "headlines": [
-    "島寿司デリが27日で営業終了"
-   ]
-  },
-  {
-   "date": "2026-09-29",
-   "url": "/2026/09/29/dc592e/",
-   "headlines": [
-    "台風26号に備え町が呼びかけ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月6日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "22",
-   "rn": "雨 3.3mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月6日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "24",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

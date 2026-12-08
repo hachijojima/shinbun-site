@@ -61,113 +61,216 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "災害廃棄物の島外処理、計画の2%",
-  "body": [
-   "八丈町は7日、2025年10月の台風22号・23号で出た災害廃棄物のうち、廃木材などを島外で処理した量が6月末時点で約300トンだったと公表した。町の災害廃棄物等処理実行計画では約1万4400トンを島外で処理する予定で、その約2%にあたる。量の多い倒木と枝葉は、まだ島外で処理された実績がない。",
-   "町の公表によると、島外処理は1月28日に始まった。これまでに運び出したのは、壊れた家屋から出た柱と角材だけだ。南原スポーツ公園の仮置場で分別・切断して都のコンテナに積み、船で東京港へ運ぶ。その後トラックで江東区の東京ボード工業へ運び、木材として再利用する。町は東京都環境公社に処理を一括して委託した。公社は船での輸送を伊豆七島海運、東京港からの陸送を日本通運、処理を東京ボード工業に再委託している。島内での分別・破砕、コンテナへの積み込みと港までの運搬は町が担い、東京都が全体を調整する。",
-   "町が3月31日付で改定した実行計画第2版は、島外で処理する量を種類別に定めている。柱・角材が1935トン、倒木の幹が6601トンで、いずれも木材として再利用する。燃やすしかない枝葉などの木くず5864トンは、23区内の清掃工場で焼却する。計画に記された2月末時点の柱・角材の島外搬出量は25.27トンで、6月末までの4カ月で約300トンに増えた。それでも柱・角材の予定量の約15%にとどまる。",
-   "倒木と枝葉が残っているのは、選別・破砕する場所がまだ使えていないためだ。計画では、南原スポーツ公園近くの町有の緑地8500平方メートルに二次仮置場の選別・破砕ヤードを造る。そこで倒木の幹を切りそろえ、枝葉を砕いてから島外へ送る。ヤードは6月から段階的に運営を始め、7月から12月までの日曜を除く158日で処理する予定だった。第2版自身も、二次仮置場の整備・運営と公費解体の受け付け開始に遅れが出ていると認め、処理スケジュールの見直しを検討すると記している。3月時点では、倒木などの約4割がまだ被災現場に残っていた。",
-   "計画の完了目標は2026年12月末で、7日の公表もこの目標を変えるかどうかには触れていない。本紙の計算では、残る約1万4100トンを12月末までに処理するには、月平均で約2350トンを運び出す必要がある。1月下旬から6月末までの約5カ月の実績は、月平均で約60トンだった。計画に記された量と基数から割り出すと、コンテナ1基に積めるのは約4トンで、残りは約3500基分にあたる。計画では1回に運べるのは、東海汽船の定期航路で約20基、チャーター船で約40基としている。都は5月26日、チャーター船で初めて廃木材を島から運び出した。このときのコンテナは12基の予定だった。",
-   "災害廃棄物全体の推計量は、町の速報値の3万6000トンから、第1版で2万8400トン、第2版で約2万2900トンへ減った。土砂の大半が現場で分別でき、処理の対象から外れたためだ。島外処理の予定量も、第1版の約1万6000トンから約1万4400トンになった。3月末時点で処理を終えたのは約700トンで、全体の約3%だった。全壊などで解体の対象になる建物は66棟あり、町は公費解体と、自費で解体した人に費用を払い戻す制度の申請を6月30日まで受け付けた。",
-   "費用は7日の公表には記されていない。山下奉也町長は3月の町議会定例会の施政方針で、島外搬出処理事業や公費解体事業などのために約57億円を計上したと述べた。この額には公費解体の費用も含まれる。計画では財源として町の一般財源のほか、都の災害復旧事業と、環境省・国土交通省の補助制度を使う。都の八丈支庁が管理する都道沿いの倒木の処理費は、国の補助の対象外としている。"
-  ],
-  "added": [
-   {
-    "fact": "実行計画第2版（2026年3月31日付）は、環境公社を通じて島外で処理する量を、柱・角材1935トン、倒木の幹6601トン、枝葉などの可燃性廃棄物5864トンの計約1万4400トンとし、2026年12月末の処理完了を目標としている",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
-   },
-   {
-    "fact": "2月末時点で環境公社による柱・角材の島外搬出量は25.27トンだった",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
-   },
-   {
-    "fact": "第2版は、二次仮置場の整備・運営と公費解体の受け付け開始に遅れが生じているとして処理スケジュールの見直しを検討するとしている。選別・破砕ヤードは町有緑地8500平方メートルに設け、6月から段階的に運営し、7〜12月の158日で処理する計画。3月時点で倒木などの約4割が被災現場に残っていた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
-   },
-   {
-    "fact": "船での搬出能力は定期航路で1回約20基、チャーター船で約40基。柱・角材1935トンを489基とするなど、コンテナ1基は約4トン",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
-   },
-   {
-    "fact": "災害廃棄物の推計量は、町の速報値3万6000トン、第1版2万8400トン、第2版約2万2900トンと推移した。3月末時点の処理済み量は約700トンで約3%。解体の対象は66棟",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202405/gaiyo-haikishori02.pdf"
-   },
-   {
-    "fact": "東京都は5月26日、チャーター船で八丈町の災害廃棄物（廃木材）を初めて島外へ搬出すると発表した。予定はコンテナ12基で、受け入れ先は江東区内の廃木材リサイクル事業者",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026052106"
-   },
-   {
-    "fact": "山下奉也町長は3月の第1回定例会の施政方針で、島外搬出処理事業や公費解体事業などのために約57億円を計上し、12月完了を目標にすると述べた",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
-   },
-   {
-    "fact": "第1版公表時の島外処理の予定量は1.6万トン（廃木材1.2万トン、可燃性廃棄物0.4万トン）だった",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
-   }
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-01-28",
-   "end": "2026-12-31",
-   "label": "島外処理の計画期間"
-  },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/bousai-anzen/t-fuusuigai/tougaisyori/"
-   },
-   {
-    "label": "八丈町 島外処理の状況",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/08092012/tougaisyori-1.pdf"
-   },
-   {
-    "label": "八丈町 災害廃棄物等処理実行計画",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
-   },
-   {
-    "label": "八丈町 災害廃棄物等処理実行計画（第2版）概要版",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202405/gaiyo-haikishori02.pdf"
-   },
-   {
-    "label": "東京都環境局 報道発表",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026052106"
-   },
-   {
-    "label": "東京都 報道発表",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
-   },
-   {
-    "label": "東京都 知事記者会見資料",
-    "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/2026_0123_02"
-   },
-   {
-    "label": "八丈町 令和8年度施政方針",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
-   },
-   {
-    "label": "写真:KQuhen、CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260708-33",
-  "id": "d84be9",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/d84be9.jpg?v=88158d",
-   "og": "/img/kiji/d84be9-og.jpg?v=88158d",
-   "s": "/img/kiji/d84be9-s.jpg?v=88158d",
-   "m": "/img/kiji/d84be9-m.jpg?v=88158d",
-   "caption": "2025年の台風22号・23号による被害を受けた八丈島の裏見ヶ滝(Wikimedia Commons)",
-   "credit": "",
-   "file": "commons/Urami_Falls_after_the_typhoons_2026.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-12",
+   "end": null,
+   "text": "ゆるり自然観察会（八丈植物公園）",
+   "url": "https://x.com/8jo_vc/status/2073593808378556620"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Stevie Wonder",
+  "title": "Living for the City",
+  "text": "1973年の『Innervisions』に収録されたStevie Wonder「Living for the City」。田舎から都会へ出た若者をめぐる物語は、力強い鍵盤とドラムだけでなく、曲の途中に挿入される劇のような会話によっても進んでいく。街に着けば夢が叶う、という歌ではない。都会の華やかさの背後にある差別や貧困を、歌の時間の中へ連れてきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/3a/92/293a9224-329d-3ede-ed4c-caba1c045e97/00602547215086.rgb.jpg/300x300bb.jpg",
+   "album": "The Definitive Collection",
+   "url": "https://music.apple.com/us/album/living-for-the-city/1446742602?i=1446743171&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-07",
+   "url": "/2026/07/07/b5bf8d/",
+   "headlines": [
+    "三根の診療所に国・都の補助の道"
+   ]
+  },
+  {
+   "date": "2026-07-06",
+   "url": "/2026/07/06/a5b6cb/",
+   "headlines": [
+    "橘丸、レーダー不具合で引き返し"
+   ]
+  },
+  {
+   "date": "2026-07-05",
+   "url": "/2026/07/05/74680b/",
+   "headlines": [
+    "定住支援金、子1人100万円加算"
+   ]
+  },
+  {
+   "date": "2026-07-04",
+   "url": "/2026/07/04/6e5537/",
+   "headlines": [
+    "アリ防除薬、6日に配布再開"
+   ]
+  },
+  {
+   "date": "2026-07-03",
+   "url": "/2026/07/03/754711/",
+   "headlines": [
+    "町議会臨時会、告知に議案なし"
+   ]
+  },
+  {
+   "date": "2026-07-02",
+   "url": "/2026/07/02/38c21d/",
+   "headlines": [
+    "夏まつりに爆風スランプら出演"
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "url": "/2026/07/01/c04113/",
+   "headlines": [
+    "登龍道路、6月8日から閉鎖続く"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月8日(木)",
+   "pic": "",
+   "hi": "26",
+   "lo": "20",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月8日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "26",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "災害廃棄物の島外処理、計画の2%",
+   "body": [
+    "八丈町は7日、2025年10月の台風22号・23号で出た災害廃棄物のうち、廃木材などを島外で処理した量が6月末時点で約300トンだったと公表した。町の災害廃棄物等処理実行計画では約1万4400トンを島外で処理する予定で、その約2%にあたる。量の多い倒木と枝葉は、まだ島外で処理された実績がない。",
+    "町の公表によると、島外処理は1月28日に始まった。これまでに運び出したのは、壊れた家屋から出た柱と角材だけだ。南原スポーツ公園の仮置場で分別・切断して都のコンテナに積み、船で東京港へ運ぶ。その後トラックで江東区の東京ボード工業へ運び、木材として再利用する。町は東京都環境公社に処理を一括して委託した。公社は船での輸送を伊豆七島海運、東京港からの陸送を日本通運、処理を東京ボード工業に再委託している。島内での分別・破砕、コンテナへの積み込みと港までの運搬は町が担い、東京都が全体を調整する。",
+    "町が3月31日付で改定した実行計画第2版は、島外で処理する量を種類別に定めている。柱・角材が1935トン、倒木の幹が6601トンで、いずれも木材として再利用する。燃やすしかない枝葉などの木くず5864トンは、23区内の清掃工場で焼却する。計画に記された2月末時点の柱・角材の島外搬出量は25.27トンで、6月末までの4カ月で約300トンに増えた。それでも柱・角材の予定量の約15%にとどまる。",
+    "倒木と枝葉が残っているのは、選別・破砕する場所がまだ使えていないためだ。計画では、南原スポーツ公園近くの町有の緑地8500平方メートルに二次仮置場の選別・破砕ヤードを造る。そこで倒木の幹を切りそろえ、枝葉を砕いてから島外へ送る。ヤードは6月から段階的に運営を始め、7月から12月までの日曜を除く158日で処理する予定だった。第2版自身も、二次仮置場の整備・運営と公費解体の受け付け開始に遅れが出ていると認め、処理スケジュールの見直しを検討すると記している。3月時点では、倒木などの約4割がまだ被災現場に残っていた。",
+    "計画の完了目標は2026年12月末で、7日の公表もこの目標を変えるかどうかには触れていない。本紙の計算では、残る約1万4100トンを12月末までに処理するには、月平均で約2350トンを運び出す必要がある。1月下旬から6月末までの約5カ月の実績は、月平均で約60トンだった。計画に記された量と基数から割り出すと、コンテナ1基に積めるのは約4トンで、残りは約3500基分にあたる。計画では1回に運べるのは、東海汽船の定期航路で約20基、チャーター船で約40基としている。都は5月26日、チャーター船で初めて廃木材を島から運び出した。このときのコンテナは12基の予定だった。",
+    "災害廃棄物全体の推計量は、町の速報値の3万6000トンから、第1版で2万8400トン、第2版で約2万2900トンへ減った。土砂の大半が現場で分別でき、処理の対象から外れたためだ。島外処理の予定量も、第1版の約1万6000トンから約1万4400トンになった。3月末時点で処理を終えたのは約700トンで、全体の約3%だった。全壊などで解体の対象になる建物は66棟あり、町は公費解体と、自費で解体した人に費用を払い戻す制度の申請を6月30日まで受け付けた。",
+    "費用は7日の公表には記されていない。山下奉也町長は3月の町議会定例会の施政方針で、島外搬出処理事業や公費解体事業などのために約57億円を計上したと述べた。この額には公費解体の費用も含まれる。計画では財源として町の一般財源のほか、都の災害復旧事業と、環境省・国土交通省の補助制度を使う。都の八丈支庁が管理する都道沿いの倒木の処理費は、国の補助の対象外としている。"
+   ],
+   "added": [
+    {
+     "fact": "実行計画第2版（2026年3月31日付）は、環境公社を通じて島外で処理する量を、柱・角材1935トン、倒木の幹6601トン、枝葉などの可燃性廃棄物5864トンの計約1万4400トンとし、2026年12月末の処理完了を目標としている",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
+    },
+    {
+     "fact": "2月末時点で環境公社による柱・角材の島外搬出量は25.27トンだった",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
+    },
+    {
+     "fact": "第2版は、二次仮置場の整備・運営と公費解体の受け付け開始に遅れが生じているとして処理スケジュールの見直しを検討するとしている。選別・破砕ヤードは町有緑地8500平方メートルに設け、6月から段階的に運営し、7〜12月の158日で処理する計画。3月時点で倒木などの約4割が被災現場に残っていた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
+    },
+    {
+     "fact": "船での搬出能力は定期航路で1回約20基、チャーター船で約40基。柱・角材1935トンを489基とするなど、コンテナ1基は約4トン",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
+    },
+    {
+     "fact": "災害廃棄物の推計量は、町の速報値3万6000トン、第1版2万8400トン、第2版約2万2900トンと推移した。3月末時点の処理済み量は約700トンで約3%。解体の対象は66棟",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202405/gaiyo-haikishori02.pdf"
+    },
+    {
+     "fact": "東京都は5月26日、チャーター船で八丈町の災害廃棄物（廃木材）を初めて島外へ搬出すると発表した。予定はコンテナ12基で、受け入れ先は江東区内の廃木材リサイクル事業者",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026052106"
+    },
+    {
+     "fact": "山下奉也町長は3月の第1回定例会の施政方針で、島外搬出処理事業や公費解体事業などのために約57億円を計上し、12月完了を目標にすると述べた",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
+    },
+    {
+     "fact": "第1版公表時の島外処理の予定量は1.6万トン（廃木材1.2万トン、可燃性廃棄物0.4万トン）だった",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
+    }
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-01-28",
+    "end": "2026-12-31",
+    "label": "島外処理の計画期間"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/bousai-anzen/t-fuusuigai/tougaisyori/"
+    },
+    {
+     "label": "八丈町 島外処理の状況",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/08092012/tougaisyori-1.pdf"
+    },
+    {
+     "label": "八丈町 災害廃棄物等処理実行計画",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202337/haikishori02.pdf"
+    },
+    {
+     "label": "八丈町 災害廃棄物等処理実行計画（第2版）概要版",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12202405/gaiyo-haikishori02.pdf"
+    },
+    {
+     "label": "東京都環境局 報道発表",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/05/2026052106"
+    },
+    {
+     "label": "東京都 報道発表",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
+    },
+    {
+     "label": "東京都 知事記者会見資料",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/2026_0123_02"
+    },
+    {
+     "label": "八丈町 令和8年度施政方針",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
+    },
+    {
+     "label": "写真:KQuhen、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260708-33",
+   "id": "d84be9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d84be9.jpg?v=88158d",
+    "og": "/img/kiji/d84be9-og.jpg?v=88158d",
+    "s": "/img/kiji/d84be9-s.jpg?v=88158d",
+    "m": "/img/kiji/d84be9-m.jpg?v=88158d",
+    "caption": "2025年の台風22号・23号による被害を受けた八丈島の裏見ヶ滝(Wikimedia Commons)",
+    "credit": "",
+    "file": "commons/Urami_Falls_after_the_typhoons_2026.jpg"
+   }
+  },
   {
    "headline": "三根の広範囲で9日未明断水",
    "body": [
@@ -477,114 +580,5 @@
     "file": "ac/25299783.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-12",
-   "end": null,
-   "text": "ゆるり自然観察会（八丈植物公園）",
-   "url": "https://x.com/8jo_vc/status/2073593808378556620"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Stevie Wonder",
-  "title": "Living for the City",
-  "text": "1973年の『Innervisions』に収録されたStevie Wonder「Living for the City」。田舎から都会へ出た若者をめぐる物語は、力強い鍵盤とドラムだけでなく、曲の途中に挿入される劇のような会話によっても進んでいく。街に着けば夢が叶う、という歌ではない。都会の華やかさの背後にある差別や貧困を、歌の時間の中へ連れてきます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/29/3a/92/293a9224-329d-3ede-ed4c-caba1c045e97/00602547215086.rgb.jpg/300x300bb.jpg",
-   "album": "The Definitive Collection",
-   "url": "https://music.apple.com/us/album/living-for-the-city/1446742602?i=1446743171&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-07",
-   "url": "/2026/07/07/b5bf8d/",
-   "headlines": [
-    "三根の診療所に国・都の補助の道"
-   ]
-  },
-  {
-   "date": "2026-07-06",
-   "url": "/2026/07/06/a5b6cb/",
-   "headlines": [
-    "橘丸、レーダー不具合で引き返し"
-   ]
-  },
-  {
-   "date": "2026-07-05",
-   "url": "/2026/07/05/74680b/",
-   "headlines": [
-    "定住支援金、子1人100万円加算"
-   ]
-  },
-  {
-   "date": "2026-07-04",
-   "url": "/2026/07/04/6e5537/",
-   "headlines": [
-    "アリ防除薬、6日に配布再開"
-   ]
-  },
-  {
-   "date": "2026-07-03",
-   "url": "/2026/07/03/754711/",
-   "headlines": [
-    "町議会臨時会、告知に議案なし"
-   ]
-  },
-  {
-   "date": "2026-07-02",
-   "url": "/2026/07/02/38c21d/",
-   "headlines": [
-    "夏まつりに爆風スランプら出演"
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "url": "/2026/07/01/c04113/",
-   "headlines": [
-    "登龍道路、6月8日から閉鎖続く"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月8日(木)",
-   "pic": "",
-   "hi": "26",
-   "lo": "20",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月8日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "26",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -53,44 +53,159 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "ANA八丈島便 20日は全便欠航",
-  "body": [
-   "ANA（全日本空輸）によると、台風25号の影響で、20日の八丈島空港発着便は全便の欠航が決まった。羽田発着便は、21日午前に運航への影響が懸念されるという。",
-   "八丈島観光協会によると、18日は羽田発のANA1891便（1便）が八丈島に到着した。東海汽船株式会社の東京—八丈島間の定期船は、17日夜竹芝発（18日朝八丈島着）の便が欠航した。台風接近に伴う警戒態勢の発令による。八丈島—青ヶ島の定期船も欠航した。気象庁によると、八丈島の18日の降水量は23ミリだった。",
-   "気象庁のベストトラックによると、1951年以降、台風の中心が八丈島から100キロ以内に来たのは56回ある。前回は2025年の台風第23号で、2025年10月13日に約46キロの距離を通り、中心気圧は970ヘクトパスカルだった。",
-   "リードパークリゾート八丈島は、台風25号の接近に伴い、19日から21日の八丈島発着便にかかわる宿泊予約を、キャンセル料なしで取り消せると案内している。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "ANA",
-    "url": "https://x.com/ANA_flight_info/status/2100901927831953552"
-   },
-   {
-    "label": "八丈島観光協会",
-    "url": "https://x.com/Go_Hachijo_JP/status/2100731838692294978"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "f73869",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/f73869.jpg?v=09d7da",
-   "og": "/img/kiji/f73869-og.jpg?v=09d7da",
-   "s": "/img/kiji/f73869-s.jpg?v=09d7da",
-   "m": "/img/kiji/f73869-m.jpg?v=09d7da",
-   "caption": "もうすぐ離陸 八丈島空港",
-   "credit": "",
-   "file": "ac/35548164.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "空の日イベント(八丈島空港)中止",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "宇多田ヒカル",
+  "title": "光",
+  "text": "ゲーム『キングダム ハーツ』と結びついた記憶を持つ人も多い。だが画面を離れても、歌声と伴奏の距離が変わるたび、親しい人へ近づこうとする切実さが残る。声は明るい言葉だけを直線的に運ばず、少し立ち止まるように響く。大きな世界を描く作品の主題歌が、同時にたった一人の相手へ向けた小さな歌にも聞こえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/56/a0/60/56a06095-5611-a2e9-2166-3c3d433fc431/00602567242031.rgb.jpg/300x300bb.jpg",
+   "album": "光 - EP",
+   "url": "https://music.apple.com/jp/album/%E5%85%89/1444860450?i=1444860451&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月19日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "28",
+   "lo": "23",
+   "rn": "雨 1.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月19日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "28",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ANA八丈島便 20日は全便欠航",
+   "body": [
+    "ANA（全日本空輸）によると、台風25号の影響で、20日の八丈島空港発着便は全便の欠航が決まった。羽田発着便は、21日午前に運航への影響が懸念されるという。",
+    "八丈島観光協会によると、18日は羽田発のANA1891便（1便）が八丈島に到着した。東海汽船株式会社の東京—八丈島間の定期船は、17日夜竹芝発（18日朝八丈島着）の便が欠航した。台風接近に伴う警戒態勢の発令による。八丈島—青ヶ島の定期船も欠航した。気象庁によると、八丈島の18日の降水量は23ミリだった。",
+    "気象庁のベストトラックによると、1951年以降、台風の中心が八丈島から100キロ以内に来たのは56回ある。前回は2025年の台風第23号で、2025年10月13日に約46キロの距離を通り、中心気圧は970ヘクトパスカルだった。",
+    "リードパークリゾート八丈島は、台風25号の接近に伴い、19日から21日の八丈島発着便にかかわる宿泊予約を、キャンセル料なしで取り消せると案内している。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "ANA",
+     "url": "https://x.com/ANA_flight_info/status/2100901927831953552"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2100731838692294978"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "f73869",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f73869.jpg?v=09d7da",
+    "og": "/img/kiji/f73869-og.jpg?v=09d7da",
+    "s": "/img/kiji/f73869-s.jpg?v=09d7da",
+    "m": "/img/kiji/f73869-m.jpg?v=09d7da",
+    "caption": "もうすぐ離陸 八丈島空港",
+    "credit": "",
+    "file": "ac/35548164.jpg"
+   }
+  },
   {
    "headline": "八丈島空港の空の日、20日は中止",
    "body": [
@@ -216,126 +331,5 @@
     "file": "own/komyuniti-3.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "空の日イベント(八丈島空港)中止",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "宇多田ヒカル",
-  "title": "光",
-  "text": "ゲーム『キングダム ハーツ』と結びついた記憶を持つ人も多い。だが画面を離れても、歌声と伴奏の距離が変わるたび、親しい人へ近づこうとする切実さが残る。声は明るい言葉だけを直線的に運ばず、少し立ち止まるように響く。大きな世界を描く作品の主題歌が、同時にたった一人の相手へ向けた小さな歌にも聞こえます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/56/a0/60/56a06095-5611-a2e9-2166-3c3d433fc431/00602567242031.rgb.jpg/300x300bb.jpg",
-   "album": "光 - EP",
-   "url": "https://music.apple.com/jp/album/%E5%85%89/1444860450?i=1444860451&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月19日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "28",
-   "lo": "23",
-   "rn": "雨 1.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月19日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "28",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

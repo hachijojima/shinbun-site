@@ -61,53 +61,162 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "樫立の千両、創業65年に",
-  "body": [
-   "樫立の食堂「千両」が26日、創業65年を迎えた。店は同日夜のXへの投稿で、この日が創業日だと同級生が教えてくれたと感謝をつづり、「創業65周年」と記した。1961年にかき氷店として始まり、いまは手打ちのそばやうどん、定食を出す樫立の老舗だ。",
-   "創業の年と日付は、店の外の資料とも合う。八丈島観光協会の観光サイトは千両を「昭和36年創業の老舗定食屋」と紹介し、店の始まりはシロップから煮込んで作るかき氷屋だったと伝えている。2022年8月に公開されたウェブ記事は、同年7月26日に千両が創業61周年を迎えたと書いており、2010年の個人ブログも創業を1961年としている。",
-   "観光協会のサイトによると、そばとうどんは店で手打ちし、かき氷は今も季節を問わず出す看板商品だ。同サイトは、客の要望をメニューにすることが多いというおかみの話を紹介し、夏季限定の裏メニュー「冷やし中華のカツ乗せ」を一番人気に挙げている。店は今年、10日から冷やし中華と冷たいつゆの麺を出し始めた。"
-  ],
-  "figure": {
-   "type": "place",
-   "name": "八丈町樫立 千両"
+ "agenda": [
+  {
+   "date": "2026-08-01",
+   "end": null,
+   "text": "朝ヨガ（屋外）",
+   "url": "https://x.com/inti_yoga/status/2083295034947080282"
   },
-  "sources": [
-   {
-    "label": "千両",
-    "url": "https://x.com/senryo_8jo/status/2081369481172115702"
-   },
-   {
-    "label": "八丈島観光協会「HELLO!HACHIJOJIMA」",
-    "url": "https://www.hachijo.gr.jp/model-plan/idea/012/"
-   },
-   {
-    "label": "chibooop「もともとはかき氷店、今は地元で大人気のお蕎麦屋さん千両」",
-    "url": "https://chibooop.com/1383/"
-   },
-   {
-    "label": "楽天ブログ「千両＠八丈島 で『天ざる』」",
-    "url": "https://plaza.rakuten.co.jp/livemachine2/diary/201002070001/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260727-91",
-  "id": "2e1171",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/2e1171.jpg?v=05bec8",
-   "og": "/img/kiji/2e1171-og.jpg?v=05bec8",
-   "s": "/img/kiji/2e1171-s.jpg?v=05bec8",
-   "m": "/img/kiji/2e1171-m.jpg?v=05bec8",
-   "caption": "「これより樫立」の標識",
-   "credit": "",
-   "file": "own/hyoshiki-kashitate-1.jpg"
+  {
+   "date": "2026-08-01",
+   "end": "2026-08-02",
+   "text": "百徳布を縫い合わせる催し",
+   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Aphex Twin",
+  "title": "Windowlicker",
+  "text": "Aphex Twinの『Windowlicker』では、声らしい音が何度も不自然な形にねじれる。滑らかなR&Bを思わせる瞬間があっても、すぐに足場が崩される。人の身体で踊れるリズムと、人の身体を外れた音が同じ場所でせめぎ合う。何度聴いても声の形がつかめず、それなのに妙に人懐っこい。怖さと悪戯っぽさが同じ機械から生まれています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/81/20/73/812073f2-c437-fd1d-636d-6be5a4432747/0801061910532.png/300x300bb.jpg",
+   "album": "Windowlicker - EP",
+   "url": "https://music.apple.com/us/album/windowlicker/281953326?i=281953327&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-26",
+   "url": "/2026/07/26/e8a708/",
+   "headlines": [
+    "八丈島3チームそろって8強入り"
+   ]
+  },
+  {
+   "date": "2026-07-25",
+   "url": "/2026/07/25/37cb3d/",
+   "headlines": [
+    "被災事業者支援金、9月末まで"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "url": "/2026/07/24/6d913a/",
+   "headlines": [
+    "町の島内健診に928人が来場"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "url": "/2026/07/23/790756/",
+   "headlines": [
+    "漁業就業体験の申込、8月4日まで延長"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "url": "/2026/07/21/b6fca8/",
+   "headlines": [
+    "ネリ出荷やや増、値はなお高め"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ジンベエザメ、相次ぎ目撃"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月27日(火)",
+   "pic": "",
+   "hi": "31",
+   "lo": "26",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月27日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "33",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "樫立の千両、創業65年に",
+   "body": [
+    "樫立の食堂「千両」が26日、創業65年を迎えた。店は同日夜のXへの投稿で、この日が創業日だと同級生が教えてくれたと感謝をつづり、「創業65周年」と記した。1961年にかき氷店として始まり、いまは手打ちのそばやうどん、定食を出す樫立の老舗だ。",
+    "創業の年と日付は、店の外の資料とも合う。八丈島観光協会の観光サイトは千両を「昭和36年創業の老舗定食屋」と紹介し、店の始まりはシロップから煮込んで作るかき氷屋だったと伝えている。2022年8月に公開されたウェブ記事は、同年7月26日に千両が創業61周年を迎えたと書いており、2010年の個人ブログも創業を1961年としている。",
+    "観光協会のサイトによると、そばとうどんは店で手打ちし、かき氷は今も季節を問わず出す看板商品だ。同サイトは、客の要望をメニューにすることが多いというおかみの話を紹介し、夏季限定の裏メニュー「冷やし中華のカツ乗せ」を一番人気に挙げている。店は今年、10日から冷やし中華と冷たいつゆの麺を出し始めた。"
+   ],
+   "figure": {
+    "type": "place",
+    "name": "八丈町樫立 千両"
+   },
+   "sources": [
+    {
+     "label": "千両",
+     "url": "https://x.com/senryo_8jo/status/2081369481172115702"
+    },
+    {
+     "label": "八丈島観光協会「HELLO!HACHIJOJIMA」",
+     "url": "https://www.hachijo.gr.jp/model-plan/idea/012/"
+    },
+    {
+     "label": "chibooop「もともとはかき氷店、今は地元で大人気のお蕎麦屋さん千両」",
+     "url": "https://chibooop.com/1383/"
+    },
+    {
+     "label": "楽天ブログ「千両＠八丈島 で『天ざる』」",
+     "url": "https://plaza.rakuten.co.jp/livemachine2/diary/201002070001/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260727-91",
+   "id": "2e1171",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2e1171.jpg?v=05bec8",
+    "og": "/img/kiji/2e1171-og.jpg?v=05bec8",
+    "s": "/img/kiji/2e1171-s.jpg?v=05bec8",
+    "m": "/img/kiji/2e1171-m.jpg?v=05bec8",
+    "caption": "「これより樫立」の標識",
+    "credit": "",
+    "file": "own/hyoshiki-kashitate-1.jpg"
+   }
+  },
   {
    "headline": "うみかぜ椎茸、DASHで使われる",
    "body": [
@@ -313,120 +422,5 @@
     "file": "ac/35544466.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-01",
-   "end": null,
-   "text": "朝ヨガ（屋外）",
-   "url": "https://x.com/inti_yoga/status/2083295034947080282"
-  },
-  {
-   "date": "2026-08-01",
-   "end": "2026-08-02",
-   "text": "百徳布を縫い合わせる催し",
-   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Aphex Twin",
-  "title": "Windowlicker",
-  "text": "Aphex Twinの『Windowlicker』では、声らしい音が何度も不自然な形にねじれる。滑らかなR&Bを思わせる瞬間があっても、すぐに足場が崩される。人の身体で踊れるリズムと、人の身体を外れた音が同じ場所でせめぎ合う。何度聴いても声の形がつかめず、それなのに妙に人懐っこい。怖さと悪戯っぽさが同じ機械から生まれています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/81/20/73/812073f2-c437-fd1d-636d-6be5a4432747/0801061910532.png/300x300bb.jpg",
-   "album": "Windowlicker - EP",
-   "url": "https://music.apple.com/us/album/windowlicker/281953326?i=281953327&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-26",
-   "url": "/2026/07/26/e8a708/",
-   "headlines": [
-    "八丈島3チームそろって8強入り"
-   ]
-  },
-  {
-   "date": "2026-07-25",
-   "url": "/2026/07/25/37cb3d/",
-   "headlines": [
-    "被災事業者支援金、9月末まで"
-   ]
-  },
-  {
-   "date": "2026-07-24",
-   "url": "/2026/07/24/6d913a/",
-   "headlines": [
-    "町の島内健診に928人が来場"
-   ]
-  },
-  {
-   "date": "2026-07-23",
-   "url": "/2026/07/23/790756/",
-   "headlines": [
-    "漁業就業体験の申込、8月4日まで延長"
-   ]
-  },
-  {
-   "date": "2026-07-22",
-   "url": "/2026/07/22/0c7107/",
-   "headlines": [
-    "漏水毎時30㎥を修理、調査終了"
-   ]
-  },
-  {
-   "date": "2026-07-21",
-   "url": "/2026/07/21/b6fca8/",
-   "headlines": [
-    "ネリ出荷やや増、値はなお高め"
-   ]
-  },
-  {
-   "date": "2026-07-20",
-   "url": "/2026/07/20/0b5d9d/",
-   "headlines": [
-    "ダイビング客がジンベエザメ撮影"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月27日(火)",
-   "pic": "",
-   "hi": "31",
-   "lo": "26",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月27日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "33",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

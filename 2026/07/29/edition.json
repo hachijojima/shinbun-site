@@ -61,55 +61,170 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風13号発生、町が注意呼びかけ",
-  "body": [
-   "八丈町は28日17時30分、「防災八丈」として、南の海上で台風13号が発生していると知らせ、今後の気象情報に注意するよう呼びかけた。台風は29日未明の時点で日本のはるか南東にあるマーシャル諸島付近にある。現在の予報で達する見込みとされるのは南鳥島近海までで、八丈島への接近は予想されていない。",
-   "台風13号は27日15時にミッドウェー諸島近海で発生し、急速に発達した。気象庁の発表をまとめた経路記録によると、29日3時には中心気圧955ヘクトパスカル、最大風速45メートルの「非常に強い」勢力になった。ウェザーニュースが28日夜に配信した予想では、台風は太平洋高気圧の南の縁に沿って西北西に進み、31日から8月1日ごろに南鳥島近海で中心気圧910ヘクトパスカル前後まで発達する見込み。南鳥島は八丈島から本紙の計算で約1700キロ離れている。5日より先の進路は予想の幅が大きく、同社は来週、小笠原近海を通って本州の南へ進む可能性もあるとしている。",
-   "島内では、大賀郷の町中華「菜々屋」が28日朝、「台風の進路がまだ定まらない」として、8月5日以降の予約受付をいったん止めるとXで告知した。受付済みの予約はキャンセルにも応じ、営業できなくなりそうな場合は店から連絡するという。同店を訪れた客の投稿によると、昨年の台風22号で店舗が倒壊し、6月に営業を再開したばかりだ。",
-   "気象庁の台風経路の記録をもとにした本紙の集計では、1951年以降、台風の中心が八丈島から100キロ以内を通ったのは56回ある。最も新しいのは昨年10月13日の台風23号で、島から約46キロの地点を中心気圧970ヘクトパスカルで通過した。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2082020737712369812"
-   },
-   {
-    "label": "菜々屋",
-    "url": "https://x.com/nanaya8jo/status/2081888976777199758"
-   },
-   {
-    "label": "Surf life",
-    "url": "https://www.surf-life.blue/weather/typhoon/2026/13/"
-   },
-   {
-    "label": "ウェザーニュース",
-    "url": "https://weathernews.jp/news/202607/280401/"
-   },
-   {
-    "label": "tenki.jp",
-    "url": "https://tenki.jp/lite/forecaster/k_itoh/2026/07/27/39887.html"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260729-95",
-  "id": "9400f6",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/9400f6.jpg?v=f6aede",
-   "og": "/img/kiji/9400f6-og.jpg?v=f6aede",
-   "s": "/img/kiji/9400f6-s.jpg?v=f6aede",
-   "m": "/img/kiji/9400f6-m.jpg?v=f6aede",
-   "caption": "八丈島 日本",
-   "credit": "",
-   "file": "ac/3237881.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-29",
+   "end": null,
+   "text": "潮だまり探検隊（ビジターセンター）",
+   "url": "https://x.com/8jo_vc/status/2081613928044659016"
+  },
+  {
+   "date": "2026-08-01",
+   "end": "2026-08-02",
+   "text": "百徳布を縫い合わせる（島内）",
+   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
+  },
+  {
+   "date": "2026-08-01",
+   "end": null,
+   "text": "朝ヨガ（屋外）",
+   "url": "https://x.com/inti_yoga/status/2083295034947080282"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Kan Sano",
+  "title": "Natsume",
+  "text": "鍵盤の音が軽やかに跳ねながら、どこか懐かしい旋律を描きます。ジャズの和音を思わせる豊かさがあっても、難しさを前へ押し出さない。ひとつの音が次の音へ渡される動きそのものが楽しい。音楽に何か大きな意味を求めず、午後の光の中で繰り返し聴いていたくなる。そんな自然な親しみがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/04/31/c404315d-6785-305f-f403-49996b7bf30a/KanSano_Natsume.jpg/300x300bb.jpg",
+   "album": "Natsume - Single",
+   "url": "https://music.apple.com/jp/album/natsume/1562305481?i=1562305482&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-28",
+   "url": "/2026/07/28/777524/",
+   "headlines": [
+    "愛らんどリーグ、大賀郷Aが優勝"
+   ]
+  },
+  {
+   "date": "2026-07-27",
+   "url": "/2026/07/27/2e1171/",
+   "headlines": [
+    "樫立の千両、創業65年に"
+   ]
+  },
+  {
+   "date": "2026-07-26",
+   "url": "/2026/07/26/e8a708/",
+   "headlines": [
+    "八丈島3チームそろって8強入り"
+   ]
+  },
+  {
+   "date": "2026-07-25",
+   "url": "/2026/07/25/37cb3d/",
+   "headlines": [
+    "被災事業者支援金、9月末まで"
+   ]
+  },
+  {
+   "date": "2026-07-24",
+   "url": "/2026/07/24/6d913a/",
+   "headlines": [
+    "町の島内健診に928人が来場"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "url": "/2026/07/23/790756/",
+   "headlines": [
+    "漁業就業体験の申込、8月4日まで延長"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月29日(木)",
+   "pic": "",
+   "hi": "29",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月29日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風13号発生、町が注意呼びかけ",
+   "body": [
+    "八丈町は28日17時30分、「防災八丈」として、南の海上で台風13号が発生していると知らせ、今後の気象情報に注意するよう呼びかけた。台風は29日未明の時点で日本のはるか南東にあるマーシャル諸島付近にある。現在の予報で達する見込みとされるのは南鳥島近海までで、八丈島への接近は予想されていない。",
+    "台風13号は27日15時にミッドウェー諸島近海で発生し、急速に発達した。気象庁の発表をまとめた経路記録によると、29日3時には中心気圧955ヘクトパスカル、最大風速45メートルの「非常に強い」勢力になった。ウェザーニュースが28日夜に配信した予想では、台風は太平洋高気圧の南の縁に沿って西北西に進み、31日から8月1日ごろに南鳥島近海で中心気圧910ヘクトパスカル前後まで発達する見込み。南鳥島は八丈島から本紙の計算で約1700キロ離れている。5日より先の進路は予想の幅が大きく、同社は来週、小笠原近海を通って本州の南へ進む可能性もあるとしている。",
+    "島内では、大賀郷の町中華「菜々屋」が28日朝、「台風の進路がまだ定まらない」として、8月5日以降の予約受付をいったん止めるとXで告知した。受付済みの予約はキャンセルにも応じ、営業できなくなりそうな場合は店から連絡するという。同店を訪れた客の投稿によると、昨年の台風22号で店舗が倒壊し、6月に営業を再開したばかりだ。",
+    "気象庁の台風経路の記録をもとにした本紙の集計では、1951年以降、台風の中心が八丈島から100キロ以内を通ったのは56回ある。最も新しいのは昨年10月13日の台風23号で、島から約46キロの地点を中心気圧970ヘクトパスカルで通過した。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2082020737712369812"
+    },
+    {
+     "label": "菜々屋",
+     "url": "https://x.com/nanaya8jo/status/2081888976777199758"
+    },
+    {
+     "label": "Surf life",
+     "url": "https://www.surf-life.blue/weather/typhoon/2026/13/"
+    },
+    {
+     "label": "ウェザーニュース",
+     "url": "https://weathernews.jp/news/202607/280401/"
+    },
+    {
+     "label": "tenki.jp",
+     "url": "https://tenki.jp/lite/forecaster/k_itoh/2026/07/27/39887.html"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260729-95",
+   "id": "9400f6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9400f6.jpg?v=f6aede",
+    "og": "/img/kiji/9400f6-og.jpg?v=f6aede",
+    "s": "/img/kiji/9400f6-s.jpg?v=f6aede",
+    "m": "/img/kiji/9400f6-m.jpg?v=f6aede",
+    "caption": "八丈島 日本",
+    "credit": "",
+    "file": "ac/3237881.jpg"
+   }
+  },
   {
    "headline": "底土で救助相次ぐ、7月に4件",
    "body": [
@@ -287,126 +402,5 @@
     "file": "ac/30372490.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-29",
-   "end": null,
-   "text": "潮だまり探検隊（ビジターセンター）",
-   "url": "https://x.com/8jo_vc/status/2081613928044659016"
-  },
-  {
-   "date": "2026-08-01",
-   "end": "2026-08-02",
-   "text": "百徳布を縫い合わせる（島内）",
-   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
-  },
-  {
-   "date": "2026-08-01",
-   "end": null,
-   "text": "朝ヨガ（屋外）",
-   "url": "https://x.com/inti_yoga/status/2083295034947080282"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Kan Sano",
-  "title": "Natsume",
-  "text": "鍵盤の音が軽やかに跳ねながら、どこか懐かしい旋律を描きます。ジャズの和音を思わせる豊かさがあっても、難しさを前へ押し出さない。ひとつの音が次の音へ渡される動きそのものが楽しい。音楽に何か大きな意味を求めず、午後の光の中で繰り返し聴いていたくなる。そんな自然な親しみがあります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c4/04/31/c404315d-6785-305f-f403-49996b7bf30a/KanSano_Natsume.jpg/300x300bb.jpg",
-   "album": "Natsume - Single",
-   "url": "https://music.apple.com/jp/album/natsume/1562305481?i=1562305482&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-28",
-   "url": "/2026/07/28/777524/",
-   "headlines": [
-    "愛らんどリーグ、大賀郷Aが優勝"
-   ]
-  },
-  {
-   "date": "2026-07-27",
-   "url": "/2026/07/27/2e1171/",
-   "headlines": [
-    "樫立の千両、創業65年に"
-   ]
-  },
-  {
-   "date": "2026-07-26",
-   "url": "/2026/07/26/e8a708/",
-   "headlines": [
-    "八丈島3チームそろって8強入り"
-   ]
-  },
-  {
-   "date": "2026-07-25",
-   "url": "/2026/07/25/37cb3d/",
-   "headlines": [
-    "被災事業者支援金、9月末まで"
-   ]
-  },
-  {
-   "date": "2026-07-24",
-   "url": "/2026/07/24/6d913a/",
-   "headlines": [
-    "町の島内健診に928人が来場"
-   ]
-  },
-  {
-   "date": "2026-07-23",
-   "url": "/2026/07/23/790756/",
-   "headlines": [
-    "漁業就業体験の申込、8月4日まで延長"
-   ]
-  },
-  {
-   "date": "2026-07-22",
-   "url": "/2026/07/22/0c7107/",
-   "headlines": [
-    "漏水毎時30㎥を修理、調査終了"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月29日(木)",
-   "pic": "",
-   "hi": "29",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月29日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

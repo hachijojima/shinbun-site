@@ -176,46 +176,260 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "猫の共生条例、15日にセミナー",
+ "agenda": [
+  {
+   "date": "2026-11-08",
+   "end": "2026-11-28",
+   "text": "八丈ビジターセンターの自然観察会・講座",
+   "url": "https://www.tokyo-park.or.jp/park/hachijo/news/kokkome/2026/2026_11.html"
+  },
+  {
+   "date": "2026-11-08",
+   "end": null,
+   "text": "三根会「島でよさろー」",
+   "url": "https://x.com/XJ400ZE/status/2118282754131661269"
+  },
+  {
+   "date": "2026-11-08",
+   "end": null,
+   "text": "優婆夷宝明神社例祭(演芸会・抽選会)",
+   "url": "https://x.com/sasaosou/status/2118274867057566094"
+  },
+  {
+   "date": "2026-11-14",
+   "end": "2026-11-15",
+   "text": "くりらぼ in八丈(学年別デジタル制作)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261026/"
+  },
+  {
+   "date": "2026-11-15",
+   "end": null,
+   "text": "ペット防災と条例のセミナー",
+   "url": "https://x.com/8jo_shimaneko/status/2118885207029973452"
+  },
+  {
+   "date": "2026-11-15",
+   "end": null,
+   "text": "ニャンサミット2026",
+   "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "穏やかな人の仕事机",
   "body": [
-   "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
-   "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
-   "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
-  ],
-  "sources": [
-   {
-    "label": "島猫ニャンとかする会",
-    "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
-   },
-   {
-    "label": "八丈町議会",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20261108-50",
-  "id": "2e37ea",
-  "edited": "2026-11-08T08:43:15+09:00",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
-   "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
-   "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
-   "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
-   "caption": "八丈島 猫",
-   "credit": "",
-   "file": "ac/34535176.jpg"
+   "会議で声を荒らげない人に、議事録も調整も集まりがちだ。「あの人なら揉めないから」。気づけば誰かの不満を聞く役まで引き受けている。穏やかな人が、疲れていないとは限らない。",
+   "[怒らない人](https://note.com/urasettei/n/nb7a788fbb69d)は感情が薄いのだろうか。そうではなく、怒りをどこへ出すか選んでいるだけかもしれない。相手の態度から心の中まで読み切ることはできない。まして、反論しないのを同意とみなすのは危うい。",
+   "怒鳴らずに「それは引き受けられません」と言う人もいる。反対に、言えないまま帰り道で泣く人もいる。声の大きさだけで、意思の強さを測るべきではない。",
+   "穏やかな相手に何かを頼む前に、今どれだけ仕事を抱えているか尋ねてみる。断りやすい返事の期限を渡す。沈黙していたら、賛成したことにしない。",
+   "怒らない人を褒めるのは簡単だ。怒らずに済むよう周囲が手を動かすほうは、少し難しい。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Cocteau Twins",
+  "title": "Heaven or Las Vegas",
+  "text": "Cocteau Twinsのエリザベス・フレイザーの声は、言葉の意味を越えて色や光のように響きます。天国かラスベガスか、という奇妙な二択も、彼女が歌えば夢の地名に変わってしまう。何を言っているか分からなくても、気持ちが届くことはある。音楽を聴くとき、意味の通る言葉ばかり探していると、耳の前を通り過ぎる美しさを見逃してしまいます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/300x300bb.jpg",
+   "album": "Heaven Or Las Vegas (Remastered)",
+   "url": "https://music.apple.com/us/album/heaven-or-las-vegas/258198881?i=258200075&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-11-07",
+   "url": "/2026/11/07/bfb2ca/",
+   "headlines": [
+    "ビジネスジェットで海外5社来島"
+   ]
+  },
+  {
+   "date": "2026-11-06",
+   "url": "/2026/11/06/ad8076/",
+   "headlines": [
+    "東海汽船、島民割引きっぷ発売"
+   ]
+  },
+  {
+   "date": "2026-11-05",
+   "url": "/2026/11/05/8e7c46/",
+   "headlines": [
+    "台風基礎支援金の申請期限を延長"
+   ]
+  },
+  {
+   "date": "2026-11-04",
+   "url": "/2026/11/04/b9fdef/",
+   "headlines": [
+    "東海汽船、新社長に倉﨑嘉典氏"
+   ]
+  },
+  {
+   "date": "2026-11-03",
+   "url": "/2026/11/03/e7b7e9/",
+   "headlines": [
+    "三根小と大賀郷小、3日に運動会"
+   ]
+  },
+  {
+   "date": "2026-11-02",
+   "url": "/2026/11/02/16ecab/",
+   "headlines": [
+    "八丈高校、16日から授業公開"
+   ]
+  },
+  {
+   "date": "2026-11-01",
+   "url": "/2026/11/01/64395a/",
+   "headlines": [
+    "発酵中フェス、役場で開催"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-07T23:21:58+09:00",
+   "url": "https://x.com/greenblue8jo/status/2119072873256259797",
+   "what": "一般質問のヒアリング",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-11-07",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 一般質問のヒアリング</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-07T19:22:35+09:00",
+   "url": "https://x.com/norikoba1014/status/2119012633651364214",
+   "what": "八丈町表彰式",
+   "kind": "地域",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-11-07",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 八丈町表彰式</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-06T19:50:49+09:00",
+   "url": "https://x.com/ito_man1223/status/2118657349946839515",
+   "what": "子ども神輿",
+   "kind": "地域",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-11-06",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">地域 子ども神輿</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-02T07:55:24+09:00",
+   "url": "https://x.com/aomi_asa/status/2117027757029044468",
+   "what": "夜勤明け",
+   "kind": "話題",
+   "duty": false,
+   "when": "6日前",
+   "day": "2026-11-02",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 夜勤明け</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-10-27T13:54:59+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
+   "what": "雨水貯留の補助",
+   "kind": "意見",
+   "duty": false,
+   "when": "10月27日",
+   "day": "2026-10-27",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月8日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "20",
+   "lo": "12",
+   "rn": "雨 1.6mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月8日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "20",
+   "lo": "13",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "猫の共生条例、15日にセミナー",
+   "body": [
+    "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
+    "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
+    "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
+   ],
+   "sources": [
+    {
+     "label": "島猫ニャンとかする会",
+     "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
+    },
+    {
+     "label": "八丈町議会",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20261108-50",
+   "id": "2e37ea",
+   "edited": "2026-11-08T08:43:15+09:00",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
+    "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
+    "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
+    "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
+    "caption": "八丈島 猫",
+    "credit": "",
+    "file": "ac/34535176.jpg"
+   }
+  },
   {
    "headline": "優婆夷例祭、8日は綱引きと演芸会",
    "body": [
@@ -391,256 +605,5 @@
    },
    "edited": "2026-12-06T22:43:00+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-08",
-   "end": "2026-11-28",
-   "text": "八丈ビジターセンターの自然観察会・講座",
-   "url": "https://www.tokyo-park.or.jp/park/hachijo/news/kokkome/2026/2026_11.html"
-  },
-  {
-   "date": "2026-11-08",
-   "end": null,
-   "text": "三根会「島でよさろー」",
-   "url": "https://x.com/XJ400ZE/status/2118282754131661269"
-  },
-  {
-   "date": "2026-11-08",
-   "end": null,
-   "text": "優婆夷宝明神社例祭(演芸会・抽選会)",
-   "url": "https://x.com/sasaosou/status/2118274867057566094"
-  },
-  {
-   "date": "2026-11-14",
-   "end": "2026-11-15",
-   "text": "くりらぼ in八丈(学年別デジタル制作)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261026/"
-  },
-  {
-   "date": "2026-11-15",
-   "end": null,
-   "text": "ペット防災と条例のセミナー",
-   "url": "https://x.com/8jo_shimaneko/status/2118885207029973452"
-  },
-  {
-   "date": "2026-11-15",
-   "end": null,
-   "text": "ニャンサミット2026",
-   "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "穏やかな人の仕事机",
-  "body": [
-   "会議で声を荒らげない人に、議事録も調整も集まりがちだ。「あの人なら揉めないから」。気づけば誰かの不満を聞く役まで引き受けている。穏やかな人が、疲れていないとは限らない。",
-   "[怒らない人](https://note.com/urasettei/n/nb7a788fbb69d)は感情が薄いのだろうか。そうではなく、怒りをどこへ出すか選んでいるだけかもしれない。相手の態度から心の中まで読み切ることはできない。まして、反論しないのを同意とみなすのは危うい。",
-   "怒鳴らずに「それは引き受けられません」と言う人もいる。反対に、言えないまま帰り道で泣く人もいる。声の大きさだけで、意思の強さを測るべきではない。",
-   "穏やかな相手に何かを頼む前に、今どれだけ仕事を抱えているか尋ねてみる。断りやすい返事の期限を渡す。沈黙していたら、賛成したことにしない。",
-   "怒らない人を褒めるのは簡単だ。怒らずに済むよう周囲が手を動かすほうは、少し難しい。"
-  ]
- },
- "kyoku": {
-  "artist": "Cocteau Twins",
-  "title": "Heaven or Las Vegas",
-  "text": "Cocteau Twinsのエリザベス・フレイザーの声は、言葉の意味を越えて色や光のように響きます。天国かラスベガスか、という奇妙な二択も、彼女が歌えば夢の地名に変わってしまう。何を言っているか分からなくても、気持ちが届くことはある。音楽を聴くとき、意味の通る言葉ばかり探していると、耳の前を通り過ぎる美しさを見逃してしまいます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/76/cd/61/76cd61e7-0714-dce5-c48e-0f05f8fcb84b/652637001280.png/300x300bb.jpg",
-   "album": "Heaven Or Las Vegas (Remastered)",
-   "url": "https://music.apple.com/us/album/heaven-or-las-vegas/258198881?i=258200075&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-11-02",
-   "headline": "八丈高校、16日から授業公開",
-   "url": "/2026/11/02/"
-  },
-  {
-   "date": "2026-11-03",
-   "headline": "三根小と大賀郷小、3日に運動会",
-   "url": "/2026/11/03/"
-  },
-  {
-   "date": "2026-11-04",
-   "headline": "24時間八丈太鼓、12月12日開催",
-   "url": "/2026/11/04/"
-  },
-  {
-   "date": "2026-11-05",
-   "headline": "新宿御苑の催し、八丈島から出展",
-   "url": "/2026/11/05/"
-  },
-  {
-   "date": "2026-11-06",
-   "headline": "優婆夷例祭 沖山興業より米100キロ",
-   "url": "/2026/11/06/"
-  },
-  {
-   "date": "2026-11-07",
-   "headline": "支庁 100年後に残したい風景投票",
-   "url": "/2026/11/07/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-11-07",
-   "url": "/2026/11/07/bfb2ca/",
-   "headlines": [
-    "ビジネスジェットで海外5社来島"
-   ]
-  },
-  {
-   "date": "2026-11-06",
-   "url": "/2026/11/06/ad8076/",
-   "headlines": [
-    "東海汽船、島民割引きっぷ発売"
-   ]
-  },
-  {
-   "date": "2026-11-05",
-   "url": "/2026/11/05/8e7c46/",
-   "headlines": [
-    "台風基礎支援金の申請期限を延長"
-   ]
-  },
-  {
-   "date": "2026-11-04",
-   "url": "/2026/11/04/b9fdef/",
-   "headlines": [
-    "東海汽船、新社長に倉﨑嘉典氏"
-   ]
-  },
-  {
-   "date": "2026-11-03",
-   "url": "/2026/11/03/e7b7e9/",
-   "headlines": [
-    "三根小と大賀郷小、3日に運動会"
-   ]
-  },
-  {
-   "date": "2026-11-02",
-   "url": "/2026/11/02/16ecab/",
-   "headlines": [
-    "八丈高校、16日から授業公開"
-   ]
-  },
-  {
-   "date": "2026-11-01",
-   "url": "/2026/11/01/64395a/",
-   "headlines": [
-    "発酵中フェス、役場で開催"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-07T23:21:58+09:00",
-   "url": "https://x.com/greenblue8jo/status/2119072873256259797",
-   "what": "一般質問のヒアリング",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-11-07",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 一般質問のヒアリング</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-07T19:22:35+09:00",
-   "url": "https://x.com/norikoba1014/status/2119012633651364214",
-   "what": "八丈町表彰式",
-   "kind": "地域",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-11-07",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 八丈町表彰式</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-06T19:50:49+09:00",
-   "url": "https://x.com/ito_man1223/status/2118657349946839515",
-   "what": "子ども神輿",
-   "kind": "地域",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-11-06",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">地域 子ども神輿</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-02T07:55:24+09:00",
-   "url": "https://x.com/aomi_asa/status/2117027757029044468",
-   "what": "夜勤明け",
-   "kind": "話題",
-   "duty": false,
-   "when": "6日前",
-   "day": "2026-11-02",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 夜勤明け</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-27T13:54:59+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
-   "what": "雨水貯留の補助",
-   "kind": "意見",
-   "duty": false,
-   "when": "10月27日",
-   "day": "2026-10-27",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月8日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "20",
-   "lo": "12",
-   "rn": "雨 1.6mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月8日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "20",
-   "lo": "13",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

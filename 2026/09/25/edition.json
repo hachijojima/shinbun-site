@@ -61,45 +61,190 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風被害、家屋は税務課へ",
-  "body": [
-   "八丈町は24日、台風25号で家屋や建物に被害があった人は町役場税務課へ連絡するよう呼びかけた。町は、連絡がない建物の被害調査は行わないと告げている。",
-   "町によると、罹災証明書は町が家屋の被害程度を判定して証明するもの。判定は内閣府の基準に従い、原則として現地調査が必要。流れは現地調査、被害判定、証明書の発行の順で、連絡はおおむね90日以内にする。調査は税務課が行い、災害の規模によってはすぐに訪問できない場合がある。早く補修する場合は、補修前の写真を必ず撮る。写真がないと正確に判定できない場合がある。被害程度が最も軽い「一部損壊」に限り、写真だけで判定する方法もある。建物の全景と被害箇所を自分で撮る。",
-   "申請できるのは世帯主か家屋・動産の所有者で、代理人は委任状が要る。必要なものは申請書、本人確認書類、被害状況の写真、現地調査後に渡される調査済証。申請書は町のサイトから取り出せるほか、窓口にもある。車や家財など動産の被害を証明する被災証明書は、現地調査をせず写真で確認して出す。",
-   "窓口は役場税務課（災害の規模で変わる場合がある）。電話は税務課課税係が04996-2-1122、役場代表が04996-2-1121。開庁は8時30分から17時15分で、土日祝日と12月29日から1月3日は閉まる。",
-   "町は2025年10月10日の台風22号でも、建物に被害がある人に税務課への連絡を求めた。11月17日からは、災害廃棄物の搬入に罹災証明書か被災証明書の提示が必要になった。2026年6月4日には台風6号の被害について、同じ呼びかけをしている。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2102959960137023792"
-   },
-   {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
-    "url": "https://www.tecforce.jp/202510/index.html"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "05a2a8",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/05a2a8.jpg?v=62b9a2",
-   "og": "/img/kiji/05a2a8-og.jpg?v=62b9a2",
-   "s": "/img/kiji/05a2a8-s.jpg?v=62b9a2",
-   "m": "/img/kiji/05a2a8-m.jpg?v=62b9a2",
-   "caption": "倒木が道をふさいだ八丈町の道路(2025年11月)",
-   "credit": "",
-   "file": "commons/tecforce-202510-D003.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会(フェルデンクライス)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話と体験「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小の創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小の2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  },
+  {
+   "date": "2026-10-01",
+   "end": null,
+   "text": "大賀郷小の150周年記念運動会(準備)",
+   "url": "https://okago-es.8jo.ed.jp/n/nc3ac89bcacd6"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "樫立踊りと八丈太鼓の披露",
+   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "くらしの法律・税金相談会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "斉藤和義",
+  "title": "やさしくなりたい",
+  "text": "優しさを願う歌なのに、ギターはざらつき、ドラムは強く打つ。簡単に穏やかな人になれるとは思っていないから、この音が必要なのだろう。ドラマ『家政婦のミタ』の主題歌として知られるが、曲の中の葛藤は誰かの物語だけに閉じない。優しくできなかった自分への苛立ちも、歌の勢いになっています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/ad/d3/6c/mzi.egderegb.jpg/300x300bb.jpg",
+   "album": "やさしくなりたい - Single",
+   "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84/473598892?i=473598893&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-24",
+   "url": "/2026/09/24/95601e/",
+   "headlines": [
+    "橘丸が6日ぶりに入港"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月25日(土)",
+   "pic": "",
+   "hi": "29",
+   "lo": "24",
+   "rn": "雨 0.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月25日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "28",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風被害、家屋は税務課へ",
+   "body": [
+    "八丈町は24日、台風25号で家屋や建物に被害があった人は町役場税務課へ連絡するよう呼びかけた。町は、連絡がない建物の被害調査は行わないと告げている。",
+    "町によると、罹災証明書は町が家屋の被害程度を判定して証明するもの。判定は内閣府の基準に従い、原則として現地調査が必要。流れは現地調査、被害判定、証明書の発行の順で、連絡はおおむね90日以内にする。調査は税務課が行い、災害の規模によってはすぐに訪問できない場合がある。早く補修する場合は、補修前の写真を必ず撮る。写真がないと正確に判定できない場合がある。被害程度が最も軽い「一部損壊」に限り、写真だけで判定する方法もある。建物の全景と被害箇所を自分で撮る。",
+    "申請できるのは世帯主か家屋・動産の所有者で、代理人は委任状が要る。必要なものは申請書、本人確認書類、被害状況の写真、現地調査後に渡される調査済証。申請書は町のサイトから取り出せるほか、窓口にもある。車や家財など動産の被害を証明する被災証明書は、現地調査をせず写真で確認して出す。",
+    "窓口は役場税務課（災害の規模で変わる場合がある）。電話は税務課課税係が04996-2-1122、役場代表が04996-2-1121。開庁は8時30分から17時15分で、土日祝日と12月29日から1月3日は閉まる。",
+    "町は2025年10月10日の台風22号でも、建物に被害がある人に税務課への連絡を求めた。11月17日からは、災害廃棄物の搬入に罹災証明書か被災証明書の提示が必要になった。2026年6月4日には台風6号の被害について、同じ呼びかけをしている。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2102959960137023792"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "05a2a8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/05a2a8.jpg?v=62b9a2",
+    "og": "/img/kiji/05a2a8-og.jpg?v=62b9a2",
+    "s": "/img/kiji/05a2a8-s.jpg?v=62b9a2",
+    "m": "/img/kiji/05a2a8-m.jpg?v=62b9a2",
+    "caption": "倒木が道をふさいだ八丈町の道路(2025年11月)",
+    "credit": "",
+    "file": "commons/tecforce-202510-D003.jpg"
+   }
+  },
   {
    "headline": "空の日、10月18日に延期",
    "body": [
@@ -240,156 +385,5 @@
     "file": "ac/34535172.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会(フェルデンクライス)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話と体験「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小の創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小の2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  },
-  {
-   "date": "2026-10-01",
-   "end": null,
-   "text": "大賀郷小の150周年記念運動会(準備)",
-   "url": "https://okago-es.8jo.ed.jp/n/nc3ac89bcacd6"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "樫立踊りと八丈太鼓の披露",
-   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "くらしの法律・税金相談会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "斉藤和義",
-  "title": "やさしくなりたい",
-  "text": "優しさを願う歌なのに、ギターはざらつき、ドラムは強く打つ。簡単に穏やかな人になれるとは思っていないから、この音が必要なのだろう。ドラマ『家政婦のミタ』の主題歌として知られるが、曲の中の葛藤は誰かの物語だけに閉じない。優しくできなかった自分への苛立ちも、歌の勢いになっています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/ad/d3/6c/mzi.egderegb.jpg/300x300bb.jpg",
-   "album": "やさしくなりたい - Single",
-   "url": "https://music.apple.com/jp/album/%E3%82%84%E3%81%95%E3%81%97%E3%81%8F%E3%81%AA%E3%82%8A%E3%81%9F%E3%81%84/473598892?i=473598893&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-24",
-   "url": "/2026/09/24/95601e/",
-   "headlines": [
-    "橘丸が6日ぶりに入港"
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月25日(土)",
-   "pic": "",
-   "hi": "29",
-   "lo": "24",
-   "rn": "雨 0.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月25日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "28",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

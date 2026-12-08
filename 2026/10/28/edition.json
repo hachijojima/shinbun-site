@@ -176,37 +176,280 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "大賀郷小、150周年特別授業",
-  "body": [
-   "創立150周年を迎えた大賀郷小学校が、11月に二つの特別授業を地域へ公開する。6日は「石油と地球の未来」、9日は「がん教育」を5、6年生向けに行う。",
-   "「石油と地球の未来」はエネルギー開発企業の職員、「がん教育」はがん専門看護師が講師を務める。いずれも保護者だけでなく地域住民が参観できる。",
-   "150周年を式典や記念行事だけで終わらせず、普段は学校の中にある学びを地域へ開く企画にした。エネルギーと命という異なるテーマを、児童と島の大人が同じ場で考える機会となる。"
-  ],
-  "sources": [
+ "agenda": {
+  "today": [],
+  "soon": [
    {
-    "label": "大賀郷小",
-    "url": "https://okago-es.8jo.ed.jp/n/n28b6406b5701"
+    "date": "2026-10-31",
+    "end": null,
+    "what": "東京文化財ウィーク2026公開事業 八丈島の民謡（大賀郷公民館）",
+    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-01",
+    "end": null,
+    "what": "クルーズ客船「三井オーシャンサクラ」寄港",
+    "url": "https://www.mitsuioceancruises.com/",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-01",
+    "end": null,
+    "what": "発酵中フェス2026",
+    "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-01",
+    "end": "2026-11-02",
+    "what": "雑貨屋ラミが物産展でワークショップ",
+    "url": "https://x.com/rami8jo/status/2115020052886090115"
+   },
+   {
+    "date": "2026-11-01",
+    "end": null,
+    "what": "発酵中フェスに八丈島大使が来場",
+    "url": "https://x.com/hachijomachi/status/2114973501165895840"
+   },
+   {
+    "date": "2026-11-03",
+    "end": null,
+    "what": "三根小学校の運動会",
+    "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229",
+    "src": "八丈町立三根小学校"
+   },
+   {
+    "date": "2026-11-03",
+    "end": null,
+    "what": "大賀郷小学校の運動会(雨天は4日以降に順延)",
+    "url": "https://okago-es.8jo.ed.jp/n/n11699b357ed3",
+    "src": "八丈町立大賀郷小学校"
+   },
+   {
+    "date": "2026-11-07",
+    "end": null,
+    "what": "優婆夷宝明神社例祭 （7日神輿､8日芸能大会､13日例祭式典）",
+    "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20",
+    "src": "八丈島観光協会"
    }
   ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20261028-34",
-  "id": "5620a7",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/5620a7.jpg?v=0b5c6f",
-   "og": "/img/kiji/5620a7-og.jpg?v=0b5c6f",
-   "s": "/img/kiji/5620a7-s.jpg?v=0b5c6f",
-   "m": "/img/kiji/5620a7-m.jpg?v=0b5c6f",
-   "caption": "八丈町立大賀郷小学校",
-   "credit": "",
-   "file": "own/okago-sho-1.jpg"
+  "ongoing": [
+   {
+    "date": "2026-09-14",
+    "end": "2027-01-11",
+    "what": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
+    "url": "https://x.com/hachijodemand",
+    "src": "八丈島観光協会",
+    "left": 76
+   }
+  ]
+ },
+ "column": {
+  "name": "島のたより",
+  "title": "窓の外のマフラー",
+  "body": [
+   "かぼちゃのポタージュを飲みながら、窓の外を眺める。薄い上着の人の後ろを、マフラーを巻いた人が歩いていく。[秋の服装](https://note.com/rosy_rat/n/n7152395dccb8)は、同じ通りでも見事に揃っていない。スプーンを動かす手が止まった。窓枠の隅には薄く水滴が付いている。暖かい店内と冷たい街の境目が、小さな曇りになって見えた。窓ガラスに自分のコートの襟が映っている。その向こうでは、薄手の人も厚着の人も同じ横断歩道の信号を待っていた。",
+   "店内もそれぞれだ。隣の席では冷たい飲み物を頼み、こちらは熱いスープを冷ましながら飲んでいる。窓側の肩が少し寒くなったので、羽織りものを脱ぐのをやめた。",
+   "外へ出ると、風が思ったより強かった。首元に空気が入り、つい襟を立てる。先ほど窓の向こうを歩いていたマフラーの人を思い出した。夕方には、あの格好が少し羨ましくなった。"
+  ]
+ },
+ "kyoku": {
+  "artist": "鼓童",
+  "title": "族",
+  "text": "一つの太鼓の打音が仲間を呼び、大きなうねりに育っていく演奏です。ひとりの打ち手の技だけでなく、息を合わせる人たちの存在が見えてきます。昔から祭りや儀式で鳴らされてきた太鼓には、人を集める力がある。言葉を交わさなくても同じ拍を感じれば、少し仲間になれる。その原始的な喜びが、いまも鮮やかに残っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ec/28/27ec2889-88ac-a5a5-2344-6b4f57735100/4547366659948.jpg/300x300bb.jpg",
+   "album": "BEST OF KODO",
+   "url": "https://music.apple.com/jp/album/%E6%97%8F/1752610547?i=1752610883&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-27",
+   "url": "/2026/10/27/2b621d/",
+   "headlines": [
+    "橘丸、28日出渠を目指す"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "url": "/2026/10/26/08c682/",
+   "headlines": [
+    "ホエールツアー、今季予約開始"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "url": "/2026/10/25/35d678/",
+   "headlines": [
+    "八丈高校、アシタバ料理で銅賞"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "url": "/2026/10/24/024e63/",
+   "headlines": [
+    "歴史民俗資料館がグッドデザイン賞"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "url": "/2026/10/23/41ec0a/",
+   "headlines": [
+    "ミス八丈島、観光大使へ改称"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "url": "/2026/10/22/4b2b67/",
+   "headlines": [
+    "こどもワクワク応援に400人"
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "url": "/2026/10/21/6286be/",
+   "headlines": [
+    "橘丸、21日に尾道で入渠予定"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-27T20:43:46+09:00",
+   "url": "https://x.com/ito_man1223/status/2115046794845663240",
+   "what": "委員会の所属",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-27",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 委員会の所属</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-10-27T13:54:59+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
+   "what": "雨水貯留の補助",
+   "kind": "意見",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-27",
+   "pt": 1,
+   "medal": "🥈",
+   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-10-26T21:56:23+09:00",
+   "url": "https://x.com/aomi_asa/status/2114702682510565624",
+   "what": "東海汽船アンケート",
+   "kind": "活動",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-10-26T21:32:55+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
+   "what": "樫立大演芸会実行委員会",
+   "kind": "地域",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-10-26T20:26:42+09:00",
+   "url": "https://note.com/sasaki8joe/n/nfedcd94f2d46",
+   "what": "一般質問の相談",
+   "kind": "活動",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">活動 一般質問の相談</span>"
+  }
+ ],
+ "chrome": "86813a51f49e",
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月28日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "24",
+   "lo": "14",
+   "rn": "雨 14.7mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月28日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "23",
+   "lo": "—",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "articles": [
+  {
+   "headline": "大賀郷小、150周年特別授業",
+   "body": [
+    "創立150周年を迎えた大賀郷小学校が、11月に二つの特別授業を地域へ公開する。6日は「石油と地球の未来」、9日は「がん教育」を5、6年生向けに行う。",
+    "「石油と地球の未来」はエネルギー開発企業の職員、「がん教育」はがん専門看護師が講師を務める。いずれも保護者だけでなく地域住民が参観できる。",
+    "150周年を式典や記念行事だけで終わらせず、普段は学校の中にある学びを地域へ開く企画にした。エネルギーと命という異なるテーマを、児童と島の大人が同じ場で考える機会となる。"
+   ],
+   "sources": [
+    {
+     "label": "大賀郷小",
+     "url": "https://okago-es.8jo.ed.jp/n/n28b6406b5701"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20261028-34",
+   "id": "5620a7",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5620a7.jpg?v=0b5c6f",
+    "og": "/img/kiji/5620a7-og.jpg?v=0b5c6f",
+    "s": "/img/kiji/5620a7-s.jpg?v=0b5c6f",
+    "m": "/img/kiji/5620a7-m.jpg?v=0b5c6f",
+    "caption": "八丈町立大賀郷小学校",
+    "credit": "",
+    "file": "own/okago-sho-1.jpg"
+   }
+  },
   {
    "headline": "有志の会、町議候補に29問",
    "body": [
@@ -329,254 +572,5 @@
     "file": "ac/34534652.jpg"
    }
   }
- ],
- "agenda": {
-  "today": [],
-  "soon": [
-   {
-    "date": "2026-10-31",
-    "end": null,
-    "what": "東京文化財ウィーク2026公開事業 八丈島の民謡（大賀郷公民館）",
-    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-01",
-    "end": null,
-    "what": "クルーズ客船「三井オーシャンサクラ」寄港",
-    "url": "https://www.mitsuioceancruises.com/",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-01",
-    "end": null,
-    "what": "発酵中フェス2026",
-    "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-01",
-    "end": "2026-11-02",
-    "what": "雑貨屋ラミが物産展でワークショップ",
-    "url": "https://x.com/rami8jo/status/2115020052886090115"
-   },
-   {
-    "date": "2026-11-01",
-    "end": null,
-    "what": "発酵中フェスに八丈島大使が来場",
-    "url": "https://x.com/hachijomachi/status/2114973501165895840"
-   },
-   {
-    "date": "2026-11-03",
-    "end": null,
-    "what": "三根小学校の運動会",
-    "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229",
-    "src": "八丈町立三根小学校"
-   },
-   {
-    "date": "2026-11-03",
-    "end": null,
-    "what": "大賀郷小学校の運動会(雨天は4日以降に順延)",
-    "url": "https://okago-es.8jo.ed.jp/n/n11699b357ed3",
-    "src": "八丈町立大賀郷小学校"
-   },
-   {
-    "date": "2026-11-07",
-    "end": null,
-    "what": "優婆夷宝明神社例祭 （7日神輿､8日芸能大会､13日例祭式典）",
-    "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20",
-    "src": "八丈島観光協会"
-   }
-  ],
-  "ongoing": [
-   {
-    "date": "2026-09-14",
-    "end": "2027-01-11",
-    "what": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
-    "url": "https://x.com/hachijodemand",
-    "src": "八丈島観光協会",
-    "left": 76
-   }
-  ]
- },
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "窓の外のマフラー",
-  "body": [
-   "かぼちゃのポタージュを飲みながら、窓の外を眺める。薄い上着の人の後ろを、マフラーを巻いた人が歩いていく。[秋の服装](https://note.com/rosy_rat/n/n7152395dccb8)は、同じ通りでも見事に揃っていない。スプーンを動かす手が止まった。窓枠の隅には薄く水滴が付いている。暖かい店内と冷たい街の境目が、小さな曇りになって見えた。窓ガラスに自分のコートの襟が映っている。その向こうでは、薄手の人も厚着の人も同じ横断歩道の信号を待っていた。",
-   "店内もそれぞれだ。隣の席では冷たい飲み物を頼み、こちらは熱いスープを冷ましながら飲んでいる。窓側の肩が少し寒くなったので、羽織りものを脱ぐのをやめた。",
-   "外へ出ると、風が思ったより強かった。首元に空気が入り、つい襟を立てる。先ほど窓の向こうを歩いていたマフラーの人を思い出した。夕方には、あの格好が少し羨ましくなった。"
-  ]
- },
- "kyoku": {
-  "artist": "鼓童",
-  "title": "族",
-  "text": "一つの太鼓の打音が仲間を呼び、大きなうねりに育っていく演奏です。ひとりの打ち手の技だけでなく、息を合わせる人たちの存在が見えてきます。昔から祭りや儀式で鳴らされてきた太鼓には、人を集める力がある。言葉を交わさなくても同じ拍を感じれば、少し仲間になれる。その原始的な喜びが、いまも鮮やかに残っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/27/ec/28/27ec2889-88ac-a5a5-2344-6b4f57735100/4547366659948.jpg/300x300bb.jpg",
-   "album": "BEST OF KODO",
-   "url": "https://music.apple.com/jp/album/%E6%97%8F/1752610547?i=1752610883&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-27",
-   "url": "/2026/10/27/2b621d/",
-   "headlines": [
-    "橘丸、28日出渠を目指す"
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "url": "/2026/10/26/08c682/",
-   "headlines": [
-    "ホエールツアー、今季予約開始"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "url": "/2026/10/25/35d678/",
-   "headlines": [
-    "八丈高校、アシタバ料理で銅賞"
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "url": "/2026/10/24/024e63/",
-   "headlines": [
-    "資料館がグッドデザイン賞に"
-   ]
-  },
-  {
-   "date": "2026-10-23",
-   "url": "/2026/10/23/41ec0a/",
-   "headlines": [
-    "ミス八丈島、観光大使へ改称"
-   ]
-  },
-  {
-   "date": "2026-10-22",
-   "url": "/2026/10/22/4b2b67/",
-   "headlines": [
-    "こどもワクワク応援に400人"
-   ]
-  },
-  {
-   "date": "2026-10-21",
-   "url": "/2026/10/21/6286be/",
-   "headlines": [
-    "橘丸、21日に尾道で入渠予定"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-27T20:43:46+09:00",
-   "url": "https://x.com/ito_man1223/status/2115046794845663240",
-   "what": "委員会の所属",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-27",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 委員会の所属</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-27T13:54:59+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
-   "what": "雨水貯留の補助",
-   "kind": "意見",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-27",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-26T21:56:23+09:00",
-   "url": "https://x.com/aomi_asa/status/2114702682510565624",
-   "what": "東海汽船アンケート",
-   "kind": "活動",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-10-26T21:32:55+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
-   "what": "樫立大演芸会実行委員会",
-   "kind": "地域",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-26T20:26:42+09:00",
-   "url": "https://note.com/sasaki8joe/n/nfedcd94f2d46",
-   "what": "一般質問の相談",
-   "kind": "活動",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">活動 一般質問の相談</span>"
-  }
- ],
- "chrome": "9652066a95ed",
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月28日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "24",
-   "lo": "14",
-   "rn": "雨 14.7mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月28日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "23",
-   "lo": "—",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- }
+ ]
 }

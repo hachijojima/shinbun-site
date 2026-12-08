@@ -57,43 +57,155 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈高チームが明日葉料理で入賞",
+ "agenda": [
+  {
+   "date": "2026-10-17",
+   "end": null,
+   "text": "こどもワクワクおうえんプロジェクト",
+   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "六時十四分を二度見た朝",
   "body": [
-   "都立八丈高校でレシピ開発を探究する生徒3人のチームが12日、「江戸東京野菜」をテーマにした都内高校生料理コンテストの実技審査会で入賞した。",
-   "第5回となる今回は、課題食材がアシタバ。予選を通過した上位8チームが、小金井市の辻調理師専門学校東京で実際に調理し、プレゼンテーションまで行った。",
-   "八丈高校の生徒にとって、明日葉は島の特産品であると同時に、学校生活の中でも身近な食材。同校では授業や給食でも明日葉を扱ってきた。地元では日常的な野菜を、都内の料理コンテストでどう一皿に仕立てるかが今回の挑戦になった。",
-   "入賞作品は今後、シェフのアレンジを加えてキッチンカーで販売する予定。審査だけで終わらず、実際に食べてもらうところまでつながる。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈高校",
-    "url": "https://x.com/tokyo8jouhs/status/2109577874139455963"
-   },
-   {
-    "label": "JA東京中央会",
-    "url": "https://prtimes.jp/main/html/rd/p/000000023.000041737.html"
-   }
-  ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20261013-47",
-  "id": "ed42a4",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/ed42a4.jpg?v=0beb0f",
-   "og": "/img/kiji/ed42a4-og.jpg?v=0beb0f",
-   "s": "/img/kiji/ed42a4-s.jpg?v=0beb0f",
-   "m": "/img/kiji/ed42a4-m.jpg?v=0beb0f",
-   "caption": "アシタバ",
-   "credit": "",
-   "file": "ac/35294928.jpg"
+   "目覚めて時計を見る。六時十四分。起き上がり、スリッパを履こうとしたところで、さっきも同じ動きをした気がする。ほんの数秒、今いる場所が頼りなくなる。繰り返されたのは一日の方か、それとも記憶の方か。",
+   "ある人が語る[二度目の朝](https://note.com/uchu0216/n/n06522295df8e)は、いわゆる既視感よりも動作そのものの反復に近いという。体験した本人にとっては鮮明でも、時刻が戻ったと証明されたわけではない。その不思議さを残したまま、原因を決めずにおくことはできる。",
+   "夢で見たものが起きてから重なったのか、日常の動きがよく似ているからなのか。可能性は複数ある。強い不調や繰り返す異変があれば、別の確認も必要だが、一回の感覚から世界の仕組みまで言い切ることはできない。",
+   "時計は次の分を示す。台所には、今朝初めて沸かす湯がある。その確かな手順に戻るまでの短い揺らぎも、朝の記憶として残る。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Cokiyu",
+  "title": "Mirror Flake",
+  "text": "Cokiyuの声は、細かな電子音の上にそっと置かれ、手を伸ばすと消えてしまいそうな軽さがあります。鏡のかけらが光を返すように、小さな音が別々の方向できらめく。大きな事件のない日にも、忘れたくない瞬間はあります。湯気の立つカップ、窓辺に落ちた午後の光。そうした小さなものを、音楽が静かに拾い上げてくれます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/5e/5a/e15e5a7a-6fcc-dc6e-6d35-b77c61fede92/859754673462_cover.jpg/300x300bb.jpg",
+   "album": "Schole Compilation, Vol. 1",
+   "url": "https://music.apple.com/jp/album/mirror-flake/1744968591?i=1744968612&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-12",
+   "url": "/2026/10/12/41f324/",
+   "headlines": [
+    "太陽光パネル 島外へ運ぶ道なく"
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "url": "/2026/10/11/9567c7/",
+   "headlines": [
+    "台風から1年の日に八丈島焼酎祭"
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "url": "/2026/10/10/df77dd/",
+   "headlines": [
+    "島婚in八丈島、きょう開幕"
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "url": "/2026/10/09/c154c3/",
+   "headlines": [
+    "橘丸など3隻、28日まで停止"
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "url": "/2026/10/08/ec5453/",
+   "headlines": [
+    "八丈病院の医師給与、減額せず"
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "url": "/2026/10/07/0da79d/",
+   "headlines": [
+    "三原中女子リレー、大会新記録"
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "url": "/2026/10/06/844f61/",
+   "headlines": [
+    "東海汽船、社長交代へ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月13日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "24",
+   "lo": "18",
+   "rn": "雨 3.8mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月13日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "27",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈高チームが明日葉料理で入賞",
+   "body": [
+    "都立八丈高校でレシピ開発を探究する生徒3人のチームが12日、「江戸東京野菜」をテーマにした都内高校生料理コンテストの実技審査会で入賞した。",
+    "第5回となる今回は、課題食材がアシタバ。予選を通過した上位8チームが、小金井市の辻調理師専門学校東京で実際に調理し、プレゼンテーションまで行った。",
+    "八丈高校の生徒にとって、明日葉は島の特産品であると同時に、学校生活の中でも身近な食材。同校では授業や給食でも明日葉を扱ってきた。地元では日常的な野菜を、都内の料理コンテストでどう一皿に仕立てるかが今回の挑戦になった。",
+    "入賞作品は今後、シェフのアレンジを加えてキッチンカーで販売する予定。審査だけで終わらず、実際に食べてもらうところまでつながる。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2109577874139455963"
+    },
+    {
+     "label": "JA東京中央会",
+     "url": "https://prtimes.jp/main/html/rd/p/000000023.000041737.html"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20261013-47",
+   "id": "ed42a4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ed42a4.jpg?v=0beb0f",
+    "og": "/img/kiji/ed42a4-og.jpg?v=0beb0f",
+    "s": "/img/kiji/ed42a4-s.jpg?v=0beb0f",
+    "m": "/img/kiji/ed42a4-m.jpg?v=0beb0f",
+    "caption": "アシタバ",
+    "credit": "",
+    "file": "ac/35294928.jpg"
+   }
+  },
   {
    "headline": "優婆夷宝明神社例祭、11月7日",
    "body": [
@@ -237,123 +349,5 @@
     "file": "ac/29388528.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-17",
-   "end": null,
-   "text": "こどもワクワクおうえんプロジェクト",
-   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "六時十四分を二度見た朝",
-  "body": [
-   "目覚めて時計を見る。六時十四分。起き上がり、スリッパを履こうとしたところで、さっきも同じ動きをした気がする。ほんの数秒、今いる場所が頼りなくなる。繰り返されたのは一日の方か、それとも記憶の方か。",
-   "ある人が語る[二度目の朝](https://note.com/uchu0216/n/n06522295df8e)は、いわゆる既視感よりも動作そのものの反復に近いという。体験した本人にとっては鮮明でも、時刻が戻ったと証明されたわけではない。その不思議さを残したまま、原因を決めずにおくことはできる。",
-   "夢で見たものが起きてから重なったのか、日常の動きがよく似ているからなのか。可能性は複数ある。強い不調や繰り返す異変があれば、別の確認も必要だが、一回の感覚から世界の仕組みまで言い切ることはできない。",
-   "時計は次の分を示す。台所には、今朝初めて沸かす湯がある。その確かな手順に戻るまでの短い揺らぎも、朝の記憶として残る。"
-  ]
- },
- "kyoku": {
-  "artist": "Cokiyu",
-  "title": "Mirror Flake",
-  "text": "Cokiyuの声は、細かな電子音の上にそっと置かれ、手を伸ばすと消えてしまいそうな軽さがあります。鏡のかけらが光を返すように、小さな音が別々の方向できらめく。大きな事件のない日にも、忘れたくない瞬間はあります。湯気の立つカップ、窓辺に落ちた午後の光。そうした小さなものを、音楽が静かに拾い上げてくれます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e1/5e/5a/e15e5a7a-6fcc-dc6e-6d35-b77c61fede92/859754673462_cover.jpg/300x300bb.jpg",
-   "album": "Schole Compilation, Vol. 1",
-   "url": "https://music.apple.com/jp/album/mirror-flake/1744968591?i=1744968612&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-12",
-   "url": "/2026/10/12/41f324/",
-   "headlines": [
-    "太陽光パネル 島外へ運ぶ道なく"
-   ]
-  },
-  {
-   "date": "2026-10-11",
-   "url": "/2026/10/11/9567c7/",
-   "headlines": [
-    "参宮橋で八丈島焼酎祭"
-   ]
-  },
-  {
-   "date": "2026-10-10",
-   "url": "/2026/10/10/df77dd/",
-   "headlines": [
-    "島婚in八丈島、きょう開幕"
-   ]
-  },
-  {
-   "date": "2026-10-09",
-   "url": "/2026/10/09/c154c3/",
-   "headlines": [
-    "橘丸など3隻、28日まで停止"
-   ]
-  },
-  {
-   "date": "2026-10-08",
-   "url": "/2026/10/08/ec5453/",
-   "headlines": [
-    "八丈病院の医師給与、減額せず"
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "url": "/2026/10/07/0da79d/",
-   "headlines": [
-    "三原中女子リレー、大会新記録"
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "url": "/2026/10/06/844f61/",
-   "headlines": [
-    "東海汽船、社長交代へ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月13日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "24",
-   "lo": "18",
-   "rn": "雨 3.8mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月13日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "27",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -61,42 +61,187 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈島で359.5ミリ 避難指示",
-  "body": [
-   "八丈島では6日、日降水量が359.5ミリに達した。八丈町は土砂災害の危険が高まったとして、土砂災害警戒区域の住民に避難指示を出し、町役場に避難所を開設した。",
-   "東京管区気象台によると、6日朝は八丈島周辺で雨雲が急発達し、6時40分までの1時間に約110ミリの猛烈な雨が降ったと解析された。記録的短時間大雨情報が発表され、伊豆諸島南部では線状降水帯が発生する可能性も高まった。",
-   "町は、外へ移動すること自体が危険な場合は無理に避難所へ向かわず、建物内の安全な場所で身を守るよう呼びかけた。道路への土砂流入や冠水にも注意が必要な状況となった。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2096326874490441847"
-   },
-   {
-    "label": "東京管区気象台「2026年9月6日の大雨に関する気象速報」",
-    "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260906_sokuhou.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260907-28",
-  "id": "274a18",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/274a18.jpg?v=075dc6",
-   "og": "/img/kiji/274a18-og.jpg?v=075dc6",
-   "s": "/img/kiji/274a18-s.jpg?v=075dc6",
-   "m": "/img/kiji/274a18-m.jpg?v=075dc6",
-   "caption": "八丈富士 ふれあい牧場 八丈島",
-   "credit": "",
-   "file": "ac/28043265.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の意見発表会",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中の意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "9/11意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中学校の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中の運動会（9月12日）に向けた練習",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
+  },
+  {
+   "date": "2026-09-14",
+   "end": "2027-01-11",
+   "text": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
+   "url": "https://x.com/hachijodemand"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "環ROY",
+  "title": "ワンダフル",
+  "text": "普通の褒め言葉を、ラップの拍の上で何度も別の角度から響かせる。難しい単語を積み重ねなくても、一語を置く位置や間を変えるだけで、意味はずいぶん動く。ビートが軽やかなぶん、言葉は大げさな宣言にならず、日常会話の近くに留まる。いつも使っている言葉が音楽の中で少し違って聞こえる。その変化こそ、この曲の面白さです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/06/32/94/063294e7-58ff-968a-38c4-fe84e087b504/POP-140_ROY.jpg/300x300bb.jpg",
+   "album": "ラッキー",
+   "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB/623238398?i=623238657&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "url": "/2026/09/05/60bccb/",
+   "headlines": [
+    "移住ガイド刷新、島の全学校紹介"
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "url": "/2026/09/04/e6f428/",
+   "headlines": [
+    "しまぽ通貨 第2期は23日に"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "url": "/2026/09/03/786be3/",
+   "headlines": [
+    "災害ごみ処理、完了を28年3月に"
+   ]
+  },
+  {
+   "date": "2026-09-02",
+   "url": "/2026/09/02/5ec605/",
+   "headlines": [
+    "八丈高の八高祭、6日公開"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "url": "/2026/09/01/6ca429/",
+   "headlines": [
+    "シルバーパス、PASMOへ"
+   ]
+  },
+  {
+   "date": "2026-08-31",
+   "url": "/2026/08/31/4382c9/",
+   "headlines": [
+    "宵酔処らいす 30日で営業終了"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月7日(火)",
+   "pic": "",
+   "hi": "30",
+   "lo": "25",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月7日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈島で359.5ミリ 避難指示",
+   "body": [
+    "八丈島では6日、日降水量が359.5ミリに達した。八丈町は土砂災害の危険が高まったとして、土砂災害警戒区域の住民に避難指示を出し、町役場に避難所を開設した。",
+    "東京管区気象台によると、6日朝は八丈島周辺で雨雲が急発達し、6時40分までの1時間に約110ミリの猛烈な雨が降ったと解析された。記録的短時間大雨情報が発表され、伊豆諸島南部では線状降水帯が発生する可能性も高まった。",
+    "町は、外へ移動すること自体が危険な場合は無理に避難所へ向かわず、建物内の安全な場所で身を守るよう呼びかけた。道路への土砂流入や冠水にも注意が必要な状況となった。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2096326874490441847"
+    },
+    {
+     "label": "東京管区気象台「2026年9月6日の大雨に関する気象速報」",
+     "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260906_sokuhou.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260907-28",
+   "id": "274a18",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/274a18.jpg?v=075dc6",
+    "og": "/img/kiji/274a18-og.jpg?v=075dc6",
+    "s": "/img/kiji/274a18-s.jpg?v=075dc6",
+    "m": "/img/kiji/274a18-m.jpg?v=075dc6",
+    "caption": "八丈富士 ふれあい牧場 八丈島",
+    "credit": "",
+    "file": "ac/28043265.jpg"
+   }
+  },
   {
    "headline": "八丈島東方沖でM4.5の地震",
    "body": [
@@ -278,156 +423,5 @@
     "file": "commons/Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の意見発表会",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中の意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "9/11意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中学校の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中の運動会（9月12日）に向けた練習",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
-  },
-  {
-   "date": "2026-09-14",
-   "end": "2027-01-11",
-   "text": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
-   "url": "https://x.com/hachijodemand"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "環ROY",
-  "title": "ワンダフル",
-  "text": "普通の褒め言葉を、ラップの拍の上で何度も別の角度から響かせる。難しい単語を積み重ねなくても、一語を置く位置や間を変えるだけで、意味はずいぶん動く。ビートが軽やかなぶん、言葉は大げさな宣言にならず、日常会話の近くに留まる。いつも使っている言葉が音楽の中で少し違って聞こえる。その変化こそ、この曲の面白さです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/06/32/94/063294e7-58ff-968a-38c4-fe84e087b504/POP-140_ROY.jpg/300x300bb.jpg",
-   "album": "ラッキー",
-   "url": "https://music.apple.com/jp/album/%E3%83%AF%E3%83%B3%E3%83%80%E3%83%95%E3%83%AB/623238398?i=623238657&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "url": "/2026/09/05/60bccb/",
-   "headlines": [
-    "八丈島移住ガイドブック刷新"
-   ]
-  },
-  {
-   "date": "2026-09-04",
-   "url": "/2026/09/04/e6f428/",
-   "headlines": [
-    "しまぽ通貨 第2期は23日に"
-   ]
-  },
-  {
-   "date": "2026-09-03",
-   "url": "/2026/09/03/786be3/",
-   "headlines": [
-    "災害ごみ処理、完了を28年3月に"
-   ]
-  },
-  {
-   "date": "2026-09-02",
-   "url": "/2026/09/02/5ec605/",
-   "headlines": [
-    "八丈高の八高祭、6日公開"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "url": "/2026/09/01/6ca429/",
-   "headlines": [
-    "シルバーパス、PASMOへ"
-   ]
-  },
-  {
-   "date": "2026-08-31",
-   "url": "/2026/08/31/4382c9/",
-   "headlines": [
-    "宵酔処らいす 30日で営業終了"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月7日(火)",
-   "pic": "",
-   "hi": "30",
-   "lo": "25",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月7日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

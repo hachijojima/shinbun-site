@@ -61,51 +61,166 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風の木材、廃棄物7年分",
-  "body": [
-   "去年の台風で、八丈島では自然災害などで出る災害廃棄物の7年分に相当する木材が出たという。NHK「午後LIVE ニュースーン」が15日に伝えた。",
-   "東京都の2025年12月25日の発表によると、台風22号・23号で八丈町に出た災害廃棄物は約2.8万トン。島外処理の支援は計1.6万トンで、柱・角材・倒木などの廃木材が1.2万トン、木くずなどの可燃性廃棄物が0.4万トン。町が処理する可燃性廃棄物や不燃物などは1.2万トン。このほか土砂などが約11.7万トン出ており、島内での利用を想定している。",
-   "廃木材は木くずリサイクル施設、可燃性廃棄物は23区内の清掃工場で処理する。島外への搬出は都内自治体の協力を得て、2026年1月中から12月末までの予定。町、都、東京都環境公社は2025年12月25日に「災害廃棄物の処理に関する基本協定書」を結んだ。問い合わせは東京都環境局資源循環推進部計画課（電話 03-5388-3576）。",
-   "広報はちじょう2026年4月号によると、町は倒木や土砂の島外搬出、公費解体に約57億円を計上した。筆頭著者の阿部翼さんらは、2026年の砂防学会研究発表会概要集で、台風22号・23号による八丈島の風倒木を調べた。その研究によると、風倒木の範囲は約9.6平方キロと抽出された。"
-  ],
-  "sources": [
-   {
-    "label": "午後LIVE ニュースーン",
-    "url": "https://x.com/nhk_newsoon/status/2099759999836934271"
-   },
-   {
-    "label": "東京都",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
-   },
-   {
-    "label": "広報はちじょう 2026年4月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
-   },
-   {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
-    "url": "https://www.tecforce.jp/202510/index.html"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260915-54",
-  "followup": true,
-  "id": "4bd5f6",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/4bd5f6.jpg?v=249c4b",
-   "og": "/img/kiji/4bd5f6-og.jpg?v=249c4b",
-   "s": "/img/kiji/4bd5f6-s.jpg?v=249c4b",
-   "m": "/img/kiji/4bd5f6-m.jpg?v=249c4b",
-   "caption": "台風で倒れた木(八丈町、2025年11月)",
-   "credit": "",
-   "file": "commons/tecforce-202510-H002.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "八丈島空港 空の日イベント",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-23",
+   "end": "2026-12-21",
+   "text": "しまぽ通貨 第2・3期の販売",
+   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Gilberto Gil",
+  "title": "Domingo no Parque",
+  "text": "1967年にジルベルト・ジルが発表した、日曜日の公園を舞台にした物語歌。明るいリズムと管弦楽の色彩が動くほど、登場人物の間に生まれる緊張が大きくなる。楽しげな音楽だから幸せな話とは限らない。ブラジルの新しいポップスが、フォークの語り口と大胆な編曲を同じ曲の中へ持ち込んだ瞬間です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/11/a7/5811a72c-4064-5c51-cc7c-ea1855604748/00191018262471_Cover.jpg/300x300bb.jpg",
+   "album": "Gilberto Gil (1968)",
+   "url": "https://music.apple.com/us/album/domingo-no-parque/1576811183?i=1576811360&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月16日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "22",
+   "rn": "雨 51.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月16日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風の木材、廃棄物7年分",
+   "body": [
+    "去年の台風で、八丈島では自然災害などで出る災害廃棄物の7年分に相当する木材が出たという。NHK「午後LIVE ニュースーン」が15日に伝えた。",
+    "東京都の2025年12月25日の発表によると、台風22号・23号で八丈町に出た災害廃棄物は約2.8万トン。島外処理の支援は計1.6万トンで、柱・角材・倒木などの廃木材が1.2万トン、木くずなどの可燃性廃棄物が0.4万トン。町が処理する可燃性廃棄物や不燃物などは1.2万トン。このほか土砂などが約11.7万トン出ており、島内での利用を想定している。",
+    "廃木材は木くずリサイクル施設、可燃性廃棄物は23区内の清掃工場で処理する。島外への搬出は都内自治体の協力を得て、2026年1月中から12月末までの予定。町、都、東京都環境公社は2025年12月25日に「災害廃棄物の処理に関する基本協定書」を結んだ。問い合わせは東京都環境局資源循環推進部計画課（電話 03-5388-3576）。",
+    "広報はちじょう2026年4月号によると、町は倒木や土砂の島外搬出、公費解体に約57億円を計上した。筆頭著者の阿部翼さんらは、2026年の砂防学会研究発表会概要集で、台風22号・23号による八丈島の風倒木を調べた。その研究によると、風倒木の範囲は約9.6平方キロと抽出された。"
+   ],
+   "sources": [
+    {
+     "label": "午後LIVE ニュースーン",
+     "url": "https://x.com/nhk_newsoon/status/2099759999836934271"
+    },
+    {
+     "label": "東京都",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
+    },
+    {
+     "label": "広報はちじょう 2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260915-54",
+   "followup": true,
+   "id": "4bd5f6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/4bd5f6.jpg?v=249c4b",
+    "og": "/img/kiji/4bd5f6-og.jpg?v=249c4b",
+    "s": "/img/kiji/4bd5f6-s.jpg?v=249c4b",
+    "m": "/img/kiji/4bd5f6-m.jpg?v=249c4b",
+    "caption": "台風で倒れた木(八丈町、2025年11月)",
+    "credit": "",
+    "file": "commons/tecforce-202510-H002.jpg"
+   }
+  },
   {
    "headline": "八丈富士 牧場先は通行止め続く",
    "body": [
@@ -220,126 +335,5 @@
     "file": "ac/432736.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "八丈島空港 空の日イベント",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-23",
-   "end": "2026-12-21",
-   "text": "しまぽ通貨 第2・3期の販売",
-   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Gilberto Gil",
-  "title": "Domingo no Parque",
-  "text": "1967年にジルベルト・ジルが発表した、日曜日の公園を舞台にした物語歌。明るいリズムと管弦楽の色彩が動くほど、登場人物の間に生まれる緊張が大きくなる。楽しげな音楽だから幸せな話とは限らない。ブラジルの新しいポップスが、フォークの語り口と大胆な編曲を同じ曲の中へ持ち込んだ瞬間です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/58/11/a7/5811a72c-4064-5c51-cc7c-ea1855604748/00191018262471_Cover.jpg/300x300bb.jpg",
-   "album": "Gilberto Gil (1968)",
-   "url": "https://music.apple.com/us/album/domingo-no-parque/1576811183?i=1576811360&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月16日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "22",
-   "rn": "雨 51.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月16日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

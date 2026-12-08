@@ -61,63 +61,178 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "ジンベエザメ、相次ぎ目撃",
-  "body": [
-   "2026年7月20日（月）・一面",
-   "八丈島周辺でジンベエザメの目撃が相次いでいる。島内のダイビング店「ダイビングスズミ」は19日、客が海中でジンベエザメを間近から撮影した写真をXで公開した。6月末にも島の漁師が沖合で遭遇している。昨年4月に黒潮大蛇行が終息して以降、島周辺ではジンベエザメの目撃情報が再び聞かれるようになった。",
-   "ダイビングスズミは19日午前、ジンベエザメの出現を速報し、続いて客が撮影した写真を掲載した。同店は「5年ぶりくらいですかね」と記している。",
-   "6月30日には、キンメダイ漁をする太栄丸の漁師が八丈島沖でジンベエザメに遭遇し、翌7月1日に動画を公開した。BuzzFeed Japanの取材には、その約1か月前にも別の海域で遭遇していたと話している。",
-   "昨年9月8日には、島西岸のダイビングスポット「ナズマド」でも目撃されている。ダイビング専門誌「マリンダイビング」のウェブサイトによると、島内のダイビング店「コンカラー」のスタッフが三角根付近の水深約22メートルで遭遇した。",
-   "同店によると、八丈島ではかつて7月下旬になると年に1、2回の出現報告があったが、黒潮大蛇行が続いた数年間は情報が途絶えていたという。",
-   "気象庁と海上保安庁によると、2017年8月に始まった黒潮大蛇行は昨年4月に終息した。継続期間は7年9か月で、1965年以降では最も長かった。ジンベエザメの相次ぐ出現と黒潮の流路変化との関係は明らかになっていない。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "ダイビングスズミ",
-    "url": "https://x.com/dbsuzumi/status/2078667409876275550"
-   },
-   {
-    "label": "八丈島漁師【太栄丸】",
-    "url": "https://x.com/Taieimaru/status/2072139111771865414"
-   },
-   {
-    "label": "BuzzFeed Japan",
-    "url": "https://news.yahoo.co.jp/articles/8cf9488628017ed44430f974b27e6e919c676e59"
-   },
-   {
-    "label": "マリンダイビング「八丈島にジンベエザメ出現！」",
-    "url": "https://marinediving.com/topics/33968.html"
-   },
-   {
-    "label": "気象庁「黒潮大蛇行の終息について」",
-    "url": "https://www.jma.go.jp/jma/press/2508/29a/20250829_end_of_kuroshioLM.html"
-   },
-   {
-    "label": "写真:Sylke Rohrlach from Sydney、CC BY-SA 2.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Whale_shark_(Rhincodon_typus)_(15603514463).jpg"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260720-69",
-  "id": "0b5d9d",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/0b5d9d.jpg?v=050fd6",
-   "og": "/img/kiji/0b5d9d-og.jpg?v=050fd6",
-   "s": "/img/kiji/0b5d9d-s.jpg?v=050fd6",
-   "m": "/img/kiji/0b5d9d-m.jpg?v=050fd6",
-   "caption": "資料写真:海中を泳ぐジンベエザメ(オーストラリア・ニンガルーリーフ)。八丈島で撮影されたものではない",
-   "credit": "",
-   "file": "commons/Whale_shark__Rhincodon_typus___15603514463_.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "大人クラフト「夏のリース」(ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
   },
-  "edited": "2026-12-05T07:01:52+09:00"
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ2026(大賀郷園地)",
+   "url": "https://x.com/hachijomachi/status/2077347827119001756"
+  },
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "第7回空港滑走路マラソン大会(空港)",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "THA BLUE HERB",
+  "title": "BOSSIZM",
+  "text": "低いラップは、強い言葉をただ大きく怒鳴るためにあるのではない。一語の手前に間を作り、言い切ったあとにも余白を残す。硬いビートがそこへ重なるたび、語り手が何を譲らずに生きようとしているかが聞こえてくる。勝ったことより、自分で守り続ける規律を確かめているようです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/60/8d/8a608d04-aea0-2880-529f-3703788d4992/TBHR-003_THA_BLUE_HERB_STILLING_STILL_DREAMING.jpg/300x300bb.jpg",
+   "album": "STILLING, STILL DREAMING",
+   "url": "https://music.apple.com/jp/album/bossizm/1456732791?i=1456732826&uo=4"
+  }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "url": "/2026/07/17/ff6c00/",
+   "headlines": [
+    "海保の事故ゼロ運動始まる"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "url": "/2026/07/16/654045/",
+   "headlines": [
+    "ムロアジ減る 都評価も低位"
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "url": "/2026/07/15/800336/",
+   "headlines": [
+    "町議会臨時会、2契約を原案可決"
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "url": "/2026/07/14/53ae3d/",
+   "headlines": [
+    "研究会が光るキノコBOXで展示"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "url": "/2026/07/13/0c8e57/",
+   "headlines": [
+    "愛らんどリーグ、今年も八丈島で"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月20日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "24",
+   "rn": "雨 1.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月20日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ジンベエザメ、相次ぎ目撃",
+   "body": [
+    "2026年7月20日（月）・一面",
+    "八丈島周辺でジンベエザメの目撃が相次いでいる。島内のダイビング店「ダイビングスズミ」は19日、客が海中でジンベエザメを間近から撮影した写真をXで公開した。6月末にも島の漁師が沖合で遭遇している。昨年4月に黒潮大蛇行が終息して以降、島周辺ではジンベエザメの目撃情報が再び聞かれるようになった。",
+    "ダイビングスズミは19日午前、ジンベエザメの出現を速報し、続いて客が撮影した写真を掲載した。同店は「5年ぶりくらいですかね」と記している。",
+    "6月30日には、キンメダイ漁をする太栄丸の漁師が八丈島沖でジンベエザメに遭遇し、翌7月1日に動画を公開した。BuzzFeed Japanの取材には、その約1か月前にも別の海域で遭遇していたと話している。",
+    "昨年9月8日には、島西岸のダイビングスポット「ナズマド」でも目撃されている。ダイビング専門誌「マリンダイビング」のウェブサイトによると、島内のダイビング店「コンカラー」のスタッフが三角根付近の水深約22メートルで遭遇した。",
+    "同店によると、八丈島ではかつて7月下旬になると年に1、2回の出現報告があったが、黒潮大蛇行が続いた数年間は情報が途絶えていたという。",
+    "気象庁と海上保安庁によると、2017年8月に始まった黒潮大蛇行は昨年4月に終息した。継続期間は7年9か月で、1965年以降では最も長かった。ジンベエザメの相次ぐ出現と黒潮の流路変化との関係は明らかになっていない。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "ダイビングスズミ",
+     "url": "https://x.com/dbsuzumi/status/2078667409876275550"
+    },
+    {
+     "label": "八丈島漁師【太栄丸】",
+     "url": "https://x.com/Taieimaru/status/2072139111771865414"
+    },
+    {
+     "label": "BuzzFeed Japan",
+     "url": "https://news.yahoo.co.jp/articles/8cf9488628017ed44430f974b27e6e919c676e59"
+    },
+    {
+     "label": "マリンダイビング「八丈島にジンベエザメ出現！」",
+     "url": "https://marinediving.com/topics/33968.html"
+    },
+    {
+     "label": "気象庁「黒潮大蛇行の終息について」",
+     "url": "https://www.jma.go.jp/jma/press/2508/29a/20250829_end_of_kuroshioLM.html"
+    },
+    {
+     "label": "写真:Sylke Rohrlach from Sydney、CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Whale_shark_(Rhincodon_typus)_(15603514463).jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260720-69",
+   "id": "0b5d9d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0b5d9d.jpg?v=050fd6",
+    "og": "/img/kiji/0b5d9d-og.jpg?v=050fd6",
+    "s": "/img/kiji/0b5d9d-s.jpg?v=050fd6",
+    "m": "/img/kiji/0b5d9d-m.jpg?v=050fd6",
+    "caption": "資料写真:海中を泳ぐジンベエザメ(オーストラリア・ニンガルーリーフ)。八丈島で撮影されたものではない",
+    "credit": "",
+    "file": "commons/Whale_shark__Rhincodon_typus___15603514463_.jpg"
+   },
+   "edited": "2026-12-05T07:01:52+09:00"
+  },
   {
    "headline": "乙千代ヶ浜プール、初日は中止",
    "body": [
@@ -282,126 +397,5 @@
     "file": "ac/25939633.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "大人クラフト「夏のリース」(ビジターセンター)",
-   "url": "https://x.com/8jo_vc/status/2075409420570501568"
-  },
-  {
-   "date": "2026-07-25",
-   "end": "2026-07-26",
-   "text": "愛らんどリーグ2026(大賀郷園地)",
-   "url": "https://x.com/hachijomachi/status/2077347827119001756"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "第7回空港滑走路マラソン大会(空港)",
-   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "THA BLUE HERB",
-  "title": "BOSSIZM",
-  "text": "低いラップは、強い言葉をただ大きく怒鳴るためにあるのではない。一語の手前に間を作り、言い切ったあとにも余白を残す。硬いビートがそこへ重なるたび、語り手が何を譲らずに生きようとしているかが聞こえてくる。勝ったことより、自分で守り続ける規律を確かめているようです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8a/60/8d/8a608d04-aea0-2880-529f-3703788d4992/TBHR-003_THA_BLUE_HERB_STILLING_STILL_DREAMING.jpg/300x300bb.jpg",
-   "album": "STILLING, STILL DREAMING",
-   "url": "https://music.apple.com/jp/album/bossizm/1456732791?i=1456732826&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-19",
-   "url": "/2026/07/19/dcc134/",
-   "headlines": [
-    "島留学の説明会、参加家庭が減少"
-   ]
-  },
-  {
-   "date": "2026-07-18",
-   "url": "/2026/07/18/3a7054/",
-   "headlines": [
-    "裏見ヶ滝温泉が休業、再開未定"
-   ]
-  },
-  {
-   "date": "2026-07-17",
-   "url": "/2026/07/17/ff6c00/",
-   "headlines": [
-    "海保の事故ゼロ運動始まる"
-   ]
-  },
-  {
-   "date": "2026-07-16",
-   "url": "/2026/07/16/654045/",
-   "headlines": [
-    "ムロアジ減る 都評価も低位"
-   ]
-  },
-  {
-   "date": "2026-07-15",
-   "url": "/2026/07/15/800336/",
-   "headlines": [
-    "町議会臨時会、2契約を原案可決"
-   ]
-  },
-  {
-   "date": "2026-07-14",
-   "url": "/2026/07/14/53ae3d/",
-   "headlines": [
-    "研究会が光るキノコBOXで展示"
-   ]
-  },
-  {
-   "date": "2026-07-13",
-   "url": "/2026/07/13/0c8e57/",
-   "headlines": [
-    "愛らんどリーグ、今年も八丈島で"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月20日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "24",
-   "rn": "雨 1.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月20日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

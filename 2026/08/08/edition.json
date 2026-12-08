@@ -61,45 +61,160 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "花火大会ステージに八丈太鼓",
-  "body": [
-   "八丈島文化協会によると、第25回八丈島納涼花火大会のステージに、協会加盟団体が出演する。出演は八丈太鼓よされ会、八丈島Soka栄光バンド、八丈太鼓はるみ会、檜之扇会、八丈太鼓月曜会。",
-   "Heat upとコウ リマ ナニ エも出演する。大会は10日が前夜祭、11日が底土海岸での花火大会で、打ち上げは20時11分に始まる。八丈町は夜店が出ると案内している。",
-   "昨年は協会が、前夜祭に八丈太鼓よされ会と八丈島Soka栄光バンドが出ると伝えた。花火大会当日には檜之扇会、加茂川会、八丈太鼓月曜会、コウ リマ ナニ エが出ると伝えた。今回の一覧に加茂川会はなく、八丈太鼓はるみ会とHeat upが加わっている。",
-   "町によると、11日は無料送迎バスを1台運行する。経路は坂上、大賀郷を経由して底土まで。末吉を17時45分ごろ出て18時30分ごろ底土に着き、帰りは21時15分ごろ底土を出る予定。事前予約制で、申し込みは7日に締め切った。乗車の可否と各地区の停留所は、大会前までに希望者へ連絡する。泥酔者は予約済みでも乗車を断られることがあり、車内での飲食は控えるよう案内している。",
-   "町は大会運営費の協賛を募っており、銀行振込でも受け付ける。協力店と観光協会には募金箱を置く。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈島文化協会",
-    "url": "https://x.com/8jobunka/status/2085581378075435307"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260701-06/"
-   }
-  ],
-  "label": "文化",
-  "audience": "両方",
-  "thread_id": "t20260805-21",
-  "followup": true,
-  "id": "966f26",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/966f26.jpg?v=f2e746",
-   "og": "/img/kiji/966f26-og.jpg?v=f2e746",
-   "s": "/img/kiji/966f26-s.jpg?v=f2e746",
-   "m": "/img/kiji/966f26-m.jpg?v=f2e746",
-   "caption": "早朝の太陽と底土海水浴場",
-   "credit": "",
-   "file": "ac/27266281.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-08",
+   "end": null,
+   "text": "おはなしひろば「きこごん」",
+   "url": "https://x.com/hachijomachi/status/2085564084167246310"
+  },
+  {
+   "date": "2026-08-11",
+   "end": null,
+   "text": "八丈島納涼花火大会(10日は前夜祭)",
+   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
+  },
+  {
+   "date": "2026-08-13",
+   "end": "2026-08-15",
+   "text": "各地区の盆踊り(日程は地区により異なる)",
+   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "青葉市子",
+  "title": "海底のエデン",
+  "text": "「海底のエデン」は、ギターではなく鍵盤で歌う青葉市子の声を聴ける録音です。ピアノの音は一つずつ柔らかくほどけ、すぐ近くで歌っているような声と重なる。海底という言葉から壮大な風景を描き足さなくても、音と音のあいだに十分な暗さと明るさがある。いつものギターを離れたことで現れた、新しい親密さを聴きたい。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/8a/37/098a37fe-b1b7-652a-d606-067899228a43/4550752676641_cover.jpg/300x300bb.jpg",
+   "album": "15th Anniversary Concert",
+   "url": "https://music.apple.com/jp/album/%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%A8%E3%83%87%E3%83%B3-live-at-tokyo-opera-city-concert-hall-tokyo-2025/1869596266?i=1869596895&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-07",
+   "url": "/2026/08/07/82c395/",
+   "headlines": [
+    "支庁の仕事探る展示、きょうから"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "url": "/2026/08/06/f1efca/",
+   "headlines": [
+    "ミス八丈島、新名称を募集へ"
+   ]
+  },
+  {
+   "date": "2026-08-05",
+   "url": "/2026/08/05/7c2ceb/",
+   "headlines": [
+    "花火大会の無料バス、予約は7日まで"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "url": "/2026/08/04/a051f9/",
+   "headlines": [
+    "東海汽船処分で都に代替輸送要望"
+   ]
+  },
+  {
+   "date": "2026-08-03",
+   "url": "/2026/08/03/5bd733/",
+   "headlines": [
+    "八丈島クワガタ、大アゴ小型に"
+   ]
+  },
+  {
+   "date": "2026-08-02",
+   "url": "/2026/08/02/d11163/",
+   "headlines": [
+    "東海汽船に停止処分の手続"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "url": "/2026/08/01/01dcfd/",
+   "headlines": [
+    "いまみれん、20日にメジャーへ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月8日(日)",
+   "pic": "",
+   "hi": "28",
+   "lo": "22",
+   "rn": "雨 0.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月8日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "花火大会ステージに八丈太鼓",
+   "body": [
+    "八丈島文化協会によると、第25回八丈島納涼花火大会のステージに、協会加盟団体が出演する。出演は八丈太鼓よされ会、八丈島Soka栄光バンド、八丈太鼓はるみ会、檜之扇会、八丈太鼓月曜会。",
+    "Heat upとコウ リマ ナニ エも出演する。大会は10日が前夜祭、11日が底土海岸での花火大会で、打ち上げは20時11分に始まる。八丈町は夜店が出ると案内している。",
+    "昨年は協会が、前夜祭に八丈太鼓よされ会と八丈島Soka栄光バンドが出ると伝えた。花火大会当日には檜之扇会、加茂川会、八丈太鼓月曜会、コウ リマ ナニ エが出ると伝えた。今回の一覧に加茂川会はなく、八丈太鼓はるみ会とHeat upが加わっている。",
+    "町によると、11日は無料送迎バスを1台運行する。経路は坂上、大賀郷を経由して底土まで。末吉を17時45分ごろ出て18時30分ごろ底土に着き、帰りは21時15分ごろ底土を出る予定。事前予約制で、申し込みは7日に締め切った。乗車の可否と各地区の停留所は、大会前までに希望者へ連絡する。泥酔者は予約済みでも乗車を断られることがあり、車内での飲食は控えるよう案内している。",
+    "町は大会運営費の協賛を募っており、銀行振込でも受け付ける。協力店と観光協会には募金箱を置く。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈島文化協会",
+     "url": "https://x.com/8jobunka/status/2085581378075435307"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260701-06/"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260805-21",
+   "followup": true,
+   "id": "966f26",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/966f26.jpg?v=f2e746",
+    "og": "/img/kiji/966f26-og.jpg?v=f2e746",
+    "s": "/img/kiji/966f26-s.jpg?v=f2e746",
+    "m": "/img/kiji/966f26-m.jpg?v=f2e746",
+    "caption": "早朝の太陽と底土海水浴場",
+    "credit": "",
+    "file": "ac/27266281.jpg"
+   }
+  },
   {
    "headline": "裏見ヶ滝温泉、10日から水風呂",
    "body": [
@@ -245,126 +360,5 @@
     "file": "commons/Hikawa_town_hall.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-08",
-   "end": null,
-   "text": "おはなしひろば「きこごん」",
-   "url": "https://x.com/hachijomachi/status/2085564084167246310"
-  },
-  {
-   "date": "2026-08-11",
-   "end": null,
-   "text": "八丈島納涼花火大会(10日は前夜祭)",
-   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
-  },
-  {
-   "date": "2026-08-13",
-   "end": "2026-08-15",
-   "text": "各地区の盆踊り(日程は地区により異なる)",
-   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "青葉市子",
-  "title": "海底のエデン",
-  "text": "「海底のエデン」は、ギターではなく鍵盤で歌う青葉市子の声を聴ける録音です。ピアノの音は一つずつ柔らかくほどけ、すぐ近くで歌っているような声と重なる。海底という言葉から壮大な風景を描き足さなくても、音と音のあいだに十分な暗さと明るさがある。いつものギターを離れたことで現れた、新しい親密さを聴きたい。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/09/8a/37/098a37fe-b1b7-652a-d606-067899228a43/4550752676641_cover.jpg/300x300bb.jpg",
-   "album": "15th Anniversary Concert",
-   "url": "https://music.apple.com/jp/album/%E6%B5%B7%E5%BA%95%E3%81%AE%E3%82%A8%E3%83%87%E3%83%B3-live-at-tokyo-opera-city-concert-hall-tokyo-2025/1869596266?i=1869596895&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-07",
-   "url": "/2026/08/07/82c395/",
-   "headlines": [
-    "支庁の仕事探る展示、きょうから"
-   ]
-  },
-  {
-   "date": "2026-08-06",
-   "url": "/2026/08/06/f1efca/",
-   "headlines": [
-    "ミス八丈島、新名称を募集へ"
-   ]
-  },
-  {
-   "date": "2026-08-05",
-   "url": "/2026/08/05/7c2ceb/",
-   "headlines": [
-    "納涼花火大会、11日夜に"
-   ]
-  },
-  {
-   "date": "2026-08-04",
-   "url": "/2026/08/04/a051f9/",
-   "headlines": [
-    "東海汽船処分で都に代替輸送要望"
-   ]
-  },
-  {
-   "date": "2026-08-03",
-   "url": "/2026/08/03/5bd733/",
-   "headlines": [
-    "八丈島クワガタ、大アゴ小型に"
-   ]
-  },
-  {
-   "date": "2026-08-02",
-   "url": "/2026/08/02/d11163/",
-   "headlines": [
-    "東海汽船に停止処分の手続"
-   ]
-  },
-  {
-   "date": "2026-08-01",
-   "url": "/2026/08/01/01dcfd/",
-   "headlines": [
-    "いまみれん、20日にメジャーへ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月8日(日)",
-   "pic": "",
-   "hi": "28",
-   "lo": "22",
-   "rn": "雨 0.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月8日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

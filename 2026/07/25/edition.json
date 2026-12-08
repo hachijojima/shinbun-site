@@ -61,73 +61,206 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "被災事業者支援金、9月末まで",
-  "body": [
-   "昨年10月の台風22号・23号で被害を受けた事業者に、事業ごとに30万円を支給する町の「八丈町産業・観光再建支援金」は、9月30日まで申請を受け付けている。町は24日、公式Xで申請期間の延長を改めて知らせ、対象でまだ申請していない事業者に手続きを呼びかけた。町は6月の補正予算で支援金3000万円を追加している。",
-   "町は2月2日に受け付けを始め、当初の期限は3月31日だった。4月7日には交付要綱の一部を変え、期限を9月30日まで延ばすと告知していた。24日の投稿はこの延長を改めて周知したもので、投稿に期限は書かれていなかった。",
-   "町の案内によると、対象は台風で損失を受けた農業、漁業、観光、商工などの個人・法人の事業者だ。町内に事業所があり、対象とする事業の収入が30万円以上あることが要件となる。",
-   "町の予算書によると、町は令和7年度の最終補正予算で、支援金を農業、水産、商工の3分野で計8400万円増額し、議会は3月30日に可決した。この補正予算では、年度内に支出を終えられない1億980万円を令和8年度に繰り越している。さらに6月の補正予算で商工分野に3000万円を追加し、議会は6月12日に可決した。追加分は全額を町の一般財源で賄う。本紙の計算では、1件30万円として繰越分は366件分、6月の追加分は100件分にあたる。",
-   "施設や設備の復旧費を補助する都の「地域企業再建支援事業」とは別の、町の制度だ。問い合わせは町産業観光課、電話04996-2-1125。"
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-02-02",
-   "end": "2026-09-30",
-   "label": "支援金の申請受付期間"
+ "agenda": [
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "八丈学講座「大人クラフト」(八丈ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2080498641413066805"
-   },
-   {
-    "label": "八丈町公式X",
-    "url": "https://x.com/hachijomachi/status/2041380686918275346"
-   },
-   {
-    "label": "八丈町 令和8年度一般会計補正予算書",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23153613/ipp03.pdf"
-   },
-   {
-    "label": "八丈町 令和7年度一般会計補正予算書",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12214804/ipp10.pdf"
-   },
-   {
-    "label": "八丈町議会 令和8年審議結果",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "label": "八丈町産業観光課 八丈町産業・観光再建支援金のご案内",
-    "url": "https://hachijo.info/info/?p=29397"
-   },
-   {
-    "label": "東京都 台風第22・23号災害対応の事業再建補助",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121704"
-   },
-   {
-    "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
-    "url": "https://www.tecforce.jp/202510/index.html"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260725-84",
-  "id": "37cb3d",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/37cb3d.jpg?v=249c4b",
-   "og": "/img/kiji/37cb3d-og.jpg?v=249c4b",
-   "s": "/img/kiji/37cb3d-s.jpg?v=249c4b",
-   "m": "/img/kiji/37cb3d-m.jpg?v=249c4b",
-   "caption": "台風で倒れた木(八丈町、2025年11月)",
-   "credit": "",
-   "file": "commons/tecforce-202510-H002.jpg"
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "第7回八丈島空港滑走路マラソン大会",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  },
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ2026(大賀郷園地)",
+   "url": "https://x.com/hachijomachi/status/2077347827119001756"
+  },
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "はちじょうえほんじま 読み聞かせ会",
+   "url": "https://x.com/253nico8jo/status/2080452033044529655"
+  },
+  {
+   "date": "2026-08-01",
+   "end": "2026-08-02",
+   "text": "百徳布を縫い合わせるイベント",
+   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
+  },
+  {
+   "date": "2026-08-01",
+   "end": null,
+   "text": "朝ヨガ(屋外)",
+   "url": "https://x.com/inti_yoga/status/2083295034947080282"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Jon Hopkins",
+  "title": "Abandon Window",
+  "text": "ピアノの余韻へ、淡い電子音がゆっくり溶け込んでいきます。窓辺に立ち、もう何も見なくてもいいと目を閉じる時間に似ています。音は大きな方向転換をせず、少しずつ明るさを変えていく。悲しみを消すのでも、無理に希望へ置き換えるのでもない。そこにある気持ちを、急がず眺める時間が流れています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/c7/d5/78c7d516-d9a7-0cb9-1fee-0b53dfc74d96/887830017664.png/300x300bb.jpg",
+   "album": "Immunity",
+   "url": "https://music.apple.com/us/album/abandon-window-remaster-2023/1688995695?i=1688996000&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-24",
+   "url": "/2026/07/24/6d913a/",
+   "headlines": [
+    "町の島内健診に928人が来場"
+   ]
+  },
+  {
+   "date": "2026-07-23",
+   "url": "/2026/07/23/790756/",
+   "headlines": [
+    "漁業就業体験の申込、8月4日まで延長"
+   ]
+  },
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "url": "/2026/07/21/b6fca8/",
+   "headlines": [
+    "ネリ出荷やや増、値はなお高め"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ジンベエザメ、相次ぎ目撃"
+   ]
+  },
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月25日(日)",
+   "pic": "",
+   "hi": "30",
+   "lo": "25",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月25日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "32",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "被災事業者支援金、9月末まで",
+   "body": [
+    "昨年10月の台風22号・23号で被害を受けた事業者に、事業ごとに30万円を支給する町の「八丈町産業・観光再建支援金」は、9月30日まで申請を受け付けている。町は24日、公式Xで申請期間の延長を改めて知らせ、対象でまだ申請していない事業者に手続きを呼びかけた。町は6月の補正予算で支援金3000万円を追加している。",
+    "町は2月2日に受け付けを始め、当初の期限は3月31日だった。4月7日には交付要綱の一部を変え、期限を9月30日まで延ばすと告知していた。24日の投稿はこの延長を改めて周知したもので、投稿に期限は書かれていなかった。",
+    "町の案内によると、対象は台風で損失を受けた農業、漁業、観光、商工などの個人・法人の事業者だ。町内に事業所があり、対象とする事業の収入が30万円以上あることが要件となる。",
+    "町の予算書によると、町は令和7年度の最終補正予算で、支援金を農業、水産、商工の3分野で計8400万円増額し、議会は3月30日に可決した。この補正予算では、年度内に支出を終えられない1億980万円を令和8年度に繰り越している。さらに6月の補正予算で商工分野に3000万円を追加し、議会は6月12日に可決した。追加分は全額を町の一般財源で賄う。本紙の計算では、1件30万円として繰越分は366件分、6月の追加分は100件分にあたる。",
+    "施設や設備の復旧費を補助する都の「地域企業再建支援事業」とは別の、町の制度だ。問い合わせは町産業観光課、電話04996-2-1125。"
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-02-02",
+    "end": "2026-09-30",
+    "label": "支援金の申請受付期間"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2080498641413066805"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/2041380686918275346"
+    },
+    {
+     "label": "八丈町 令和8年度一般会計補正予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23153613/ipp03.pdf"
+    },
+    {
+     "label": "八丈町 令和7年度一般会計補正予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/12214804/ipp10.pdf"
+    },
+    {
+     "label": "八丈町議会 令和8年審議結果",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "八丈町産業観光課 八丈町産業・観光再建支援金のご案内",
+     "url": "https://hachijo.info/info/?p=29397"
+    },
+    {
+     "label": "東京都 台風第22・23号災害対応の事業再建補助",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121704"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260725-84",
+   "id": "37cb3d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/37cb3d.jpg?v=249c4b",
+    "og": "/img/kiji/37cb3d-og.jpg?v=249c4b",
+    "s": "/img/kiji/37cb3d-s.jpg?v=249c4b",
+    "m": "/img/kiji/37cb3d-m.jpg?v=249c4b",
+    "caption": "台風で倒れた木(八丈町、2025年11月)",
+    "credit": "",
+    "file": "commons/tecforce-202510-H002.jpg"
+   }
+  },
   {
    "headline": "カツオノエボシに刺されたと投稿",
    "body": [
@@ -158,7 +291,7 @@
      "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260717-01/"
     },
     {
-     "label": "写真:Image courtesy of Islands in the Sea 2002, NOAA/OER.、Public domain(Wikimedia Commons)",
+     "label": "写真:Image courtesy of Islands in the Sea 2002, NOAA/OER.、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Portuguese_Man-O-War_(Physalia_physalis).jpg"
     }
    ],
@@ -256,7 +389,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
     },
     {
-     "label": "写真:Sandro Halank, Wikimedia Commons、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Sandro Halank, Wikimedia Commons、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2018-10-18_Futsal_(Boys_Final)_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93332.jpg"
     }
    ],
@@ -306,7 +439,7 @@
      "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2025-12-19-154522-446"
     },
     {
-     "label": "写真:AditiB08、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:AditiB08、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%27Dhan_Jolokiya%27_or_Siling_labuyo_or_Green_Capsicum_Frutescens,_Scientific_Name-Capsicum_frutescens_%27Siling_Labuyo%27.jpg"
     }
    ],
@@ -326,144 +459,5 @@
     "file": "commons/_Dhan_Jolokiya__or_Siling_labuyo_or_Green_Capsicum_Frutescens__Scientific_Name-C.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "八丈学講座「大人クラフト」(八丈ビジターセンター)",
-   "url": "https://x.com/8jo_vc/status/2075409420570501568"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "第7回八丈島空港滑走路マラソン大会",
-   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
-  },
-  {
-   "date": "2026-07-25",
-   "end": "2026-07-26",
-   "text": "愛らんどリーグ2026(大賀郷園地)",
-   "url": "https://x.com/hachijomachi/status/2077347827119001756"
-  },
-  {
-   "date": "2026-07-25",
-   "end": "2026-07-26",
-   "text": "はちじょうえほんじま 読み聞かせ会",
-   "url": "https://x.com/253nico8jo/status/2080452033044529655"
-  },
-  {
-   "date": "2026-08-01",
-   "end": "2026-08-02",
-   "text": "百徳布を縫い合わせるイベント",
-   "url": "https://x.com/osakana8kitchen/status/2082389574450557043"
-  },
-  {
-   "date": "2026-08-01",
-   "end": null,
-   "text": "朝ヨガ(屋外)",
-   "url": "https://x.com/inti_yoga/status/2083295034947080282"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Jon Hopkins",
-  "title": "Abandon Window",
-  "text": "ピアノの余韻へ、淡い電子音がゆっくり溶け込んでいきます。窓辺に立ち、もう何も見なくてもいいと目を閉じる時間に似ています。音は大きな方向転換をせず、少しずつ明るさを変えていく。悲しみを消すのでも、無理に希望へ置き換えるのでもない。そこにある気持ちを、急がず眺める時間が流れています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/78/c7/d5/78c7d516-d9a7-0cb9-1fee-0b53dfc74d96/887830017664.png/300x300bb.jpg",
-   "album": "Immunity",
-   "url": "https://music.apple.com/us/album/abandon-window-remaster-2023/1688995695?i=1688996000&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-24",
-   "url": "/2026/07/24/6d913a/",
-   "headlines": [
-    "町の島内健診に928人が来場"
-   ]
-  },
-  {
-   "date": "2026-07-23",
-   "url": "/2026/07/23/3fcce9/",
-   "headlines": [
-    "八丈病院、耳鼻科を23・24日診療"
-   ]
-  },
-  {
-   "date": "2026-07-22",
-   "url": "/2026/07/22/0c7107/",
-   "headlines": [
-    "漏水毎時30㎥を修理、調査終了"
-   ]
-  },
-  {
-   "date": "2026-07-21",
-   "url": "/2026/07/21/b6fca8/",
-   "headlines": [
-    "ネリ出荷やや増、値はなお高め"
-   ]
-  },
-  {
-   "date": "2026-07-20",
-   "url": "/2026/07/20/0b5d9d/",
-   "headlines": [
-    "ダイビング客がジンベエザメ撮影"
-   ]
-  },
-  {
-   "date": "2026-07-19",
-   "url": "/2026/07/19/dcc134/",
-   "headlines": [
-    "島留学の説明会、参加家庭が減少"
-   ]
-  },
-  {
-   "date": "2026-07-18",
-   "url": "/2026/07/18/3a7054/",
-   "headlines": [
-    "裏見ヶ滝温泉が休業、再開未定"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月25日(日)",
-   "pic": "",
-   "hi": "30",
-   "lo": "25",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月25日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "32",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

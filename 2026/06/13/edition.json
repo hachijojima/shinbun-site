@@ -61,65 +61,175 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "明日葉工場、今年の加工を断念",
-  "body": [
-   "2025年10月の台風22号で工場がほぼ全壊した有限会社あしたば加工工場は、今年の明日葉の加工を断念した。例年3〜6月は葉の乾燥作業に追われる時期だが、今年は工場がない。仮工場での再開も間に合わず、加工のないまま時期が終わろうとしている。三根の仮拠点「結ノ葉」で加工品を売りながら、2027年3月の完全復旧をめざしている。",
-   "同社は2025年10月9日、Xで「昨日の台風により当工場はほぼ全壊しました」と伝え、休業に入った。ABEMA TIMESが11月に伝えたところでは、社長の山田幸也さんは修繕に2億円近くかかるとみている。建物が古く、保険には入れていなかった。壊れずに残ったのは特注の乾燥機だけで、同じ媒体の1月の続報では、動くことが確かめられたと伝えている。",
-   "再開までの段取りは、半年のうちに変わった。同社は2025年12月25日、クラウドファンディングの支援者に向けた報告で、都の支援を受けても新しい拠点ができるのは「2年から数年後」との見通しを示した。そのため、つなぎとして仮工場で再稼働する計画を立てていた。例年3月ごろに加工を始めるので、2月ごろに乾燥設備を移して試運転する予定で、仮工場の候補の建物について所有者と交渉していた。しかし同社は2月26日の報告で、今年の加工事業は断念したと伝え、来年3月の完全復旧に向けて進むとした。",
-   "長男で工場長の山田真之介さんは、角川ドワンゴ学園のN高等学校などの生徒が取材し、離島経済新聞が4月1日に載せた記事で、例年の仕事を説明している。3〜6月は深夜2時から機械を準備し、交代しながら夕方5時まで葉を乾燥させるのが主な作業だという。今年については「どうしても今年の3月には工場が再建できないので、今年は生産自体を諦めた」と話した。",
-   "都は2025年12月22日、台風22・23号で被災した八丈町と青ヶ島村の中小企業などを対象に、地域企業再建支援事業費補助金の受け付けを始めた。施設や設備の復旧と、それを機に経営力を高める取り組みにかかる費用の5分の4を補助する。限度額は5000万円で、補助金は事業者が工事代金などを支払った後に払われる。同社が募ったクラウドファンディング「父が守った明日葉加工場の再建」には、目標の500万円に対し、272人から604万7000円が寄せられた。",
-   "仮拠点の「結ノ葉」は、三根で旧リードアズーロホテルのレストランだった場所を使っている。同社は4月7日にXで開設を知らせ、リードパークホテルの支配人の申し出で開けたと説明した。加工品の販売のほか、試食や試飲、観光バスの客の受け入れにも使う。10日は人員不足のため、14時30分で営業を終えた。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "あしたば加工工場",
-    "url": "https://x.com/ashitabaya8jo/status/2064536283817611681"
-   },
-   {
-    "label": "For Good 活動報告Vol.22",
-    "url": "https://for-good.net/project/1002849/activity/detail/11302"
-   },
-   {
-    "label": "For Good 活動報告Vol.25",
-    "url": "https://for-good.net/project/1002849/activity/detail/12639"
-   },
-   {
-    "label": "For Good プロジェクトページ",
-    "url": "https://for-good.net/project/1002849"
-   },
-   {
-    "label": "離島経済新聞",
-    "url": "https://ritokei.com/article/hottopics/36582"
-   },
-   {
-    "label": "ABEMA TIMES",
-    "url": "https://times.abema.tv/articles/-/10210181"
-   },
-   {
-    "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
-    "url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_(ashitaba),_close-up_of_the_leaves_(SaatPilot).jpg"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260613-41",
-  "id": "871df8",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/871df8.jpg?v=c583f8",
-   "og": "/img/kiji/871df8-og.jpg?v=c583f8",
-   "s": "/img/kiji/871df8-s.jpg?v=c583f8",
-   "m": "/img/kiji/871df8-m.jpg?v=c583f8",
-   "caption": "明日葉(アシタバ)の葉のクローズアップ(資料写真)",
-   "credit": "",
-   "file": "commons/Angelica_keiskei__ashitaba___close-up_of_the_leaves__SaatPilot_.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-13",
+   "end": null,
+   "text": "のんびり島市",
+   "url": "https://x.com/umikaze8jo/status/2065380969008582802"
+  },
+  {
+   "date": "2026-06-13",
+   "end": null,
+   "text": "おはなしひろば きこごん（町立図書館）",
+   "url": "https://x.com/hachijomachi/status/2065215001309110319"
+  },
+  {
+   "date": "2026-06-13",
+   "end": "2026-06-14",
+   "text": "酒漫才ライブ＆焼酎ミニ講座",
+   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Geraldo Pino",
+  "title": "African Hustle",
+  "text": "「African Hustle」のリズムは、踊り出したら簡単には止まりません。Geraldo Pinoは、西アフリカの街でファンクを鳴らし、ほかの演奏家にも刺激を与えました。アメリカで生まれた音楽が渡っていくと、元の形を保つだけではない。ギターも管楽器も、別の暮らしに合う音を見つけます。"
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-06-12",
+   "url": "/2026/06/12/9f37f0/",
+   "headlines": [
+    "台風後初の災害復旧契約を審議"
+   ]
+  },
+  {
+   "date": "2026-06-11",
+   "url": "/2026/06/11/3ef569/",
+   "headlines": [
+    "登龍道路の通行止め続く"
+   ]
+  },
+  {
+   "date": "2026-06-10",
+   "url": "/2026/06/10/a85a0e/",
+   "headlines": [
+    "町議会あす開会、7人が一般質問"
+   ]
+  },
+  {
+   "date": "2026-06-09",
+   "url": "/2026/06/09/e756b2/",
+   "headlines": [
+    "津波注意報、八丈島で観測値なし"
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "url": "/2026/06/08/668bce/",
+   "headlines": [
+    "橘丸5日ぶり入港、次の便は欠航"
+   ]
+  },
+  {
+   "date": "2026-06-07",
+   "url": "/2026/06/07/681a08/",
+   "headlines": [
+    "第70代ミス八丈島に山下玲佳さん"
+   ]
+  },
+  {
+   "date": "2026-06-06",
+   "url": "/2026/06/06/a67d11/",
+   "headlines": [
+    "菜々屋が8か月ぶり再開"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
   }
  },
- "side": [],
- "shorts": [
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月13日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "16",
+   "rn": "雨 26.9mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月13日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "25",
+   "lo": "20",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "明日葉工場、今年の加工を断念",
+   "body": [
+    "2025年10月の台風22号で工場がほぼ全壊した有限会社あしたば加工工場は、今年の明日葉の加工を断念した。例年3〜6月は葉の乾燥作業に追われる時期だが、今年は工場がない。仮工場での再開も間に合わず、加工のないまま時期が終わろうとしている。三根の仮拠点「結ノ葉」で加工品を売りながら、2027年3月の完全復旧をめざしている。",
+    "同社は2025年10月9日、Xで「昨日の台風により当工場はほぼ全壊しました」と伝え、休業に入った。ABEMA TIMESが11月に伝えたところでは、社長の山田幸也さんは修繕に2億円近くかかるとみている。建物が古く、保険には入れていなかった。壊れずに残ったのは特注の乾燥機だけで、同じ媒体の1月の続報では、動くことが確かめられたと伝えている。",
+    "再開までの段取りは、半年のうちに変わった。同社は2025年12月25日、クラウドファンディングの支援者に向けた報告で、都の支援を受けても新しい拠点ができるのは「2年から数年後」との見通しを示した。そのため、つなぎとして仮工場で再稼働する計画を立てていた。例年3月ごろに加工を始めるので、2月ごろに乾燥設備を移して試運転する予定で、仮工場の候補の建物について所有者と交渉していた。しかし同社は2月26日の報告で、今年の加工事業は断念したと伝え、来年3月の完全復旧に向けて進むとした。",
+    "長男で工場長の山田真之介さんは、角川ドワンゴ学園のN高等学校などの生徒が取材し、離島経済新聞が4月1日に載せた記事で、例年の仕事を説明している。3〜6月は深夜2時から機械を準備し、交代しながら夕方5時まで葉を乾燥させるのが主な作業だという。今年については「どうしても今年の3月には工場が再建できないので、今年は生産自体を諦めた」と話した。",
+    "都は2025年12月22日、台風22・23号で被災した八丈町と青ヶ島村の中小企業などを対象に、地域企業再建支援事業費補助金の受け付けを始めた。施設や設備の復旧と、それを機に経営力を高める取り組みにかかる費用の5分の4を補助する。限度額は5000万円で、補助金は事業者が工事代金などを支払った後に払われる。同社が募ったクラウドファンディング「父が守った明日葉加工場の再建」には、目標の500万円に対し、272人から604万7000円が寄せられた。",
+    "仮拠点の「結ノ葉」は、三根で旧リードアズーロホテルのレストランだった場所を使っている。同社は4月7日にXで開設を知らせ、リードパークホテルの支配人の申し出で開けたと説明した。加工品の販売のほか、試食や試飲、観光バスの客の受け入れにも使う。10日は人員不足のため、14時30分で営業を終えた。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2064536283817611681"
+    },
+    {
+     "label": "For Good 活動報告Vol.22",
+     "url": "https://for-good.net/project/1002849/activity/detail/11302"
+    },
+    {
+     "label": "For Good 活動報告Vol.25",
+     "url": "https://for-good.net/project/1002849/activity/detail/12639"
+    },
+    {
+     "label": "For Good プロジェクトページ",
+     "url": "https://for-good.net/project/1002849"
+    },
+    {
+     "label": "離島経済新聞",
+     "url": "https://ritokei.com/article/hottopics/36582"
+    },
+    {
+     "label": "ABEMA TIMES",
+     "url": "https://times.abema.tv/articles/-/10210181"
+    },
+    {
+     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_(ashitaba),_close-up_of_the_leaves_(SaatPilot).jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260613-41",
+   "id": "871df8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/871df8.jpg?v=c583f8",
+    "og": "/img/kiji/871df8-og.jpg?v=c583f8",
+    "s": "/img/kiji/871df8-s.jpg?v=c583f8",
+    "m": "/img/kiji/871df8-m.jpg?v=c583f8",
+    "caption": "明日葉(アシタバ)の葉のクローズアップ(資料写真)",
+    "credit": "",
+    "file": "commons/Angelica_keiskei__ashitaba___close-up_of_the_leaves__SaatPilot_.jpg"
+   }
+  },
   {
    "headline": "地熱の新井戸、きょう仮噴気",
    "body": [
@@ -164,7 +274,7 @@
      "url": "https://www.town.hachijo.tokyo.jp/chousei/keikakuseisaku/chinetsu-jigyou/kyoutei-teiketsu/"
     },
     {
-     "label": "写真:Ingolfson、Public domain(Wikimedia Commons)",
+     "label": "写真:Ingolfson、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Geothermal_drills_near_Taupo_I.jpg"
     }
    ],
@@ -324,121 +434,5 @@
     "file": "own/hachijo-koko-4.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-13",
-   "end": null,
-   "text": "のんびり島市",
-   "url": "https://x.com/umikaze8jo/status/2065380969008582802"
-  },
-  {
-   "date": "2026-06-13",
-   "end": null,
-   "text": "おはなしひろば きこごん（町立図書館）",
-   "url": "https://x.com/hachijomachi/status/2065215001309110319"
-  },
-  {
-   "date": "2026-06-13",
-   "end": "2026-06-14",
-   "text": "酒漫才ライブ＆焼酎ミニ講座",
-   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Geraldo Pino",
-  "title": "African Hustle",
-  "text": "「African Hustle」のリズムは、踊り出したら簡単には止まりません。Geraldo Pinoは、西アフリカの街でファンクを鳴らし、ほかの演奏家にも刺激を与えました。アメリカで生まれた音楽が渡っていくと、元の形を保つだけではない。ギターも管楽器も、別の暮らしに合う音を見つけます。"
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-12",
-   "url": "/2026/06/12/9f37f0/",
-   "headlines": [
-    "台風後初の災害復旧契約を審議"
-   ]
-  },
-  {
-   "date": "2026-06-11",
-   "url": "/2026/06/11/3ef569/",
-   "headlines": [
-    "登龍道路の通行止め続く"
-   ]
-  },
-  {
-   "date": "2026-06-10",
-   "url": "/2026/06/10/a85a0e/",
-   "headlines": [
-    "町議会あす開会、7人が一般質問"
-   ]
-  },
-  {
-   "date": "2026-06-09",
-   "url": "/2026/06/09/e756b2/",
-   "headlines": [
-    "津波注意報、八丈島で観測値なし"
-   ]
-  },
-  {
-   "date": "2026-06-08",
-   "url": "/2026/06/08/668bce/",
-   "headlines": [
-    "橘丸5日ぶり入港、次の便は欠航"
-   ]
-  },
-  {
-   "date": "2026-06-07",
-   "url": "/2026/06/07/681a08/",
-   "headlines": [
-    "第70代ミス八丈島に山下玲佳さん"
-   ]
-  },
-  {
-   "date": "2026-06-06",
-   "url": "/2026/06/06/a67d11/",
-   "headlines": [
-    "菜々屋が8か月ぶり再開"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月13日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "21",
-   "lo": "16",
-   "rn": "雨 26.9mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月13日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "25",
-   "lo": "20",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

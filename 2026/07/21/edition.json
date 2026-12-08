@@ -61,72 +61,182 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "ネリ出荷やや増、値はなお高め",
-  "body": [
-   "6月の記録的な日照不足で不作と伝えられたネリ（既報）は、7月中旬に入って出荷が増え始めた。樫立の伊勢崎富次朗商店は20日、農協の市場でネリとパッションフルーツの出荷が「少し増え」、夏らしい市場になってきたと伝えた。同じ日にネリの入荷を知らせたスーパーあさぬまは、値段は「まだ少し高い」としている。",
-   "一方、居酒屋大吉丸は20日の投稿で、今年は「台風の影響、日照不足、いきなりの猛暑」が重なって島野菜が不作だと農家から聞いたと伝え、明日葉、ネリ、きゅうりの名を挙げた。店が農家から聞いた話で、不作の度合いを示す数字はない。JA八丈島が毎月公表している市況は切葉が対象で、野菜の出荷量や単価は含まれていない。",
-   "天候は7月に入って大きく変わった。気象庁の八丈島の観測では、日照時間は1〜10日が33.7時間で平年の1.1倍、11〜20日は64.7時間で平年の1.4倍だった。6月は平年の56％にとどまり、1907年以降の6月で2番目に少なかった。気温は、上旬の平均が23.1度で平年より1.0度低かったが、中旬は26.2度で平年を0.9度上回り、上旬から3.1度上がった。14日には最高気温31.7度を観測し、今年初めて30度を超えた。6月までの今年の最高は26.6度だった。19日も30.1度まで上がった。中旬の雨は計8ミリで、平年の約1割だった。",
-   "島の農業は昨年10月の台風被害を引きずっている。都がまとめた2025年12月18日時点の速報値では、台風22号・23号による八丈町の農業被害は16.2億円に上った。このうちハウスなどの栽培施設は342件で8億7700万円、農作物は11.7ヘクタールで3億8800万円だった。JA八丈島は6月26日に開いた通常総代会の報告で、昨年の台風から「未だに農業復興が出来ていない」うちに次々と台風が来ており、厳しい状況にあるとした。都は認定農業者などを対象に、ハウスなどの再建費の5分の4以内を補助している。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "伊勢崎富次朗商店",
-    "url": "https://x.com/tomijiro8jo/status/2078972736408576473"
-   },
-   {
-    "label": "スーパーあさぬま",
-    "url": "https://x.com/umikaze8jo/status/2079056640553488394"
-   },
-   {
-    "label": "気象庁 八丈島 2026年7月の日別値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=7&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島の旬別平年値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_10d.php?prec_no=44&block_no=47678&year=&month=&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島 2026年の月ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島 6月の日照時間の年ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
-   },
-   {
-    "label": "東京都産業労働局 台風第22、23号被害状況【八丈・青ヶ島】",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2025-12-19-154522-446"
-   },
-   {
-    "label": "東京都 農業用ハウス・農業インフラ等再建支援",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121707"
-   },
-   {
-    "label": "写真:Michael Wolf、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
-    "url": "https://commons.wikimedia.org/wiki/File:Abelmoschus_manihot_05.jpg"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20260705-22",
-  "followup": true,
-  "id": "b6fca8",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/b6fca8.jpg?v=965e85",
-   "og": "/img/kiji/b6fca8-og.jpg?v=965e85",
-   "s": "/img/kiji/b6fca8-s.jpg?v=965e85",
-   "m": "/img/kiji/b6fca8-m.jpg?v=965e85",
-   "caption": "ネリ(トロロアオイ、Abelmoschus manihot)。資料写真",
-   "credit": "",
-   "file": "commons/Abelmoschus_manihot_05.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "八丈学講座「夏のリース」(ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
+  },
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ2026(大賀郷園地)",
+   "url": "https://x.com/hachijomachi/status/2077347827119001756"
+  },
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "第7回八丈島空港滑走路マラソン大会",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Sérgio Sampaio",
+  "title": "Eu Quero É Botar Meu Bloco na Rua",
+  "text": "街へ出よう、とSérgio Sampaioの声が呼びかけます。「Eu Quero É Botar Meu Bloco na Rua」には、ブラジルの祝祭の明るさと、簡単には晴れない個人の苛立ちが同時に入っている。みんなと同じ道を歩くことと、同じ考えを持つことは別です。賑やかなリズムの上に少し尖った声が乗ると、その違いがはっきり聞こえる。踊る人たちの間に、ひとりの意志が残っています。"
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ジンベエザメ、相次ぎ目撃"
+   ]
+  },
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "url": "/2026/07/17/ff6c00/",
+   "headlines": [
+    "海保の事故ゼロ運動始まる"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "url": "/2026/07/16/654045/",
+   "headlines": [
+    "ムロアジ減る 都評価も低位"
+   ]
+  },
+  {
+   "date": "2026-07-15",
+   "url": "/2026/07/15/800336/",
+   "headlines": [
+    "町議会臨時会、2契約を原案可決"
+   ]
+  },
+  {
+   "date": "2026-07-14",
+   "url": "/2026/07/14/53ae3d/",
+   "headlines": [
+    "研究会が光るキノコBOXで展示"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
   }
  },
- "side": [],
- "shorts": [
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月21日(水)",
+   "pic": "",
+   "hi": "30",
+   "lo": "24",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月21日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "31",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ネリ出荷やや増、値はなお高め",
+   "body": [
+    "6月の記録的な日照不足で不作と伝えられたネリ（既報）は、7月中旬に入って出荷が増え始めた。樫立の伊勢崎富次朗商店は20日、農協の市場でネリとパッションフルーツの出荷が「少し増え」、夏らしい市場になってきたと伝えた。同じ日にネリの入荷を知らせたスーパーあさぬまは、値段は「まだ少し高い」としている。",
+    "一方、居酒屋大吉丸は20日の投稿で、今年は「台風の影響、日照不足、いきなりの猛暑」が重なって島野菜が不作だと農家から聞いたと伝え、明日葉、ネリ、きゅうりの名を挙げた。店が農家から聞いた話で、不作の度合いを示す数字はない。JA八丈島が毎月公表している市況は切葉が対象で、野菜の出荷量や単価は含まれていない。",
+    "天候は7月に入って大きく変わった。気象庁の八丈島の観測では、日照時間は1〜10日が33.7時間で平年の1.1倍、11〜20日は64.7時間で平年の1.4倍だった。6月は平年の56％にとどまり、1907年以降の6月で2番目に少なかった。気温は、上旬の平均が23.1度で平年より1.0度低かったが、中旬は26.2度で平年を0.9度上回り、上旬から3.1度上がった。14日には最高気温31.7度を観測し、今年初めて30度を超えた。6月までの今年の最高は26.6度だった。19日も30.1度まで上がった。中旬の雨は計8ミリで、平年の約1割だった。",
+    "島の農業は昨年10月の台風被害を引きずっている。都がまとめた2025年12月18日時点の速報値では、台風22号・23号による八丈町の農業被害は16.2億円に上った。このうちハウスなどの栽培施設は342件で8億7700万円、農作物は11.7ヘクタールで3億8800万円だった。JA八丈島は6月26日に開いた通常総代会の報告で、昨年の台風から「未だに農業復興が出来ていない」うちに次々と台風が来ており、厳しい状況にあるとした。都は認定農業者などを対象に、ハウスなどの再建費の5分の4以内を補助している。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "伊勢崎富次朗商店",
+     "url": "https://x.com/tomijiro8jo/status/2078972736408576473"
+    },
+    {
+     "label": "スーパーあさぬま",
+     "url": "https://x.com/umikaze8jo/status/2079056640553488394"
+    },
+    {
+     "label": "気象庁 八丈島 2026年7月の日別値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=7&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島の旬別平年値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_10d.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 2026年の月ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 6月の日照時間の年ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
+    },
+    {
+     "label": "東京都産業労働局 台風第22、23号被害状況【八丈・青ヶ島】",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/documents/d/sangyo-rodo/2025-12-19-154522-446"
+    },
+    {
+     "label": "東京都 農業用ハウス・農業インフラ等再建支援",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121707"
+    },
+    {
+     "label": "写真:Michael Wolf、CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Abelmoschus_manihot_05.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260705-22",
+   "followup": true,
+   "id": "b6fca8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/b6fca8.jpg?v=965e85",
+    "og": "/img/kiji/b6fca8-og.jpg?v=965e85",
+    "s": "/img/kiji/b6fca8-s.jpg?v=965e85",
+    "m": "/img/kiji/b6fca8-m.jpg?v=965e85",
+    "caption": "ネリ(トロロアオイ、Abelmoschus manihot)。資料写真",
+    "credit": "",
+    "file": "commons/Abelmoschus_manihot_05.jpg"
+   }
+  },
   {
    "headline": "島の海水温、2週間で3度上昇",
    "body": [
@@ -269,7 +379,7 @@
      "url": "https://shinbun.hachijojima.jp/2026/07/10/0df6f8/"
     },
     {
-     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Steffen Bauer (www.saatpilot.de)、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Angelica_keiskei_(ashitaba),_plant_in_the_garden_(SaatPilot).jpg"
     }
    ],
@@ -331,7 +441,7 @@
      "url": "https://x.com/i/status/2078936894768095662"
     },
     {
-     "label": "写真:タワーレコード株式会社のプレスリリース(PR TIMES)",
+     "label": "写真:タワーレコード株式会社のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000001177.000025445.html"
     }
    ],
@@ -351,121 +461,5 @@
     "file": "press/prt/000001177.000025445-a.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "八丈学講座「夏のリース」(ビジターセンター)",
-   "url": "https://x.com/8jo_vc/status/2075409420570501568"
-  },
-  {
-   "date": "2026-07-25",
-   "end": "2026-07-26",
-   "text": "愛らんどリーグ2026(大賀郷園地)",
-   "url": "https://x.com/hachijomachi/status/2077347827119001756"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "第7回八丈島空港滑走路マラソン大会",
-   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Sérgio Sampaio",
-  "title": "Eu Quero É Botar Meu Bloco na Rua",
-  "text": "街へ出よう、とSérgio Sampaioの声が呼びかけます。「Eu Quero É Botar Meu Bloco na Rua」には、ブラジルの祝祭の明るさと、簡単には晴れない個人の苛立ちが同時に入っている。みんなと同じ道を歩くことと、同じ考えを持つことは別です。賑やかなリズムの上に少し尖った声が乗ると、その違いがはっきり聞こえる。踊る人たちの間に、ひとりの意志が残っています。"
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-20",
-   "url": "/2026/07/20/0b5d9d/",
-   "headlines": [
-    "ダイビング客がジンベエザメ撮影"
-   ]
-  },
-  {
-   "date": "2026-07-19",
-   "url": "/2026/07/19/dcc134/",
-   "headlines": [
-    "島留学の説明会、参加家庭が減少"
-   ]
-  },
-  {
-   "date": "2026-07-18",
-   "url": "/2026/07/18/3a7054/",
-   "headlines": [
-    "裏見ヶ滝温泉が休業、再開未定"
-   ]
-  },
-  {
-   "date": "2026-07-17",
-   "url": "/2026/07/17/ff6c00/",
-   "headlines": [
-    "海保の事故ゼロ運動始まる"
-   ]
-  },
-  {
-   "date": "2026-07-16",
-   "url": "/2026/07/16/654045/",
-   "headlines": [
-    "ムロアジ減る 都評価も低位"
-   ]
-  },
-  {
-   "date": "2026-07-15",
-   "url": "/2026/07/15/800336/",
-   "headlines": [
-    "町議会臨時会、2契約を原案可決"
-   ]
-  },
-  {
-   "date": "2026-07-14",
-   "url": "/2026/07/14/53ae3d/",
-   "headlines": [
-    "研究会が光るキノコBOXで展示"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月21日(水)",
-   "pic": "",
-   "hi": "30",
-   "lo": "24",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月21日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "31",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

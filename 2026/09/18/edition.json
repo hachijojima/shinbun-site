@@ -61,48 +61,158 @@
   "url": "https://x.com/ANA_flight_info/status/2100507550571520161",
   "at": "2026-09-17T17:50:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "台風25号、八丈島方面へ北上",
-  "body": [
-   "八丈町は17日、南の海上で台風25号が発生し、進路予報は八丈島の方向だとして、早めの備えを呼びかけた。町によると、家の周りの物の飛散防止、防災無線戸別受信機の電池、雨戸の確認、水の汲み置きを挙げている。",
-   "町は16日にも、南の海上の熱帯低気圧が発達しながら北上して台風になる予報と知らせた。戸別受信機の聞こえ具合の確認と予備電池の準備も呼びかけていた。6月1日には台風6号について、同じく飛散防止や電池、雨戸の確認、水の汲み置きを呼びかけた。",
-   "気象庁によると、八丈島の17日の降水量は7.5ミリ、最高気温は26.7度、最低気温は23.4度だった。1951年以降、台風の中心が八丈島から100キロ以内に来たのは56回。前回は2025年の台風第23号で、10月13日に約46キロ、970ヘクトパスカルだった。",
-   "広報はちじょう2026年8月号によると、台風22号・23号の義援金は約1億5,900万円集まった。罹災証明の段階別の配分と、全町民1人1万円の分配を行う。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2100415784728383807"
-   },
-   {
-    "label": "八丈島観光協会",
-    "url": "https://x.com/Go_Hachijo_JP/status/2100496840009609434"
-   },
-   {
-    "label": "広報はちじょう 2026年8月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "ca67ab",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/ca67ab.jpg?v=3d092e",
-   "og": "/img/kiji/ca67ab-og.jpg?v=3d092e",
-   "s": "/img/kiji/ca67ab-s.jpg?v=3d092e",
-   "m": "/img/kiji/ca67ab-m.jpg?v=3d092e",
-   "caption": "荒れ狂う八丈島の海 岩で砕ける波頭",
-   "credit": "",
-   "file": "ac/2904811.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "八丈島空港 空の日イベント",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-23",
+   "end": "2026-12-21",
+   "text": "しまぽ通貨 第2・第3期の販売",
+   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "ゆるふわギャング",
+  "title": "Palm Tree",
+  "text": "「Palm Tree」でゆるふわギャングは、ヤシの木の下にいるような気楽さと、どこか現実から離れている感覚を重ねます。ゆったりしたビートの上をラップが進み、強い主張よりも声の揺れそのものが耳に残る。南国の景色を描くための音楽というより、今いる場所の空気を少し変えるための音楽です。遠くへ行かずに気分だけ旅に出る、そんな身軽さがあります。"
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
   }
  },
- "side": [],
- "shorts": [
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月18日(土)",
+   "pic": "",
+   "hi": "28",
+   "lo": "24",
+   "rn": "雨 0.5mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月18日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "26",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風25号、八丈島方面へ北上",
+   "body": [
+    "八丈町は17日、南の海上で台風25号が発生し、進路予報は八丈島の方向だとして、早めの備えを呼びかけた。町によると、家の周りの物の飛散防止、防災無線戸別受信機の電池、雨戸の確認、水の汲み置きを挙げている。",
+    "町は16日にも、南の海上の熱帯低気圧が発達しながら北上して台風になる予報と知らせた。戸別受信機の聞こえ具合の確認と予備電池の準備も呼びかけていた。6月1日には台風6号について、同じく飛散防止や電池、雨戸の確認、水の汲み置きを呼びかけた。",
+    "気象庁によると、八丈島の17日の降水量は7.5ミリ、最高気温は26.7度、最低気温は23.4度だった。1951年以降、台風の中心が八丈島から100キロ以内に来たのは56回。前回は2025年の台風第23号で、10月13日に約46キロ、970ヘクトパスカルだった。",
+    "広報はちじょう2026年8月号によると、台風22号・23号の義援金は約1億5,900万円集まった。罹災証明の段階別の配分と、全町民1人1万円の分配を行う。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2100415784728383807"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2100496840009609434"
+    },
+    {
+     "label": "広報はちじょう 2026年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "ca67ab",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ca67ab.jpg?v=3d092e",
+    "og": "/img/kiji/ca67ab-og.jpg?v=3d092e",
+    "s": "/img/kiji/ca67ab-s.jpg?v=3d092e",
+    "m": "/img/kiji/ca67ab-m.jpg?v=3d092e",
+    "caption": "荒れ狂う八丈島の海 岩で砕ける波頭",
+    "credit": "",
+    "file": "ac/2904811.jpg"
+   }
+  },
   {
    "headline": "空の日、屋外は中止の見込み",
    "body": [
@@ -229,121 +339,5 @@
     "file": "own/mihara-chu-11.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "八丈島空港 空の日イベント",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-23",
-   "end": "2026-12-21",
-   "text": "しまぽ通貨 第2・第3期の販売",
-   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "ゆるふわギャング",
-  "title": "Palm Tree",
-  "text": "「Palm Tree」でゆるふわギャングは、ヤシの木の下にいるような気楽さと、どこか現実から離れている感覚を重ねます。ゆったりしたビートの上をラップが進み、強い主張よりも声の揺れそのものが耳に残る。南国の景色を描くための音楽というより、今いる場所の空気を少し変えるための音楽です。遠くへ行かずに気分だけ旅に出る、そんな身軽さがあります。"
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月18日(土)",
-   "pic": "",
-   "hi": "28",
-   "lo": "24",
-   "rn": "雨 0.5mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月18日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "26",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

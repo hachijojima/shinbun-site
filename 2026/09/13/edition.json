@@ -57,37 +57,158 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "末吉の移動販売 土曜にも営業",
-  "body": [
-   "伊勢崎富次朗商店は12日、末吉での移動販売を土曜日にも始めた。末吉の営業は、これまで木曜の週1回だった。同店が12日に伝えた。",
-   "同店は1月15日、末吉向けの移動販売車の導入に向けたクラウドファンディングをfor Goodで公開した。2月末に終わり、175人から3,257,000円の支援があったと3月1日に知らせた。",
-   "同店は7月11日に移動販売車が納車されたと知らせ、7月16日の木曜から稼働するとした。1月22日には、会場の設営と撤収は末吉の方にも手伝ってもらっていると書いていた。"
-  ],
-  "sources": [
-   {
-    "label": "伊勢崎富次朗商店",
-    "url": "https://x.com/tomijiro8jo/status/2098592795946791106"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260913-47",
-  "id": "6bbc53",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/6bbc53.jpg?v=50af4d",
-   "og": "/img/kiji/6bbc53-og.jpg?v=50af4d",
-   "s": "/img/kiji/6bbc53-s.jpg?v=50af4d",
-   "m": "/img/kiji/6bbc53-m.jpg?v=50af4d",
-   "caption": "八丈島灯台",
-   "credit": "",
-   "file": "ac/3186618.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-13",
+   "end": "2026-09-26",
+   "text": "八丈ビジターセンター9月定例行事",
+   "url": "https://x.com/8jo_vc/status/2097888992519983469"
+  },
+  {
+   "date": "2026-09-14",
+   "end": "2027-01-11",
+   "text": "AIデマンドタクシー実証(島内)",
+   "url": "https://x.com/hachijodemand"
+  },
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "空の日イベント(八丈島空港)",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "ANAキッズマーシャリング体験",
+   "url": "https://x.com/HAT_info_8jo/status/2097935935698780499"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Dos Monos",
+  "title": "Fable Now",
+  "text": "整った物語を聞かせるより、物語が壊れながら生まれていく瞬間を鳴らしているようです。三人のラップは同じ方向を向かず、言葉の塊がぶつかり、奇妙なリズムを作り出す。ヒップホップの技術を磨くほど、もっと変な場所へ進めるのがこのグループの面白さでしょう。何が起きているかすぐに説明できなくても、音の衝突を追うだけで十分に刺激的。耳が落ち着く暇を与えません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/95/8a/43958afb-4b63-3383-15f7-66e07d957c61/190295206659.jpg/300x300bb.jpg",
+   "album": "Fable Now - Single",
+   "url": "https://music.apple.com/jp/album/fable-now/1513930263?i=1513930264&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "url": "/2026/09/07/274a18/",
+   "headlines": [
+    "八丈島で359.5ミリ 避難指示"
+   ]
+  },
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月13日(月)",
+   "pic": "",
+   "hi": "29",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月13日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "末吉の移動販売 土曜にも営業",
+   "body": [
+    "伊勢崎富次朗商店は12日、末吉での移動販売を土曜日にも始めた。末吉の営業は、これまで木曜の週1回だった。同店が12日に伝えた。",
+    "同店は1月15日、末吉向けの移動販売車の導入に向けたクラウドファンディングをfor Goodで公開した。2月末に終わり、175人から3,257,000円の支援があったと3月1日に知らせた。",
+    "同店は7月11日に移動販売車が納車されたと知らせ、7月16日の木曜から稼働するとした。1月22日には、会場の設営と撤収は末吉の方にも手伝ってもらっていると書いていた。"
+   ],
+   "sources": [
+    {
+     "label": "伊勢崎富次朗商店",
+     "url": "https://x.com/tomijiro8jo/status/2098592795946791106"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260913-47",
+   "id": "6bbc53",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6bbc53.jpg?v=50af4d",
+    "og": "/img/kiji/6bbc53-og.jpg?v=50af4d",
+    "s": "/img/kiji/6bbc53-s.jpg?v=50af4d",
+    "m": "/img/kiji/6bbc53-m.jpg?v=50af4d",
+    "caption": "八丈島灯台",
+    "credit": "",
+    "file": "ac/3186618.jpg"
+   }
+  },
   {
    "headline": "ふるさと回帰フェアで移住相談",
    "body": [
@@ -233,163 +354,5 @@
     "file": "own/hachijo-koko-4.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-13",
-   "end": "2026-09-26",
-   "text": "八丈ビジターセンター9月定例行事",
-   "url": "https://x.com/8jo_vc/status/2097888992519983469"
-  },
-  {
-   "date": "2026-09-14",
-   "end": "2027-01-11",
-   "text": "AIデマンドタクシー実証(島内)",
-   "url": "https://x.com/hachijodemand"
-  },
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "空の日イベント(八丈島空港)",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "ANAキッズマーシャリング体験",
-   "url": "https://x.com/HAT_info_8jo/status/2097935935698780499"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Dos Monos",
-  "title": "Fable Now",
-  "text": "整った物語を聞かせるより、物語が壊れながら生まれていく瞬間を鳴らしているようです。三人のラップは同じ方向を向かず、言葉の塊がぶつかり、奇妙なリズムを作り出す。ヒップホップの技術を磨くほど、もっと変な場所へ進めるのがこのグループの面白さでしょう。何が起きているかすぐに説明できなくても、音の衝突を追うだけで十分に刺激的。耳が落ち着く暇を与えません。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/43/95/8a/43958afb-4b63-3383-15f7-66e07d957c61/190295206659.jpg/300x300bb.jpg",
-   "album": "Fable Now - Single",
-   "url": "https://music.apple.com/jp/album/fable-now/1513930263?i=1513930264&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-09-07",
-   "headline": "八丈島で359.5ミリ 避難指示",
-   "url": "/2026/09/07/"
-  },
-  {
-   "date": "2026-09-08",
-   "headline": "八丈島の24時間雨量 史上1位",
-   "url": "/2026/09/08/"
-  },
-  {
-   "date": "2026-09-09",
-   "headline": "八丈富士 全面通行止めに",
-   "url": "/2026/09/09/"
-  },
-  {
-   "date": "2026-09-10",
-   "headline": "劇団かぶつ 12日に第9回公演",
-   "url": "/2026/09/10/"
-  },
-  {
-   "date": "2026-09-11",
-   "headline": "東海汽船の不適切事案 町が対応",
-   "url": "/2026/09/11/"
-  },
-  {
-   "date": "2026-09-12",
-   "headline": "島焼酎推す条例 11月1日施行へ",
-   "url": "/2026/09/12/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "url": "/2026/09/07/274a18/",
-   "headlines": [
-    "八丈島で359.5ミリ 避難指示"
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月13日(月)",
-   "pic": "",
-   "hi": "29",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月13日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

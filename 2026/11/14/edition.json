@@ -178,50 +178,249 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "アイランダー2026に八丈島出展",
+ "agenda": [
+  {
+   "date": "2026-11-14",
+   "end": "2026-11-15",
+   "text": "くりらぼ in八丈 学年別デジタル制作",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261026/"
+  },
+  {
+   "date": "2026-11-14",
+   "end": null,
+   "text": "八丈DAY 島市・特売",
+   "url": "https://x.com/umikaze8jo/status/2121171839842156687"
+  },
+  {
+   "date": "2026-11-14",
+   "end": null,
+   "text": "図書館の読み聞かせ『きこごん』",
+   "url": "https://x.com/253nico8jo/status/2121027370434130160"
+  },
+  {
+   "date": "2026-11-15",
+   "end": null,
+   "text": "ペット防災と条例のセミナー",
+   "url": "https://x.com/8jo_shimaneko/status/2118885207029973452"
+  },
+  {
+   "date": "2026-11-15",
+   "end": null,
+   "text": "ニャンサミット2026",
+   "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
+  },
+  {
+   "date": "2026-11-17",
+   "end": "2026-11-18",
+   "text": "商工会の税務講習会",
+   "url": "https://x.com/hachisho8/status/2115315856439992492"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "消した予定の筆跡",
   "body": [
-   "八丈町は21日と22日、池袋サンシャインシティで開かれる離島の催し「アイランダー2026」に八丈島として出展する。町によると、ブースでは島で作ったくさやや島焼酎を用意し、すぐに食べられる調理済みの商品もある。",
-   "開催は21日が10時から18時、22日が10時から17時。会場は池袋・サンシャインシティ文化会館ビル2階の展示ホールDで、入場は無料。アイランダーは今年で34回目になり、八丈島の出展番号は16。問い合わせはアイランダー2026実行委員会事務局（エヌショーケース株式会社内）の電話03-6404-9002。",
-   "会場では、島への移住・観光相談と特産品の販売がある。島の団体による伝統芸能などのステージと、島にちなんだ体験コーナーもある。島の求人情報の掲示と相談窓口、島の特産品を使った食事の提供もある。アイランダーステージの模様は、公式サイトでライブ配信される。",
-   "八丈島は2025年11月22日・23日のアイランダー2025にも出展し、八丈太鼓六人会が演奏した。2024年のブースは15番だった。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2121078094895427991"
-   },
-   {
-    "label": "国土交通省",
-    "url": "https://www.mlit.go.jp/report/press/kokudoseisaku11_hh_000144.html"
-   },
-   {
-    "label": "アイランダー2026",
-    "url": "https://www.i-lander.com/2026/"
-   },
-   {
-    "label": "写真:国土交通省 報道発表資料「アイランダー2026」のチラシから切り出し",
-    "url": "https://www.mlit.go.jp/report/press/content/002027089.pdf"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20261114-98",
-  "id": "bee383",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/bee383.jpg?v=5cb8bd",
-   "og": "/img/kiji/bee383-og.jpg?v=5cb8bd",
-   "s": "/img/kiji/bee383-s.jpg?v=5cb8bd",
-   "m": "/img/kiji/bee383-m.jpg?v=5cb8bd",
-   "caption": "八丈太鼓",
-   "credit": "",
-   "file": "press/i-lander2026-taiko.jpg"
+   "海が荒れて、来るはずの船が来ない。相手に連絡して日程をずらし、カレンダーの予定を消す。一つの変更で済む日もあれば、配達、打ち合わせ、次の用事まで組み替える日もある。予定が崩れるとき、失われるのは時間だけではない。",
+   "[予定変更への向き合い方](https://note.com/urasettei/n/n1c48a4752449)には、どうしても自分では動かせないものがある。だが相手への連絡は動かせる。変更の理由、決まっていない部分、次に知らせる時刻。この三つを早く伝えられれば、相手は相手の一日を取り戻せる。",
+   "島の天候には逆らえない。だからといって、天気に説明責任まで預けてはいけない。「仕方ない」が通じるのは欠航についてで、連絡の遅さについてではない。",
+   "消しゴムで予定を消すと、紙には薄い跡が残る。そこに新しい時刻を書けるかどうかは、天気だけでなく、人同士の段取りにもかかっている。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Crowded House",
+  "title": "Don't Dream It's Over",
+  "text": "ニュージーランド出身のCrowded Houseが届けた、広がりのあるメロディーと柔らかな声。うまくいかないとき「終わりだ」と決めつけそうな心へ、夢まで終わらせなくていいと語りかけます。励ましの歌なのに、無理に明るく振る舞わないのがいい。希望は大声で宣言するより、誰かが隣でそっと言ってくれたときに、よく聞こえるものです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/42/09/91420918-380f-c05a-3225-78b27c792774/13UAEIM58114.rgb.jpg/300x300bb.jpg",
+   "album": "Crowded House",
+   "url": "https://music.apple.com/us/album/dont-dream-its-over/1440822690?i=1440823110&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-11-13",
+   "url": "/2026/11/13/38d86a/",
+   "headlines": [
+    "優婆夷宝明神社できょう例祭式典"
+   ]
+  },
+  {
+   "date": "2026-11-12",
+   "url": "/2026/11/12/46c97e/",
+   "headlines": [
+    "八丈島で菌類研究、国際学会で受賞"
+   ]
+  },
+  {
+   "date": "2026-11-11",
+   "url": "/2026/11/11/f433cb/",
+   "headlines": [
+    "新議長に金川孝幸氏を選出"
+   ]
+  },
+  {
+   "date": "2026-11-10",
+   "url": "/2026/11/10/e538ec/",
+   "headlines": [
+    "あさぬま、来年から日曜休業"
+   ]
+  },
+  {
+   "date": "2026-11-09",
+   "url": "/2026/11/09/fc42bc/",
+   "headlines": [
+    "船の就航予測、表示基準を改定"
+   ]
+  },
+  {
+   "date": "2026-11-08",
+   "url": "/2026/11/08/2e37ea/",
+   "headlines": [
+    "猫の共生条例、15日にセミナー"
+   ]
+  },
+  {
+   "date": "2026-11-07",
+   "url": "/2026/11/07/bfb2ca/",
+   "headlines": [
+    "ビジネスジェットで海外5社来島"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-13T23:49:15+09:00",
+   "url": "https://x.com/aomi_asa/status/2121254068299722814",
+   "what": "東海汽船アンケート結果",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-11-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート結果</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-13T10:01:15+09:00",
+   "url": "https://note.com/sasaki8joe/n/n8724d8522421",
+   "what": "底土海岸清掃",
+   "kind": "地域",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-11-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 底土海岸清掃</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-10T09:51:49+09:00",
+   "url": "https://x.com/ito_man1223/status/2119956159302152350",
+   "what": "優婆夷宝明神社の例祭",
+   "kind": "地域",
+   "duty": true,
+   "when": "4日前",
+   "day": "2026-11-10",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">地域 優婆夷宝明神社の例祭</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-07T19:22:35+09:00",
+   "url": "https://x.com/norikoba1014/status/2119012633651364214",
+   "what": "八丈町表彰式",
+   "kind": "地域",
+   "duty": true,
+   "when": "11月7日",
+   "day": "2026-11-07",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">地域 八丈町表彰式</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月14日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "18",
+   "rn": "雨 8.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月14日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "22",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "アイランダー2026に八丈島出展",
+   "body": [
+    "八丈町は21日と22日、池袋サンシャインシティで開かれる離島の催し「アイランダー2026」に八丈島として出展する。町によると、ブースでは島で作ったくさやや島焼酎を用意し、すぐに食べられる調理済みの商品もある。",
+    "開催は21日が10時から18時、22日が10時から17時。会場は池袋・サンシャインシティ文化会館ビル2階の展示ホールDで、入場は無料。アイランダーは今年で34回目になり、八丈島の出展番号は16。問い合わせはアイランダー2026実行委員会事務局（エヌショーケース株式会社内）の電話03-6404-9002。",
+    "会場では、島への移住・観光相談と特産品の販売がある。島の団体による伝統芸能などのステージと、島にちなんだ体験コーナーもある。島の求人情報の掲示と相談窓口、島の特産品を使った食事の提供もある。アイランダーステージの模様は、公式サイトでライブ配信される。",
+    "八丈島は2025年11月22日・23日のアイランダー2025にも出展し、八丈太鼓六人会が演奏した。2024年のブースは15番だった。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2121078094895427991"
+    },
+    {
+     "label": "国土交通省",
+     "url": "https://www.mlit.go.jp/report/press/kokudoseisaku11_hh_000144.html"
+    },
+    {
+     "label": "アイランダー2026",
+     "url": "https://www.i-lander.com/2026/"
+    },
+    {
+     "label": "写真:国土交通省 報道発表資料「アイランダー2026」のチラシから切り出し",
+     "url": "https://www.mlit.go.jp/report/press/content/002027089.pdf"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20261114-98",
+   "id": "bee383",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/bee383.jpg?v=5cb8bd",
+    "og": "/img/kiji/bee383-og.jpg?v=5cb8bd",
+    "s": "/img/kiji/bee383-s.jpg?v=5cb8bd",
+    "m": "/img/kiji/bee383-m.jpg?v=5cb8bd",
+    "caption": "八丈太鼓",
+    "credit": "",
+    "file": "press/i-lander2026-taiko.jpg"
+   }
+  },
   {
    "headline": "八丈町商工会、日野市で出展",
    "body": [
@@ -376,210 +575,5 @@
     "file": "ac/35529369.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-14",
-   "end": "2026-11-15",
-   "text": "くりらぼ in八丈 学年別デジタル制作",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261026/"
-  },
-  {
-   "date": "2026-11-14",
-   "end": null,
-   "text": "八丈DAY 島市・特売",
-   "url": "https://x.com/umikaze8jo/status/2121171839842156687"
-  },
-  {
-   "date": "2026-11-14",
-   "end": null,
-   "text": "図書館の読み聞かせ『きこごん』",
-   "url": "https://x.com/253nico8jo/status/2121027370434130160"
-  },
-  {
-   "date": "2026-11-15",
-   "end": null,
-   "text": "ペット防災と条例のセミナー",
-   "url": "https://x.com/8jo_shimaneko/status/2118885207029973452"
-  },
-  {
-   "date": "2026-11-15",
-   "end": null,
-   "text": "ニャンサミット2026",
-   "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
-  },
-  {
-   "date": "2026-11-17",
-   "end": "2026-11-18",
-   "text": "商工会の税務講習会",
-   "url": "https://x.com/hachisho8/status/2115315856439992492"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "消した予定の筆跡",
-  "body": [
-   "海が荒れて、来るはずの船が来ない。相手に連絡して日程をずらし、カレンダーの予定を消す。一つの変更で済む日もあれば、配達、打ち合わせ、次の用事まで組み替える日もある。予定が崩れるとき、失われるのは時間だけではない。",
-   "[予定変更への向き合い方](https://note.com/urasettei/n/n1c48a4752449)には、どうしても自分では動かせないものがある。だが相手への連絡は動かせる。変更の理由、決まっていない部分、次に知らせる時刻。この三つを早く伝えられれば、相手は相手の一日を取り戻せる。",
-   "島の天候には逆らえない。だからといって、天気に説明責任まで預けてはいけない。「仕方ない」が通じるのは欠航についてで、連絡の遅さについてではない。",
-   "消しゴムで予定を消すと、紙には薄い跡が残る。そこに新しい時刻を書けるかどうかは、天気だけでなく、人同士の段取りにもかかっている。"
-  ]
- },
- "kyoku": {
-  "artist": "Crowded House",
-  "title": "Don't Dream It's Over",
-  "text": "ニュージーランド出身のCrowded Houseが届けた、広がりのあるメロディーと柔らかな声。うまくいかないとき「終わりだ」と決めつけそうな心へ、夢まで終わらせなくていいと語りかけます。励ましの歌なのに、無理に明るく振る舞わないのがいい。希望は大声で宣言するより、誰かが隣でそっと言ってくれたときに、よく聞こえるものです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/91/42/09/91420918-380f-c05a-3225-78b27c792774/13UAEIM58114.rgb.jpg/300x300bb.jpg",
-   "album": "Crowded House",
-   "url": "https://music.apple.com/us/album/dont-dream-its-over/1440822690?i=1440823110&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-13",
-   "url": "/2026/11/13/38d86a/",
-   "headlines": [
-    "優婆夷宝明神社できょう例祭式典"
-   ]
-  },
-  {
-   "date": "2026-11-12",
-   "url": "/2026/11/12/46c97e/",
-   "headlines": [
-    "八丈島で菌類研究、国際学会で受賞"
-   ]
-  },
-  {
-   "date": "2026-11-11",
-   "url": "/2026/11/11/f433cb/",
-   "headlines": [
-    "新議長に金川孝幸氏を選出"
-   ]
-  },
-  {
-   "date": "2026-11-10",
-   "url": "/2026/11/10/e538ec/",
-   "headlines": [
-    "あさぬま、来年から日曜休業"
-   ]
-  },
-  {
-   "date": "2026-11-09",
-   "url": "/2026/11/09/fc42bc/",
-   "headlines": [
-    "船の就航予測、表示基準を改定"
-   ]
-  },
-  {
-   "date": "2026-11-08",
-   "url": "/2026/11/08/2e37ea/",
-   "headlines": [
-    "猫の共生条例、15日にセミナー"
-   ]
-  },
-  {
-   "date": "2026-11-07",
-   "url": "/2026/11/07/bfb2ca/",
-   "headlines": [
-    "ビジネスジェットで海外5社来島"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-13T23:49:15+09:00",
-   "url": "https://x.com/aomi_asa/status/2121254068299722814",
-   "what": "東海汽船アンケート結果",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-11-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート結果</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-13T10:01:15+09:00",
-   "url": "https://note.com/sasaki8joe/n/n8724d8522421",
-   "what": "底土海岸清掃",
-   "kind": "地域",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-11-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 底土海岸清掃</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-10T09:51:49+09:00",
-   "url": "https://x.com/ito_man1223/status/2119956159302152350",
-   "what": "優婆夷宝明神社の例祭",
-   "kind": "地域",
-   "duty": true,
-   "when": "4日前",
-   "day": "2026-11-10",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">地域 優婆夷宝明神社の例祭</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-07T19:22:35+09:00",
-   "url": "https://x.com/norikoba1014/status/2119012633651364214",
-   "what": "八丈町表彰式",
-   "kind": "地域",
-   "duty": true,
-   "when": "11月7日",
-   "day": "2026-11-07",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">地域 八丈町表彰式</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月14日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "18",
-   "rn": "雨 8.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月14日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "22",
-   "lo": "18",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

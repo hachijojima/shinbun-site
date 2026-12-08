@@ -61,39 +61,184 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "劇団かぶつ 12日に第9回公演",
-  "body": [
-   "八丈島文化協会は12日13時30分から、加盟する劇団かぶつの第9回公演を三根公民館で開く。6月に台風の影響で延期になった公演で、入場無料。加盟団体の加茂川会も客演する。",
-   "劇団かぶつは60歳以上の素人による劇団で、ボケ防止と運動不足の解消を目指している。民話や八丈島の昔話を八丈語の劇にして、保育園、小学校、中学校で公演してきた。2013年6月には山梨県南アルプス市の全国シニア演劇大会に参加した。",
-   "第9回公演は当初、6月28日に三根公民館で開く予定だった。協会は6月26日に台風の影響での延期を知らせ、27日に新たな開催日は9月以降になる見込みと伝えた。第7回は2024年6月2日に開いた。協会は2025年5月27日にホームページで、第8回公演「タコのむこ殿」を案内した。",
-   "活動は毎週火曜日の午前中に、富士見地区公会堂である。八丈町在住で芝居が好きな60歳以上の人を団員として募集している。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈島文化協会",
-    "url": "https://x.com/8jobunka/status/2097627930117718513"
-   }
-  ],
-  "label": "文化",
-  "audience": "両方",
-  "thread_id": "t20260910-37",
-  "id": "c13d67",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/c13d67.jpg?v=21d23f",
-   "og": "/img/kiji/c13d67-og.jpg?v=21d23f",
-   "s": "/img/kiji/c13d67-s.jpg?v=21d23f",
-   "m": "/img/kiji/c13d67-m.jpg?v=21d23f",
-   "caption": "八丈町三根出張所・三根公民館",
-   "credit": "",
-   "file": "own/mitsune-shucchojo-2.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の意見発表会",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中の意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "9/11意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "意見発表会の会場変更",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の探究学習中間発表（意見発表会）",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/n48926b318e8c"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中学校の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中の運動会（9月12日）に向けた練習",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "君島大空",
+  "title": "19℃",
+  "text": "温度を数字で示すことで、かえって言葉にできない感覚を際立たせます。ギターの細かな動きと、輪郭が変わり続ける声。歌はひとつの感情に落ち着くことを拒み、親しさと不安が同じ場所を行き来する。室温を測ることはできても、そこで誰かと過ごした時間は測れない。精密な音の配置が、その曖昧さを残しています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3d/9a/37/3d9a376d-53c8-89de-7ea1-f2aaafbec471/4526180608103_APLSDIGI-18_JK.jpg/300x300bb.jpg",
+   "album": "19℃ - Single",
+   "url": "https://music.apple.com/jp/album/19/1636620544?i=1636620545&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "url": "/2026/09/07/274a18/",
+   "headlines": [
+    "八丈島で359.5ミリ 避難指示"
+   ]
+  },
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "url": "/2026/09/05/60bccb/",
+   "headlines": [
+    "移住ガイド刷新、島の全学校紹介"
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "url": "/2026/09/04/e6f428/",
+   "headlines": [
+    "しまぽ通貨 第2期は23日に"
+   ]
+  },
+  {
+   "date": "2026-09-03",
+   "url": "/2026/09/03/786be3/",
+   "headlines": [
+    "災害ごみ処理、完了を28年3月に"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月10日(金)",
+   "pic": "",
+   "hi": "30",
+   "lo": "24",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月10日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "劇団かぶつ 12日に第9回公演",
+   "body": [
+    "八丈島文化協会は12日13時30分から、加盟する劇団かぶつの第9回公演を三根公民館で開く。6月に台風の影響で延期になった公演で、入場無料。加盟団体の加茂川会も客演する。",
+    "劇団かぶつは60歳以上の素人による劇団で、ボケ防止と運動不足の解消を目指している。民話や八丈島の昔話を八丈語の劇にして、保育園、小学校、中学校で公演してきた。2013年6月には山梨県南アルプス市の全国シニア演劇大会に参加した。",
+    "第9回公演は当初、6月28日に三根公民館で開く予定だった。協会は6月26日に台風の影響での延期を知らせ、27日に新たな開催日は9月以降になる見込みと伝えた。第7回は2024年6月2日に開いた。協会は2025年5月27日にホームページで、第8回公演「タコのむこ殿」を案内した。",
+    "活動は毎週火曜日の午前中に、富士見地区公会堂である。八丈町在住で芝居が好きな60歳以上の人を団員として募集している。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈島文化協会",
+     "url": "https://x.com/8jobunka/status/2097627930117718513"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260910-37",
+   "id": "c13d67",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c13d67.jpg?v=21d23f",
+    "og": "/img/kiji/c13d67-og.jpg?v=21d23f",
+    "s": "/img/kiji/c13d67-s.jpg?v=21d23f",
+    "m": "/img/kiji/c13d67-m.jpg?v=21d23f",
+    "caption": "八丈町三根出張所・三根公民館",
+    "credit": "",
+    "file": "own/mitsune-shucchojo-2.jpg"
+   }
+  },
   {
    "headline": "9日朝着の定期船が欠航",
    "body": [
@@ -220,156 +365,5 @@
     "file": "own/mihara-chu-12.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の意見発表会",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中の意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "9/11意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "意見発表会の会場変更",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の探究学習中間発表（意見発表会）",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/n48926b318e8c"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中学校の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中の運動会（9月12日）に向けた練習",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nd7a3a7ed09ee"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "君島大空",
-  "title": "19℃",
-  "text": "温度を数字で示すことで、かえって言葉にできない感覚を際立たせます。ギターの細かな動きと、輪郭が変わり続ける声。歌はひとつの感情に落ち着くことを拒み、親しさと不安が同じ場所を行き来する。室温を測ることはできても、そこで誰かと過ごした時間は測れない。精密な音の配置が、その曖昧さを残しています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/3d/9a/37/3d9a376d-53c8-89de-7ea1-f2aaafbec471/4526180608103_APLSDIGI-18_JK.jpg/300x300bb.jpg",
-   "album": "19℃ - Single",
-   "url": "https://music.apple.com/jp/album/19/1636620544?i=1636620545&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "url": "/2026/09/07/274a18/",
-   "headlines": [
-    "八丈島で359.5ミリ 避難指示"
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "url": "/2026/09/05/60bccb/",
-   "headlines": [
-    "八丈島移住ガイドブック刷新"
-   ]
-  },
-  {
-   "date": "2026-09-04",
-   "url": "/2026/09/04/e6f428/",
-   "headlines": [
-    "しまぽ通貨 第2期は23日に"
-   ]
-  },
-  {
-   "date": "2026-09-03",
-   "url": "/2026/09/03/786be3/",
-   "headlines": [
-    "災害ごみ処理、完了を28年3月に"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月10日(金)",
-   "pic": "",
-   "hi": "30",
-   "lo": "24",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月10日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -61,38 +61,183 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風26号に備え町が呼びかけ",
-  "body": [
-   "八丈町は、台風26号が八丈島へ接近する予報を受け、早めの備えを呼びかけている。家の周りの飛びやすい物を固定すること、防災無線戸別受信機の電池や雨戸の確認、水の汲み置きなどを挙げ、今後の気象情報に注意するよう求めた。",
-   "島では前週、台風25号の接近で航空・船便の欠航や町道の通行止め、温泉施設の休業などが相次いだ。復旧作業の直後に次の台風へ備える状況となっている。",
-   "今回の呼びかけは、風雨が強まってからではなく、その前に家庭でできる準備を済ませることが中心。町は防災無線や公式情報で最新の進路、警報、避難情報を確認するよう求めている。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2104451039495962797"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260929-100",
-  "id": "dc592e",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/dc592e.jpg?v=6a5f24",
-   "og": "/img/kiji/dc592e-og.jpg?v=6a5f24",
-   "s": "/img/kiji/dc592e-s.jpg?v=6a5f24",
-   "m": "/img/kiji/dc592e-m.jpg?v=6a5f24",
-   "caption": "神湊漁港",
-   "credit": "",
-   "file": "own/kaminato-gyoko-1.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小 創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小 2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "八丈服部屋敷でショメ節の舞台",
+   "url": "https://x.com/hattoriyashiki/status/2104481243978965145"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "樫立踊りと八丈太鼓の披露・行列",
+   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "中学校の陸上競技記録会(富士中)",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/ncbc83ec2f142"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "ちょんこめ感謝祭",
+   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
+  },
+  {
+   "date": "2026-10-04",
+   "end": null,
+   "text": "八丈町役場の防災イベント",
+   "url": "https://x.com/hachijomachi/status/2106568208245571691"
+  },
+  {
+   "date": "2026-10-06",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の休演",
+   "url": "https://x.com/hattoriyashiki/status/2107234166018646243"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "伊東ゆかり",
+  "title": "恋のしずく",
+  "text": "一滴ずつ落ちてくるものほど、止めることが難しいのでしょう。伊東ゆかりは「恋のしずく」を大きな悲劇として歌い上げず、きれいな発音の中に少しずつ熱をにじませます。旋律が高くなっても姿勢は崩れず、むしろ抑えた声の奥に気持ちが集まってくる。昭和歌謡の巧みさは派手な編曲だけにありません。短い語尾をどう残すか、そのわずかな違いが一曲の温度を決めています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7e/39/c0/7e39c0eb-bf90-2371-7d4c-0d402457182c/COKM-44091.jpg/300x300bb.jpg",
+   "album": "伊東ゆかり シングルコレクション",
+   "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E3%81%97%E3%81%9A%E3%81%8F/1658452751?i=1658453047&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-28",
+   "url": "/2026/09/28/c32071/",
+   "headlines": [
+    "能登聲祭、最初の練習会は八丈島"
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "url": "/2026/09/27/f9b197/",
+   "headlines": [
+    "町の医療証 10月1日に更新"
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "url": "/2026/09/26/d7428e/",
+   "headlines": [
+    "住宅修理補助、30日に期限"
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "url": "/2026/09/25/05a2a8/",
+   "headlines": [
+    "台風被害、家屋は税務課へ"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "url": "/2026/09/24/95601e/",
+   "headlines": [
+    "橘丸が6日ぶりに入港"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月29日(水)",
+   "pic": "",
+   "hi": "25",
+   "lo": "19",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月29日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風26号に備え町が呼びかけ",
+   "body": [
+    "八丈町は、台風26号が八丈島へ接近する予報を受け、早めの備えを呼びかけている。家の周りの飛びやすい物を固定すること、防災無線戸別受信機の電池や雨戸の確認、水の汲み置きなどを挙げ、今後の気象情報に注意するよう求めた。",
+    "島では前週、台風25号の接近で航空・船便の欠航や町道の通行止め、温泉施設の休業などが相次いだ。復旧作業の直後に次の台風へ備える状況となっている。",
+    "今回の呼びかけは、風雨が強まってからではなく、その前に家庭でできる準備を済ませることが中心。町は防災無線や公式情報で最新の進路、警報、避難情報を確認するよう求めている。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2104451039495962797"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260929-100",
+   "id": "dc592e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/dc592e.jpg?v=6a5f24",
+    "og": "/img/kiji/dc592e-og.jpg?v=6a5f24",
+    "s": "/img/kiji/dc592e-s.jpg?v=6a5f24",
+    "m": "/img/kiji/dc592e-m.jpg?v=6a5f24",
+    "caption": "神湊漁港",
+    "credit": "",
+    "file": "own/kaminato-gyoko-1.jpg"
+   }
+  },
   {
    "headline": "日商簿記検定174回が中止",
    "body": [
@@ -198,7 +343,7 @@
      "url": "https://sumida.keizai.biz/headline/1333/"
     },
     {
-     "label": "写真:Lombroso、Public domain(Wikimedia Commons)",
+     "label": "写真:Lombroso、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Kinshi_Park_(2007.09.16).jpg"
     }
    ],
@@ -246,156 +391,5 @@
     "file": "own/okago-chu-3.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小 創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小 2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "八丈服部屋敷でショメ節の舞台",
-   "url": "https://x.com/hattoriyashiki/status/2104481243978965145"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "樫立踊りと八丈太鼓の披露・行列",
-   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "中学校の陸上競技記録会(富士中)",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/ncbc83ec2f142"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "ちょんこめ感謝祭",
-   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
-  },
-  {
-   "date": "2026-10-04",
-   "end": null,
-   "text": "八丈町役場の防災イベント",
-   "url": "https://x.com/hachijomachi/status/2106568208245571691"
-  },
-  {
-   "date": "2026-10-06",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の休演",
-   "url": "https://x.com/hattoriyashiki/status/2107234166018646243"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "伊東ゆかり",
-  "title": "恋のしずく",
-  "text": "一滴ずつ落ちてくるものほど、止めることが難しいのでしょう。伊東ゆかりは「恋のしずく」を大きな悲劇として歌い上げず、きれいな発音の中に少しずつ熱をにじませます。旋律が高くなっても姿勢は崩れず、むしろ抑えた声の奥に気持ちが集まってくる。昭和歌謡の巧みさは派手な編曲だけにありません。短い語尾をどう残すか、そのわずかな違いが一曲の温度を決めています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7e/39/c0/7e39c0eb-bf90-2371-7d4c-0d402457182c/COKM-44091.jpg/300x300bb.jpg",
-   "album": "伊東ゆかり シングルコレクション",
-   "url": "https://music.apple.com/jp/album/%E6%81%8B%E3%81%AE%E3%81%97%E3%81%9A%E3%81%8F/1658452751?i=1658453047&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-28",
-   "url": "/2026/09/28/c32071/",
-   "headlines": [
-    "能登聲祭、最初の練習会は八丈島"
-   ]
-  },
-  {
-   "date": "2026-09-27",
-   "url": "/2026/09/27/f9b197/",
-   "headlines": [
-    "町の医療証 10月1日に更新"
-   ]
-  },
-  {
-   "date": "2026-09-26",
-   "url": "/2026/09/26/d7428e/",
-   "headlines": [
-    "住宅修理補助、30日に期限"
-   ]
-  },
-  {
-   "date": "2026-09-25",
-   "url": "/2026/09/25/05a2a8/",
-   "headlines": [
-    "台風被害、家屋は税務課へ"
-   ]
-  },
-  {
-   "date": "2026-09-24",
-   "url": "/2026/09/24/95601e/",
-   "headlines": [
-    "橘丸が6日ぶりに入港"
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月29日(水)",
-   "pic": "",
-   "hi": "25",
-   "lo": "19",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月29日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

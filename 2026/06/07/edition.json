@@ -61,60 +61,156 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "第70代ミス八丈島に山下玲佳さん",
-  "body": [
-   "八丈町は5日、第70代ミス八丈島に山下玲佳（やました・れいか）さんが選ばれたと発表した。任期は2027年3月31日まで。島内外の行事への参加や観光PRなどを通じ、八丈島の魅力を発信する。",
-   "発表会は町公式YouTubeチャンネルでライブ配信された。ミス八丈島のオンライン発表は2022年以来4年ぶりとなる。",
-   "町は当初、3月20日の八丈島フリージアまつり開会式で新任者を発表する予定だったが、候補者不在のため中止し、5月に再募集を行った。再募集では年齢条件を撤廃し、活動期間を6月1日からの10カ月間に変更した。",
-   "ミス八丈島は島内外の行事で伝統織物の黄八丈を着用し、観光PRを担う。町公式のミス八丈島Instagramでの情報発信や、島外でのフリージアまつりのPR活動などにも携わる。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2062775748625342631"
-   },
-   {
-    "label": "八丈町公式YouTube「第70代ミス八丈島発表会」",
-    "url": "https://www.youtube.com/watch?v=f6kzm3Dkfvo"
-   },
-   {
-    "label": "八丈町「第70代ミス八丈島　オンライン発表会」",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260603-02/"
-   },
-   {
-    "label": "八丈町公式X",
-    "url": "https://x.com/hachijomachi/status/2061660739434365193"
-   },
-   {
-    "label": "ミス八丈島選考会事務局「再募集!! 第70代ミス八丈島」要項",
-    "url": "https://hachijo.info/info/wp-content/uploads/2026/05/1-%E3%83%9F%E3%82%B9%E5%85%AB%E4%B8%88%E5%B3%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%86%8D%E5%8B%9F%E9%9B%86.pdf"
-   },
-   {
-    "label": "あしたば加工工場のX投稿",
-    "url": "https://x.com/ashitabaya8jo/status/2062998807441527117"
-   }
-  ],
-  "label": "文化",
-  "audience": "島民",
-  "thread_id": "t20260603-10",
-  "followup": true,
-  "id": "681a08",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/681a08.jpg?v=c51bb5",
-   "og": "/img/kiji/681a08-og.jpg?v=c51bb5",
-   "s": "/img/kiji/681a08-s.jpg?v=c51bb5",
-   "m": "/img/kiji/681a08-m.jpg?v=c51bb5",
-   "caption": "八丈島のフリージア",
-   "credit": "",
-   "file": "ac/32334255.jpg"
-  },
-  "edited": "2026-12-05T16:33:29+09:00"
+ "agenda": [
+  {
+   "date": "2026-06-13",
+   "end": "2026-06-14",
+   "text": "酒漫才ライブ・焼酎ミニ講座",
+   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "ART-SCHOOL",
+  "title": "スカーレット",
+  "text": "ART-SCHOOLの「スカーレット」では、歪んだギターの奥から頼りないほど細い声が浮かびます。荒い演奏が続くほど、言葉はかえって切実になる。誰かを好きだった記憶は、いつも美しい形では残りません。後悔や恥ずかしさまで抱えたまま、手放せないものもある。傷を消すのでなく、その色を見つめ続けるようなロックです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/09/56/aa/mzi.rxpnjznh.jpg/300x300bb.jpg",
+   "album": "Missing",
+   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88/259573446?i=259573645&uo=4"
+  }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-06",
+   "url": "/2026/06/06/a67d11/",
+   "headlines": [
+    "菜々屋が8か月ぶり再開"
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "url": "/2026/06/05/967ccc/",
+   "headlines": [
+    "八丈町が世田谷区民まつりに出店"
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "url": "/2026/06/04/fe75c9/",
+   "headlines": [
+    "都の台風復旧補助、3月末で交付37件"
+   ]
+  },
+  {
+   "date": "2026-06-03",
+   "url": "/2026/06/03/10c9c4/",
+   "headlines": [
+    "町、土砂災害警戒区域に避難指示"
+   ]
+  },
+  {
+   "date": "2026-06-02",
+   "url": "/2026/06/02/3b6ebd/",
+   "headlines": [
+    "台風6号、きょう深夜に接近の見込み"
+   ]
+  },
+  {
+   "date": "2026-06-01",
+   "url": "/2026/06/01/65245e/",
+   "headlines": [
+    "台風6号、3日に伊豆諸島接近の予報"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月7日(月)",
+   "pic": "",
+   "hi": "24",
+   "lo": "18",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月7日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "第70代ミス八丈島に山下玲佳さん",
+   "body": [
+    "八丈町は5日、第70代ミス八丈島に山下玲佳（やました・れいか）さんが選ばれたと発表した。任期は2027年3月31日まで。島内外の行事への参加や観光PRなどを通じ、八丈島の魅力を発信する。",
+    "発表会は町公式YouTubeチャンネルでライブ配信された。ミス八丈島のオンライン発表は2022年以来4年ぶりとなる。",
+    "町は当初、3月20日の八丈島フリージアまつり開会式で新任者を発表する予定だったが、候補者不在のため中止し、5月に再募集を行った。再募集では年齢条件を撤廃し、活動期間を6月1日からの10カ月間に変更した。",
+    "ミス八丈島は島内外の行事で伝統織物の黄八丈を着用し、観光PRを担う。町公式のミス八丈島Instagramでの情報発信や、島外でのフリージアまつりのPR活動などにも携わる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2062775748625342631"
+    },
+    {
+     "label": "八丈町公式YouTube「第70代ミス八丈島発表会」",
+     "url": "https://www.youtube.com/watch?v=f6kzm3Dkfvo"
+    },
+    {
+     "label": "八丈町「第70代ミス八丈島　オンライン発表会」",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260603-02/"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/2061660739434365193"
+    },
+    {
+     "label": "ミス八丈島選考会事務局「再募集!! 第70代ミス八丈島」要項",
+     "url": "https://hachijo.info/info/wp-content/uploads/2026/05/1-%E3%83%9F%E3%82%B9%E5%85%AB%E4%B8%88%E5%B3%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%86%8D%E5%8B%9F%E9%9B%86.pdf"
+    },
+    {
+     "label": "あしたば加工工場のX投稿",
+     "url": "https://x.com/ashitabaya8jo/status/2062998807441527117"
+    }
+   ],
+   "label": "文化",
+   "audience": "島民",
+   "thread_id": "t20260603-10",
+   "followup": true,
+   "id": "681a08",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/681a08.jpg?v=c51bb5",
+    "og": "/img/kiji/681a08-og.jpg?v=c51bb5",
+    "s": "/img/kiji/681a08-s.jpg?v=c51bb5",
+    "m": "/img/kiji/681a08-m.jpg?v=c51bb5",
+    "caption": "八丈島のフリージア",
+    "credit": "",
+    "file": "ac/32334255.jpg"
+   },
+   "edited": "2026-12-05T16:33:29+09:00"
+  },
   {
    "headline": "パークホテル、建物内の改修開始",
    "body": [
@@ -297,138 +393,5 @@
     "file": "commons/Tachibana_maru__2014_.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-13",
-   "end": "2026-06-14",
-   "text": "酒漫才ライブ・焼酎ミニ講座",
-   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "ART-SCHOOL",
-  "title": "スカーレット",
-  "text": "ART-SCHOOLの「スカーレット」では、歪んだギターの奥から頼りないほど細い声が浮かびます。荒い演奏が続くほど、言葉はかえって切実になる。誰かを好きだった記憶は、いつも美しい形では残りません。後悔や恥ずかしさまで抱えたまま、手放せないものもある。傷を消すのでなく、その色を見つめ続けるようなロックです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/09/56/aa/mzi.rxpnjznh.jpg/300x300bb.jpg",
-   "album": "Missing",
-   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%AB%E3%83%BC%E3%83%AC%E3%83%83%E3%83%88/259573446?i=259573645&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-06-01",
-   "headline": "台風6号、3日に伊豆諸島接近の予報",
-   "url": "/2026/06/01/"
-  },
-  {
-   "date": "2026-06-02",
-   "headline": "台風6号、きょう深夜に接近の見込み",
-   "url": "/2026/06/02/"
-  },
-  {
-   "date": "2026-06-03",
-   "headline": "町、土砂災害警戒区域に避難指示",
-   "url": "/2026/06/03/"
-  },
-  {
-   "date": "2026-06-04",
-   "headline": "都の台風復旧補助、3月末で交付37件",
-   "url": "/2026/06/04/"
-  },
-  {
-   "date": "2026-06-05",
-   "headline": "橘丸3晩連続欠航、特売も休止",
-   "url": "/2026/06/05/"
-  },
-  {
-   "date": "2026-06-06",
-   "headline": "橘丸が4晩連続で欠航",
-   "url": "/2026/06/06/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-06-06",
-   "url": "/2026/06/06/a67d11/",
-   "headlines": [
-    "菜々屋が8か月ぶり再開"
-   ]
-  },
-  {
-   "date": "2026-06-05",
-   "url": "/2026/06/05/967ccc/",
-   "headlines": [
-    "八丈町が世田谷区民まつりに出店"
-   ]
-  },
-  {
-   "date": "2026-06-04",
-   "url": "/2026/06/04/fe75c9/",
-   "headlines": [
-    "都の台風復旧補助、3月末で交付37件"
-   ]
-  },
-  {
-   "date": "2026-06-03",
-   "url": "/2026/06/03/10c9c4/",
-   "headlines": [
-    "町、土砂災害警戒区域に避難指示"
-   ]
-  },
-  {
-   "date": "2026-06-02",
-   "url": "/2026/06/02/3b6ebd/",
-   "headlines": [
-    "台風6号、きょう深夜に接近の見込み"
-   ]
-  },
-  {
-   "date": "2026-06-01",
-   "url": "/2026/06/01/65245e/",
-   "headlines": [
-    "台風6号、3日に伊豆諸島接近の予報"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月7日(月)",
-   "pic": "",
-   "hi": "24",
-   "lo": "18",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月7日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "18",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

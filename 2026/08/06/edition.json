@@ -61,52 +61,161 @@
   "url": "https://x.com/ANA_flight_info/status/2084919840159281162",
   "at": "2026-08-05T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "ミス八丈島、新名称を募集へ",
-  "body": [
-   "八丈町は、ミス八丈島に代わる新しい名称の募集を始めた。ミス八丈島は今年度で第70代を迎え、70代の節目に称号を時代に合った名称へ替える。締め切りは9月18日。八丈島観光協会も同じ募集を告知した。",
-   "新名称は、性別や年齢にとらわれず誰もが親しめるものとする。応募は誰でもでき、1人で複数点出してもよい。役割は変わらず、島内外に八丈島を広めることだという。選考委員会が応募の中から選び、発表は11月ごろの予定。",
-   "応募方法は3つある。町ページのロゴフォームから送る。役場2階の産業観光課前や各支所にある応募用紙に書いて回収箱に入れる。氏名（必須）、住所（任意）、新名称を紙に書いて郵送する。",
-   "郵送先は〒100-1498 八丈町大賀郷2551-2、ミス八丈島選考委員会事務局（産業観光課観光係）。郵送料は応募者の負担。電話では受け付けない。",
-   "応募者の名前は公表しない。応募された名称の権利は選考委員会に帰属する。問い合わせは事務局（観光係）04996-2-1125へ。",
-   "ミス八丈島は、広報はちじょう2020年9月号によると、7月28日のオンライン発表会で令和2年度の称号者が決まった。2026年3月号は、フリージアまつり60周年とミス八丈島70代目へのバトンを二つの節目として伝えた。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260805/"
-   },
-   {
-    "label": "八丈島観光協会",
-    "url": "https://www.hachijo.gr.jp/newsrelease/%e3%80%8c%e3%83%9f%e3%82%b9%e5%85%ab%e4%b8%88%e5%b3%b6%e3%80%8d%e3%81%ab%e4%bb%a3%e3%82%8f%e3%82%8b%e6%96%b0%e5%90%8d%e7%a7%b0%e3%81%ae%e5%8b%9f%e9%9b%86%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
-   },
-   {
-    "label": "広報はちじょう2020年9月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23131512/hachijo2009.pdf"
-   },
-   {
-    "label": "広報はちじょう2026年3月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260806-24",
-  "id": "f1efca",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/f1efca.jpg?v=d0e72f",
-   "og": "/img/kiji/f1efca-og.jpg?v=d0e72f",
-   "s": "/img/kiji/f1efca-s.jpg?v=d0e72f",
-   "m": "/img/kiji/f1efca-m.jpg?v=d0e72f",
-   "caption": "八丈町中之郷出張所・中之郷公民館",
-   "credit": "",
-   "file": "own/nakanogo-shucchojo-3.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-11",
+   "end": null,
+   "text": "八丈島納涼花火大会(10日は前夜祭)",
+   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
+  },
+  {
+   "date": "2026-08-13",
+   "end": "2026-08-15",
+   "text": "各地区の盆踊り(日程は地区により異なる)",
+   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "小椋佳",
+  "title": "さらば青春",
+  "text": "若さの終わりを派手な事件として描かないから、別れの言葉がかえって残ります。低くまっすぐな声の中に、手放したものと、いまも手元に残るものが同居している。出発にも別れにも聞こえるのは、愛着と決断が同じ旋律に同居しているからでしょう。伸ばしすぎない声が、かえって聴く側の長い記憶を呼び起こす。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/cd/9b/d9cd9b37-9ccf-00af-075a-1e0a77a734fd/00028945045641.rgb.jpg/300x300bb.jpg",
+   "album": "遠ざかる風景",
+   "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%89%E3%81%B0%E9%9D%92%E6%98%A5/1445863445?i=1445863684&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-05",
+   "url": "/2026/08/05/7c2ceb/",
+   "headlines": [
+    "花火大会の無料バス、予約は7日まで"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "url": "/2026/08/04/a051f9/",
+   "headlines": [
+    "東海汽船処分で都に代替輸送要望"
+   ]
+  },
+  {
+   "date": "2026-08-03",
+   "url": "/2026/08/03/5bd733/",
+   "headlines": [
+    "八丈島クワガタ、大アゴ小型に"
+   ]
+  },
+  {
+   "date": "2026-08-02",
+   "url": "/2026/08/02/d11163/",
+   "headlines": [
+    "東海汽船に停止処分の手続"
+   ]
+  },
+  {
+   "date": "2026-08-01",
+   "url": "/2026/08/01/01dcfd/",
+   "headlines": [
+    "いまみれん、20日にメジャーへ"
+   ]
+  },
+  {
+   "date": "2026-07-31",
+   "url": "/2026/07/31/aebc24/",
+   "headlines": [
+    "台風13号、来週前半に小笠原接近"
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "url": "/2026/07/30/1ac809/",
+   "headlines": [
+    "ははじま丸、台風で5日間欠航"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月6日(金)",
+   "pic": "",
+   "hi": "29",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月6日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "30",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "ミス八丈島、新名称を募集へ",
+   "body": [
+    "八丈町は、ミス八丈島に代わる新しい名称の募集を始めた。ミス八丈島は今年度で第70代を迎え、70代の節目に称号を時代に合った名称へ替える。締め切りは9月18日。八丈島観光協会も同じ募集を告知した。",
+    "新名称は、性別や年齢にとらわれず誰もが親しめるものとする。応募は誰でもでき、1人で複数点出してもよい。役割は変わらず、島内外に八丈島を広めることだという。選考委員会が応募の中から選び、発表は11月ごろの予定。",
+    "応募方法は3つある。町ページのロゴフォームから送る。役場2階の産業観光課前や各支所にある応募用紙に書いて回収箱に入れる。氏名（必須）、住所（任意）、新名称を紙に書いて郵送する。",
+    "郵送先は〒100-1498 八丈町大賀郷2551-2、ミス八丈島選考委員会事務局（産業観光課観光係）。郵送料は応募者の負担。電話では受け付けない。",
+    "応募者の名前は公表しない。応募された名称の権利は選考委員会に帰属する。問い合わせは事務局（観光係）04996-2-1125へ。",
+    "ミス八丈島は、広報はちじょう2020年9月号によると、7月28日のオンライン発表会で令和2年度の称号者が決まった。2026年3月号は、フリージアまつり60周年とミス八丈島70代目へのバトンを二つの節目として伝えた。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260805/"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://www.hachijo.gr.jp/newsrelease/%e3%80%8c%e3%83%9f%e3%82%b9%e5%85%ab%e4%b8%88%e5%b3%b6%e3%80%8d%e3%81%ab%e4%bb%a3%e3%82%8f%e3%82%8b%e6%96%b0%e5%90%8d%e7%a7%b0%e3%81%ae%e5%8b%9f%e9%9b%86%e3%81%ab%e3%81%a4%e3%81%84%e3%81%a6/"
+    },
+    {
+     "label": "広報はちじょう2020年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23131512/hachijo2009.pdf"
+    },
+    {
+     "label": "広報はちじょう2026年3月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260806-24",
+   "id": "f1efca",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f1efca.jpg?v=d0e72f",
+    "og": "/img/kiji/f1efca-og.jpg?v=d0e72f",
+    "s": "/img/kiji/f1efca-s.jpg?v=d0e72f",
+    "m": "/img/kiji/f1efca-m.jpg?v=d0e72f",
+    "caption": "八丈町中之郷出張所・中之郷公民館",
+    "credit": "",
+    "file": "own/nakanogo-shucchojo-3.jpg"
+   }
+  },
   {
    "headline": "八丈太鼓2団体が文化協会に加盟",
    "body": [
@@ -149,7 +258,7 @@
      "url": "https://activityjapan.com/publish/plan/61460"
     },
     {
-     "label": "写真:No machine-readable author provided. Geomr~commonswiki assumed (based on copyrig、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:No machine-readable author provided. Geomr~commonswiki assumed (based on copyrig、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_taiko_2007-03-21.jpg"
     }
    ],
@@ -269,106 +378,5 @@
     "file": "own/byoin-1.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-11",
-   "end": null,
-   "text": "八丈島納涼花火大会(10日は前夜祭)",
-   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
-  },
-  {
-   "date": "2026-08-13",
-   "end": "2026-08-15",
-   "text": "各地区の盆踊り(日程は地区により異なる)",
-   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "小椋佳",
-  "title": "さらば青春",
-  "text": "若さの終わりを派手な事件として描かないから、別れの言葉がかえって残ります。低くまっすぐな声の中に、手放したものと、いまも手元に残るものが同居している。出発にも別れにも聞こえるのは、愛着と決断が同じ旋律に同居しているからでしょう。伸ばしすぎない声が、かえって聴く側の長い記憶を呼び起こす。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/d9/cd/9b/d9cd9b37-9ccf-00af-075a-1e0a77a734fd/00028945045641.rgb.jpg/300x300bb.jpg",
-   "album": "遠ざかる風景",
-   "url": "https://music.apple.com/jp/album/%E3%81%95%E3%82%89%E3%81%B0%E9%9D%92%E6%98%A5/1445863445?i=1445863684&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-05",
-   "url": "/2026/08/05/7c2ceb/",
-   "headlines": [
-    "納涼花火大会、11日夜に"
-   ]
-  },
-  {
-   "date": "2026-08-04",
-   "url": "/2026/08/04/a051f9/",
-   "headlines": [
-    "東海汽船処分で都に代替輸送要望"
-   ]
-  },
-  {
-   "date": "2026-08-03",
-   "url": "/2026/08/03/5bd733/",
-   "headlines": [
-    "八丈島クワガタ、大アゴ小型に"
-   ]
-  },
-  {
-   "date": "2026-08-02",
-   "url": "/2026/08/02/d11163/",
-   "headlines": [
-    "東海汽船に停止処分の手続"
-   ]
-  },
-  {
-   "date": "2026-08-01",
-   "url": "/2026/08/01/01dcfd/",
-   "headlines": [
-    "いまみれん、20日にメジャーへ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月6日(金)",
-   "pic": "",
-   "hi": "29",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月6日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "30",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

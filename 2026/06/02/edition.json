@@ -57,71 +57,138 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "台風6号、きょう深夜に接近の見込み",
-  "body": [
-   "八丈町は1日14時30分の防災行政無線で、台風6号が2日深夜に八丈島へ接近すると予想されていると伝えた。家の周りの物が飛ばないようにし、防災無線の電池や雨戸を確かめ、水をくみ置くなど、早めに備えるよう求めている。今回の台風で、町が島に近づく時期を示して備えを呼びかけたのは、これが初めてだ。",
-   "町は同じ日の18時9分にも公式Xで呼びかけた。台風は2日未明から3日にかけて接近するとして、住んでいる地域が土砂災害警戒区域に入っていないか、改めて確かめるよう求めた。投稿には区域を確認できるページへのリンクを付けている。町は5月28日の放送では、南の海上で発生した台風6号が発達しながら北上する予報だと伝え、気象情報に注意するよう求めただけだった。",
-   "日本気象協会によると、台風は1日17時、那覇市の西南西を時速約20キロで北へ進んでいた。中心気圧は975ヘクトパスカル、最大風速は30メートル、最大瞬間風速は45メートルだった。2日昼前にかけて奄美地方にかなり近づき、その後は次第に東寄りへ進路を変える。3日にかけて本州の南岸を東北東へ進み、暴風域を伴ったまま西日本から東日本に近づくおそれがある。3日に東日本へ接近するという見通しは、気象庁が5月31日に示したものと変わっていない。気象庁が予報区ごとに出す「暴風域に入る確率」は、1日3時時点で伊豆諸島が97%だった。",
-   "島は1日まで穏やかだった。気象庁八丈島の観測では、1日の降水量は0ミリ、最高気温は25.6度だった。八丈島観光協会によると、ANA羽田―八丈島線は1日、1〜3便とも通常どおり運航した。一方、伊豆諸島開発の青ヶ島航路くろしお丸は欠航した。観光協会は1日夕、1日22時30分竹芝発（2日朝八丈島着）の東海汽船の橘丸について、海上や港内の状況によっては接岸できない場合がある条件付きの運航になると案内した。ANAは1日14時30分、国内線の運航情報を伝えるXで、台風の影響が懸念される期間を、5月31日の案内での「2日まで」から「3日まで」に延ばした。個別の空港や便は挙げていない。",
-   "八丈ビジターセンターは1日、3日は八丈植物公園の温室を閉鎖すると知らせた。ビジターセンターは通常どおり開館する予定だ。",
-   "島は2025年10月にも、台風22号と23号に相次いで見舞われた。大正大学地域構想研究所の報告によると、町税務課の情報として、住家と住家以外の建物を合わせて1600棟を超える建物が被害を受けた。この2つの台風で出た災害廃棄物は、東京都が5月26日にチャーター船での島外への搬出を始めたばかりで、運び出しは12月まで続く。本紙が気象庁の台風経路の確定値（ベストトラック）から集計したところ、台風の中心が八丈島から100キロ以内を通ったのは1951年以降で56回あり、直近は2025年10月13日の23号だった。23号の中心は島から約46キロのところを通り、中心気圧は970ヘクトパスカルだった。"
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-06-02",
-   "end": "2026-06-03",
-   "label": "台風6号の接近見込み"
+ "agenda": [
+  {
+   "date": "2026-06-06",
+   "end": "2026-06-07",
+   "text": "第47回せたがやふるさと区民まつりに八丈町が参加し、物販を出店",
+   "url": "https://x.com/hachijomachi/status/2060284594856042575"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2061319329229254850"
-   },
-   {
-    "label": "八丈島観光協会",
-    "url": "https://x.com/Go_Hachijo_JP/status/2061224733488881701"
-   },
-   {
-    "label": "伊豆諸島開発",
-    "url": "https://x.com/izu_shibaura/status/2061197560388444392"
-   },
-   {
-    "label": "日本気象協会 tenki.jp",
-    "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/06/01/39143.html"
-   },
-   {
-    "label": "気象庁「台風第6号の今後の見通しについて」",
-    "url": "https://www.jma.go.jp/jma/press/2605/31a/typhoon_yokoku.html"
-   },
-   {
-    "label": "気象庁 過去の気象データ 八丈島 2026年6月",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-   },
-   {
-    "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
-    "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260601-1",
-  "followup": true,
-  "id": "3b6ebd",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/3b6ebd.jpg?v=17df34",
-   "og": "/img/kiji/3b6ebd-og.jpg?v=17df34",
-   "s": "/img/kiji/3b6ebd-s.jpg?v=17df34",
-   "m": "/img/kiji/3b6ebd-m.jpg?v=17df34",
-   "caption": "防災行政無線の屋外スピーカー",
-   "credit": "",
-   "file": "commons/bousai-musen-1.jpg"
+  {
+   "date": "2026-06-07",
+   "end": null,
+   "text": "調布飛行場で「島しょ物産展」を開催（伊豆諸島・小笠原諸島の特産品、新中央航空の機体見学も）",
+   "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Orlando Julius",
+  "title": "Disco Hi-Life",
+  "text": "踊るための音楽は、どこか一つの国からだけ生まれるものではありません。ナイジェリアのハイライフとファンクが、同じリズムの中で出会います。管楽器が明るく鳴り、ベースがしっかり足元を支える。異なる土地の音を混ぜることは、同じものにすることではない。互いの癖が残るから面白いのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/cd/36/04cd3642-6946-563f-e864-cd461ace7d72/mzi.sdtsrxoi.jpg/300x300bb.jpg",
+   "album": "Disco Hi-Life - EP",
+   "url": "https://music.apple.com/jp/album/disco-hi-life/309809497?i=309809559&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-01",
+   "url": "/2026/06/01/65245e/",
+   "headlines": [
+    "台風6号、3日に伊豆諸島接近の予報"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月2日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "24",
+   "lo": "15",
+   "rn": "雨 3.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月2日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "24",
+   "lo": "19",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風6号、きょう深夜に接近の見込み",
+   "body": [
+    "八丈町は1日14時30分の防災行政無線で、台風6号が2日深夜に八丈島へ接近すると予想されていると伝えた。家の周りの物が飛ばないようにし、防災無線の電池や雨戸を確かめ、水をくみ置くなど、早めに備えるよう求めている。今回の台風で、町が島に近づく時期を示して備えを呼びかけたのは、これが初めてだ。",
+    "町は同じ日の18時9分にも公式Xで呼びかけた。台風は2日未明から3日にかけて接近するとして、住んでいる地域が土砂災害警戒区域に入っていないか、改めて確かめるよう求めた。投稿には区域を確認できるページへのリンクを付けている。町は5月28日の放送では、南の海上で発生した台風6号が発達しながら北上する予報だと伝え、気象情報に注意するよう求めただけだった。",
+    "日本気象協会によると、台風は1日17時、那覇市の西南西を時速約20キロで北へ進んでいた。中心気圧は975ヘクトパスカル、最大風速は30メートル、最大瞬間風速は45メートルだった。2日昼前にかけて奄美地方にかなり近づき、その後は次第に東寄りへ進路を変える。3日にかけて本州の南岸を東北東へ進み、暴風域を伴ったまま西日本から東日本に近づくおそれがある。3日に東日本へ接近するという見通しは、気象庁が5月31日に示したものと変わっていない。気象庁が予報区ごとに出す「暴風域に入る確率」は、1日3時時点で伊豆諸島が97%だった。",
+    "島は1日まで穏やかだった。気象庁八丈島の観測では、1日の降水量は0ミリ、最高気温は25.6度だった。八丈島観光協会によると、ANA羽田―八丈島線は1日、1〜3便とも通常どおり運航した。一方、伊豆諸島開発の青ヶ島航路くろしお丸は欠航した。観光協会は1日夕、1日22時30分竹芝発（2日朝八丈島着）の東海汽船の橘丸について、海上や港内の状況によっては接岸できない場合がある条件付きの運航になると案内した。ANAは1日14時30分、国内線の運航情報を伝えるXで、台風の影響が懸念される期間を、5月31日の案内での「2日まで」から「3日まで」に延ばした。個別の空港や便は挙げていない。",
+    "八丈ビジターセンターは1日、3日は八丈植物公園の温室を閉鎖すると知らせた。ビジターセンターは通常どおり開館する予定だ。",
+    "島は2025年10月にも、台風22号と23号に相次いで見舞われた。大正大学地域構想研究所の報告によると、町税務課の情報として、住家と住家以外の建物を合わせて1600棟を超える建物が被害を受けた。この2つの台風で出た災害廃棄物は、東京都が5月26日にチャーター船での島外への搬出を始めたばかりで、運び出しは12月まで続く。本紙が気象庁の台風経路の確定値（ベストトラック）から集計したところ、台風の中心が八丈島から100キロ以内を通ったのは1951年以降で56回あり、直近は2025年10月13日の23号だった。23号の中心は島から約46キロのところを通り、中心気圧は970ヘクトパスカルだった。"
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-06-02",
+    "end": "2026-06-03",
+    "label": "台風6号の接近見込み"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2061319329229254850"
+    },
+    {
+     "label": "八丈島観光協会",
+     "url": "https://x.com/Go_Hachijo_JP/status/2061224733488881701"
+    },
+    {
+     "label": "伊豆諸島開発",
+     "url": "https://x.com/izu_shibaura/status/2061197560388444392"
+    },
+    {
+     "label": "日本気象協会 tenki.jp",
+     "url": "https://tenki.jp/forecaster/domoto_yukiyo/2026/06/01/39143.html"
+    },
+    {
+     "label": "気象庁「台風第6号の今後の見通しについて」",
+     "url": "https://www.jma.go.jp/jma/press/2605/31a/typhoon_yokoku.html"
+    },
+    {
+     "label": "気象庁 過去の気象データ 八丈島 2026年6月",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260601-1",
+   "followup": true,
+   "id": "3b6ebd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3b6ebd.jpg?v=17df34",
+    "og": "/img/kiji/3b6ebd-og.jpg?v=17df34",
+    "s": "/img/kiji/3b6ebd-s.jpg?v=17df34",
+    "m": "/img/kiji/3b6ebd-m.jpg?v=17df34",
+    "caption": "防災行政無線の屋外スピーカー",
+    "credit": "",
+    "file": "commons/bousai-musen-1.jpg"
+   }
+  },
   {
    "headline": "台風被災事業者の相談、夏も継続",
    "body": [
@@ -181,7 +248,7 @@
      "url": "https://x.com/i/status/2056652804916396080"
     },
     {
-     "label": "写真:Soica2001 (talk)、Public domain(Wikimedia Commons)",
+     "label": "写真:Soica2001 (talk)、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Borawazawa_spa_gaikan.jpg"
     }
    ],
@@ -305,78 +372,5 @@
     "file": "own/yakuba-6.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-06",
-   "end": "2026-06-07",
-   "text": "第47回せたがやふるさと区民まつりに八丈町が参加し、物販を出店",
-   "url": "https://x.com/hachijomachi/status/2060284594856042575"
-  },
-  {
-   "date": "2026-06-07",
-   "end": null,
-   "text": "調布飛行場で「島しょ物産展」を開催（伊豆諸島・小笠原諸島の特産品、新中央航空の機体見学も）",
-   "url": "https://x.com/ogasawarashicho/status/2060285570295660776"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Orlando Julius",
-  "title": "Disco Hi-Life",
-  "text": "踊るための音楽は、どこか一つの国からだけ生まれるものではありません。ナイジェリアのハイライフとファンクが、同じリズムの中で出会います。管楽器が明るく鳴り、ベースがしっかり足元を支える。異なる土地の音を混ぜることは、同じものにすることではない。互いの癖が残るから面白いのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/04/cd/36/04cd3642-6946-563f-e864-cd461ace7d72/mzi.sdtsrxoi.jpg/300x300bb.jpg",
-   "album": "Disco Hi-Life - EP",
-   "url": "https://music.apple.com/jp/album/disco-hi-life/309809497?i=309809559&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-01",
-   "url": "/2026/06/01/65245e/",
-   "headlines": [
-    "台風6号、3日に伊豆諸島接近の予報"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月2日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "24",
-   "lo": "15",
-   "rn": "雨 3.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月2日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "24",
-   "lo": "19",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

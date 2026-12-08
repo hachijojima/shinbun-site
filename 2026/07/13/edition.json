@@ -61,101 +61,216 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "愛らんどリーグ、今年も八丈島で",
-  "body": [
-   "伊豆諸島・小笠原諸島の子どもたちがフットサル大会と島じまん発表会で交流する「愛らんどリーグ」が、昨年に続いて八丈島で開かれる。八丈町が10日、公式Xで2日間の大会がまもなく始まると告知した。昨年は6年ぶりに島で開かれた大会だった。八丈島のチームは2024年と25年に続けて優勝している。",
-   "大会は伊豆諸島・小笠原諸島地域力創造対策協議会が主催する、島しょの小学生のフットサル大会。町の広報によると、2024年が28回目で、島しょの9町村11島から10チーム約150人が参加した。",
-   "広報はちじょう2025年9月号によると、昨年は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれを会場に開かれ、12チーム約130人の小学生が参加した。このうち約40人が八丈島の子どもだった。26日夜にはおじゃれで島じまん発表会があり、各島の子どもが自分の島の良いところや観光地、伝統文化を紹介した。試合と発表会は限定公開で動画配信し、島外の家族も画面越しに応援できるようにした。総合優勝は八丈島SC Aだった。山下奉也町長は同じ号の活動日記に、各島から来た子どもや保護者に島での対応を喜ばれたと書いている。",
-   "昨年の前に島で開かれたのは、八丈島が会場だった2019年が最後だった。2023年は江東区のMIFA Football Park 豊洲や調布市の味の素スタジアムなど都内の会場で、24年は港区の都立芝商業高校で開かれた。",
-   "八丈島が続けて会場になるのは初めてではない。町の広報によると、2005年と06年は大賀郷園地、07年は南原スポーツ公園で開かれた。その後も2010年や13年、17年、19年に八丈島で開かれており、17年は117人、19年は100人が参加した。"
-  ],
-  "added": [
-   {
-    "fact": "2025年大会は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれで開かれ、6年ぶりの島しょ開催だった。12チーム約130人の小学生が参加し、うち約40人が八丈島の子どもだった。総合優勝は八丈島SC A。発表会と試合は限定公開で配信された",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
-   },
-   {
-    "fact": "2024年大会は7月26〜27日に都立芝商業高校で開かれた28回目の大会で、9町村11島から10チーム約150人が参加し、八丈島チームが優勝した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
-   },
-   {
-    "fact": "2023年大会は江東区のMIFA Football Park 豊洲と調布市の味の素スタジアムでフットサル大会、港区のアジュール竹芝で島じまん発表会を開いた",
-    "url": "https://boost-inc.jp/islands/"
-   },
-   {
-    "fact": "利島村長は2025年大会について、前年は芝商業高校が会場で、2025年は久しぶりの島での開催だったと記した",
-    "url": "http://toshimashito.jp/blog-entry-479.html"
-   },
-   {
-    "fact": "2005年大会は大賀郷園地で開かれた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
-   },
-   {
-    "fact": "2007年大会は南原スポーツ公園で開かれた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150613/hachijo0710.pdf"
-   },
-   {
-    "fact": "2017年大会は八丈島では4年ぶりの開催で、117人が参加した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23134934/hachijo1709.pdf"
-   },
-   {
-    "fact": "2019年大会は8月3〜4日に八丈島で開かれ、100人が参加した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133624/hachijo1909.pdf"
-   }
-  ],
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2075505308248707517"
-   },
-   {
-    "label": "広報はちじょう2025年9月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
-   },
-   {
-    "label": "広報はちじょう2025年6月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
-   },
-   {
-    "label": "広報はちじょう2024年9月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
-   },
-   {
-    "label": "株式会社ブースト",
-    "url": "https://boost-inc.jp/islands/"
-   },
-   {
-    "label": "利島村長 村山将人の非公式活動報告",
-    "url": "http://toshimashito.jp/blog-entry-479.html"
-   },
-   {
-    "label": "広報はちじょう2005年9月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
-   },
-   {
-    "label": "広報はちじょう2006年7月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151248/hachijo0607.pdf"
-   }
-  ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20260713-48",
-  "id": "0c8e57",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/0c8e57.jpg?v=d93eb3",
-   "og": "/img/kiji/0c8e57-og.jpg?v=d93eb3",
-   "s": "/img/kiji/0c8e57-s.jpg?v=d93eb3",
-   "m": "/img/kiji/0c8e57-m.jpg?v=d93eb3",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-11.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-18",
+   "end": "2026-07-19",
+   "text": "第54回八丈島夏まつり",
+   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈おさかな朝市",
+   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈DAY（延期日）",
+   "url": "https://x.com/umikaze8jo/status/2075739311753060356"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "少年ナイフ",
+  "title": "オレンジの太陽",
+  "text": "少し大きすぎる色彩を平然と歌にしてしまうバンドの持ち味がある。ギターは速く、歌声は飾らず、凝った意味を仕込むより、言葉を口にしたときの楽しさを大切にする。ポップとは、必ずしも複雑な感情を分かりやすく翻訳することではない。子どもの落書きのような自由さを、きちんとした演奏で守っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/fb/05/mzi.ujfycbjz.jpg/300x300bb.jpg",
+   "album": "Live In Osaka",
+   "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%AE%E5%A4%AA%E9%99%BD/260003605?i=260005817&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-12",
+   "url": "/2026/07/12/bfec9b/",
+   "headlines": [
+    "末吉の移動販売車、16日始動"
+   ]
+  },
+  {
+   "date": "2026-07-11",
+   "url": "/2026/07/11/be3e94/",
+   "headlines": [
+    "社協のお米配布、全世帯に拡大"
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "url": "/2026/07/10/0df6f8/",
+   "headlines": [
+    "明日葉コーラ、今月下旬に復活へ"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "url": "/2026/07/09/03cbfb/",
+   "headlines": [
+    "地熱の追加掘削、業者確保に難航"
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "url": "/2026/07/08/d84be9/",
+   "headlines": [
+    "災害廃棄物の島外処理、計画の2%"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "url": "/2026/07/07/b5bf8d/",
+   "headlines": [
+    "三根の診療所に国・都の補助の道"
+   ]
+  },
+  {
+   "date": "2026-07-06",
+   "url": "/2026/07/06/a5b6cb/",
+   "headlines": [
+    "橘丸、レーダー不具合で引き返し"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月13日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "23",
+   "rn": "雨 7.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月13日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "29",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "愛らんどリーグ、今年も八丈島で",
+   "body": [
+    "伊豆諸島・小笠原諸島の子どもたちがフットサル大会と島じまん発表会で交流する「愛らんどリーグ」が、昨年に続いて八丈島で開かれる。八丈町が10日、公式Xで2日間の大会がまもなく始まると告知した。昨年は6年ぶりに島で開かれた大会だった。八丈島のチームは2024年と25年に続けて優勝している。",
+    "大会は伊豆諸島・小笠原諸島地域力創造対策協議会が主催する、島しょの小学生のフットサル大会。町の広報によると、2024年が28回目で、島しょの9町村11島から10チーム約150人が参加した。",
+    "広報はちじょう2025年9月号によると、昨年は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれを会場に開かれ、12チーム約130人の小学生が参加した。このうち約40人が八丈島の子どもだった。26日夜にはおじゃれで島じまん発表会があり、各島の子どもが自分の島の良いところや観光地、伝統文化を紹介した。試合と発表会は限定公開で動画配信し、島外の家族も画面越しに応援できるようにした。総合優勝は八丈島SC Aだった。山下奉也町長は同じ号の活動日記に、各島から来た子どもや保護者に島での対応を喜ばれたと書いている。",
+    "昨年の前に島で開かれたのは、八丈島が会場だった2019年が最後だった。2023年は江東区のMIFA Football Park 豊洲や調布市の味の素スタジアムなど都内の会場で、24年は港区の都立芝商業高校で開かれた。",
+    "八丈島が続けて会場になるのは初めてではない。町の広報によると、2005年と06年は大賀郷園地、07年は南原スポーツ公園で開かれた。その後も2010年や13年、17年、19年に八丈島で開かれており、17年は117人、19年は100人が参加した。"
+   ],
+   "added": [
+    {
+     "fact": "2025年大会は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれで開かれ、6年ぶりの島しょ開催だった。12チーム約130人の小学生が参加し、うち約40人が八丈島の子どもだった。総合優勝は八丈島SC A。発表会と試合は限定公開で配信された",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
+    },
+    {
+     "fact": "2024年大会は7月26〜27日に都立芝商業高校で開かれた28回目の大会で、9町村11島から10チーム約150人が参加し、八丈島チームが優勝した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
+    },
+    {
+     "fact": "2023年大会は江東区のMIFA Football Park 豊洲と調布市の味の素スタジアムでフットサル大会、港区のアジュール竹芝で島じまん発表会を開いた",
+     "url": "https://boost-inc.jp/islands/"
+    },
+    {
+     "fact": "利島村長は2025年大会について、前年は芝商業高校が会場で、2025年は久しぶりの島での開催だったと記した",
+     "url": "http://toshimashito.jp/blog-entry-479.html"
+    },
+    {
+     "fact": "2005年大会は大賀郷園地で開かれた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
+    },
+    {
+     "fact": "2007年大会は南原スポーツ公園で開かれた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150613/hachijo0710.pdf"
+    },
+    {
+     "fact": "2017年大会は八丈島では4年ぶりの開催で、117人が参加した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23134934/hachijo1709.pdf"
+    },
+    {
+     "fact": "2019年大会は8月3〜4日に八丈島で開かれ、100人が参加した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133624/hachijo1909.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2075505308248707517"
+    },
+    {
+     "label": "広報はちじょう2025年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
+    },
+    {
+     "label": "広報はちじょう2025年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
+    },
+    {
+     "label": "広報はちじょう2024年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
+    },
+    {
+     "label": "株式会社ブースト",
+     "url": "https://boost-inc.jp/islands/"
+    },
+    {
+     "label": "利島村長 村山将人の非公式活動報告",
+     "url": "http://toshimashito.jp/blog-entry-479.html"
+    },
+    {
+     "label": "広報はちじょう2005年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
+    },
+    {
+     "label": "広報はちじょう2006年7月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151248/hachijo0607.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260713-48",
+   "id": "0c8e57",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0c8e57.jpg?v=d93eb3",
+    "og": "/img/kiji/0c8e57-og.jpg?v=d93eb3",
+    "s": "/img/kiji/0c8e57-s.jpg?v=d93eb3",
+    "m": "/img/kiji/0c8e57-m.jpg?v=d93eb3",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-11.jpg"
+   }
+  },
   {
    "headline": "末吉運動場に倒木3795トン",
    "body": [
@@ -510,126 +625,5 @@
     "file": "commons/Yaene_Port__Hachijo_Island_01.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-18",
-   "end": "2026-07-19",
-   "text": "第54回八丈島夏まつり",
-   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈おさかな朝市",
-   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈DAY（延期日）",
-   "url": "https://x.com/umikaze8jo/status/2075739311753060356"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "少年ナイフ",
-  "title": "オレンジの太陽",
-  "text": "少し大きすぎる色彩を平然と歌にしてしまうバンドの持ち味がある。ギターは速く、歌声は飾らず、凝った意味を仕込むより、言葉を口にしたときの楽しさを大切にする。ポップとは、必ずしも複雑な感情を分かりやすく翻訳することではない。子どもの落書きのような自由さを、きちんとした演奏で守っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/e0/fb/05/mzi.ujfycbjz.jpg/300x300bb.jpg",
-   "album": "Live In Osaka",
-   "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%83%AC%E3%83%B3%E3%82%B8%E3%81%AE%E5%A4%AA%E9%99%BD/260003605?i=260005817&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-12",
-   "url": "/2026/07/12/bfec9b/",
-   "headlines": [
-    "末吉の移動販売車、16日始動"
-   ]
-  },
-  {
-   "date": "2026-07-11",
-   "url": "/2026/07/11/be3e94/",
-   "headlines": [
-    "社協のお米配布、全世帯に拡大"
-   ]
-  },
-  {
-   "date": "2026-07-10",
-   "url": "/2026/07/10/0df6f8/",
-   "headlines": [
-    "明日葉コーラ、今月下旬に復活へ"
-   ]
-  },
-  {
-   "date": "2026-07-09",
-   "url": "/2026/07/09/03cbfb/",
-   "headlines": [
-    "地熱の追加掘削、業者確保に難航"
-   ]
-  },
-  {
-   "date": "2026-07-08",
-   "url": "/2026/07/08/d84be9/",
-   "headlines": [
-    "災害廃棄物の島外処理、計画の2%"
-   ]
-  },
-  {
-   "date": "2026-07-07",
-   "url": "/2026/07/07/b5bf8d/",
-   "headlines": [
-    "三根の診療所に国・都の補助の道"
-   ]
-  },
-  {
-   "date": "2026-07-06",
-   "url": "/2026/07/06/a5b6cb/",
-   "headlines": [
-    "橘丸、レーダー不具合で引き返し"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月13日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "23",
-   "rn": "雨 7.3mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月13日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "29",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

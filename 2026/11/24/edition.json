@@ -176,50 +176,275 @@
   "url": "https://x.com/ANA_flight_info/status/2124782851266855162",
   "at": "2026-11-23T17:31:22+09:00"
  },
- "number": null,
- "top": {
-  "headline": "樫立でお神輿、夜は大演芸会",
-  "body": [
-   "樫立地区で23日、三島神社の例祭に合わせて神輿が巡行し、夜には大演芸会が開かれた。",
-   "蕎麦店「八丈島 樫立 千両」によると、神輿は朝に三島神社を出て地区内を回り、同店への到着は巡行の終盤。店では神輿を迎える菓子やみかん、酒を準備した。優婆夷宝明神社の年間行事予定にも、11月23日は樫立三島神社と招魂社の例祭日として載る。",
-   "夜の大演芸会は樫立公民館で18時に開演。富次朗商店はYouTubeでライブ配信し、アーカイブは残さないと案内した。舞台俳優で岡山戦国武将隊の「宇喜多秀家公」を演じる出演者も、坂上地区と樫立地区の演芸会を紹介していた。",
-   "神社の祭礼、地域を回る神輿、夜の住民芸能が一日に続く樫立の年中行事。次の三島神社行事は12月19日の御幣切が予定されている。"
-  ],
-  "figure": {
-   "type": "place",
-   "name": "樫立"
+ "agenda": [
+  {
+   "date": "2026-11-24",
+   "end": null,
+   "text": "大賀郷小学校150周年記念テニピン教室",
+   "url": "https://okago-es.8jo.ed.jp/n/nd953a4de67f8"
   },
-  "sources": [
-   {
-    "label": "千両",
-    "url": "https://x.com/senryo_8jo/status/2124791642238632223"
-   },
-   {
-    "label": "優婆夷宝明神社",
-    "url": "https://ubai-houmei.tokyo/"
-   },
-   {
-    "label": "写真:Daibo Taku、CC BY 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio_(1).jpg"
-   }
-  ],
-  "label": "文化",
-  "audience": "両方",
-  "thread_id": "t20261124-310",
-  "id": "3b198b",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/3b198b.jpg?v=7a5adc",
-   "og": "/img/kiji/3b198b-og.jpg?v=7a5adc",
-   "s": "/img/kiji/3b198b-s.jpg?v=7a5adc",
-   "m": "/img/kiji/3b198b-m.jpg?v=7a5adc",
-   "caption": "樫立",
-   "credit": "",
-   "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio_1_.jpg"
+  {
+   "date": "2026-11-25",
+   "end": null,
+   "text": "ザトウクジラ調査報告会",
+   "url": "https://x.com/Go_Hachijo_JP/status/2123252603979174351"
+  },
+  {
+   "date": "2026-11-26",
+   "end": null,
+   "text": "大賀郷小学校の持久走記録会",
+   "url": "https://okago-es.8jo.ed.jp/n/n40c128d3393e"
+  },
+  {
+   "date": "2026-11-26",
+   "end": null,
+   "text": "八丈島テーマの島飲み会",
+   "url": "https://visit-minato-city.tokyo/ja-jp/membernews/23"
+  },
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "中井貴恵さんの読み聞かせの会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
+  },
+  {
+   "date": "2026-11-29",
+   "end": "2026-11-30",
+   "text": "こころの健康づくり講演会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "三原小学校持久走大会の交通規制",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "大賀郷小学校創立150周年レモン教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "つながって見える朝",
+  "body": [
+   "昨日までは無関係だと思っていた人や出来事が、ある朝、一本の線でつながったように感じることがある。仕事の話をしていたら、昔の友人の名前が出てきた。別々だった記憶が、突然同じ地図に載る。",
+   "こうした感覚を、別の世界へ[引っ越した](https://note.com/uchu0216/n/n82a6be5cad4c)と表す人がいる。それほど大きな変化として受け取ったのだろう。人間関係を見直すと、かつての同僚と今の取引先が知り合いだった、というような接点に気づくこともある。接点は新しく生まれたとは限らない。こちらが初めて見つけただけかもしれない。",
+   "偶然の一致を喜ぶのはいい。ただし、思っただけで現実が動いたと断定すれば、うまくいかなかった出来事まで自分の考えの責任にしてしまう。そんな重荷を背負う必要はない。",
+   "地図に線が増えると、知っている町も広く見える。線を引いたのが宇宙かどうかより、誰と誰がつながっていたのか。その名前を確かめるほうが、次の会話には役立つ。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Pearl Jam",
+  "title": "Jeremy",
+  "text": "「Jeremy」は、パール・ジャムが、若者の孤独と周囲の無理解を重く見つめた曲。大きなギターの音にも、言葉をかけられない人の静けさが隠れています。教室に大勢いても、誰にも見つけてもらえない人がいる。目立った出来事が起きる前に、誰かの声を聞くことはできたのでしょうか。聴き終わったあとも残る問いが、この歌の重さです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/83/84/2c8384e9-1f4a-d567-1f64-ec50c8ac56ff/6345513f-cf2b-4786-b40d-1f8c5f09a33a.jpg/300x300bb.jpg",
+   "album": "Singles plays Pearl Jam",
+   "url": "https://music.apple.com/jp/album/jeremy/888822760?i=888822778&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-11-23",
+   "url": "/2026/11/23/df41de/",
+   "headlines": [
+    "愛らんどシャトル、収支改善協議"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "url": "/2026/11/22/d5c1ac/",
+   "headlines": [
+    "旧末吉小、防災拠点化を提言"
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "url": "/2026/11/21/26817f/",
+   "headlines": [
+    "大賀郷小、縦割り班で校内かくれんぼ"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "url": "/2026/11/20/6374f9/",
+   "headlines": [
+    "ザトウクジラ調査報告会 25日"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "url": "/2026/11/19/6fb824/",
+   "headlines": [
+    "森川すいめいさんの会、26日夜に"
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "url": "/2026/11/18/fb1593/",
+   "headlines": [
+    "富士中、台風被災の体育館解体完了"
+   ]
+  },
+  {
+   "date": "2026-11-17",
+   "url": "/2026/11/17/f39f91/",
+   "headlines": [
+    "初代八丈島観光大使を募集"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-23T19:07:37+09:00",
+   "url": "https://x.com/norikoba1014/status/2124807070616781308",
+   "what": "遊びのワークショップ",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-23T10:18:49+09:00",
+   "url": "https://x.com/aomi_asa/status/2124673996121854007",
+   "what": "日常",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 日常</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-22T08:33:24+09:00",
+   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
+   "what": "宇喜多秀家公巡り",
+   "kind": "話題",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-11-22",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-17T12:39:58+09:00",
+   "url": "https://x.com/ito_man1223/status/2122535191038329073",
+   "what": "週刊活動報告",
+   "kind": "活動",
+   "duty": true,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-11-17T21:55:48+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
+   "what": "U-JAPAN思い出",
+   "kind": "話題",
+   "duty": false,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月24日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "16",
+   "lo": "12",
+   "rn": "雨 43.5mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月24日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "9",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "樫立でお神輿、夜は大演芸会",
+   "body": [
+    "樫立地区で23日、三島神社の例祭に合わせて神輿が巡行し、夜には大演芸会が開かれた。",
+    "蕎麦店「八丈島 樫立 千両」によると、神輿は朝に三島神社を出て地区内を回り、同店への到着は巡行の終盤。店では神輿を迎える菓子やみかん、酒を準備した。優婆夷宝明神社の年間行事予定にも、11月23日は樫立三島神社と招魂社の例祭日として載る。",
+    "夜の大演芸会は樫立公民館で18時に開演。富次朗商店はYouTubeでライブ配信し、アーカイブは残さないと案内した。舞台俳優で岡山戦国武将隊の「宇喜多秀家公」を演じる出演者も、坂上地区と樫立地区の演芸会を紹介していた。",
+    "神社の祭礼、地域を回る神輿、夜の住民芸能が一日に続く樫立の年中行事。次の三島神社行事は12月19日の御幣切が予定されている。"
+   ],
+   "figure": {
+    "type": "place",
+    "name": "樫立"
+   },
+   "sources": [
+    {
+     "label": "千両",
+     "url": "https://x.com/senryo_8jo/status/2124791642238632223"
+    },
+    {
+     "label": "優婆夷宝明神社",
+     "url": "https://ubai-houmei.tokyo/"
+    },
+    {
+     "label": "写真:Daibo Taku、CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio_(1).jpg"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261124-310",
+   "id": "3b198b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3b198b.jpg?v=7a5adc",
+    "og": "/img/kiji/3b198b-og.jpg?v=7a5adc",
+    "s": "/img/kiji/3b198b-s.jpg?v=7a5adc",
+    "m": "/img/kiji/3b198b-m.jpg?v=7a5adc",
+    "caption": "樫立",
+    "credit": "",
+    "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio_1_.jpg"
+   }
+  },
   {
    "headline": "八丈島の富士山、撮影日は見えず",
    "body": [
@@ -393,236 +618,5 @@
    },
    "edited": "2026-12-01T10:19:39+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-24",
-   "end": null,
-   "text": "大賀郷小学校150周年記念テニピン教室",
-   "url": "https://okago-es.8jo.ed.jp/n/nd953a4de67f8"
-  },
-  {
-   "date": "2026-11-25",
-   "end": null,
-   "text": "ザトウクジラ調査報告会",
-   "url": "https://x.com/Go_Hachijo_JP/status/2123252603979174351"
-  },
-  {
-   "date": "2026-11-26",
-   "end": null,
-   "text": "大賀郷小学校の持久走記録会",
-   "url": "https://okago-es.8jo.ed.jp/n/n40c128d3393e"
-  },
-  {
-   "date": "2026-11-26",
-   "end": null,
-   "text": "八丈島テーマの島飲み会",
-   "url": "https://visit-minato-city.tokyo/ja-jp/membernews/23"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "中井貴恵さんの読み聞かせの会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
-  },
-  {
-   "date": "2026-11-29",
-   "end": "2026-11-30",
-   "text": "こころの健康づくり講演会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "三原小学校持久走大会の交通規制",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "大賀郷小学校創立150周年レモン教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "つながって見える朝",
-  "body": [
-   "昨日までは無関係だと思っていた人や出来事が、ある朝、一本の線でつながったように感じることがある。仕事の話をしていたら、昔の友人の名前が出てきた。別々だった記憶が、突然同じ地図に載る。",
-   "こうした感覚を、別の世界へ[引っ越した](https://note.com/uchu0216/n/n82a6be5cad4c)と表す人がいる。それほど大きな変化として受け取ったのだろう。人間関係を見直すと、かつての同僚と今の取引先が知り合いだった、というような接点に気づくこともある。接点は新しく生まれたとは限らない。こちらが初めて見つけただけかもしれない。",
-   "偶然の一致を喜ぶのはいい。ただし、思っただけで現実が動いたと断定すれば、うまくいかなかった出来事まで自分の考えの責任にしてしまう。そんな重荷を背負う必要はない。",
-   "地図に線が増えると、知っている町も広く見える。線を引いたのが宇宙かどうかより、誰と誰がつながっていたのか。その名前を確かめるほうが、次の会話には役立つ。"
-  ]
- },
- "kyoku": {
-  "artist": "Pearl Jam",
-  "title": "Jeremy",
-  "text": "「Jeremy」は、パール・ジャムが、若者の孤独と周囲の無理解を重く見つめた曲。大きなギターの音にも、言葉をかけられない人の静けさが隠れています。教室に大勢いても、誰にも見つけてもらえない人がいる。目立った出来事が起きる前に、誰かの声を聞くことはできたのでしょうか。聴き終わったあとも残る問いが、この歌の重さです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/2c/83/84/2c8384e9-1f4a-d567-1f64-ec50c8ac56ff/6345513f-cf2b-4786-b40d-1f8c5f09a33a.jpg/300x300bb.jpg",
-   "album": "Singles plays Pearl Jam",
-   "url": "https://music.apple.com/jp/album/jeremy/888822760?i=888822778&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-23",
-   "url": "/2026/11/23/df41de/",
-   "headlines": [
-    "愛らんどシャトル、収支改善協議"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "url": "/2026/11/22/d5c1ac/",
-   "headlines": [
-    "旧末吉小、防災拠点化を提言"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "url": "/2026/11/21/26817f/",
-   "headlines": [
-    "八丈島、都内2会場へ出展"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "url": "/2026/11/20/6374f9/",
-   "headlines": [
-    "ザトウクジラ調査報告会 25日"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "url": "/2026/11/19/6fb824/",
-   "headlines": [
-    "森川すいめいさんの会、26日夜に"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "url": "/2026/11/18/fb1593/",
-   "headlines": [
-    "富士中、台風被災の体育館解体完了"
-   ]
-  },
-  {
-   "date": "2026-11-17",
-   "url": "/2026/11/17/f39f91/",
-   "headlines": [
-    "初代八丈島観光大使を募集"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-23T19:07:37+09:00",
-   "url": "https://x.com/norikoba1014/status/2124807070616781308",
-   "what": "遊びのワークショップ",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-23T10:18:49+09:00",
-   "url": "https://x.com/aomi_asa/status/2124673996121854007",
-   "what": "日常",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 日常</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-22T08:33:24+09:00",
-   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
-   "what": "宇喜多秀家公巡り",
-   "kind": "話題",
-   "duty": false,
-   "when": "2日前",
-   "day": "2026-11-22",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-17T12:39:58+09:00",
-   "url": "https://x.com/ito_man1223/status/2122535191038329073",
-   "what": "週刊活動報告",
-   "kind": "活動",
-   "duty": true,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-11-17T21:55:48+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
-   "what": "U-JAPAN思い出",
-   "kind": "話題",
-   "duty": false,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月24日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "16",
-   "lo": "12",
-   "rn": "雨 43.5mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月24日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "21",
-   "lo": "9",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

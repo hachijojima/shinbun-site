@@ -61,48 +61,193 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "橘丸が6日ぶりに入港",
-  "body": [
-   "東京からの定期船「橘丸」が23日、八丈島へ入港した。17日以来6日ぶりで、東京発の船は18日から22日まで5日連続で欠航していた。八丈マリンサービスは、橘丸が8時55分に底土港へ入る予定と案内した。",
-   "同日、八丈島―青ヶ島航路の「くろしお丸」も臨時就航となり、八重根漁港から条件付きで運航した。伊豆諸島開発は、八丈島を9時30分、青ヶ島を12時50分に出る日程を案内した。台風25号で止まっていた海上交通が、23日になって本土側、青ヶ島側の双方で動き始めた。",
-   "定期船の欠航は旅客だけでなく、島へ入る商品にも影響する。スーパーあさぬまでは、台風で棚が空いた店に商品が戻り、スタッフが大量の品出しに追われているという。",
-   "5日間止まった東京からの船が戻ったことで、島の生活物資の補給も再開した。台風通過後の復旧が、交通から店頭へ見える形で現れた一日となった。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "海風おねえさん",
-    "url": "https://x.com/umikaze8jo/status/2102549106170515764"
-   },
-   {
-    "label": "八丈マリンサービス",
-    "url": "https://x.com/hachijomarine/status/2102534866554524133"
-   },
-   {
-    "label": "伊豆諸島開発",
-    "url": "https://x.com/izu_shibaura/status/2102509105617502580"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "95601e",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/95601e.jpg?v=63acd5",
-   "og": "/img/kiji/95601e-og.jpg?v=63acd5",
-   "s": "/img/kiji/95601e-s.jpg?v=63acd5",
-   "m": "/img/kiji/95601e-m.jpg?v=63acd5",
-   "caption": "底土港に停泊中の橘丸",
-   "credit": "",
-   "file": "ac/34534821.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "笑いヨガ体験講座",
+   "url": "https://x.com/8johana2417/status/2102509103834882165"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小の創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小の2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  },
+  {
+   "date": "2026-10-01",
+   "end": "2026-10-07",
+   "text": "歴史民俗資料館 1周年記念配布",
+   "url": "https://x.com/hachijomachi/status/2105440054734618946"
+  },
+  {
+   "date": "2026-10-01",
+   "end": "2026-10-31",
+   "text": "自衛隊災害派遣の写真展示",
+   "url": "https://x.com/HAT_info_8jo/status/2105844463285530982"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "YUKI",
+  "title": "メランコリニスタ",
+  "text": "『メランコリニスタ』には、少し変わった言葉の響きと、身体を軽くするリズムがある。YUKIは憂鬱をただ暗い感情として歌わない。気分が沈む日にも、その気分の中で遊べる余地が残っていることを、声の軽やかさが教える。ふざけたような言葉が、実は気分を切り替えるための小さな道具になっている。踊っているうちに、自分の面倒まで少し見られるようになります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/01/03/c80103f0-edc7-1070-0cd2-d0ffadc829fd/jacket_ESCL03837B00Z_550.jpg/300x300bb.jpg",
+   "album": "POWERS OF TEN",
+   "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%83%8B%E3%82%B9%E3%82%BF/1536266686?i=1536266703&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  },
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月24日(金)",
+   "pic": "",
+   "hi": "29",
+   "lo": "24",
+   "rn": "雨 0.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月24日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "橘丸が6日ぶりに入港",
+   "body": [
+    "東京からの定期船「橘丸」が23日、八丈島へ入港した。17日以来6日ぶりで、東京発の船は18日から22日まで5日連続で欠航していた。八丈マリンサービスは、橘丸が8時55分に底土港へ入る予定と案内した。",
+    "同日、八丈島―青ヶ島航路の「くろしお丸」も臨時就航となり、八重根漁港から条件付きで運航した。伊豆諸島開発は、八丈島を9時30分、青ヶ島を12時50分に出る日程を案内した。台風25号で止まっていた海上交通が、23日になって本土側、青ヶ島側の双方で動き始めた。",
+    "定期船の欠航は旅客だけでなく、島へ入る商品にも影響する。スーパーあさぬまでは、台風で棚が空いた店に商品が戻り、スタッフが大量の品出しに追われているという。",
+    "5日間止まった東京からの船が戻ったことで、島の生活物資の補給も再開した。台風通過後の復旧が、交通から店頭へ見える形で現れた一日となった。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "海風おねえさん",
+     "url": "https://x.com/umikaze8jo/status/2102549106170515764"
+    },
+    {
+     "label": "八丈マリンサービス",
+     "url": "https://x.com/hachijomarine/status/2102534866554524133"
+    },
+    {
+     "label": "伊豆諸島開発",
+     "url": "https://x.com/izu_shibaura/status/2102509105617502580"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "95601e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/95601e.jpg?v=63acd5",
+    "og": "/img/kiji/95601e-og.jpg?v=63acd5",
+    "s": "/img/kiji/95601e-s.jpg?v=63acd5",
+    "m": "/img/kiji/95601e-m.jpg?v=63acd5",
+    "caption": "底土港に停泊中の橘丸",
+    "credit": "",
+    "file": "ac/34534821.jpg"
+   }
+  },
   {
    "headline": "八丈高野球部、秋季大会で敗退",
    "body": [
@@ -255,156 +400,5 @@
    },
    "edited": "2026-12-05T22:42:28+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "笑いヨガ体験講座",
-   "url": "https://x.com/8johana2417/status/2102509103834882165"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小の創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小の2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  },
-  {
-   "date": "2026-10-01",
-   "end": "2026-10-07",
-   "text": "歴史民俗資料館 1周年記念配布",
-   "url": "https://x.com/hachijomachi/status/2105440054734618946"
-  },
-  {
-   "date": "2026-10-01",
-   "end": "2026-10-31",
-   "text": "自衛隊災害派遣の写真展示",
-   "url": "https://x.com/HAT_info_8jo/status/2105844463285530982"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "YUKI",
-  "title": "メランコリニスタ",
-  "text": "『メランコリニスタ』には、少し変わった言葉の響きと、身体を軽くするリズムがある。YUKIは憂鬱をただ暗い感情として歌わない。気分が沈む日にも、その気分の中で遊べる余地が残っていることを、声の軽やかさが教える。ふざけたような言葉が、実は気分を切り替えるための小さな道具になっている。踊っているうちに、自分の面倒まで少し見られるようになります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/c8/01/03/c80103f0-edc7-1070-0cd2-d0ffadc829fd/jacket_ESCL03837B00Z_550.jpg/300x300bb.jpg",
-   "album": "POWERS OF TEN",
-   "url": "https://music.apple.com/jp/album/%E3%83%A1%E3%83%A9%E3%83%B3%E3%82%B3%E3%83%AA%E3%83%8B%E3%82%B9%E3%82%BF/1536266686?i=1536266703&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  },
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月24日(金)",
-   "pic": "",
-   "hi": "29",
-   "lo": "24",
-   "rn": "雨 0.3mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月24日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

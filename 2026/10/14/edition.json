@@ -61,40 +61,153 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町議選が告示、18日投開票",
+ "agenda": [
+  {
+   "date": "2026-10-17",
+   "end": null,
+   "text": "こどもワクワクおうえんプロジェクト",
+   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "休日を支えた人たち",
   "body": [
-   "八丈町議会議員選挙が13日に告示され、18日に投票と開票が行われる。定数は12人。期日前投票は14日から17日まで、八丈町役場で受け付ける。",
-   "投票時間は7時から18時まで。投票所は三根公民館、八丈町役場、樫立公民館、中之郷公民館、末吉公民館の5か所となる。期日前投票は8時30分から20時まで。",
-   "開票は18日20時から八丈町役場大会議室で始まり、一般の人も参観できる。",
-   "問い合わせは八丈町選挙管理委員会事務局（総務課内）、電話04996-2-1121。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/senkyo/chogisen/"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20261003-15",
-  "followup": true,
-  "id": "0adb3b",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/0adb3b.jpg?v=4ceb84",
-   "og": "/img/kiji/0adb3b-og.jpg?v=4ceb84",
-   "s": "/img/kiji/0adb3b-s.jpg?v=4ceb84",
-   "m": "/img/kiji/0adb3b-m.jpg?v=4ceb84",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-1.jpg"
+   "目覚ましを鳴らさなかった土曜日に、玄関の呼び鈴だけが鳴る。届いたのは注文していた水の箱。休みを奪われたような気がして扉を開けると、こちらが寝間着のままでいる時間に、誰かはもう重い荷物を運んでいる。",
+   "[予定のない休日](https://note.com/not4u/n/n7101c0afd04f)とは、誰も働いていない日のことではない。手挽きのコーヒー、本、ソファでのうたた寝。どれも人の手を通って家まで届いたものだと考えると、何もしない一日が急に大掛かりなものに見えてくる。",
+   "しかし、そのことに気づくたび恐縮していたら、休みは休みでなくなる。必要なのは感謝の儀式ではなく、相手の時間を自分の都合だけで使わないことだろう。",
+   "配達の人に長話を求めない。休日の同僚へ、急ぎでもない返事を催促しない。自分の静けさが、誰かの無理でできていないかを、ときどき考える。",
+   "箱から水を一本出し、コーヒーを淹れる。午後の予定はまだ白紙だ。誰かの仕事に支えられた白紙だからこそ、そこへ何も書かずにおく。"
+  ]
+ },
+ "kyoku": {
+  "artist": "New Order",
+  "title": "Regret",
+  "text": "ニュー・オーダーの「Regret」は、きらめくギターと軽快なビートの下に、後悔という重い言葉を忍ばせます。何かを失ったあとで、ようやく大切さに気づくことがあります。でも、戻れないからといって先へ進めないわけではない。悲しみと明るい旋律が矛盾せず一緒に鳴るところに、このバンドらしい美しさがあります。後悔を連れて出かける朝もあるのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/41/cd/9541cddd-682b-0a63-9f80-6f9a0429e713/mzm.zbliccga.jpg/300x300bb.jpg",
+   "album": "Republic",
+   "url": "https://music.apple.com/us/album/regret/1040965893?i=1040966395&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-13",
+   "url": "/2026/10/13/ed42a4/",
+   "headlines": [
+    "八丈高チームが明日葉料理で入賞"
+   ]
+  },
+  {
+   "date": "2026-10-12",
+   "url": "/2026/10/12/41f324/",
+   "headlines": [
+    "太陽光パネル 島外へ運ぶ道なく"
+   ]
+  },
+  {
+   "date": "2026-10-11",
+   "url": "/2026/10/11/9567c7/",
+   "headlines": [
+    "台風から1年の日に八丈島焼酎祭"
+   ]
+  },
+  {
+   "date": "2026-10-10",
+   "url": "/2026/10/10/df77dd/",
+   "headlines": [
+    "島婚in八丈島、きょう開幕"
+   ]
+  },
+  {
+   "date": "2026-10-09",
+   "url": "/2026/10/09/c154c3/",
+   "headlines": [
+    "橘丸など3隻、28日まで停止"
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "url": "/2026/10/08/ec5453/",
+   "headlines": [
+    "八丈病院の医師給与、減額せず"
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "url": "/2026/10/07/0da79d/",
+   "headlines": [
+    "三原中女子リレー、大会新記録"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月14日(木)",
+   "pic": "",
+   "hi": "23",
+   "lo": "16",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月14日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "20",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町議選が告示、18日投開票",
+   "body": [
+    "八丈町議会議員選挙が13日に告示され、18日に投票と開票が行われる。定数は12人。期日前投票は14日から17日まで、八丈町役場で受け付ける。",
+    "投票時間は7時から18時まで。投票所は三根公民館、八丈町役場、樫立公民館、中之郷公民館、末吉公民館の5か所となる。期日前投票は8時30分から20時まで。",
+    "開票は18日20時から八丈町役場大会議室で始まり、一般の人も参観できる。",
+    "問い合わせは八丈町選挙管理委員会事務局（総務課内）、電話04996-2-1121。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/senkyo/chogisen/"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261003-15",
+   "followup": true,
+   "id": "0adb3b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0adb3b.jpg?v=4ceb84",
+    "og": "/img/kiji/0adb3b-og.jpg?v=4ceb84",
+    "s": "/img/kiji/0adb3b-s.jpg?v=4ceb84",
+    "m": "/img/kiji/0adb3b-m.jpg?v=4ceb84",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-1.jpg"
+   }
+  },
   {
    "headline": "中之郷の温泉2施設が営業再開",
    "body": [
@@ -245,124 +358,5 @@
     "file": "ac/3158090.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-17",
-   "end": null,
-   "text": "こどもワクワクおうえんプロジェクト",
-   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "休日を支えた人たち",
-  "body": [
-   "目覚ましを鳴らさなかった土曜日に、玄関の呼び鈴だけが鳴る。届いたのは注文していた水の箱。休みを奪われたような気がして扉を開けると、こちらが寝間着のままでいる時間に、誰かはもう重い荷物を運んでいる。",
-   "[予定のない休日](https://note.com/not4u/n/n7101c0afd04f)とは、誰も働いていない日のことではない。手挽きのコーヒー、本、ソファでのうたた寝。どれも人の手を通って家まで届いたものだと考えると、何もしない一日が急に大掛かりなものに見えてくる。",
-   "しかし、そのことに気づくたび恐縮していたら、休みは休みでなくなる。必要なのは感謝の儀式ではなく、相手の時間を自分の都合だけで使わないことだろう。",
-   "配達の人に長話を求めない。休日の同僚へ、急ぎでもない返事を催促しない。自分の静けさが、誰かの無理でできていないかを、ときどき考える。",
-   "箱から水を一本出し、コーヒーを淹れる。午後の予定はまだ白紙だ。誰かの仕事に支えられた白紙だからこそ、そこへ何も書かずにおく。"
-  ]
- },
- "kyoku": {
-  "artist": "New Order",
-  "title": "Regret",
-  "text": "ニュー・オーダーの「Regret」は、きらめくギターと軽快なビートの下に、後悔という重い言葉を忍ばせます。何かを失ったあとで、ようやく大切さに気づくことがあります。でも、戻れないからといって先へ進めないわけではない。悲しみと明るい旋律が矛盾せず一緒に鳴るところに、このバンドらしい美しさがあります。後悔を連れて出かける朝もあるのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/95/41/cd/9541cddd-682b-0a63-9f80-6f9a0429e713/mzm.zbliccga.jpg/300x300bb.jpg",
-   "album": "Republic",
-   "url": "https://music.apple.com/us/album/regret/1040965893?i=1040966395&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-13",
-   "url": "/2026/10/13/ed42a4/",
-   "headlines": [
-    "八丈高チームが明日葉料理で入賞"
-   ]
-  },
-  {
-   "date": "2026-10-12",
-   "url": "/2026/10/12/41f324/",
-   "headlines": [
-    "太陽光パネル 島外へ運ぶ道なく"
-   ]
-  },
-  {
-   "date": "2026-10-11",
-   "url": "/2026/10/11/9567c7/",
-   "headlines": [
-    "参宮橋で八丈島焼酎祭"
-   ]
-  },
-  {
-   "date": "2026-10-10",
-   "url": "/2026/10/10/df77dd/",
-   "headlines": [
-    "島婚in八丈島、きょう開幕"
-   ]
-  },
-  {
-   "date": "2026-10-09",
-   "url": "/2026/10/09/c154c3/",
-   "headlines": [
-    "橘丸など3隻、28日まで停止"
-   ]
-  },
-  {
-   "date": "2026-10-08",
-   "url": "/2026/10/08/ec5453/",
-   "headlines": [
-    "八丈病院の医師給与、減額せず"
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "url": "/2026/10/07/0da79d/",
-   "headlines": [
-    "三原中女子リレー、大会新記録"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月14日(木)",
-   "pic": "",
-   "hi": "23",
-   "lo": "16",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月14日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "20",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

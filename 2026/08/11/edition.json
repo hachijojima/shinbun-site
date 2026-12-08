@@ -61,90 +61,199 @@
   "url": "https://x.com/ANA_flight_info/status/2086765752476921914",
   "at": "2026-08-10T19:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "宵酔処らいす 31日で閉店",
-  "body": [
-   "三根の居酒屋「宵酔処らいす」が31日で店を閉める。2018年12月に開き、島魚や明日葉の料理と、馬刺しやモツ鍋などの九州の料理を出してきた。閉店の理由は、昨年の台風で傷んだ所を直せなかったことだ。同店は以前から閉店を知らせており、10日に改めて案内した。",
-   "席が15席の小さな店で、東京都が「東京 島じまん食材使用店」の1つに選んでいる。キハダやアカサバなど旬の島魚の盛り合わせを出してきた。ほかに、明日葉と島唐辛子のチャーハンもある。明日葉はおひたしやゴマ和えのほか、くさやマヨ和えにもした。焼き鳥と島焼酎のほかに、モツ鍋、とんこつラーメン、馬刺し、酢モツも並べてきた。島の素材と九州の味を一つの店で出してきた。",
-   "都の紹介では、島料理や漁師めしが島の人にも喜ばれているとされる。釣った魚を持ち込めば、予約で調理も引き受けてきた。訪れる前の予約を勧められる店だった。客の来店記によると、店主はよいなだめ（ウツボ）が入ると客に知らせていた。そのなだめを、湯引き、たたき、蒲焼、天ぷら、唐揚げ、煮付けなどにして出していた。",
-   "店は閉店の日まで営業を続ける。10日の案内では、常連の客や応援してくれた客への感謝として熊本の馬刺しを用意したという。12日から予約限定で出す。"
-  ],
-  "added": [
-   {
-    "fact": "同店は2018年12月15日開店、居酒屋・焼き鳥、営業は17時〜翌3時、火曜定休、所在は三根",
-    "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
-   },
-   {
-    "fact": "台風22号で八丈島は9日未明から昼前が荒天のピーク、最大瞬間風速54.7m/s、50m/s以上は2005年以来。八丈町に大雨・暴風・波浪の特別警報",
-    "url": "https://weathernews.jp/news/202510/090096/"
-   },
-   {
-    "fact": "八丈島の24時間雨量356.5ミリで観測史上1位を大幅更新、倒木や電柱倒壊で停電が続いた",
-    "url": "https://weathernews.jp/news/202510/090266/"
-   },
-   {
-    "fact": "都の地域企業再建支援事業は、台風により被災した八丈町・青ヶ島村の中小企業者等の施設・設備の復旧・復興経費を補助",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/chushou/shoko/chiikikigyosaiken"
-   },
-   {
-    "fact": "都の災害復旧資金融資（台風22号・23号関連）は、り災証明書が要件。信用保証料を全額補助し、八丈町の事業者は町の利子補給で実質無利子。受付は2025年12月18日〜2026年3月31日",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121706"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "宵酔処 らいす",
-    "url": "https://x.com/plumtree46/status/2086637613465919564"
-   },
-   {
-    "label": "食べログ 宵酔処 らいす",
-    "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
-   },
-   {
-    "label": "ウェザーニュース",
-    "url": "https://weathernews.jp/news/202510/090096/"
-   },
-   {
-    "label": "東京都産業労働局 地域企業再建支援事業",
-    "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/chushou/shoko/chiikikigyosaiken"
-   },
-   {
-    "label": "東京都 報道発表",
-    "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121706"
-   },
-   {
-    "label": "東京都 東京 島じまん食材使用店 宵酔処 らいす",
-    "url": "https://www.shimajiman.metro.tokyo.lg.jp/02_shop/info_171/"
-   },
-   {
-    "label": "来店記",
-    "url": "https://ameblo.jp/super-asanuma/entry-12933336574.html"
-   },
-   {
-    "label": "写真:Daibo Taku、CC BY 3.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(13).jpg"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260811-43",
-  "id": "a5c8cd",
-  "edited": "2026-11-26T16:04:26+09:00",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/a5c8cd.jpg?v=4f96d5",
-   "og": "/img/kiji/a5c8cd-og.jpg?v=4f96d5",
-   "s": "/img/kiji/a5c8cd-s.jpg?v=4f96d5",
-   "m": "/img/kiji/a5c8cd-m.jpg?v=4f96d5",
-   "caption": "八丈島・三根の街並み",
-   "credit": "",
-   "file": "commons/Mitsune__Hachijo__Tokyo_100-1511__Japan_-_panoramio__13_.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-11",
+   "end": null,
+   "text": "八丈島納涼花火大会",
+   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
+  },
+  {
+   "date": "2026-08-13",
+   "end": "2026-08-15",
+   "text": "各地区の盆踊り(日程は地区ごと)",
+   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Horace Silver",
+  "title": "Señor Blues",
+  "text": "ブルースという名前から、決まった形を想像するかもしれません。少し変わった歩幅で進むピアノに、管楽器が次々と音を重ねていきます。知っているはずの形式が、知らない場所へ連れていってくれる。楽譜の決まりごとより、演奏家が何を面白がっているかを聴いていたくなります。音楽を難しく考える前に、まず体がそのずれを楽しみます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/ac/43/beac4311-3783-2c40-70d0-58636a5b8bc9/14UMGIM24363.rgb.jpg/300x300bb.jpg",
+   "album": "Blue Note - Vocal Collection",
+   "url": "https://music.apple.com/jp/album/se%C3%B1or-blues-vocal-version-1999-digital-remaster/1442883033?i=1442883440&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-10",
+   "url": "/2026/08/10/1cf9e0/",
+   "headlines": [
+    "あしたば加工工場、来夏の復活へ"
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "url": "/2026/08/09/182816/",
+   "headlines": [
+    "花の会の介護人手調査 秋に公表"
+   ]
+  },
+  {
+   "date": "2026-08-08",
+   "url": "/2026/08/08/966f26/",
+   "headlines": [
+    "花火大会ステージに八丈太鼓"
+   ]
+  },
+  {
+   "date": "2026-08-07",
+   "url": "/2026/08/07/82c395/",
+   "headlines": [
+    "支庁の仕事探る展示、きょうから"
+   ]
+  },
+  {
+   "date": "2026-08-06",
+   "url": "/2026/08/06/f1efca/",
+   "headlines": [
+    "ミス八丈島、新名称を募集へ"
+   ]
+  },
+  {
+   "date": "2026-08-05",
+   "url": "/2026/08/05/7c2ceb/",
+   "headlines": [
+    "花火大会の無料バス、予約は7日まで"
+   ]
+  },
+  {
+   "date": "2026-08-04",
+   "url": "/2026/08/04/a051f9/",
+   "headlines": [
+    "東海汽船処分で都に代替輸送要望"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月11日(水)",
+   "pic": "",
+   "hi": "30",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月11日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "28",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "宵酔処らいす 31日で閉店",
+   "body": [
+    "三根の居酒屋「宵酔処らいす」が31日で店を閉める。2018年12月に開き、島魚や明日葉の料理と、馬刺しやモツ鍋などの九州の料理を出してきた。閉店の理由は、昨年の台風で傷んだ所を直せなかったことだ。同店は以前から閉店を知らせており、10日に改めて案内した。",
+    "席が15席の小さな店で、東京都が「東京 島じまん食材使用店」の1つに選んでいる。キハダやアカサバなど旬の島魚の盛り合わせを出してきた。ほかに、明日葉と島唐辛子のチャーハンもある。明日葉はおひたしやゴマ和えのほか、くさやマヨ和えにもした。焼き鳥と島焼酎のほかに、モツ鍋、とんこつラーメン、馬刺し、酢モツも並べてきた。島の素材と九州の味を一つの店で出してきた。",
+    "都の紹介では、島料理や漁師めしが島の人にも喜ばれているとされる。釣った魚を持ち込めば、予約で調理も引き受けてきた。訪れる前の予約を勧められる店だった。客の来店記によると、店主はよいなだめ（ウツボ）が入ると客に知らせていた。そのなだめを、湯引き、たたき、蒲焼、天ぷら、唐揚げ、煮付けなどにして出していた。",
+    "店は閉店の日まで営業を続ける。10日の案内では、常連の客や応援してくれた客への感謝として熊本の馬刺しを用意したという。12日から予約限定で出す。"
+   ],
+   "added": [
+    {
+     "fact": "同店は2018年12月15日開店、居酒屋・焼き鳥、営業は17時〜翌3時、火曜定休、所在は三根",
+     "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
+    },
+    {
+     "fact": "台風22号で八丈島は9日未明から昼前が荒天のピーク、最大瞬間風速54.7m/s、50m/s以上は2005年以来。八丈町に大雨・暴風・波浪の特別警報",
+     "url": "https://weathernews.jp/news/202510/090096/"
+    },
+    {
+     "fact": "八丈島の24時間雨量356.5ミリで観測史上1位を大幅更新、倒木や電柱倒壊で停電が続いた",
+     "url": "https://weathernews.jp/news/202510/090266/"
+    },
+    {
+     "fact": "都の地域企業再建支援事業は、台風により被災した八丈町・青ヶ島村の中小企業者等の施設・設備の復旧・復興経費を補助",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/chushou/shoko/chiikikigyosaiken"
+    },
+    {
+     "fact": "都の災害復旧資金融資（台風22号・23号関連）は、り災証明書が要件。信用保証料を全額補助し、八丈町の事業者は町の利子補給で実質無利子。受付は2025年12月18日〜2026年3月31日",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121706"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "宵酔処 らいす",
+     "url": "https://x.com/plumtree46/status/2086637613465919564"
+    },
+    {
+     "label": "食べログ 宵酔処 らいす",
+     "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
+    },
+    {
+     "label": "ウェザーニュース",
+     "url": "https://weathernews.jp/news/202510/090096/"
+    },
+    {
+     "label": "東京都産業労働局 地域企業再建支援事業",
+     "url": "https://www.sangyo-rodo.metro.tokyo.lg.jp/chushou/shoko/chiikikigyosaiken"
+    },
+    {
+     "label": "東京都 報道発表",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121706"
+    },
+    {
+     "label": "東京都 東京 島じまん食材使用店 宵酔処 らいす",
+     "url": "https://www.shimajiman.metro.tokyo.lg.jp/02_shop/info_171/"
+    },
+    {
+     "label": "来店記",
+     "url": "https://ameblo.jp/super-asanuma/entry-12933336574.html"
+    },
+    {
+     "label": "写真:Daibo Taku、CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(13).jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260811-43",
+   "id": "a5c8cd",
+   "edited": "2026-11-26T16:04:26+09:00",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a5c8cd.jpg?v=4f96d5",
+    "og": "/img/kiji/a5c8cd-og.jpg?v=4f96d5",
+    "s": "/img/kiji/a5c8cd-s.jpg?v=4f96d5",
+    "m": "/img/kiji/a5c8cd-m.jpg?v=4f96d5",
+    "caption": "八丈島・三根の街並み",
+    "credit": "",
+    "file": "commons/Mitsune__Hachijo__Tokyo_100-1511__Japan_-_panoramio__13_.jpg"
+   }
+  },
   {
    "headline": "八丈高女子バレー 5位リーグ2位",
    "body": [
@@ -487,120 +596,5 @@
     "file": "own/aigae-gyoko-4.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-11",
-   "end": null,
-   "text": "八丈島納涼花火大会",
-   "url": "https://www.hachijo.gr.jp/blogs/hanabi2026/"
-  },
-  {
-   "date": "2026-08-13",
-   "end": "2026-08-15",
-   "text": "各地区の盆踊り(日程は地区ごと)",
-   "url": "https://www.hachijo.gr.jp/blogs/bon-odori_2026/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Horace Silver",
-  "title": "Señor Blues",
-  "text": "ブルースという名前から、決まった形を想像するかもしれません。少し変わった歩幅で進むピアノに、管楽器が次々と音を重ねていきます。知っているはずの形式が、知らない場所へ連れていってくれる。楽譜の決まりごとより、演奏家が何を面白がっているかを聴いていたくなります。音楽を難しく考える前に、まず体がそのずれを楽しみます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/be/ac/43/beac4311-3783-2c40-70d0-58636a5b8bc9/14UMGIM24363.rgb.jpg/300x300bb.jpg",
-   "album": "Blue Note - Vocal Collection",
-   "url": "https://music.apple.com/jp/album/se%C3%B1or-blues-vocal-version-1999-digital-remaster/1442883033?i=1442883440&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-08-10",
-   "url": "/2026/08/10/1cf9e0/",
-   "headlines": [
-    "あしたば加工工場、来夏の復活へ"
-   ]
-  },
-  {
-   "date": "2026-08-09",
-   "url": "/2026/08/09/182816/",
-   "headlines": [
-    "花の会の介護人手調査 秋に公表"
-   ]
-  },
-  {
-   "date": "2026-08-08",
-   "url": "/2026/08/08/966f26/",
-   "headlines": [
-    "花火大会ステージに八丈太鼓"
-   ]
-  },
-  {
-   "date": "2026-08-07",
-   "url": "/2026/08/07/82c395/",
-   "headlines": [
-    "支庁の仕事探る展示、きょうから"
-   ]
-  },
-  {
-   "date": "2026-08-06",
-   "url": "/2026/08/06/f1efca/",
-   "headlines": [
-    "ミス八丈島、新名称を募集へ"
-   ]
-  },
-  {
-   "date": "2026-08-05",
-   "url": "/2026/08/05/7c2ceb/",
-   "headlines": [
-    "納涼花火大会、11日夜に"
-   ]
-  },
-  {
-   "date": "2026-08-04",
-   "url": "/2026/08/04/a051f9/",
-   "headlines": [
-    "東海汽船処分で都に代替輸送要望"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月11日(水)",
-   "pic": "",
-   "hi": "30",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月11日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "28",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

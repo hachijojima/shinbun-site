@@ -61,49 +61,188 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈島の停電、全域で復旧",
-  "body": [
-   "台風25号で21日に発生した八丈島の停電は22日、全て復旧した。八丈町は防災八丈を通じて協力への感謝を伝え、同日8時には開設していた全ての避難所を閉鎖した。",
-   "八丈島は21日、台風25号の暴風域に入り、アメダス八重見ヶ原で7時36分に最大瞬間風速37.0メートルを観測した。八重根と甚太周辺などで停電が起き、復旧作業が続いた。NHKは住宅の屋根が壊れる被害も伝えている。",
-   "22日も復旧作業は続いた。町は電線工事のため、14時から15時ごろに片瀬地区・富士見地区周辺で一時停電すると案内し、その時間帯には三根の片瀬・富士見地区と大賀郷の西見地区周辺で広範囲に断水する見込みだと知らせた。停電そのものが解消しても、電力設備の復旧に伴う生活への影響が残った。",
-   "交通や公共サービスは順次戻った。八丈島デマンドタクシーは22日13時から通常運行を再開。町は燃やせるごみを全島で収集し、大賀郷の資源ごみ回収は見送った。八丈ビジターセンターと八丈植物公園温室も通常通り開館し、施設には被害がない一方、公園内には枝が散乱していると案内した。",
-   "20日から続いた避難、欠航、停電を経て、22日は島の生活機能が復旧へ向かう一日となった。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "NHK",
-    "url": "https://news.web.nhk/newsweb/na/nd-20260922de51832"
-   },
-   {
-    "label": "東京管区気象台「2026年9月21日の大雨に関する気象速報」",
-    "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260921_sokuhou.pdf"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2102271674682839201"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "06d62c",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/06d62c.jpg?v=0bf7da",
-   "og": "/img/kiji/06d62c-og.jpg?v=0bf7da",
-   "s": "/img/kiji/06d62c-s.jpg?v=0bf7da",
-   "m": "/img/kiji/06d62c-m.jpg?v=0bf7da",
-   "caption": "東京電力パワーグリッド",
-   "credit": "",
-   "file": "own/tepco-2.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-23",
+   "end": "2026-12-21",
+   "text": "しまぽ通貨の第2期・第3期の販売",
+   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
+  },
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会（フェルデンクライス）",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "コーヒーハウスLLの朝ヨガ",
+   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話と体験「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小の創立150周年ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小の2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "山口百恵",
+  "title": "夢先案内人",
+  "text": "夢の中の恋を歌う旋律が、柔らかな編曲の中をゆっくり進む。山口百恵の声にはまだ若さがあるが、浮き立つ気持ちを必要以上に見せない。華やかな歌謡曲の装いと、相手がいつ消えてしまうか分からない夜の気配が同居する。夢から覚める前の短い時間を、低い歌声が静かに引き延ばします。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/cd/8b/78cd8bd1-864a-a7c2-0c39-f7bc69821926/jacket_MHCL30295B00Z_550.jpg/300x300bb.jpg",
+   "album": "ゴールデン☆アイドル 山口百恵",
+   "url": "https://music.apple.com/jp/album/%E5%A4%A2%E5%85%88%E6%A1%88%E5%86%85%E4%BA%BA/1536788479?i=1536788636&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-22",
+   "url": "/2026/09/22/442dd6/",
+   "headlines": [
+    "台風25号が八丈島の近くを通過"
+   ]
+  },
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月23日(木)",
+   "pic": "",
+   "hi": "28",
+   "lo": "21",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月23日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈島の停電、全域で復旧",
+   "body": [
+    "台風25号で21日に発生した八丈島の停電は22日、全て復旧した。八丈町は防災八丈を通じて協力への感謝を伝え、同日8時には開設していた全ての避難所を閉鎖した。",
+    "八丈島は21日、台風25号の暴風域に入り、アメダス八重見ヶ原で7時36分に最大瞬間風速37.0メートルを観測した。八重根と甚太周辺などで停電が起き、復旧作業が続いた。NHKは住宅の屋根が壊れる被害も伝えている。",
+    "22日も復旧作業は続いた。町は電線工事のため、14時から15時ごろに片瀬地区・富士見地区周辺で一時停電すると案内し、その時間帯には三根の片瀬・富士見地区と大賀郷の西見地区周辺で広範囲に断水する見込みだと知らせた。停電そのものが解消しても、電力設備の復旧に伴う生活への影響が残った。",
+    "交通や公共サービスは順次戻った。八丈島デマンドタクシーは22日13時から通常運行を再開。町は燃やせるごみを全島で収集し、大賀郷の資源ごみ回収は見送った。八丈ビジターセンターと八丈植物公園温室も通常通り開館し、施設には被害がない一方、公園内には枝が散乱していると案内した。",
+    "20日から続いた避難、欠航、停電を経て、22日は島の生活機能が復旧へ向かう一日となった。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "NHK",
+     "url": "https://news.web.nhk/newsweb/na/nd-20260922de51832"
+    },
+    {
+     "label": "東京管区気象台「2026年9月21日の大雨に関する気象速報」",
+     "url": "https://www.data.jma.go.jp/tokyo/shosai/chiiki/disaster/2026/20260921_sokuhou.pdf"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2102271674682839201"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "06d62c",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/06d62c.jpg?v=0bf7da",
+    "og": "/img/kiji/06d62c-og.jpg?v=0bf7da",
+    "s": "/img/kiji/06d62c-s.jpg?v=0bf7da",
+    "m": "/img/kiji/06d62c-m.jpg?v=0bf7da",
+    "caption": "東京電力パワーグリッド",
+    "credit": "",
+    "file": "own/tepco-2.jpg"
+   }
+  },
   {
    "headline": "くろしお丸、23日に臨時運航予定",
    "body": [
@@ -227,150 +366,5 @@
     "file": "own/hachijo-koko-4.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-23",
-   "end": "2026-12-21",
-   "text": "しまぽ通貨の第2期・第3期の販売",
-   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
-  },
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会（フェルデンクライス）",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "コーヒーハウスLLの朝ヨガ",
-   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話と体験「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小の創立150周年ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小の2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "山口百恵",
-  "title": "夢先案内人",
-  "text": "夢の中の恋を歌う旋律が、柔らかな編曲の中をゆっくり進む。山口百恵の声にはまだ若さがあるが、浮き立つ気持ちを必要以上に見せない。華やかな歌謡曲の装いと、相手がいつ消えてしまうか分からない夜の気配が同居する。夢から覚める前の短い時間を、低い歌声が静かに引き延ばします。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/78/cd/8b/78cd8bd1-864a-a7c2-0c39-f7bc69821926/jacket_MHCL30295B00Z_550.jpg/300x300bb.jpg",
-   "album": "ゴールデン☆アイドル 山口百恵",
-   "url": "https://music.apple.com/jp/album/%E5%A4%A2%E5%85%88%E6%A1%88%E5%86%85%E4%BA%BA/1536788479?i=1536788636&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-22",
-   "url": "/2026/09/22/442dd6/",
-   "headlines": [
-    "台風25号が八丈島の近くを通過"
-   ]
-  },
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月23日(木)",
-   "pic": "",
-   "hi": "28",
-   "lo": "21",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月23日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

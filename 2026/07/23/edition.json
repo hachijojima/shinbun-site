@@ -61,66 +61,181 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "漁業就業体験の申込、8月4日まで延長",
-  "body": [
-   "東京都島しょ振興公社は22日、9月に八丈島で開く3泊4日の漁業就業体験について、申込期限を当初の22日正午から8月4日正午に延ばした。漁業で働くことを真剣に考えている40歳くらいまでの人が対象で、定員は3人程度。一次選考を通った人の面接も、29日から8月10日に移した。",
-   "体験は9月9日から12日まで。参加者は漁船に乗り、ムロアジ棒受け網漁や底魚一本釣り漁の船上作業を手伝う。水揚げや選別、船の清掃、餌の仕込み、漁具の手入れも経験する。参加費は1万5000円。島までの航空運賃と宿泊費、島内の移動費、保険料は主催者が負担し、自宅から集合・解散場所の羽田空港までの交通費と期間中の昼食代は参加者の負担になる。18歳未満は参加できない。",
-   "公社は毎年9月にこの体験を開いており、昨年も定員3人程度、3泊4日の日程で募集した。申込期限は昨年が7月22日、2024年が8月16日、22年が8月12日で、延長後の8月4日も22年や24年より早い。24年の体験について東京都八丈支庁の「八丈島水産だより」は、毎年多数の応募があるなか、書類審査と面接で選ばれた2人が来島し、キンメダイ漁とムロアジ漁を体験したと伝えた。八丈町は22年の公式Xで、ほぼ毎年この事業を通じて新しい漁師が生まれていると紹介している。",
-   "島の漁業の担い手は減り続けている。都がまとめた2023年漁業センサスの結果によると、八丈町の漁業経営体は52で、18年の78から3分の1減った。08年は112だった。5年間の減少率は都全体の22.1%、島しょ部全体の23.3%を上回る。23年の町の漁業就業者は78人だった。体験で扱うムロアジは、都の資源評価で25年漁期の資源水準が前年の「中位」から「低位」に下がっている。"
-  ],
-  "sources": [
-   {
-    "label": "東京愛らんど",
-    "url": "https://x.com/tokyo_islands_/status/2079844832604746008"
-   },
-   {
-    "label": "東京都島しょ振興公社（東京愛らんど）「【申込期限延長！】八丈島漁業就業体験開催のご案内」",
-    "url": "https://www.tokyoislands-net.jp/news/21508/"
-   },
-   {
-    "label": "漁師.jp「八丈島漁業就業体験開催のご案内」",
-    "url": "https://ryoushi.jp/region-info/tokyo/20451/"
-   },
-   {
-    "label": "東京都島しょ振興公社",
-    "url": "https://www.tokyoislands-net.jp/news/19848/"
-   },
-   {
-    "label": "東京都八丈支庁産業課「八丈島水産だより」2024年10月号",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2024_10"
-   },
-   {
-    "label": "東京都総務局統計部「2023年漁業センサス 東京都分調査結果報告」",
-    "url": "https://www.toukei.metro.tokyo.lg.jp/gyogyou/2023/gg23tf0003.pdf"
-   },
-   {
-    "label": "農林水産省「わがマチ・わがムラ」東京都八丈町",
-    "url": "https://www.machimura.maff.go.jp/machi/contents/13/401/index.html"
-   },
-   {
-    "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
-    "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260723-78",
-  "id": "790756",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/790756.jpg?v=aafc6b",
-   "og": "/img/kiji/790756-og.jpg?v=aafc6b",
-   "s": "/img/kiji/790756-s.jpg?v=aafc6b",
-   "m": "/img/kiji/790756-m.jpg?v=aafc6b",
-   "caption": "夕日の八丈小島",
-   "credit": "",
-   "file": "press/prt/000000001.000187831-04.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "八丈学講座 夏のリース作り（ビジターセンター）",
+   "url": "https://x.com/8jo_vc/status/2075409420570501568"
+  },
+  {
+   "date": "2026-07-25",
+   "end": "2026-07-26",
+   "text": "愛らんどリーグ（フットサル・大賀郷園地）",
+   "url": "https://x.com/hachijomachi/status/2077347827119001756"
+  },
+  {
+   "date": "2026-07-25",
+   "end": null,
+   "text": "第7回八丈島空港滑走路マラソン大会",
+   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Pixinguinha",
+  "title": "Carinhoso",
+  "text": "「愛情深い」という意味を持つ「Carinhoso」は、ブラジルの作曲家ピシンギーニャが残した美しい旋律です。音が曲がり角で少し速度を落とすような節回しに、相手を思いやるためらいがある。演奏する人や歌う人が変わっても、どこかで人の声の形を保ち続けるメロディー。大きな言葉で愛を宣言するのではなく、誰かの名をそっと呼ぶような親しさが宿っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/84/0b/a0/840ba04f-34d8-2218-e17e-b57c50c63709/7898324758591.jpg/300x300bb.jpg",
+   "album": "Pixinguinha e Seu Tempo",
+   "url": "https://music.apple.com/jp/album/carinhoso/912599016?i=912599099&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-22",
+   "url": "/2026/07/22/0c7107/",
+   "headlines": [
+    "漏水毎時30㎥を修理、調査終了"
+   ]
+  },
+  {
+   "date": "2026-07-21",
+   "url": "/2026/07/21/b6fca8/",
+   "headlines": [
+    "ネリ出荷やや増、値はなお高め"
+   ]
+  },
+  {
+   "date": "2026-07-20",
+   "url": "/2026/07/20/0b5d9d/",
+   "headlines": [
+    "ジンベエザメ、相次ぎ目撃"
+   ]
+  },
+  {
+   "date": "2026-07-19",
+   "url": "/2026/07/19/dcc134/",
+   "headlines": [
+    "島留学の説明会、参加家庭が減少"
+   ]
+  },
+  {
+   "date": "2026-07-18",
+   "url": "/2026/07/18/3a7054/",
+   "headlines": [
+    "裏見ヶ滝温泉が休業、再開未定"
+   ]
+  },
+  {
+   "date": "2026-07-17",
+   "url": "/2026/07/17/ff6c00/",
+   "headlines": [
+    "海保の事故ゼロ運動始まる"
+   ]
+  },
+  {
+   "date": "2026-07-16",
+   "url": "/2026/07/16/654045/",
+   "headlines": [
+    "ムロアジ減る 都評価も低位"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月23日(金)",
+   "pic": "",
+   "hi": "28",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月23日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "31",
+   "lo": "27",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "漁業就業体験の申込、8月4日まで延長",
+   "body": [
+    "東京都島しょ振興公社は22日、9月に八丈島で開く3泊4日の漁業就業体験について、申込期限を当初の22日正午から8月4日正午に延ばした。漁業で働くことを真剣に考えている40歳くらいまでの人が対象で、定員は3人程度。一次選考を通った人の面接も、29日から8月10日に移した。",
+    "体験は9月9日から12日まで。参加者は漁船に乗り、ムロアジ棒受け網漁や底魚一本釣り漁の船上作業を手伝う。水揚げや選別、船の清掃、餌の仕込み、漁具の手入れも経験する。参加費は1万5000円。島までの航空運賃と宿泊費、島内の移動費、保険料は主催者が負担し、自宅から集合・解散場所の羽田空港までの交通費と期間中の昼食代は参加者の負担になる。18歳未満は参加できない。",
+    "公社は毎年9月にこの体験を開いており、昨年も定員3人程度、3泊4日の日程で募集した。申込期限は昨年が7月22日、2024年が8月16日、22年が8月12日で、延長後の8月4日も22年や24年より早い。24年の体験について東京都八丈支庁の「八丈島水産だより」は、毎年多数の応募があるなか、書類審査と面接で選ばれた2人が来島し、キンメダイ漁とムロアジ漁を体験したと伝えた。八丈町は22年の公式Xで、ほぼ毎年この事業を通じて新しい漁師が生まれていると紹介している。",
+    "島の漁業の担い手は減り続けている。都がまとめた2023年漁業センサスの結果によると、八丈町の漁業経営体は52で、18年の78から3分の1減った。08年は112だった。5年間の減少率は都全体の22.1%、島しょ部全体の23.3%を上回る。23年の町の漁業就業者は78人だった。体験で扱うムロアジは、都の資源評価で25年漁期の資源水準が前年の「中位」から「低位」に下がっている。"
+   ],
+   "sources": [
+    {
+     "label": "東京愛らんど",
+     "url": "https://x.com/tokyo_islands_/status/2079844832604746008"
+    },
+    {
+     "label": "東京都島しょ振興公社（東京愛らんど）「【申込期限延長！】八丈島漁業就業体験開催のご案内」",
+     "url": "https://www.tokyoislands-net.jp/news/21508/"
+    },
+    {
+     "label": "漁師.jp「八丈島漁業就業体験開催のご案内」",
+     "url": "https://ryoushi.jp/region-info/tokyo/20451/"
+    },
+    {
+     "label": "東京都島しょ振興公社",
+     "url": "https://www.tokyoislands-net.jp/news/19848/"
+    },
+    {
+     "label": "東京都八丈支庁産業課「八丈島水産だより」2024年10月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2024_10"
+    },
+    {
+     "label": "東京都総務局統計部「2023年漁業センサス 東京都分調査結果報告」",
+     "url": "https://www.toukei.metro.tokyo.lg.jp/gyogyou/2023/gg23tf0003.pdf"
+    },
+    {
+     "label": "農林水産省「わがマチ・わがムラ」東京都八丈町",
+     "url": "https://www.machimura.maff.go.jp/machi/contents/13/401/index.html"
+    },
+    {
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
+     "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260723-78",
+   "id": "790756",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/790756.jpg?v=aafc6b",
+    "og": "/img/kiji/790756-og.jpg?v=aafc6b",
+    "s": "/img/kiji/790756-s.jpg?v=aafc6b",
+    "m": "/img/kiji/790756-m.jpg?v=aafc6b",
+    "caption": "夕日の八丈小島",
+    "credit": "",
+    "file": "press/prt/000000001.000187831-04.jpg"
+   }
+  },
   {
    "headline": "大竜ファーム、甲虫の繁殖室を再建する",
    "body": [
@@ -319,126 +434,5 @@
     "file": "own/byoin-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "八丈学講座 夏のリース作り（ビジターセンター）",
-   "url": "https://x.com/8jo_vc/status/2075409420570501568"
-  },
-  {
-   "date": "2026-07-25",
-   "end": "2026-07-26",
-   "text": "愛らんどリーグ（フットサル・大賀郷園地）",
-   "url": "https://x.com/hachijomachi/status/2077347827119001756"
-  },
-  {
-   "date": "2026-07-25",
-   "end": null,
-   "text": "第7回八丈島空港滑走路マラソン大会",
-   "url": "https://x.com/HAT_info_8jo/status/2077590060766273620"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Pixinguinha",
-  "title": "Carinhoso",
-  "text": "「愛情深い」という意味を持つ「Carinhoso」は、ブラジルの作曲家ピシンギーニャが残した美しい旋律です。音が曲がり角で少し速度を落とすような節回しに、相手を思いやるためらいがある。演奏する人や歌う人が変わっても、どこかで人の声の形を保ち続けるメロディー。大きな言葉で愛を宣言するのではなく、誰かの名をそっと呼ぶような親しさが宿っています。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music3/v4/84/0b/a0/840ba04f-34d8-2218-e17e-b57c50c63709/7898324758591.jpg/300x300bb.jpg",
-   "album": "Pixinguinha e Seu Tempo",
-   "url": "https://music.apple.com/jp/album/carinhoso/912599016?i=912599099&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-22",
-   "url": "/2026/07/22/0c7107/",
-   "headlines": [
-    "漏水毎時30㎥を修理、調査終了"
-   ]
-  },
-  {
-   "date": "2026-07-21",
-   "url": "/2026/07/21/b6fca8/",
-   "headlines": [
-    "ネリ出荷やや増、値はなお高め"
-   ]
-  },
-  {
-   "date": "2026-07-20",
-   "url": "/2026/07/20/0b5d9d/",
-   "headlines": [
-    "ダイビング客がジンベエザメ撮影"
-   ]
-  },
-  {
-   "date": "2026-07-19",
-   "url": "/2026/07/19/dcc134/",
-   "headlines": [
-    "島留学の説明会、参加家庭が減少"
-   ]
-  },
-  {
-   "date": "2026-07-18",
-   "url": "/2026/07/18/3a7054/",
-   "headlines": [
-    "裏見ヶ滝温泉が休業、再開未定"
-   ]
-  },
-  {
-   "date": "2026-07-17",
-   "url": "/2026/07/17/ff6c00/",
-   "headlines": [
-    "海保の事故ゼロ運動始まる"
-   ]
-  },
-  {
-   "date": "2026-07-16",
-   "url": "/2026/07/16/654045/",
-   "headlines": [
-    "ムロアジ減る 都評価も低位"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月23日(金)",
-   "pic": "",
-   "hi": "28",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月23日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "31",
-   "lo": "27",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

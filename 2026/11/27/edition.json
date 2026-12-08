@@ -168,99 +168,324 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "フリージアまつり 3月20日から",
+ "agenda": [
+  {
+   "date": "2026-11-28",
+   "end": null,
+   "text": "食育セミナー（包丁研ぎ・地産地消）",
+   "url": "https://x.com/hachijomachi/status/2117134618420023736"
+  },
+  {
+   "date": "2026-11-28",
+   "end": "2026-11-29",
+   "text": "ゆーゆー牧場の餌やり体験（削蹄見学は中止）",
+   "url": "https://x.com/milk8jo/status/2118960335235494328"
+  },
+  {
+   "date": "2026-11-28",
+   "end": "2026-11-29",
+   "text": "八丈島でのセミナー",
+   "url": "https://x.com/enkel_to_hare/status/2096001592151744838"
+  },
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "中井貴惠さんの読み聞かせの会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
+  },
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "大型絵本と朗読の公演（入場無料）",
+   "url": "https://x.com/funarin8jo/status/2117595434747400488"
+  },
+  {
+   "date": "2026-11-29",
+   "end": "2026-11-30",
+   "text": "こころの健康づくり講演会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "三原小学校の持久走大会（交通規制あり）",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "大賀郷小学校創立150周年記念レモン教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "見慣れた信号の向こう",
   "body": [
-   "八丈島観光協会は26日、来春の「第61回八丈島フリージアまつり」を2027年3月20日から4月5日までの17日間開催すると案内した。期間は今年の第60回と同じ。主会場は大賀郷の八形山フリージア畑で、大越園地休憩舎と中之郷の「えこ・あぐりまーと」も会場となる。開会式では、従来のミス八丈島に代わって新設される初代八丈島観光大使がお披露目される。",
-   "八丈富士の麓に広がるフリージア畑は、島の春を代表する風景として親しまれてきた。例年、黄色や白、紫など色とりどりの花が咲き、来場者が花を無料で摘み取ることができる。会場では島の郷土芸能や文化に触れる催し、園芸品や特産品の販売なども行われてきた。",
-   "八丈島でフリージアの栽培が始まったのは1913〜14年ごろ。戦後には球根の一大産地となり、最盛期には全国の生産量の約7割を八丈島産が占めた。1967年、花と香りを観光振興に生かそうと八丈島観光協会が第1回のまつりを開催した。来春は開始から60年を迎える節目となる。",
-   "摘み取り用の花畑は、かつて現在の町役場庁舎がある場所の前に設けられていた。1989年に八形山へ移り、1991年には南原近くの赤石山へ移転したものの、塩害や台風による栽培不振から約1年で八形山に戻った。1980年代以降は球根生産が縮小し、まつりは町が管理する花畑を中心とした催しへと姿を変えながら続いてきた。",
-   "今年の第60回は、2025年10月の台風22号・23号による被害からの復旧が進むなかで開催された。東京都と東京観光財団も最大40％の旅行割引を含む観光復興キャンペーン「復幸旅！八丈島」を展開。被災後の島に観光客を呼び戻す機会となった。",
-   "来春のまつりでは、観光PRの担い手も新しくなる。八丈町は11月16日、ミス八丈島の役割を引き継ぐ初代八丈島観光大使の募集を始めた。性別や婚姻歴を問わず、18歳以上で原則として活動期間中に島内に住民票を置き、居住できる人が対象。黄八丈の着付けを習得できることも条件となる。",
-   "活動期間は2027年4月1日から1年間。島内外の催しへの参加に加え、公式インスタグラムで月4回程度、八丈島の魅力を発信する。応募締め切りは2027年1月29日で、選考結果は2月26日までに応募者全員に通知される。初代観光大使は3月のまつり開会式で発表される予定だ。",
-   "まつりは八丈島フリージアまつり実行委員会が主催し、東京都、東京都島しょ振興公社、八丈町が後援する。問い合わせは八丈島観光協会（04996-2-1377）。"
-  ],
-  "added": [
-   {
-    "fact": "まつりの主催は八丈島フリージアまつり実行委員会で、東京都・東京都島しょ振興公社・八丈町が後援する。メイン会場は八形山フリージアまつり特設会場、サブ会場は大越園地休憩舎とえこ・あぐりまーと。約35万株、1人10本まで無料で摘み取り",
-    "url": "https://www.freesiafesta.com/"
-   },
-   {
-    "fact": "第60回は2026年3月20日から4月5日まで、八形山フリージアまつり特設会場で開かれた",
-    "url": "https://www.walkerplus.com/event/ar0313e401571/price.html"
-   },
-   {
-    "fact": "第60回の会場は大賀郷4336の八形山フリージアまつり畑",
-    "url": "https://www.gotokyo.org/jp/spot/ev167/index.html"
-   },
-   {
-    "fact": "第59回は2025年3月22日から4月6日まで開かれた",
-    "url": "https://iwafu.com/en/events/1010868"
-   },
-   {
-    "fact": "2026年3月20日9時30分から、八丈町多目的ホールおじゃれで第60回フリージアまつりのオープニングセレモニーを開いた",
-    "url": "/Users/cc/codex/shinbun/site/life/town-broadcast/2026/03/index.html"
-   },
-   {
-    "fact": "町は八丈島観光大使を募集していて、初代を2027年3月のフリージアまつり開会式で発表する予定",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/hachijojimakankoutaishi/"
-   }
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2027-03-20",
-   "end": "2027-04-05",
-   "label": "第61回八丈島フリージアまつり"
-  },
-  "sources": [
-   {
-    "label": "八丈島観光協会",
-    "url": "https://www.hachijo.gr.jp/newsrelease/%e7%ac%ac61%e5%9b%9e%e5%85%ab%e4%b8%88%e5%b3%b6%e3%83%95%e3%83%aa%e3%83%bc%e3%82%b8%e3%82%a2%e3%81%be%e3%81%a4%e3%82%8a%e3%80%803%e6%9c%8820%e6%97%a5%e5%9c%9f%ef%bd%9e4%e6%9c%885%e6%97%a5%e6%9c%88/"
-   },
-   {
-    "label": "八丈島フリージアまつり",
-    "url": "https://www.freesiafesta.com/"
-   },
-   {
-    "label": "ウォーカープラス",
-    "url": "https://www.walkerplus.com/event/ar0313e401571/price.html"
-   },
-   {
-    "label": "GO TOKYO",
-    "url": "https://www.gotokyo.org/jp/spot/ev167/index.html"
-   },
-   {
-    "label": "広報はちじょう",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114400/hachijo2504.pdf"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://www.town.hachijo.tokyo.jp/articles/hachijojimakankoutaishi/"
-   },
-   {
-    "label": "TOKYO MX",
-    "url": "https://tms-media.jp/posts/78614/"
-   }
-  ],
-  "label": "文化",
-  "audience": "両方",
-  "thread_id": "t20261127-378",
-  "id": "f45518",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/f45518.jpg?v=332d1b",
-   "og": "/img/kiji/f45518-og.jpg?v=332d1b",
-   "s": "/img/kiji/f45518-s.jpg?v=332d1b",
-   "m": "/img/kiji/f45518-m.jpg?v=332d1b",
-   "caption": "東京都八丈島のフリージア畑",
-   "credit": "",
-   "file": "ac/29671727.jpg"
-  },
-  "edited": "2026-11-27T09:02:18+09:00"
+   "いつもの信号で立ち止まっているのに、横断歩道の白い線がいつもと違うものに見える。向かいのホームには見慣れた電車が来たのに、窓の人々が知らない劇の登場人物のように感じられる。景色は変わっていないはずなのに、こちらの見方だけがずれてしまう。",
+   "そんな[見慣れた道の違和感](https://note.com/not4u/n/na515578abfc7)を描く物語がある。自分の指が勝手に動いているように思えたり、人の声が遠く聞こえたりする場面も続く。文字どおり不思議な力が働いたという話ではない。ふだん気に留めずに済んでいる世界との距離が、急に意識へ浮かび上がるのだ。",
+   "私たちは「いつもどおり」という言葉にずいぶん助けられている。毎朝の道をいちいち初めての場所として歩けば、家を出るだけでくたびれてしまう。だからこそ、いつもどおりに見えない瞬間には、説明を探して慌てることもあるだろう。",
+   "青信号が点灯する。横断歩道は道の向こうまで続いている。何もなかったことにする必要も、特別な意味を付ける必要もない。一歩を出すまでの短い戸惑いを、物語は捨てずに拾っている。"
+  ]
  },
- "side": [],
- "shorts": [
+ "kyoku": {
+  "artist": "レミオロメン",
+  "title": "雨上がり",
+  "text": "雨が止んだ瞬間にすべてが乾くわけではありません。道路には水たまりが残り、傘を持つ手にもまだ湿り気がある。レミオロメンの初期の歌には、そんな天気と気持ちの境目がよく似合います。悲しいことが終わったあとも、すぐには笑えなくていい。晴れた空を見上げるには、まず少し顔を上げればいいのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/3a/c9/3a3ac91b-33a3-dd86-73cd-fb74064cb16d/VEATP-44555.jpg/300x300bb.jpg",
+   "album": "朝顔",
+   "url": "https://music.apple.com/jp/album/%E9%9B%A8%E4%B8%8A%E3%81%8C%E3%82%8A/1857510951?i=1857510953&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-11-26",
+   "url": "/2026/11/26/eab8f3/",
+   "headlines": [
+    "デマンドタクシー 夜は600円に"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "url": "/2026/11/25/91285f/",
+   "headlines": [
+    "実質公債費比率11.6%に上昇"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "url": "/2026/11/24/3b198b/",
+   "headlines": [
+    "樫立でお神輿、夜は大演芸会"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "url": "/2026/11/23/df41de/",
+   "headlines": [
+    "愛らんどシャトル、収支改善協議"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "url": "/2026/11/22/d5c1ac/",
+   "headlines": [
+    "旧末吉小、防災拠点化を提言"
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "url": "/2026/11/21/26817f/",
+   "headlines": [
+    "大賀郷小、縦割り班で校内かくれんぼ"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "url": "/2026/11/20/6374f9/",
+   "headlines": [
+    "ザトウクジラ調査報告会 25日"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-23T19:07:37+09:00",
+   "url": "https://x.com/norikoba1014/status/2124807070616781308",
+   "what": "遊びのワークショップ",
+   "kind": "話題",
+   "duty": false,
+   "when": "4日前",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥈",
+   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-22T08:33:24+09:00",
+   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
+   "what": "宇喜多秀家公巡り",
+   "kind": "話題",
+   "duty": false,
+   "when": "5日前",
+   "day": "2026-11-22",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-17T12:39:58+09:00",
+   "url": "https://x.com/ito_man1223/status/2122535191038329073",
+   "what": "週刊活動報告",
+   "kind": "活動",
+   "duty": true,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-11-17T21:55:48+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
+   "what": "U-JAPAN思い出",
+   "kind": "話題",
+   "duty": false,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月27日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "14",
+   "lo": "10",
+   "rn": "雨 1.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月27日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "15",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "フリージアまつり 3月20日から",
+   "body": [
+    "八丈島観光協会は26日、来春の「第61回八丈島フリージアまつり」を2027年3月20日から4月5日までの17日間開催すると案内した。期間は今年の第60回と同じ。主会場は大賀郷の八形山フリージア畑で、大越園地休憩舎と中之郷の「えこ・あぐりまーと」も会場となる。開会式では、従来のミス八丈島に代わって新設される初代八丈島観光大使がお披露目される。",
+    "八丈富士の麓に広がるフリージア畑は、島の春を代表する風景として親しまれてきた。例年、黄色や白、紫など色とりどりの花が咲き、来場者が花を無料で摘み取ることができる。会場では島の郷土芸能や文化に触れる催し、園芸品や特産品の販売なども行われてきた。",
+    "八丈島でフリージアの栽培が始まったのは1913〜14年ごろ。戦後には球根の一大産地となり、最盛期には全国の生産量の約7割を八丈島産が占めた。1967年、花と香りを観光振興に生かそうと八丈島観光協会が第1回のまつりを開催した。来春は開始から60年を迎える節目となる。",
+    "摘み取り用の花畑は、かつて現在の町役場庁舎がある場所の前に設けられていた。1989年に八形山へ移り、1991年には南原近くの赤石山へ移転したものの、塩害や台風による栽培不振から約1年で八形山に戻った。1980年代以降は球根生産が縮小し、まつりは町が管理する花畑を中心とした催しへと姿を変えながら続いてきた。",
+    "今年の第60回は、2025年10月の台風22号・23号による被害からの復旧が進むなかで開催された。東京都と東京観光財団も最大40％の旅行割引を含む観光復興キャンペーン「復幸旅！八丈島」を展開。被災後の島に観光客を呼び戻す機会となった。",
+    "来春のまつりでは、観光PRの担い手も新しくなる。八丈町は11月16日、ミス八丈島の役割を引き継ぐ初代八丈島観光大使の募集を始めた。性別や婚姻歴を問わず、18歳以上で原則として活動期間中に島内に住民票を置き、居住できる人が対象。黄八丈の着付けを習得できることも条件となる。",
+    "活動期間は2027年4月1日から1年間。島内外の催しへの参加に加え、公式インスタグラムで月4回程度、八丈島の魅力を発信する。応募締め切りは2027年1月29日で、選考結果は2月26日までに応募者全員に通知される。初代観光大使は3月のまつり開会式で発表される予定だ。",
+    "まつりは八丈島フリージアまつり実行委員会が主催し、東京都、東京都島しょ振興公社、八丈町が後援する。問い合わせは八丈島観光協会（04996-2-1377）。"
+   ],
+   "added": [
+    {
+     "fact": "まつりの主催は八丈島フリージアまつり実行委員会で、東京都・東京都島しょ振興公社・八丈町が後援する。メイン会場は八形山フリージアまつり特設会場、サブ会場は大越園地休憩舎とえこ・あぐりまーと。約35万株、1人10本まで無料で摘み取り",
+     "url": "https://www.freesiafesta.com/"
+    },
+    {
+     "fact": "第60回は2026年3月20日から4月5日まで、八形山フリージアまつり特設会場で開かれた",
+     "url": "https://www.walkerplus.com/event/ar0313e401571/price.html"
+    },
+    {
+     "fact": "第60回の会場は大賀郷4336の八形山フリージアまつり畑",
+     "url": "https://www.gotokyo.org/jp/spot/ev167/index.html"
+    },
+    {
+     "fact": "第59回は2025年3月22日から4月6日まで開かれた",
+     "url": "https://iwafu.com/en/events/1010868"
+    },
+    {
+     "fact": "2026年3月20日9時30分から、八丈町多目的ホールおじゃれで第60回フリージアまつりのオープニングセレモニーを開いた",
+     "url": "/Users/cc/codex/shinbun/site/life/town-broadcast/2026/03/index.html"
+    },
+    {
+     "fact": "町は八丈島観光大使を募集していて、初代を2027年3月のフリージアまつり開会式で発表する予定",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/hachijojimakankoutaishi/"
+    }
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2027-03-20",
+    "end": "2027-04-05",
+    "label": "第61回八丈島フリージアまつり"
+   },
+   "sources": [
+    {
+     "label": "八丈島観光協会",
+     "url": "https://www.hachijo.gr.jp/newsrelease/%e7%ac%ac61%e5%9b%9e%e5%85%ab%e4%b8%88%e5%b3%b6%e3%83%95%e3%83%aa%e3%83%bc%e3%82%b8%e3%82%a2%e3%81%be%e3%81%a4%e3%82%8a%e3%80%803%e6%9c%8820%e6%97%a5%e5%9c%9f%ef%bd%9e4%e6%9c%885%e6%97%a5%e6%9c%88/"
+    },
+    {
+     "label": "八丈島フリージアまつり",
+     "url": "https://www.freesiafesta.com/"
+    },
+    {
+     "label": "ウォーカープラス",
+     "url": "https://www.walkerplus.com/event/ar0313e401571/price.html"
+    },
+    {
+     "label": "GO TOKYO",
+     "url": "https://www.gotokyo.org/jp/spot/ev167/index.html"
+    },
+    {
+     "label": "広報はちじょう",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114400/hachijo2504.pdf"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/hachijojimakankoutaishi/"
+    },
+    {
+     "label": "TOKYO MX",
+     "url": "https://tms-media.jp/posts/78614/"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261127-378",
+   "id": "f45518",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f45518.jpg?v=332d1b",
+    "og": "/img/kiji/f45518-og.jpg?v=332d1b",
+    "s": "/img/kiji/f45518-s.jpg?v=332d1b",
+    "m": "/img/kiji/f45518-m.jpg?v=332d1b",
+    "caption": "東京都八丈島のフリージア畑",
+    "credit": "",
+    "file": "ac/29671727.jpg"
+   },
+   "edited": "2026-11-27T09:02:18+09:00"
+  },
   {
    "headline": "三原中2年、慶應大など訪問",
    "body": [
@@ -515,236 +740,5 @@
     "file": "own/okago-sho-7.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-28",
-   "end": null,
-   "text": "食育セミナー（包丁研ぎ・地産地消）",
-   "url": "https://x.com/hachijomachi/status/2117134618420023736"
-  },
-  {
-   "date": "2026-11-28",
-   "end": "2026-11-29",
-   "text": "ゆーゆー牧場の餌やり体験（削蹄見学は中止）",
-   "url": "https://x.com/milk8jo/status/2118960335235494328"
-  },
-  {
-   "date": "2026-11-28",
-   "end": "2026-11-29",
-   "text": "八丈島でのセミナー",
-   "url": "https://x.com/enkel_to_hare/status/2096001592151744838"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "中井貴惠さんの読み聞かせの会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "大型絵本と朗読の公演（入場無料）",
-   "url": "https://x.com/funarin8jo/status/2117595434747400488"
-  },
-  {
-   "date": "2026-11-29",
-   "end": "2026-11-30",
-   "text": "こころの健康づくり講演会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "三原小学校の持久走大会（交通規制あり）",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "大賀郷小学校創立150周年記念レモン教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "見慣れた信号の向こう",
-  "body": [
-   "いつもの信号で立ち止まっているのに、横断歩道の白い線がいつもと違うものに見える。向かいのホームには見慣れた電車が来たのに、窓の人々が知らない劇の登場人物のように感じられる。景色は変わっていないはずなのに、こちらの見方だけがずれてしまう。",
-   "そんな[見慣れた道の違和感](https://note.com/not4u/n/na515578abfc7)を描く物語がある。自分の指が勝手に動いているように思えたり、人の声が遠く聞こえたりする場面も続く。文字どおり不思議な力が働いたという話ではない。ふだん気に留めずに済んでいる世界との距離が、急に意識へ浮かび上がるのだ。",
-   "私たちは「いつもどおり」という言葉にずいぶん助けられている。毎朝の道をいちいち初めての場所として歩けば、家を出るだけでくたびれてしまう。だからこそ、いつもどおりに見えない瞬間には、説明を探して慌てることもあるだろう。",
-   "青信号が点灯する。横断歩道は道の向こうまで続いている。何もなかったことにする必要も、特別な意味を付ける必要もない。一歩を出すまでの短い戸惑いを、物語は捨てずに拾っている。"
-  ]
- },
- "kyoku": {
-  "artist": "レミオロメン",
-  "title": "雨上がり",
-  "text": "雨が止んだ瞬間にすべてが乾くわけではありません。道路には水たまりが残り、傘を持つ手にもまだ湿り気がある。レミオロメンの初期の歌には、そんな天気と気持ちの境目がよく似合います。悲しいことが終わったあとも、すぐには笑えなくていい。晴れた空を見上げるには、まず少し顔を上げればいいのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3a/3a/c9/3a3ac91b-33a3-dd86-73cd-fb74064cb16d/VEATP-44555.jpg/300x300bb.jpg",
-   "album": "朝顔",
-   "url": "https://music.apple.com/jp/album/%E9%9B%A8%E4%B8%8A%E3%81%8C%E3%82%8A/1857510951?i=1857510953&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-26",
-   "url": "/2026/11/26/eab8f3/",
-   "headlines": [
-    "デマンドタクシー 夜は600円に"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "url": "/2026/11/25/91285f/",
-   "headlines": [
-    "実質公債費比率11.6%に上昇"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "url": "/2026/11/24/3b198b/",
-   "headlines": [
-    "樫立でお神輿、夜は大演芸会"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "url": "/2026/11/23/df41de/",
-   "headlines": [
-    "愛らんどシャトル、収支改善協議"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "url": "/2026/11/22/d5c1ac/",
-   "headlines": [
-    "旧末吉小、防災拠点化を提言"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "url": "/2026/11/21/26817f/",
-   "headlines": [
-    "八丈島、都内2会場へ出展"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "url": "/2026/11/20/6374f9/",
-   "headlines": [
-    "ザトウクジラ調査報告会 25日"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-26T21:09:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2125924816679002479",
-   "what": "ゲートキーパーの会講演",
-   "kind": "地域",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-11-26",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-23T19:07:37+09:00",
-   "url": "https://x.com/norikoba1014/status/2124807070616781308",
-   "what": "遊びのワークショップ",
-   "kind": "話題",
-   "duty": false,
-   "when": "4日前",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-22T08:33:24+09:00",
-   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
-   "what": "宇喜多秀家公巡り",
-   "kind": "話題",
-   "duty": false,
-   "when": "5日前",
-   "day": "2026-11-22",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-17T12:39:58+09:00",
-   "url": "https://x.com/ito_man1223/status/2122535191038329073",
-   "what": "週刊活動報告",
-   "kind": "活動",
-   "duty": true,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-11-17T21:55:48+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
-   "what": "U-JAPAN思い出",
-   "kind": "話題",
-   "duty": false,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月27日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "14",
-   "lo": "10",
-   "rn": "雨 1.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月27日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "21",
-   "lo": "15",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

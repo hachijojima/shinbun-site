@@ -61,42 +61,157 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "防災無線の確認呼びかけ",
-  "body": [
-   "八丈町は16日、各家庭の防災無線戸別受信機が正常に聞こえるかを確かめ、予備の電池を用意するよう呼びかけた。南の海上の熱帯低気圧が発達しながら北上し、台風になる予報を受けた対応。",
-   "町は、家の周りの飛びやすい物を片付けることや雨戸の確認、水や非常持ち出し品の準備など、風雨が強まる前にできる対策を進めるよう求めている。停電時にも防災情報を受け取れるよう、戸別受信機の電池切れを防ぐことが重要になる。",
-   "町は最新の気象情報を確認し、早めに備えるよう呼びかけている。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2100109931298922507"
-   },
-   {
-    "label": "広報はちじょう 2026年8月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "id": "ad4a56",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/ad4a56.jpg?v=48d000",
-   "og": "/img/kiji/ad4a56-og.jpg?v=48d000",
-   "s": "/img/kiji/ad4a56-s.jpg?v=48d000",
-   "m": "/img/kiji/ad4a56-m.jpg?v=48d000",
-   "caption": "迫る台風 荒れる八丈島の海",
-   "credit": "",
-   "file": "ac/3158090.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-17",
+   "end": null,
+   "text": "服部屋敷 ショメ節披露",
+   "url": "https://x.com/hattoriyashiki/status/2100132585212887212"
+  },
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "八丈島空港 空の日イベント",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "高橋幸宏",
+  "title": "Something in the Air",
+  "text": "電子音の細かな配置の中へ、抑えた歌声を静かに入れる。リズムは正確でも、声はその拍へぴたりと貼りつかず、わずかな揺れを残す。YMOのドラマーとしての姿を知っていると、音をたくさん鳴らさないことで作る緊張にも気づく。機械の整った拍と人の声のあいだに、思いがけない隙間が見えます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/87/29/4a8729a9-9fe8-e308-0876-159464fd2eb3/4547366701920.jpg/300x300bb.jpg",
+   "album": "On that day, everyone - Single",
+   "url": "https://music.apple.com/jp/album/something-in-the-air-2024-new-mix/1767553724?i=1767553884&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  },
+  {
+   "date": "2026-09-12",
+   "url": "/2026/09/12/524fa8/",
+   "headlines": [
+    "島焼酎推す条例、11月1日施行"
+   ]
+  },
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月17日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "23",
+   "rn": "雨 8.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月17日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "23",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "防災無線の確認呼びかけ",
+   "body": [
+    "八丈町は16日、各家庭の防災無線戸別受信機が正常に聞こえるかを確かめ、予備の電池を用意するよう呼びかけた。南の海上の熱帯低気圧が発達しながら北上し、台風になる予報を受けた対応。",
+    "町は、家の周りの飛びやすい物を片付けることや雨戸の確認、水や非常持ち出し品の準備など、風雨が強まる前にできる対策を進めるよう求めている。停電時にも防災情報を受け取れるよう、戸別受信機の電池切れを防ぐことが重要になる。",
+    "町は最新の気象情報を確認し、早めに備えるよう呼びかけている。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2100109931298922507"
+    },
+    {
+     "label": "広報はちじょう 2026年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "id": "ad4a56",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ad4a56.jpg?v=48d000",
+    "og": "/img/kiji/ad4a56-og.jpg?v=48d000",
+    "s": "/img/kiji/ad4a56-s.jpg?v=48d000",
+    "m": "/img/kiji/ad4a56-m.jpg?v=48d000",
+    "caption": "迫る台風 荒れる八丈島の海",
+    "credit": "",
+    "file": "ac/3158090.jpg"
+   }
+  },
   {
    "headline": "しいたけ生産者にNHK取材",
    "body": [
@@ -250,126 +365,5 @@
     "file": "commons/JR_Nishi_Akashi_Station_West_Gate_20200523.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-17",
-   "end": null,
-   "text": "服部屋敷 ショメ節披露",
-   "url": "https://x.com/hattoriyashiki/status/2100132585212887212"
-  },
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "八丈島空港 空の日イベント",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "高橋幸宏",
-  "title": "Something in the Air",
-  "text": "電子音の細かな配置の中へ、抑えた歌声を静かに入れる。リズムは正確でも、声はその拍へぴたりと貼りつかず、わずかな揺れを残す。YMOのドラマーとしての姿を知っていると、音をたくさん鳴らさないことで作る緊張にも気づく。機械の整った拍と人の声のあいだに、思いがけない隙間が見えます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/87/29/4a8729a9-9fe8-e308-0876-159464fd2eb3/4547366701920.jpg/300x300bb.jpg",
-   "album": "On that day, everyone - Single",
-   "url": "https://music.apple.com/jp/album/something-in-the-air-2024-new-mix/1767553724?i=1767553884&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  },
-  {
-   "date": "2026-09-12",
-   "url": "/2026/09/12/524fa8/",
-   "headlines": [
-    "島焼酎推す条例、11月1日施行"
-   ]
-  },
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月17日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "23",
-   "rn": "雨 8.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月17日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "23",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

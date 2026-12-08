@@ -57,80 +57,213 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町議会臨時会、2契約を原案可決",
-  "body": [
-   "八丈町議会が3日に開いた臨時会で議決したのは、町農業担い手育成研修センターの作業棟の建設工事請負契約と、高規格救急自動車の購入契約の2件だった。町議会の審議結果によると、2件とも原案どおり可決した。作業棟の管理エリアについては、2025年6月にも同じ名称の工事契約が可決されている。",
-   "研修センターは、島に定住して農業で独立する人を育てる町の施設だ。研修生はフェニックス・ロベレニー、ルスカス、レザーファン、レモンの栽培を、原則4年かけて学ぶ。町は2025年秋、26年4月から研修を始める第10期生を3人募集していた。",
-   "25年6月11日の町議会定例会の会議録によると、町は研修センターの作業棟を25、26年度の2か年で整備する計画を示した。初年度の管理エリアは指名競争入札で、沖重建設と1億4795万円で請負契約を結ぶ議案を出し、質疑なしで可決された。工期は26年3月24日までだった。管理エリアは鉄筋造りの平屋で、面積は123.71平方メートル。車庫、農具置き場、薬品庫、給湯室、会議室を設ける。産業観光課長は、26年度に作業エリアを建てれば作業棟全体が完成すると説明していた。",
-   "この契約については、26年3月2日の定例会で変更が可決された。7月3日の臨時会で議決したのは、計画では26年度に予定されていた作業エリアではなく、再び管理エリアの建設工事請負契約だった。",
-   "高規格救急自動車は、救急救命士が車内で高度な処置をするための資機材を積めるよう、車内を広くとった救急車だ。町議会は18年9月にも、町消防本部の救急2号車を更新するため、八丈島自動車整備工場から2209万2267円で高規格救急自動車を購入する契約を可決している。当時の消防長は、それまでの2号車は高規格ではなく車内が狭いため、救命処置に支障があると説明していた。",
-   "臨時会は、年4回の定例会とは別に、必要な案件に限って町長が招集する。今年の臨時会はこれが初めてだった。町は2日と3日にXや防災無線で開会を知らせたが、審議する議案には触れておらず、本紙は3日にその点を報じた。"
-  ],
-  "added": [
-   {
-    "fact": "7月3日の町議会臨時会で議決したのは、議案第50号の担い手育成研修センター作業棟（管理エリア）建設工事請負契約と、議案第51号の高規格救急自動車購入契約の2件で、いずれも原案可決だった。審議結果の一覧に補正予算や報告の記載はない",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "fact": "2025年6月11日、町議会は作業棟（管理エリア）の建設工事請負契約を可決した。契約相手は沖重建設、契約額は1億4795万円、指名競争入札で、工期は2026年3月24日まで。作業棟は25、26年度の2か年計画で、26年度に作業エリアを建てて全体が完成する予定と説明されていた。管理エリアは123.71平方メートルの平屋で、車庫、農具置き場、薬品庫、給湯室、会議室を設ける",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161722/20250611.pdf"
-   },
-   {
-    "fact": "2026年3月2日の第一回定例会で、議案第11号「担い手育成研修センター作業棟（管理エリア）建設工事請負契約の変更」が原案可決された",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "fact": "2018年9月5日、町議会は救急2号車を更新するため、八丈島自動車整備工場から2209万2267円で高規格救急自動車を購入する契約を可決した。消防長は当時、旧2号車は高規格ではなく車内が狭いため、救命処置に支障があると説明した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26133858/20180302.pdf"
-   },
-   {
-    "fact": "研修センターの研修期間は基本4年（最短2年）で、作目はフェニックス・ロベレニー、ルスカス、レザーファン、レモン。第10期生は3人を募集し、2026年4月に研修を始める予定だった",
-    "url": "https://tokyogrown.jp/node/1830837"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2072816335889846416"
-   },
-   {
-    "label": "八丈町議会 令和8年審議結果",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "label": "八丈町議会 令和7年第二回定例会会議録",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161722/20250611.pdf"
-   },
-   {
-    "label": "八丈町議会 平成30年第三回定例会会議録",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26133858/20180302.pdf"
-   },
-   {
-    "label": "東京都産業労働局 TOKYO GROWN 八丈町農業担い手育成研修センター第10期生募集",
-    "url": "https://tokyogrown.jp/node/1830837"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260703-11",
-  "followup": true,
-  "id": "800336",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/800336.jpg?v=bb1a91",
-   "og": "/img/kiji/800336-og.jpg?v=bb1a91",
-   "s": "/img/kiji/800336-s.jpg?v=bb1a91",
-   "m": "/img/kiji/800336-m.jpg?v=bb1a91",
-   "caption": "街角の救急車",
-   "credit": "",
-   "file": "ac/35484497.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-15",
+   "end": null,
+   "text": "服部屋敷 樫立踊り・ショメ節",
+   "url": "https://x.com/hattoriyashiki/status/2076939756479394250"
+  },
+  {
+   "date": "2026-07-18",
+   "end": "2026-09-23",
+   "text": "底土海水浴場 ライフセーバー監視",
+   "url": "https://www.hachijo.gr.jp/blogs/sokodo_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": "2026-07-19",
+   "text": "第54回八丈島夏まつり",
+   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈おさかな朝市",
+   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "リードパーク 夏の星空観賞会",
+   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
+  },
+  {
+   "date": "2026-07-19",
+   "end": null,
+   "text": "乙千代ヶ浜プール営業",
+   "url": "https://www.hachijo.gr.jp/model-plan/plan/004/#post-3"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Café Tacvba",
+  "title": "Eres",
+  "text": "「あなたは」と言いかけたあと、どんな言葉を続ければ足りるのでしょうか。大切な人を讃えていても、その声には不思議と気負いがありません。シンプルな旋律に言葉が重なり、少しずつ親密さが増していく。遠い国のロックとしてではなく、ひとりが誰かを思う歌として聴けます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/82/4e/c0824e1f-1c08-93d1-2377-8b8d13c64242/06UMGIM10078.rgb.jpg/300x300bb.jpg",
+   "album": "Cuatro Caminos",
+   "url": "https://music.apple.com/us/album/eres/1444184083?i=1444184596&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-14",
+   "url": "/2026/07/14/53ae3d/",
+   "headlines": [
+    "研究会が光るキノコBOXで展示"
+   ]
+  },
+  {
+   "date": "2026-07-13",
+   "url": "/2026/07/13/0c8e57/",
+   "headlines": [
+    "愛らんどリーグ、今年も八丈島で"
+   ]
+  },
+  {
+   "date": "2026-07-12",
+   "url": "/2026/07/12/bfec9b/",
+   "headlines": [
+    "末吉の移動販売車、16日始動"
+   ]
+  },
+  {
+   "date": "2026-07-11",
+   "url": "/2026/07/11/be3e94/",
+   "headlines": [
+    "社協のお米配布、全世帯に拡大"
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "url": "/2026/07/10/0df6f8/",
+   "headlines": [
+    "明日葉コーラ、今月下旬に復活へ"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "url": "/2026/07/09/03cbfb/",
+   "headlines": [
+    "地熱の追加掘削、業者確保に難航"
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "url": "/2026/07/08/d84be9/",
+   "headlines": [
+    "災害廃棄物の島外処理、計画の2%"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月15日(木)",
+   "pic": "",
+   "hi": "27",
+   "lo": "23",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月15日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町議会臨時会、2契約を原案可決",
+   "body": [
+    "八丈町議会が3日に開いた臨時会で議決したのは、町農業担い手育成研修センターの作業棟の建設工事請負契約と、高規格救急自動車の購入契約の2件だった。町議会の審議結果によると、2件とも原案どおり可決した。作業棟の管理エリアについては、2025年6月にも同じ名称の工事契約が可決されている。",
+    "研修センターは、島に定住して農業で独立する人を育てる町の施設だ。研修生はフェニックス・ロベレニー、ルスカス、レザーファン、レモンの栽培を、原則4年かけて学ぶ。町は2025年秋、26年4月から研修を始める第10期生を3人募集していた。",
+    "25年6月11日の町議会定例会の会議録によると、町は研修センターの作業棟を25、26年度の2か年で整備する計画を示した。初年度の管理エリアは指名競争入札で、沖重建設と1億4795万円で請負契約を結ぶ議案を出し、質疑なしで可決された。工期は26年3月24日までだった。管理エリアは鉄筋造りの平屋で、面積は123.71平方メートル。車庫、農具置き場、薬品庫、給湯室、会議室を設ける。産業観光課長は、26年度に作業エリアを建てれば作業棟全体が完成すると説明していた。",
+    "この契約については、26年3月2日の定例会で変更が可決された。7月3日の臨時会で議決したのは、計画では26年度に予定されていた作業エリアではなく、再び管理エリアの建設工事請負契約だった。",
+    "高規格救急自動車は、救急救命士が車内で高度な処置をするための資機材を積めるよう、車内を広くとった救急車だ。町議会は18年9月にも、町消防本部の救急2号車を更新するため、八丈島自動車整備工場から2209万2267円で高規格救急自動車を購入する契約を可決している。当時の消防長は、それまでの2号車は高規格ではなく車内が狭いため、救命処置に支障があると説明していた。",
+    "臨時会は、年4回の定例会とは別に、必要な案件に限って町長が招集する。今年の臨時会はこれが初めてだった。町は2日と3日にXや防災無線で開会を知らせたが、審議する議案には触れておらず、本紙は3日にその点を報じた。"
+   ],
+   "added": [
+    {
+     "fact": "7月3日の町議会臨時会で議決したのは、議案第50号の担い手育成研修センター作業棟（管理エリア）建設工事請負契約と、議案第51号の高規格救急自動車購入契約の2件で、いずれも原案可決だった。審議結果の一覧に補正予算や報告の記載はない",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "fact": "2025年6月11日、町議会は作業棟（管理エリア）の建設工事請負契約を可決した。契約相手は沖重建設、契約額は1億4795万円、指名競争入札で、工期は2026年3月24日まで。作業棟は25、26年度の2か年計画で、26年度に作業エリアを建てて全体が完成する予定と説明されていた。管理エリアは123.71平方メートルの平屋で、車庫、農具置き場、薬品庫、給湯室、会議室を設ける",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161722/20250611.pdf"
+    },
+    {
+     "fact": "2026年3月2日の第一回定例会で、議案第11号「担い手育成研修センター作業棟（管理エリア）建設工事請負契約の変更」が原案可決された",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "fact": "2018年9月5日、町議会は救急2号車を更新するため、八丈島自動車整備工場から2209万2267円で高規格救急自動車を購入する契約を可決した。消防長は当時、旧2号車は高規格ではなく車内が狭いため、救命処置に支障があると説明した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26133858/20180302.pdf"
+    },
+    {
+     "fact": "研修センターの研修期間は基本4年（最短2年）で、作目はフェニックス・ロベレニー、ルスカス、レザーファン、レモン。第10期生は3人を募集し、2026年4月に研修を始める予定だった",
+     "url": "https://tokyogrown.jp/node/1830837"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2072816335889846416"
+    },
+    {
+     "label": "八丈町議会 令和8年審議結果",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "八丈町議会 令和7年第二回定例会会議録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161722/20250611.pdf"
+    },
+    {
+     "label": "八丈町議会 平成30年第三回定例会会議録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26133858/20180302.pdf"
+    },
+    {
+     "label": "東京都産業労働局 TOKYO GROWN 八丈町農業担い手育成研修センター第10期生募集",
+     "url": "https://tokyogrown.jp/node/1830837"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260703-11",
+   "followup": true,
+   "id": "800336",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/800336.jpg?v=bb1a91",
+    "og": "/img/kiji/800336-og.jpg?v=bb1a91",
+    "s": "/img/kiji/800336-s.jpg?v=bb1a91",
+    "m": "/img/kiji/800336-m.jpg?v=bb1a91",
+    "caption": "街角の救急車",
+    "credit": "",
+    "file": "ac/35484497.jpg"
+   }
+  },
   {
    "headline": "再建補助の相談会、8月も2回",
    "body": [
@@ -432,144 +565,5 @@
     "file": "own/mitsune-shucchojo-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-15",
-   "end": null,
-   "text": "服部屋敷 樫立踊り・ショメ節",
-   "url": "https://x.com/hattoriyashiki/status/2076939756479394250"
-  },
-  {
-   "date": "2026-07-18",
-   "end": "2026-09-23",
-   "text": "底土海水浴場 ライフセーバー監視",
-   "url": "https://www.hachijo.gr.jp/blogs/sokodo_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": "2026-07-19",
-   "text": "第54回八丈島夏まつり",
-   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈おさかな朝市",
-   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "リードパーク 夏の星空観賞会",
-   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
-  },
-  {
-   "date": "2026-07-19",
-   "end": null,
-   "text": "乙千代ヶ浜プール営業",
-   "url": "https://www.hachijo.gr.jp/model-plan/plan/004/#post-3"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Café Tacvba",
-  "title": "Eres",
-  "text": "「あなたは」と言いかけたあと、どんな言葉を続ければ足りるのでしょうか。大切な人を讃えていても、その声には不思議と気負いがありません。シンプルな旋律に言葉が重なり、少しずつ親密さが増していく。遠い国のロックとしてではなく、ひとりが誰かを思う歌として聴けます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c0/82/4e/c0824e1f-1c08-93d1-2377-8b8d13c64242/06UMGIM10078.rgb.jpg/300x300bb.jpg",
-   "album": "Cuatro Caminos",
-   "url": "https://music.apple.com/us/album/eres/1444184083?i=1444184596&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-14",
-   "url": "/2026/07/14/53ae3d/",
-   "headlines": [
-    "研究会が光るキノコBOXで展示"
-   ]
-  },
-  {
-   "date": "2026-07-13",
-   "url": "/2026/07/13/0c8e57/",
-   "headlines": [
-    "愛らんどリーグ、今年も八丈島で"
-   ]
-  },
-  {
-   "date": "2026-07-12",
-   "url": "/2026/07/12/bfec9b/",
-   "headlines": [
-    "末吉の移動販売車、16日始動"
-   ]
-  },
-  {
-   "date": "2026-07-11",
-   "url": "/2026/07/11/be3e94/",
-   "headlines": [
-    "社協のお米配布、全世帯に拡大"
-   ]
-  },
-  {
-   "date": "2026-07-10",
-   "url": "/2026/07/10/0df6f8/",
-   "headlines": [
-    "明日葉コーラ、今月下旬に復活へ"
-   ]
-  },
-  {
-   "date": "2026-07-09",
-   "url": "/2026/07/09/03cbfb/",
-   "headlines": [
-    "地熱の追加掘削、業者確保に難航"
-   ]
-  },
-  {
-   "date": "2026-07-08",
-   "url": "/2026/07/08/d84be9/",
-   "headlines": [
-    "災害廃棄物の島外処理、計画の2%"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月15日(木)",
-   "pic": "",
-   "hi": "27",
-   "lo": "23",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月15日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

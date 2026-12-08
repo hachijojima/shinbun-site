@@ -193,39 +193,260 @@
   "url": "https://x.com/ANA_flight_info/status/2116088970211963336",
   "at": "2026-10-30T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "JA八丈島、7年度は黒字に",
+ "agenda": [
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "八丈島の民謡公開練習会(大賀郷公民館)",
+   "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026"
+  },
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "富士中学校の合唱コンクール",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/n28db719f7a29"
+  },
+  {
+   "date": "2026-10-31",
+   "end": null,
+   "text": "三原小学校の運動会(予備日あり)",
+   "url": "https://mihara-es.8jo.ed.jp/n/nab03fe05249e"
+  },
+  {
+   "date": "2026-11-01",
+   "end": null,
+   "text": "クルーズ客船「三井オーシャンサクラ」寄港",
+   "url": "https://www.mitsuioceancruises.com/"
+  },
+  {
+   "date": "2026-11-03",
+   "end": null,
+   "text": "小学校の運動会(三根・大賀郷)",
+   "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229"
+  },
+  {
+   "date": "2026-11-06",
+   "end": null,
+   "text": "大賀郷小学校 創立150周年講演会",
+   "url": "https://okago-es.8jo.ed.jp/n/nbfccfbeef39d"
+  },
+  {
+   "date": "2026-11-07",
+   "end": "2026-11-13",
+   "text": "優婆夷宝明神社例祭",
+   "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20"
+  },
+  {
+   "date": "2026-11-07",
+   "end": "2026-11-20",
+   "text": "スマホ教室・個別相談会(八丈町)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261028/"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "紙テープの切れる場所",
   "body": [
-   "JA八丈島が公表した2026年版ディスクロージャー誌によると、令和7年度の当期剰余金は7,699千円の黒字だった。令和6年度は11,972千円の赤字で、黒字に転じた。",
-   "令和7年度の事業利益は24,668千円の赤字、経常利益は14,343千円の赤字だった。令和6年度は事業利益が21,058千円の赤字、経常利益が3,941千円の赤字だった。",
-   "事業別では、購買事業総利益が60,188千円から67,272千円に増えた。販売事業総利益は24,918千円から20,280千円に減った。事業管理費は184,459千円から184,481千円で、ほぼ変わらなかった。",
-   "特別利益は134,005千円、特別損失は111,672千円だった。JAは事業利益の24百万円、経常利益の14百万円の赤字について、購買と販売の収益が減ったことが影響したと説明している。",
-   "人件費などを減らす計画が思うように進まなかったことも挙げている。そこに大賀郷店の移転に関わる分と台風災害の共済金が加わり、当期利益は約8百万円になったという。"
-  ],
-  "sources": [
-   {
-    "label": "JA八丈島",
-    "url": "https://www.jahachijo.jp/date/dis7.pdf"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20261031-20",
-  "id": "e7f9db",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/e7f9db.jpg?v=8a2104",
-   "og": "/img/kiji/e7f9db-og.jpg?v=8a2104",
-   "s": "/img/kiji/e7f9db-s.jpg?v=8a2104",
-   "m": "/img/kiji/e7f9db-m.jpg?v=8a2104",
-   "caption": "JA東京島しょ 八丈",
-   "credit": "",
-   "file": "own/ja-1.jpg"
+   "港を離れる船へ、岸壁から紙テープが伸びる。船が動き始めると、色のついた線が張り、一本ずつ切れていく。その短い時間に、言葉にしにくい気持ちが集まる。",
+   "[船の見送り](https://note.com/hachijojima/n/n5adccc837d25)には、思いを伝える方法が幾つもある。手を振る人、声を上げる人、離岸する姿を黙って見つめる人。紙テープの色はその気持ちを一つにまとめるが、どの線が誰のものだったかは、船が離れればもう分からない。",
+   "見送る人と、船に乗る人。どちらも同じ別れを経験しているのに、その後に見える景色は違う。岸には日常が戻り、船では新しい時間が始まる。",
+   "見送りの習慣を美しく語る一方、移動には費用も予定の調整も伴うことは忘れたくない。別れを支える交通手段が、確かに動いているからできる光景だ。",
+   "紙の線は切れる。それでも「着いたよ」という連絡が届くまで、岸の人の時間は続いている。"
+  ]
+ },
+ "kyoku": {
+  "artist": "P-MODEL",
+  "title": "2D OR NOT 2D",
+  "text": "「生きるべきか、死ぬべきか」を「二次元か、二次元でないか」へ。シェイクスピアの悲劇を電子音の未来へ飛ばす、平沢進の言葉のひねりが鮮烈です。しかも、単なる駄洒落では終わらない。機械の拍が押し寄せるほど、画面の中と外を隔てる線が妙に頼りなくなる。大真面目な問いを笑える形にしてしまうのが、このバンドの恐ろしいところ。"
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-10-30",
+   "url": "/2026/10/30/4ce2d9/",
+   "headlines": [
+    "橘丸、修理終え東京へ回航"
+   ]
+  },
+  {
+   "date": "2026-10-29",
+   "url": "/2026/10/29/d20c8f/",
+   "headlines": [
+    "東海汽船が改善計画の進捗を報告"
+   ]
+  },
+  {
+   "date": "2026-10-28",
+   "url": "/2026/10/28/5620a7/",
+   "headlines": [
+    "大賀郷小、150周年特別授業"
+   ]
+  },
+  {
+   "date": "2026-10-27",
+   "url": "/2026/10/27/2b621d/",
+   "headlines": [
+    "橘丸、28日出渠を目指す"
+   ]
+  },
+  {
+   "date": "2026-10-26",
+   "url": "/2026/10/26/08c682/",
+   "headlines": [
+    "ホエールツアー、今季予約開始"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "url": "/2026/10/25/35d678/",
+   "headlines": [
+    "八丈高校、アシタバ料理で銅賞"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "url": "/2026/10/24/024e63/",
+   "headlines": [
+    "歴史民俗資料館がグッドデザイン賞"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
   }
  },
- "side": [],
- "shorts": [
+ "giin": [
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-10-30T06:29:52+09:00",
+   "url": "https://note.com/sasaki8joe/n/nb0710c778709",
+   "what": "改選後の臨時議会",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-30",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 改選後の臨時議会</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-29T12:38:14+09:00",
+   "url": "https://x.com/ito_man1223/status/2115649381399490921",
+   "what": "ホテル屋上デッキ移動",
+   "kind": "地域",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-10-29",
+   "pt": 2,
+   "medal": "🥈",
+   "hs": "<span class=\"hs ten2\">地域 ホテル屋上デッキ移動</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-10-28T19:17:20+09:00",
+   "url": "https://x.com/aomi_asa/status/2115387432032256231",
+   "what": "東海汽船アンケート再掲",
+   "kind": "話題",
+   "duty": false,
+   "when": "3日前",
+   "day": "2026-10-28",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 東海汽船アンケート再掲</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-10-27T13:54:59+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
+   "what": "雨水貯留の補助",
+   "kind": "意見",
+   "duty": false,
+   "when": "4日前",
+   "day": "2026-10-27",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-10-26T21:32:55+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
+   "what": "樫立大演芸会実行委員会",
+   "kind": "地域",
+   "duty": true,
+   "when": "5日前",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
+  }
+ ],
+ "chrome": "86813a51f49e",
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月31日(日)",
+   "pic": "",
+   "hi": "18",
+   "lo": "12",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月31日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "23",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "articles": [
+  {
+   "headline": "JA八丈島、7年度は黒字に",
+   "body": [
+    "JA八丈島が公表した2026年版ディスクロージャー誌によると、令和7年度の当期剰余金は7,699千円の黒字だった。令和6年度は11,972千円の赤字で、黒字に転じた。",
+    "令和7年度の事業利益は24,668千円の赤字、経常利益は14,343千円の赤字だった。令和6年度は事業利益が21,058千円の赤字、経常利益が3,941千円の赤字だった。",
+    "事業別では、購買事業総利益が60,188千円から67,272千円に増えた。販売事業総利益は24,918千円から20,280千円に減った。事業管理費は184,459千円から184,481千円で、ほぼ変わらなかった。",
+    "特別利益は134,005千円、特別損失は111,672千円だった。JAは事業利益の24百万円、経常利益の14百万円の赤字について、購買と販売の収益が減ったことが影響したと説明している。",
+    "人件費などを減らす計画が思うように進まなかったことも挙げている。そこに大賀郷店の移転に関わる分と台風災害の共済金が加わり、当期利益は約8百万円になったという。"
+   ],
+   "sources": [
+    {
+     "label": "JA八丈島",
+     "url": "https://www.jahachijo.jp/date/dis7.pdf"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20261031-20",
+   "id": "e7f9db",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e7f9db.jpg?v=8a2104",
+    "og": "/img/kiji/e7f9db-og.jpg?v=8a2104",
+    "s": "/img/kiji/e7f9db-s.jpg?v=8a2104",
+    "m": "/img/kiji/e7f9db-m.jpg?v=8a2104",
+    "caption": "JA東京島しょ 八丈",
+    "credit": "",
+    "file": "own/ja-1.jpg"
+   }
+  },
   {
    "headline": "9月来島者9800人、19%減",
    "body": [
@@ -345,232 +566,5 @@
     "file": "own/okago-kominkan-1.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "八丈島の民謡公開練習会(大賀郷公民館)",
-   "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026"
-  },
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "富士中学校の合唱コンクール",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/n28db719f7a29"
-  },
-  {
-   "date": "2026-10-31",
-   "end": null,
-   "text": "三原小学校の運動会(予備日あり)",
-   "url": "https://mihara-es.8jo.ed.jp/n/nab03fe05249e"
-  },
-  {
-   "date": "2026-11-01",
-   "end": null,
-   "text": "クルーズ客船「三井オーシャンサクラ」寄港",
-   "url": "https://www.mitsuioceancruises.com/"
-  },
-  {
-   "date": "2026-11-03",
-   "end": null,
-   "text": "小学校の運動会(三根・大賀郷)",
-   "url": "https://mitsune-es.8jo.ed.jp/n/n88afbd584229"
-  },
-  {
-   "date": "2026-11-06",
-   "end": null,
-   "text": "大賀郷小学校 創立150周年講演会",
-   "url": "https://okago-es.8jo.ed.jp/n/nbfccfbeef39d"
-  },
-  {
-   "date": "2026-11-07",
-   "end": "2026-11-13",
-   "text": "優婆夷宝明神社例祭",
-   "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20"
-  },
-  {
-   "date": "2026-11-07",
-   "end": "2026-11-20",
-   "text": "スマホ教室・個別相談会(八丈町)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261028/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "紙テープの切れる場所",
-  "body": [
-   "港を離れる船へ、岸壁から紙テープが伸びる。船が動き始めると、色のついた線が張り、一本ずつ切れていく。その短い時間に、言葉にしにくい気持ちが集まる。",
-   "[船の見送り](https://note.com/hachijojima/n/n5adccc837d25)には、思いを伝える方法が幾つもある。手を振る人、声を上げる人、離岸する姿を黙って見つめる人。紙テープの色はその気持ちを一つにまとめるが、どの線が誰のものだったかは、船が離れればもう分からない。",
-   "見送る人と、船に乗る人。どちらも同じ別れを経験しているのに、その後に見える景色は違う。岸には日常が戻り、船では新しい時間が始まる。",
-   "見送りの習慣を美しく語る一方、移動には費用も予定の調整も伴うことは忘れたくない。別れを支える交通手段が、確かに動いているからできる光景だ。",
-   "紙の線は切れる。それでも「着いたよ」という連絡が届くまで、岸の人の時間は続いている。"
-  ]
- },
- "kyoku": {
-  "artist": "P-MODEL",
-  "title": "2D OR NOT 2D",
-  "text": "「生きるべきか、死ぬべきか」を「二次元か、二次元でないか」へ。シェイクスピアの悲劇を電子音の未来へ飛ばす、平沢進の言葉のひねりが鮮烈です。しかも、単なる駄洒落では終わらない。機械の拍が押し寄せるほど、画面の中と外を隔てる線が妙に頼りなくなる。大真面目な問いを笑える形にしてしまうのが、このバンドの恐ろしいところ。"
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-30",
-   "url": "/2026/10/30/4ce2d9/",
-   "headlines": [
-    "橘丸、修理終え東京へ回航"
-   ]
-  },
-  {
-   "date": "2026-10-29",
-   "url": "/2026/10/29/d20c8f/",
-   "headlines": [
-    "東海汽船が改善計画の進捗を報告"
-   ]
-  },
-  {
-   "date": "2026-10-28",
-   "url": "/2026/10/28/5620a7/",
-   "headlines": [
-    "大賀郷小、150周年特別授業"
-   ]
-  },
-  {
-   "date": "2026-10-27",
-   "url": "/2026/10/27/2b621d/",
-   "headlines": [
-    "橘丸、28日出渠を目指す"
-   ]
-  },
-  {
-   "date": "2026-10-26",
-   "url": "/2026/10/26/08c682/",
-   "headlines": [
-    "ホエールツアー、今季予約開始"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "url": "/2026/10/25/35d678/",
-   "headlines": [
-    "八丈高校、アシタバ料理で銅賞"
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "url": "/2026/10/24/024e63/",
-   "headlines": [
-    "資料館がグッドデザイン賞に"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-30T06:29:52+09:00",
-   "url": "https://note.com/sasaki8joe/n/nb0710c778709",
-   "what": "改選後の臨時議会",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-30",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 改選後の臨時議会</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-29T12:38:14+09:00",
-   "url": "https://x.com/ito_man1223/status/2115649381399490921",
-   "what": "ホテル屋上デッキ移動",
-   "kind": "地域",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-10-29",
-   "pt": 2,
-   "medal": "🥈",
-   "hs": "<span class=\"hs ten2\">地域 ホテル屋上デッキ移動</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-28T19:17:20+09:00",
-   "url": "https://x.com/aomi_asa/status/2115387432032256231",
-   "what": "東海汽船アンケート再掲",
-   "kind": "話題",
-   "duty": false,
-   "when": "3日前",
-   "day": "2026-10-28",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 東海汽船アンケート再掲</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-27T13:54:59+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2114943923915550768",
-   "what": "雨水貯留の補助",
-   "kind": "意見",
-   "duty": false,
-   "when": "4日前",
-   "day": "2026-10-27",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-10-26T21:32:55+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
-   "what": "樫立大演芸会実行委員会",
-   "kind": "地域",
-   "duty": true,
-   "when": "5日前",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
-  }
- ],
- "chrome": "9652066a95ed",
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月31日(日)",
-   "pic": "",
-   "hi": "18",
-   "lo": "12",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月31日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "23",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- }
+ ]
 }

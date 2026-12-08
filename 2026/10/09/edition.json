@@ -61,46 +61,171 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "橘丸など3隻、28日まで停止",
+ "agenda": [
+  {
+   "date": "2026-10-09",
+   "end": null,
+   "text": "寄の郷土料理の催し",
+   "url": "https://x.com/sasaosou/status/2106178855216218308"
+  },
+  {
+   "date": "2026-10-09",
+   "end": null,
+   "text": "ゲストハウス代々木のイベント",
+   "url": "https://x.com/sasaosou/status/2106178855216218308"
+  },
+  {
+   "date": "2026-10-10",
+   "end": "2026-10-12",
+   "text": "島婚in八丈島2026",
+   "url": "https://hachisho.princia.net/news/view/397"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "砂浜に座ってから",
   "body": [
-   "関東運輸局は2日付で、東海汽船の橘丸、セブンアイランド結、セブンアイランド友の3隻に20日間の使用停止を命じた。停止は9日0時から28日まで。東海汽船は代替運航を組み、8日夜発の便から対応を始めている。",
-   "代替には、さるびあ丸、セブンアイランド大漁、伊豆諸島開発のくろしお丸、小笠原海運のおがさわら丸を使う。予約済みの利用者には出発時間や利用便の変更を電話やSMSで順次案内する。",
-   "島では船便の不安定な状態が続き、生活物資の入荷にも影響している。スーパーあさぬまは8日、野菜などが入荷する一方、届いていない商品も多いと案内した。交通事業者への行政処分が、旅客だけでなく島の物流にも直結する状況となっている。"
-  ],
-  "sources": [
-   {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/826444/"
-   },
-   {
-    "label": "関東運輸局「東海汽船への行政処分」",
-    "url": "https://wwwtb.mlit.go.jp/kanto/content/000381529.pdf"
-   },
-   {
-    "label": "海風おねえさん",
-    "url": "https://x.com/umikaze8jo/status/2108087461901656491"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261003-12",
-  "followup": true,
-  "id": "c154c3",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/c154c3.jpg?v=b6ae3c",
-   "og": "/img/kiji/c154c3-og.jpg?v=b6ae3c",
-   "s": "/img/kiji/c154c3-s.jpg?v=b6ae3c",
-   "m": "/img/kiji/c154c3-m.jpg?v=b6ae3c",
-   "caption": "底土港と橘丸",
-   "credit": "",
-   "file": "ac/34536262.jpg"
+   "旅先で海を見ると、どうしても最初は写真を撮りたくなる。波の色、砂の白さ、水平線までの遠さ。画面に収めた途端、景色を手に入れた気がする。けれど[沖縄の白い砂浜](https://note.com/rosy_rat/n/ne8d915e165db)で長く残るのは、撮影のあと、スマートフォンをしまって座った時間だった。",
+   "海の色ばかり見ていたことにも気づいた。目を閉じれば聞こえるのは、観光パンフレットには書かれていない、波が砂を擦る短い音だ。しばらく聞いてから、ようやく背後に人の声があることを思い出した。",
+   "波が寄せるたび、足元の砂が少し動く。潮が引くと小さな溝が残り、次の波がその形を消す。空の青さを見上げるより、足元ばかり見ていた。遠くから見れば同じ一枚の海でも、岸辺では一秒ごとに違うものが起きている。",
+   "潮が引いたところへ、小さな泡がいくつも残っていた。指で触れる前に消えてしまう。海を撮る人の背後で、こんな小さな出来事はいくつも始まっては終わっているのだろう。",
+   "立ち上がると、サンダルの隙間から砂がこぼれた。帰り道でもう一度足を払ったのに、宿の玄関まで小さな粒がついてきた。写真の外にあった海が、そこまで一緒に来ていた。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Chara",
+  "title": "Junior Sweet",
+  "text": "1997年のアルバムと同じ名前を持つ、Charaの歌。甘さの中に、息を吸い込む音や、言葉にならないざらつきが混ざっています。大人になっても、誰かを好きになると、子どものように意地を張ったり黙り込んだりすることがある。洗練された言葉より、思わずこぼれた声の方が正直な夜もあります。甘さは、いつも綺麗な形をしているわけではありません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/0c/49/bd0c49fc-3e57-04fc-dd98-20cd37806f92/jacket_ESCB01835B00Z_550.jpg/300x300bb.jpg",
+   "album": "Junior Sweet",
+   "url": "https://music.apple.com/jp/album/junior-sweet/1528933971?i=1528933980&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-08",
+   "url": "/2026/10/08/ec5453/",
+   "headlines": [
+    "八丈病院の医師給与、減額せず"
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "url": "/2026/10/07/0da79d/",
+   "headlines": [
+    "三原中女子リレー、大会新記録"
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "url": "/2026/10/06/844f61/",
+   "headlines": [
+    "東海汽船、社長交代へ"
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "url": "/2026/10/05/1e47c2/",
+   "headlines": [
+    "防災訓練、地区ごとの給水訓練に"
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "url": "/2026/10/04/6f7de1/",
+   "headlines": [
+    "8人、約14キロ流され救助"
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "url": "/2026/10/03/ebb7da/",
+   "headlines": [
+    "橘丸、9日から20日間使用停止"
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "url": "/2026/10/02/0cc87f/",
+   "headlines": [
+    "災害ごみ、5日から南原へ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月9日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "23",
+   "lo": "18",
+   "rn": "雨 85.9mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月9日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "25",
+   "lo": "20",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "橘丸など3隻、28日まで停止",
+   "body": [
+    "関東運輸局は2日付で、東海汽船の橘丸、セブンアイランド結、セブンアイランド友の3隻に20日間の使用停止を命じた。停止は9日0時から28日まで。東海汽船は代替運航を組み、8日夜発の便から対応を始めている。",
+    "代替には、さるびあ丸、セブンアイランド大漁、伊豆諸島開発のくろしお丸、小笠原海運のおがさわら丸を使う。予約済みの利用者には出発時間や利用便の変更を電話やSMSで順次案内する。",
+    "島では船便の不安定な状態が続き、生活物資の入荷にも影響している。スーパーあさぬまは8日、野菜などが入荷する一方、届いていない商品も多いと案内した。交通事業者への行政処分が、旅客だけでなく島の物流にも直結する状況となっている。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/826444/"
+    },
+    {
+     "label": "関東運輸局「東海汽船への行政処分」",
+     "url": "https://wwwtb.mlit.go.jp/kanto/content/000381529.pdf"
+    },
+    {
+     "label": "海風おねえさん",
+     "url": "https://x.com/umikaze8jo/status/2108087461901656491"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261003-12",
+   "followup": true,
+   "id": "c154c3",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c154c3.jpg?v=b6ae3c",
+    "og": "/img/kiji/c154c3-og.jpg?v=b6ae3c",
+    "s": "/img/kiji/c154c3-s.jpg?v=b6ae3c",
+    "m": "/img/kiji/c154c3-m.jpg?v=b6ae3c",
+    "caption": "底土港と橘丸",
+    "credit": "",
+    "file": "ac/34536262.jpg"
+   }
+  },
   {
    "headline": "さるびあ丸、5日ぶりに入港",
    "body": [
@@ -283,136 +408,5 @@
     "file": "own/fuji-chu-3.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-09",
-   "end": null,
-   "text": "寄の郷土料理の催し",
-   "url": "https://x.com/sasaosou/status/2106178855216218308"
-  },
-  {
-   "date": "2026-10-09",
-   "end": null,
-   "text": "ゲストハウス代々木のイベント",
-   "url": "https://x.com/sasaosou/status/2106178855216218308"
-  },
-  {
-   "date": "2026-10-10",
-   "end": "2026-10-12",
-   "text": "島婚in八丈島2026",
-   "url": "https://hachisho.princia.net/news/view/397"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "砂浜に座ってから",
-  "body": [
-   "旅先で海を見ると、どうしても最初は写真を撮りたくなる。波の色、砂の白さ、水平線までの遠さ。画面に収めた途端、景色を手に入れた気がする。けれど[沖縄の白い砂浜](https://note.com/rosy_rat/n/ne8d915e165db)で長く残るのは、撮影のあと、スマートフォンをしまって座った時間だった。",
-   "海の色ばかり見ていたことにも気づいた。目を閉じれば聞こえるのは、観光パンフレットには書かれていない、波が砂を擦る短い音だ。しばらく聞いてから、ようやく背後に人の声があることを思い出した。",
-   "波が寄せるたび、足元の砂が少し動く。潮が引くと小さな溝が残り、次の波がその形を消す。空の青さを見上げるより、足元ばかり見ていた。遠くから見れば同じ一枚の海でも、岸辺では一秒ごとに違うものが起きている。",
-   "潮が引いたところへ、小さな泡がいくつも残っていた。指で触れる前に消えてしまう。海を撮る人の背後で、こんな小さな出来事はいくつも始まっては終わっているのだろう。",
-   "立ち上がると、サンダルの隙間から砂がこぼれた。帰り道でもう一度足を払ったのに、宿の玄関まで小さな粒がついてきた。写真の外にあった海が、そこまで一緒に来ていた。"
-  ]
- },
- "kyoku": {
-  "artist": "Chara",
-  "title": "Junior Sweet",
-  "text": "1997年のアルバムと同じ名前を持つ、Charaの歌。甘さの中に、息を吸い込む音や、言葉にならないざらつきが混ざっています。大人になっても、誰かを好きになると、子どものように意地を張ったり黙り込んだりすることがある。洗練された言葉より、思わずこぼれた声の方が正直な夜もあります。甘さは、いつも綺麗な形をしているわけではありません。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bd/0c/49/bd0c49fc-3e57-04fc-dd98-20cd37806f92/jacket_ESCB01835B00Z_550.jpg/300x300bb.jpg",
-   "album": "Junior Sweet",
-   "url": "https://music.apple.com/jp/album/junior-sweet/1528933971?i=1528933980&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-08",
-   "url": "/2026/10/08/ec5453/",
-   "headlines": [
-    "八丈病院の医師給与、減額せず"
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "url": "/2026/10/07/0da79d/",
-   "headlines": [
-    "三原中女子リレー、大会新記録"
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "url": "/2026/10/06/844f61/",
-   "headlines": [
-    "東海汽船、社長交代へ"
-   ]
-  },
-  {
-   "date": "2026-10-05",
-   "url": "/2026/10/05/1e47c2/",
-   "headlines": [
-    "防災訓練、地区ごとの給水訓練に"
-   ]
-  },
-  {
-   "date": "2026-10-04",
-   "url": "/2026/10/04/6f7de1/",
-   "headlines": [
-    "8人、約14キロ流され救助"
-   ]
-  },
-  {
-   "date": "2026-10-03",
-   "url": "/2026/10/03/ebb7da/",
-   "headlines": [
-    "橘丸、9日から20日間使用停止"
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "url": "/2026/10/02/0cc87f/",
-   "headlines": [
-    "災害ごみ、5日から南原へ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月9日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "23",
-   "lo": "18",
-   "rn": "雨 85.9mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月9日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "25",
-   "lo": "20",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

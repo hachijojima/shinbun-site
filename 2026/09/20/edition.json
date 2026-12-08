@@ -53,43 +53,176 @@
   "url": "https://x.com/ANA_flight_info/status/2101231068070506559",
   "at": "2026-09-19T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "台風25号、明るいうちに避難を",
-  "body": [
-   "八丈町は、土砂災害警戒区域に住む人に、明るいうちに避難するよう呼びかけている。台風25号は強い勢力で八丈島へ接近する予報で、接近前から雨が続く見込み。",
-   "町は、家の周りの飛散物を片付け、防災無線戸別受信機の電池や雨戸を確認し、水を汲み置きするなど、早めの備えを求めている。停電に備えた懐中電灯や携帯ラジオの用意、浸水のおそれがある場所での家財の移動も案内している。",
-   "東京都は八丈島へ情報連絡要員を派遣し、現地の情報収集を進めている。町は、暗くなってからや風雨が強まってからの移動を避け、安全を確保できるうちに判断するよう求めている。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2101131709878333872"
-   },
-   {
-    "label": "東京都防災",
-    "url": "https://x.com/tokyo_bousai/status/2101202372806549522"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "ec0e03",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/ec0e03.jpg?v=82de26",
-   "og": "/img/kiji/ec0e03-og.jpg?v=82de26",
-   "s": "/img/kiji/ec0e03-s.jpg?v=82de26",
-   "m": "/img/kiji/ec0e03-m.jpg?v=82de26",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-4.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-20",
+   "end": null,
+   "text": "空の日イベント(八丈島空港)中止",
+   "url": "https://hachijoapo.net/archives/4016"
+  },
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-23",
+   "end": "2026-12-21",
+   "text": "しまぽ通貨 第2・3期の販売",
+   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
+  },
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会(フェルデンクライス)",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "コーヒーハウスLLの朝ヨガ会",
+   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Bauhaus",
+  "title": "Dark Entries",
+  "text": "バウハウスの「Dark Entries」では、ポストパンクの硬いビートの上を、ピーター・マーフィーの声が芝居のように身をくねらせる。暗さをひとつの色に塗りつぶさず、ギターはざらつき、リズムは急に鋭くなる。怖さと滑稽さが並んでしまうところにも、このバンドの魅力があります。陰鬱な雰囲気を作るためだけの曲ではない。闇の中にも、舞台を駆け回る身体がある。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/300x300bb.jpg",
+   "album": "In the Flat Field",
+   "url": "https://music.apple.com/us/album/dark-entries/1025316248?i=1025316253&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  },
+  {
+   "date": "2026-09-14",
+   "url": "/2026/09/14/c99dbc/",
+   "headlines": [
+    "町議選は10月18日投票"
+   ]
+  },
+  {
+   "date": "2026-09-13",
+   "url": "/2026/09/13/6bbc53/",
+   "headlines": [
+    "末吉の移動販売 土曜にも営業"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月20日(月)",
+   "pic": "",
+   "hi": "27",
+   "lo": "22",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月20日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "23",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風25号、明るいうちに避難を",
+   "body": [
+    "八丈町は、土砂災害警戒区域に住む人に、明るいうちに避難するよう呼びかけている。台風25号は強い勢力で八丈島へ接近する予報で、接近前から雨が続く見込み。",
+    "町は、家の周りの飛散物を片付け、防災無線戸別受信機の電池や雨戸を確認し、水を汲み置きするなど、早めの備えを求めている。停電に備えた懐中電灯や携帯ラジオの用意、浸水のおそれがある場所での家財の移動も案内している。",
+    "東京都は八丈島へ情報連絡要員を派遣し、現地の情報収集を進めている。町は、暗くなってからや風雨が強まってからの移動を避け、安全を確保できるうちに判断するよう求めている。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2101131709878333872"
+    },
+    {
+     "label": "東京都防災",
+     "url": "https://x.com/tokyo_bousai/status/2101202372806549522"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "ec0e03",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ec0e03.jpg?v=82de26",
+    "og": "/img/kiji/ec0e03-og.jpg?v=82de26",
+    "s": "/img/kiji/ec0e03-s.jpg?v=82de26",
+    "m": "/img/kiji/ec0e03-m.jpg?v=82de26",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-4.jpg"
+   }
+  },
   {
    "headline": "ANA八丈便、20・21日欠航",
    "body": [
@@ -226,175 +359,5 @@
     "file": "ac/4920724.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-20",
-   "end": null,
-   "text": "空の日イベント(八丈島空港)中止",
-   "url": "https://hachijoapo.net/archives/4016"
-  },
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-23",
-   "end": "2026-12-21",
-   "text": "しまぽ通貨 第2・3期の販売",
-   "url": "https://x.com/Go_Hachijo_JP/status/2095385338256703770"
-  },
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会(フェルデンクライス)",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "コーヒーハウスLLの朝ヨガ会",
-   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Bauhaus",
-  "title": "Dark Entries",
-  "text": "バウハウスの「Dark Entries」では、ポストパンクの硬いビートの上を、ピーター・マーフィーの声が芝居のように身をくねらせる。暗さをひとつの色に塗りつぶさず、ギターはざらつき、リズムは急に鋭くなる。怖さと滑稽さが並んでしまうところにも、このバンドの魅力があります。陰鬱な雰囲気を作るためだけの曲ではない。闇の中にも、舞台を駆け回る身体がある。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/52/31/1b/52311bf9-0be0-564c-d532-790f12c259da/652637001389.png/300x300bb.jpg",
-   "album": "In the Flat Field",
-   "url": "https://music.apple.com/us/album/dark-entries/1025316248?i=1025316253&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-09-14",
-   "headline": "町議選は10月18日投票",
-   "url": "/2026/09/14/"
-  },
-  {
-   "date": "2026-09-15",
-   "headline": "NHK、あしたば工場の1年を取材",
-   "url": "/2026/09/15/"
-  },
-  {
-   "date": "2026-09-16",
-   "headline": "八丈富士 牧場先は通行止め続く",
-   "url": "/2026/09/16/"
-  },
-  {
-   "date": "2026-09-17",
-   "headline": "防災無線の確認呼びかけ",
-   "url": "/2026/09/17/"
-  },
-  {
-   "date": "2026-09-18",
-   "headline": "台風25号 八丈島方向へ",
-   "url": "/2026/09/18/"
-  },
-  {
-   "date": "2026-09-19",
-   "headline": "ANA八丈島便 20日は全便欠航",
-   "url": "/2026/09/19/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  },
-  {
-   "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
-   "headlines": [
-    "町議選は10月18日投票"
-   ]
-  },
-  {
-   "date": "2026-09-13",
-   "url": "/2026/09/13/6bbc53/",
-   "headlines": [
-    "末吉の移動販売 土曜にも営業"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月20日(月)",
-   "pic": "",
-   "hi": "27",
-   "lo": "22",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月20日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "23",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

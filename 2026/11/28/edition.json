@@ -206,90 +206,308 @@
   "url": "https://x.com/ANA_flight_info/status/2126234572111442101",
   "at": "2026-11-27T17:40:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "西見の教職員住宅 11億円で新築へ",
-  "body": [
-   "東京都は、大賀郷西見に教職員住宅を新築する工事について、三根の間仁田建設と税込み11億円で請負契約を結ぶ議案を、12月1日に開会する都議会第4回定例会に出した。都は2023年にも同じ土地で同じ床面積の住宅の新築を届け出ていた。当時の着工予定は2024年9月下旬だった。",
-   "議案は知事が提出した第220号議案で、議決はまだ出ていない。財務局が8月7日に出した一般競争入札の公告によると、建物は鉄筋コンクリート造の地上3階・塔屋1階建てで、延べ床面積は1703.05平方メートルある。外構などの工事も含み、工期は契約確定の翌日から2029年2月28日までとしている。10月8日の開札で間仁田建設が落札した。予定価格は税込み11億5272万円で、落札額はその約95.4%にあたる。都議会の予定表では、12月10、11、14日に常任委員会で審査し、12月16日の最終本会議で採決する。",
-   "計画自体は数年前からあった。都市整備局が公表している中高層建築物の標識設置届の一覧に「東京都教職員八丈（西見）住宅（仮称）（6）新築工事」が載っている。それによると、2023年8月12日に工事予定地へ標識が立てられ、同月17日に届け出が受理された。所在地の地番は今回と重なり、延べ床面積も1703.05平方メートルで同じだった。高さは11.45メートル、着工予定は2024年9月下旬とされていた。2025年10月の台風22号・23号より前からあった計画で、着工は当初の予定より2年以上遅れることになる。",
-   "島の教職員住宅は古いものが多い。教育庁八丈出張所の2024年度の管内概要によると、同年4月1日時点で同出張所が管理する八丈町内の教職員住宅は9か所148戸あった。最も古い大賀郷第二住宅は1978年の建築で、1996年度に大規模改修した。最も新しいのは1998年4月建築の樫立第二住宅だった。八丈支庁の2026年度事業説明資料には、同出張所の取り組みとして台風被害の復旧や計画的な改修の調整が挙がっている。",
-   "入札情報を集めている民間サイトによると、この入札に参加したのは間仁田建設の1者だけだった。同社は5月28日に教育庁が行った大賀郷第三住宅の外壁などの改修工事の入札でも落札している。"
-  ],
-  "added": [
-   {
-    "fact": "建物は鉄筋コンクリート造・地上3階塔屋1階建て、延べ床面積1,703.05平方メートル。外構工事を含む。工期は契約確定の翌日から2029年2月28日まで",
-    "url": "https://www2.njss.info/offers/view/33802173"
-   },
-   {
-    "fact": "入札参加者は間仁田建設の1者のみ。入札額は税抜10億円（税込11億円）",
-    "url": "https://bid.const-ai.com/tokyo/?id=228&p=project"
-   },
-   {
-    "fact": "2025年11月7日の知事会見で、TBSの記者が次の点を指摘した。末吉第二住宅は2019年に土砂災害特別警戒区域に指定され、出張所は2022年・2023年に大規模改修を要求していた。教育庁福利厚生部は、新住宅の建設がコロナ禍と入札不調で遅れ、来年度の着工を目指していると説明していた。知事は、新築を進めてきたが不調が続き遅れていると認めた",
-    "url": "https://www.metro.tokyo.lg.jp/governor/kishakaiken/2025/11/07"
-   },
-   {
-    "fact": "間仁田建設は2026年5月28日、教育庁が発注した東京都教職員八丈（大賀郷第三）住宅（8）外壁その他改修工事を税込1億5,510万円で落札した",
-    "url": "https://www.nikoukei.co.jp/bid_result/detail/013638050"
-   }
-  ],
-  "figure": {
-   "type": "place",
-   "name": "八丈町大賀郷（西見）"
+ "agenda": [
+  {
+   "date": "2026-11-28",
+   "end": null,
+   "text": "食育セミナー（包丁研ぎ・地産地消）",
+   "url": "https://x.com/hachijomachi/status/2117134618420023736"
   },
-  "sources": [
-   {
-    "label": "東京都議会",
-    "url": "https://www.gikai.metro.tokyo.lg.jp/bill/reg2026-4.html"
-   },
-   {
-    "label": "東京都議会 第4回定例会予定表",
-    "url": "https://www.gikai.metro.tokyo.lg.jp/schedule/plenary-session.html"
-   },
-   {
-    "label": "入札公告（財務局経理部契約第一課、契約番号08-00295）を掲載したNJSS",
-    "url": "https://www2.njss.info/offers/view/33802173"
-   },
-   {
-    "label": "東京都入札結果の集計",
-    "url": "https://bid.const-ai.com/tokyo/?id=228&p=project"
-   },
-   {
-    "label": "東京都都市整備局 中高層建築物の標識設置届一覧",
-    "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_kenchiku_hunsou_hun_13"
-   },
-   {
-    "label": "東京都教育庁八丈出張所 令和6年度管内概要",
-    "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/overview_2024"
-   },
-   {
-    "label": "東京都八丈支庁 令和8年度東京都事業説明資料",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/hachijosetsumeikai2026"
-   },
-   {
-    "label": "日刊建設工業経済新聞 入札結果",
-    "url": "https://www.nikoukei.co.jp/bid_result/detail/013638050"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20261128-409",
-  "edited": "2026-12-01T10:20:38+09:00",
-  "id": "d165a4",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/d165a4.jpg?v=b3d5ee",
-   "og": "/img/kiji/d165a4-og.jpg?v=b3d5ee",
-   "s": "/img/kiji/d165a4-s.jpg?v=b3d5ee",
-   "m": "/img/kiji/d165a4-m.jpg?v=b3d5ee",
-   "caption": "八重根港から見る夕焼け空(横)",
-   "credit": "",
-   "file": "ac/31251764.jpg"
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "中井貴惠さんの読み聞かせの会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
+  },
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "大型絵本と朗読の公演（入場無料）",
+   "url": "https://x.com/funarin8jo/status/2117595434747400488"
+  },
+  {
+   "date": "2026-11-29",
+   "end": "2026-11-30",
+   "text": "こころの健康づくり講演会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "小学校の行事（三原・大賀郷）",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
+  },
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈おさかな朝市（漁協女性部）",
+   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
+  },
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈ハンドメイドマルシェ",
+   "url": "https://x.com/8johandmade/status/2121903486787096957"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "届かない注文書",
+  "body": [
+   "やりたい仕事の条件を書き出す。収入、場所、働く時間、始める時期。書いたときは、あとは機会が来るのを待つだけに思える。二か月たっても連絡がなければ、紙に書いた条件が急に遠いものに見えてくる。",
+   "願いを[宇宙への発注](https://note.com/uchu0216/n/ne5864af92abb)と呼ぶ発想がある。ある人は、待つうちに頭の中へ「まだ」という一語が浮かんだという。その感覚で焦りが和らぐことはあっても、どこかに注文が受理された証拠があるわけではない。仕事を探しているなら、募集の時期、必要な経験、紹介してくれる人を調べ直せる。条件を紙に書いたこと自体は無駄にならない。書いてあるからこそ、「譲れないもの」と「今は変えられるもの」が見分けられる。",
+   "返事のない注文書を眺め続けるより、一つ条件を確かめに出かける。希望は待つ理由にもなるが、動く方向を示すためにも使える。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Rage Against the Machine",
+  "title": "Killing In the Name",
+  "text": "強烈なギターリフとザック・デ・ラ・ロッチャの叫びが、権力への怒りを押し出します。レイジ・アゲインスト・ザ・マシーンの「Killing in the Name」は、反復する言葉が集団の声へ変わっていく曲。繰り返さないと届かない現実がある。耳をふさぎたくなるほど激しい音なのに、むしろ聞こえてくるのは、黙らされてきた人たちの声です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/7b/17/3b7b1762-04bc-a9e9-4f5c-93946b13b727/886448670452.jpg/300x300bb.jpg",
+   "album": "Democratic National Convention 2000 (Live) - EP",
+   "url": "https://music.apple.com/us/album/killing-in-the-name-live-at-2000-democratic-national/1773340098?i=1773340317&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-11-27",
+   "url": "/2026/11/27/f45518/",
+   "headlines": [
+    "フリージアまつり 3月20日から"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "url": "/2026/11/26/eab8f3/",
+   "headlines": [
+    "デマンドタクシー 夜は600円に"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "url": "/2026/11/25/91285f/",
+   "headlines": [
+    "実質公債費比率11.6%に上昇"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "url": "/2026/11/24/3b198b/",
+   "headlines": [
+    "樫立でお神輿、夜は大演芸会"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "url": "/2026/11/23/df41de/",
+   "headlines": [
+    "愛らんどシャトル、収支改善協議"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "url": "/2026/11/22/d5c1ac/",
+   "headlines": [
+    "旧末吉小、防災拠点化を提言"
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "url": "/2026/11/21/26817f/",
+   "headlines": [
+    "大賀郷小、縦割り班で校内かくれんぼ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-23T19:07:37+09:00",
+   "url": "https://x.com/norikoba1014/status/2124807070616781308",
+   "what": "遊びのワークショップ",
+   "kind": "話題",
+   "duty": false,
+   "when": "5日前",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥈",
+   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-22T08:33:24+09:00",
+   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
+   "what": "宇喜多秀家公巡り",
+   "kind": "話題",
+   "duty": false,
+   "when": "6日前",
+   "day": "2026-11-22",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-17T12:39:58+09:00",
+   "url": "https://x.com/ito_man1223/status/2122535191038329073",
+   "what": "週刊活動報告",
+   "kind": "活動",
+   "duty": true,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-11-17T21:55:48+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
+   "what": "U-JAPAN思い出",
+   "kind": "話題",
+   "duty": false,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月28日(日)",
+   "pic": "",
+   "hi": "15",
+   "lo": "12",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月28日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "22",
+   "lo": "19",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "西見の教職員住宅 11億円で新築へ",
+   "body": [
+    "東京都は、大賀郷西見に教職員住宅を新築する工事について、三根の間仁田建設と税込み11億円で請負契約を結ぶ議案を、12月1日に開会する都議会第4回定例会に出した。都は2023年にも同じ土地で同じ床面積の住宅の新築を届け出ていた。当時の着工予定は2024年9月下旬だった。",
+    "議案は知事が提出した第220号議案で、議決はまだ出ていない。財務局が8月7日に出した一般競争入札の公告によると、建物は鉄筋コンクリート造の地上3階・塔屋1階建てで、延べ床面積は1703.05平方メートルある。外構などの工事も含み、工期は契約確定の翌日から2029年2月28日までとしている。10月8日の開札で間仁田建設が落札した。予定価格は税込み11億5272万円で、落札額はその約95.4%にあたる。都議会の予定表では、12月10、11、14日に常任委員会で審査し、12月16日の最終本会議で採決する。",
+    "計画自体は数年前からあった。都市整備局が公表している中高層建築物の標識設置届の一覧に「東京都教職員八丈（西見）住宅（仮称）（6）新築工事」が載っている。それによると、2023年8月12日に工事予定地へ標識が立てられ、同月17日に届け出が受理された。所在地の地番は今回と重なり、延べ床面積も1703.05平方メートルで同じだった。高さは11.45メートル、着工予定は2024年9月下旬とされていた。2025年10月の台風22号・23号より前からあった計画で、着工は当初の予定より2年以上遅れることになる。",
+    "島の教職員住宅は古いものが多い。教育庁八丈出張所の2024年度の管内概要によると、同年4月1日時点で同出張所が管理する八丈町内の教職員住宅は9か所148戸あった。最も古い大賀郷第二住宅は1978年の建築で、1996年度に大規模改修した。最も新しいのは1998年4月建築の樫立第二住宅だった。八丈支庁の2026年度事業説明資料には、同出張所の取り組みとして台風被害の復旧や計画的な改修の調整が挙がっている。",
+    "入札情報を集めている民間サイトによると、この入札に参加したのは間仁田建設の1者だけだった。同社は5月28日に教育庁が行った大賀郷第三住宅の外壁などの改修工事の入札でも落札している。"
+   ],
+   "added": [
+    {
+     "fact": "建物は鉄筋コンクリート造・地上3階塔屋1階建て、延べ床面積1,703.05平方メートル。外構工事を含む。工期は契約確定の翌日から2029年2月28日まで",
+     "url": "https://www2.njss.info/offers/view/33802173"
+    },
+    {
+     "fact": "入札参加者は間仁田建設の1者のみ。入札額は税抜10億円（税込11億円）",
+     "url": "https://bid.const-ai.com/tokyo/?id=228&p=project"
+    },
+    {
+     "fact": "2025年11月7日の知事会見で、TBSの記者が次の点を指摘した。末吉第二住宅は2019年に土砂災害特別警戒区域に指定され、出張所は2022年・2023年に大規模改修を要求していた。教育庁福利厚生部は、新住宅の建設がコロナ禍と入札不調で遅れ、来年度の着工を目指していると説明していた。知事は、新築を進めてきたが不調が続き遅れていると認めた",
+     "url": "https://www.metro.tokyo.lg.jp/governor/kishakaiken/2025/11/07"
+    },
+    {
+     "fact": "間仁田建設は2026年5月28日、教育庁が発注した東京都教職員八丈（大賀郷第三）住宅（8）外壁その他改修工事を税込1億5,510万円で落札した",
+     "url": "https://www.nikoukei.co.jp/bid_result/detail/013638050"
+    }
+   ],
+   "figure": {
+    "type": "place",
+    "name": "八丈町大賀郷（西見）"
+   },
+   "sources": [
+    {
+     "label": "東京都議会",
+     "url": "https://www.gikai.metro.tokyo.lg.jp/bill/reg2026-4.html"
+    },
+    {
+     "label": "東京都議会 第4回定例会予定表",
+     "url": "https://www.gikai.metro.tokyo.lg.jp/schedule/plenary-session.html"
+    },
+    {
+     "label": "入札公告（財務局経理部契約第一課、契約番号08-00295）を掲載したNJSS",
+     "url": "https://www2.njss.info/offers/view/33802173"
+    },
+    {
+     "label": "東京都入札結果の集計",
+     "url": "https://bid.const-ai.com/tokyo/?id=228&p=project"
+    },
+    {
+     "label": "東京都都市整備局 中高層建築物の標識設置届一覧",
+     "url": "https://www.toshiseibi.metro.tokyo.lg.jp/documents/d/toshiseibi/pdf_kenchiku_hunsou_hun_13"
+    },
+    {
+     "label": "東京都教育庁八丈出張所 令和6年度管内概要",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/overview_2024"
+    },
+    {
+     "label": "東京都八丈支庁 令和8年度東京都事業説明資料",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/hachijosetsumeikai2026"
+    },
+    {
+     "label": "日刊建設工業経済新聞 入札結果",
+     "url": "https://www.nikoukei.co.jp/bid_result/detail/013638050"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261128-409",
+   "edited": "2026-12-01T10:20:38+09:00",
+   "id": "d165a4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d165a4.jpg?v=b3d5ee",
+    "og": "/img/kiji/d165a4-og.jpg?v=b3d5ee",
+    "s": "/img/kiji/d165a4-s.jpg?v=b3d5ee",
+    "m": "/img/kiji/d165a4-m.jpg?v=b3d5ee",
+    "caption": "八重根港から見る夕焼け空(横)",
+    "credit": "",
+    "file": "ac/31251764.jpg"
+   }
+  },
   {
    "headline": "富士中生、エクアドル公使と交流",
    "body": [
@@ -611,229 +829,5 @@
     "file": "commons/Komazawa_Stadium1.JPG"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-28",
-   "end": null,
-   "text": "食育セミナー（包丁研ぎ・地産地消）",
-   "url": "https://x.com/hachijomachi/status/2117134618420023736"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "中井貴惠さんの読み聞かせの会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "大型絵本と朗読の公演（入場無料）",
-   "url": "https://x.com/funarin8jo/status/2117595434747400488"
-  },
-  {
-   "date": "2026-11-29",
-   "end": "2026-11-30",
-   "text": "こころの健康づくり講演会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "小学校の行事（三原・大賀郷）",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
-  },
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈おさかな朝市（漁協女性部）",
-   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
-  },
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈ハンドメイドマルシェ",
-   "url": "https://x.com/8johandmade/status/2121903486787096957"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "届かない注文書",
-  "body": [
-   "やりたい仕事の条件を書き出す。収入、場所、働く時間、始める時期。書いたときは、あとは機会が来るのを待つだけに思える。二か月たっても連絡がなければ、紙に書いた条件が急に遠いものに見えてくる。",
-   "願いを[宇宙への発注](https://note.com/uchu0216/n/ne5864af92abb)と呼ぶ発想がある。ある人は、待つうちに頭の中へ「まだ」という一語が浮かんだという。その感覚で焦りが和らぐことはあっても、どこかに注文が受理された証拠があるわけではない。仕事を探しているなら、募集の時期、必要な経験、紹介してくれる人を調べ直せる。条件を紙に書いたこと自体は無駄にならない。書いてあるからこそ、「譲れないもの」と「今は変えられるもの」が見分けられる。",
-   "返事のない注文書を眺め続けるより、一つ条件を確かめに出かける。希望は待つ理由にもなるが、動く方向を示すためにも使える。"
-  ]
- },
- "kyoku": {
-  "artist": "Rage Against the Machine",
-  "title": "Killing In the Name",
-  "text": "強烈なギターリフとザック・デ・ラ・ロッチャの叫びが、権力への怒りを押し出します。レイジ・アゲインスト・ザ・マシーンの「Killing in the Name」は、反復する言葉が集団の声へ変わっていく曲。繰り返さないと届かない現実がある。耳をふさぎたくなるほど激しい音なのに、むしろ聞こえてくるのは、黙らされてきた人たちの声です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3b/7b/17/3b7b1762-04bc-a9e9-4f5c-93946b13b727/886448670452.jpg/300x300bb.jpg",
-   "album": "Democratic National Convention 2000 (Live) - EP",
-   "url": "https://music.apple.com/us/album/killing-in-the-name-live-at-2000-democratic-national/1773340098?i=1773340317&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-27",
-   "url": "/2026/11/27/f45518/",
-   "headlines": [
-    "フリージアまつり 3月20日から"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "url": "/2026/11/26/eab8f3/",
-   "headlines": [
-    "デマンドタクシー 夜は600円に"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "url": "/2026/11/25/91285f/",
-   "headlines": [
-    "実質公債費比率11.6%に上昇"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "url": "/2026/11/24/3b198b/",
-   "headlines": [
-    "樫立でお神輿、夜は大演芸会"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "url": "/2026/11/23/df41de/",
-   "headlines": [
-    "愛らんどシャトル、収支改善協議"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "url": "/2026/11/22/d5c1ac/",
-   "headlines": [
-    "旧末吉小、防災拠点化を提言"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "url": "/2026/11/21/26817f/",
-   "headlines": [
-    "八丈島、都内2会場へ出展"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-26T21:09:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2125924816679002479",
-   "what": "ゲートキーパーの会講演",
-   "kind": "地域",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-11-26",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-23T19:07:37+09:00",
-   "url": "https://x.com/norikoba1014/status/2124807070616781308",
-   "what": "遊びのワークショップ",
-   "kind": "話題",
-   "duty": false,
-   "when": "5日前",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-22T08:33:24+09:00",
-   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
-   "what": "宇喜多秀家公巡り",
-   "kind": "話題",
-   "duty": false,
-   "when": "6日前",
-   "day": "2026-11-22",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-17T12:39:58+09:00",
-   "url": "https://x.com/ito_man1223/status/2122535191038329073",
-   "what": "週刊活動報告",
-   "kind": "活動",
-   "duty": true,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-11-17T21:55:48+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
-   "what": "U-JAPAN思い出",
-   "kind": "話題",
-   "duty": false,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月28日(日)",
-   "pic": "",
-   "hi": "15",
-   "lo": "12",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月28日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "22",
-   "lo": "19",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

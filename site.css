@@ -306,7 +306,7 @@ details>summary{cursor:pointer;font-size:var(--fs-ui);font-weight:700}
 
 /* 記事:紙面の組み。写真 3:2、説明の字は出さない */
 /* 記事の縦の間は見た目の塊で決める:塊(見出しの塊 .hd=ラベル・見出し・日時/写真/本文/出典の畳み)と塊の間は --sh、見出しの塊の中は --sp-xs。
-   記事のページ・紙面の一面・下の記事のどれもこれ1つ */
+   記事のページ・紙面の先頭の記事・下の記事のどれもこれ1つ */
 .kiji,#paper .top{display:flex;flex-direction:column;gap:var(--sh);min-width:0}
 .hd{display:flex;flex-direction:column;gap:var(--sp-xs);align-items:flex-start}
 .kiji h2{font-weight:700;font-feature-settings:"palt";letter-spacing:.01em}
@@ -349,7 +349,6 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 @media (min-width:1000px){
   .ichimen{display:grid;grid-template-columns:var(--cols-ichi);gap:var(--gut);align-items:start}
   .yon{display:grid;grid-template-columns:1fr 1fr;gap:var(--sp-l)}
-  .ronten-g{grid-template-columns:repeat(4,1fr)}
 }
 @media (max-width:999px){
   .ichimen-main,#paper .rail,.yon{display:contents}
@@ -357,8 +356,8 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
   .yon .kiji{display:grid;grid-template-columns:minmax(0,1fr) 120px;gap:var(--sp-m);border-top:var(--line);padding-top:var(--sh);margin-top:calc(var(--sh) - var(--sp-l))}
   .yon .kiji .kp{grid-column:2;grid-row:1;align-self:start}
   .yon .kiji .hd{grid-column:1;grid-row:1}
-  .yon .kiji .ld,.yon .kiji .honbun{grid-column:1/-1}
-  #week{order:2}#giin{order:3}#paper .side{order:4}#paper .short{order:5}#tayori,#ronten{order:6}
+  .yon .kiji .ld{grid-column:1/-1}
+  #week{order:2}#giin{order:3}#paper .yon .kiji{order:4}#tayori{order:6}
   #paper .rail>.tv{order:7;border-top:var(--line);padding-top:var(--sh);margin-top:calc(var(--sh) - var(--sp-l))}#kyoku{order:8}#shima{order:9}
 }
 /* 今週の一面:1日1行 */
@@ -425,10 +424,6 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 #kyoku .kiku{display:flex;flex-wrap:wrap;gap:var(--sp-xs) var(--edge);font-size:var(--fs-m);font-weight:700}
 #kyoku .kiku a{text-decoration:underline;text-underline-offset:.2em}
 /* 論点 */
-.ronten-t{font-size:var(--fs-s);font-weight:700;line-height:var(--lh-t)}
-.ronten-g{display:grid;gap:var(--sp-s) var(--sp-l)}
-.ronten-g h4{font-weight:700}   /* 見出しとその中身の間に線を引かない(同じものの一部) */
-.ronten-g li{padding:var(--sp-s) 0;border-bottom:var(--line);line-height:var(--lh-b)}
 /* 号の送り・休刊 */
 .gou{margin-top:var(--sh)}   /* 号の送りは段の外(.wrap の中)にある */
 .gou-note{font-size:var(--fs-m);color:var(--ink-3)}

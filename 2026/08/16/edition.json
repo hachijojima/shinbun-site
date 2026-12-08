@@ -61,83 +61,204 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "転入者の33.7%が4年で島外へ",
-  "body": [
-   "八丈町議会の会議録によると、島への転入者は10年の平均で年382人で、そのうち33.7%が4年のうちに島を離れている。2025年6月10日の第二回定例会で、奥山幸子議員の一般質問に企画財政課長が答えた。町長は移住者用住宅を整えたいと答え、町は令和8年度当初予算に住宅の改修費を計上した。",
-   "転入者には、仕事の異動で島に来る人も含まれる。町議会の議会だより（2025年8月発行）によると、課長は令和2年に転入した人のうち、4年後も島に住む人の割合（定住率）が66.3%だと答えた。町の人口は2024年1月1日で6,795人。奥山議員は、空き家バンクに登録がなく、町営住宅には所得制限があると指摘した。所得が変わると使用料が跳ね上がる例もあるとして、定住を促す住宅を町が用意するよう求めた。",
-   "同じ答弁で、町の定住支援金の採用は令和3年から順に7件、29件、35件、31件だった。定住支援金は、都内の条件不利地域以外から移住して島で働く人に出す。就業の場合、単身は60万円、2人以上の世帯は100万円。町の移住情報サイト「八丈物語」の閲覧は、目標を年1万件とし、令和4年から毎年1万件ほどある。",
-   "住宅について、町長は、中道住宅を改修するか新築するかも含め、財源次第で移住者用住宅の整備を進めたいと述べた。いつ、どこに、どんな形で建てるかはこれから考える。補助の仕組みは居住年数が3年に限られ、課題があるとも話した。",
-   "2025年9月の第三回定例会では、沖山昇議員が町所有の戸建て住宅の活用を問うた。企画財政課長は、職員住宅だった三根の富士見地区の空き家2軒に浄化槽の設置などをし、移住者住宅として貸し出す考えを示した。空き家の活用策を10月までにまとめ、当初予算への計上を目指すと答えた。",
-   "令和8年度当初予算には、移住者用住宅の改修設計委託料1,500万円と改修工事費4,000万円が載った。議会だより（2026年5月発行）によると、町所有の空き家を改修し、家族で移住する世帯向けの賃貸住宅にする。離島留学を、親子で移り住むファミリー留学に切り替えるための支援策の一つである。定住支援金にも今年度から、18歳未満の子ども1人につき100万円の加算ができた。"
-  ],
-  "added": [
-   {
-    "fact": "議会だより第215号:転入者は仕事の異動を含む。令和2年の転入者の定住率（転入後4年経過後）は66.3%。定住支援金の採用は令和3年から7、29、35、31件。八丈物語の閲覧数は目標1万件で令和4年から毎年1万件ほど。町長は、いつどこにどのような様式で建てるかは今後考える、補助の仕組みは居住年数が3年と限られ課題があると答弁。議員は空き家バンクがゼロ、町営住宅は所得制限があり利用料が跳ね上がる例があると指摘",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094050/r070825.pdf"
-   },
-   {
-    "fact": "2025年9月の第三回定例会で沖山昇議員が町所有の戸建て住宅の活用を質問。企画財政課長は、以前職員住宅だった富士見地区の空き家2軒に浄化槽設置などの整備をして移住者住宅として貸し出すことを考えており、空き家政策を10月までに整えて当初予算に計上したいと答えた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094052/r071125.pdf"
-   },
-   {
-    "fact": "令和8年度八丈町一般会計当初予算書（議案第12号）に移住者用住宅改修設計委託料15,000千円、移住者用住宅改修工事40,000千円を計上",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
-   },
-   {
-    "fact": "議会だより（2026年5月25日発行）:離島留学制度からファミリー留学への転換に関する支援策として、町所有の空き家を改修し家族で移住する世帯向けの賃貸住宅にする",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/05170246/r080525.pdf"
-   },
-   {
-    "fact": "八丈町定住支援金:都内条件不利地域以外から移住し就業またはテレワークをする人が対象。就業は単身60万円、2人以上の世帯100万円。令和8年度から18歳未満の世帯員1人につき100万円を加算",
-    "url": "https://www.town.hachijo.tokyo.jp/iju/iju-guide/teijuu-shienkin/"
-   },
-   {
-    "fact": "八丈町の人口は令和6年1月1日時点で6,795人（住民基本台帳）",
-    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
-   },
-   {
-    "fact": "富士見地区公会堂は三根にある",
-    "url": "https://www.town.hachijo.tokyo.jp/"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町議会の会議録",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161653/20250610.pdf#page=44"
-   },
-   {
-    "label": "八丈町議会 議会だより",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094050/r070825.pdf"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
-   },
-   {
-    "label": "東京都保健医療局",
-    "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260816-59",
-  "id": "7a5ef9",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/7a5ef9.jpg?v=4a1f64",
-   "og": "/img/kiji/7a5ef9-og.jpg?v=4a1f64",
-   "s": "/img/kiji/7a5ef9-s.jpg?v=4a1f64",
-   "m": "/img/kiji/7a5ef9-m.jpg?v=4a1f64",
-   "caption": "八丈町営住宅",
-   "credit": "",
-   "file": "own/chouei-jutaku-3.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-19",
+   "end": null,
+   "text": "第54回八丈島夏まつり商品引換券の期限",
+   "url": "https://x.com/hachisho8/status/2085510976636588316"
+  },
+  {
+   "date": "2026-08-21",
+   "end": null,
+   "text": "末吉応援ミニコンサート(末吉)",
+   "url": "https://x.com/8jobunka/status/2088060046538416621"
+  },
+  {
+   "date": "2026-08-22",
+   "end": null,
+   "text": "八丈島みんなで海あそび2026",
+   "url": "https://x.com/madoca_Okuyama/status/2077725986909765957"
+  },
+  {
+   "date": "2026-08-23",
+   "end": null,
+   "text": "八丈ウィンズフェス2026",
+   "url": "https://8jobunka.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E5%8D%94%E4%BC%9A%E4%B8%BB%E5%82%AC-%E5%85%AB%E4%B8%88%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BA%E3%83%95%E3%82%A7%E3%82%B92026%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "唾奇",
+  "title": "道 -TAO-",
+  "text": "唾奇の「道 -TAO-」には、前へ出ることだけを誇らないラップの身軽さがある。言葉を詰め込みすぎず、余った拍をそのまま残す。目的地を説く声より、歩いてきた道をひとつずつ確かめる声が聞こえます。道という言葉は誰にでも使えるけれど、この人のフロウに乗ると違う道になる。同じ速度のビートに、歩いてきた時間の凸凹が浮かぶ。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/2d/2a/272d2ac0-3a61-f317-755c-718faeceb308/4560230526870_cover.jpg/300x300bb.jpg",
+   "album": "Jasmine",
+   "url": "https://music.apple.com/jp/album/%E9%81%93-tao-soulera-remix/1555203769?i=1555204070&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-15",
+   "url": "/2026/08/15/63a61e/",
+   "headlines": [
+    "東海汽船処分、21日に聴聞へ"
+   ]
+  },
+  {
+   "date": "2026-08-14",
+   "url": "/2026/08/14/2f58b9/",
+   "headlines": [
+    "島内出産に医師3人・助産師4人"
+   ]
+  },
+  {
+   "date": "2026-08-13",
+   "url": "/2026/08/13/a808e6/",
+   "headlines": [
+    "ムロアジ漁 8月に始まる"
+   ]
+  },
+  {
+   "date": "2026-08-12",
+   "url": "/2026/08/12/c844cb/",
+   "headlines": [
+    "青ヶ島への船、10日間出ず"
+   ]
+  },
+  {
+   "date": "2026-08-11",
+   "url": "/2026/08/11/a5c8cd/",
+   "headlines": [
+    "宵酔処らいす 31日で閉店"
+   ]
+  },
+  {
+   "date": "2026-08-10",
+   "url": "/2026/08/10/1cf9e0/",
+   "headlines": [
+    "あしたば加工工場、来夏の復活へ"
+   ]
+  },
+  {
+   "date": "2026-08-09",
+   "url": "/2026/08/09/182816/",
+   "headlines": [
+    "花の会の介護人手調査 秋に公表"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月16日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "31",
+   "lo": "25",
+   "rn": "雨 2.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月16日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "23",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "転入者の33.7%が4年で島外へ",
+   "body": [
+    "八丈町議会の会議録によると、島への転入者は10年の平均で年382人で、そのうち33.7%が4年のうちに島を離れている。2025年6月10日の第二回定例会で、奥山幸子議員の一般質問に企画財政課長が答えた。町長は移住者用住宅を整えたいと答え、町は令和8年度当初予算に住宅の改修費を計上した。",
+    "転入者には、仕事の異動で島に来る人も含まれる。町議会の議会だより（2025年8月発行）によると、課長は令和2年に転入した人のうち、4年後も島に住む人の割合（定住率）が66.3%だと答えた。町の人口は2024年1月1日で6,795人。奥山議員は、空き家バンクに登録がなく、町営住宅には所得制限があると指摘した。所得が変わると使用料が跳ね上がる例もあるとして、定住を促す住宅を町が用意するよう求めた。",
+    "同じ答弁で、町の定住支援金の採用は令和3年から順に7件、29件、35件、31件だった。定住支援金は、都内の条件不利地域以外から移住して島で働く人に出す。就業の場合、単身は60万円、2人以上の世帯は100万円。町の移住情報サイト「八丈物語」の閲覧は、目標を年1万件とし、令和4年から毎年1万件ほどある。",
+    "住宅について、町長は、中道住宅を改修するか新築するかも含め、財源次第で移住者用住宅の整備を進めたいと述べた。いつ、どこに、どんな形で建てるかはこれから考える。補助の仕組みは居住年数が3年に限られ、課題があるとも話した。",
+    "2025年9月の第三回定例会では、沖山昇議員が町所有の戸建て住宅の活用を問うた。企画財政課長は、職員住宅だった三根の富士見地区の空き家2軒に浄化槽の設置などをし、移住者住宅として貸し出す考えを示した。空き家の活用策を10月までにまとめ、当初予算への計上を目指すと答えた。",
+    "令和8年度当初予算には、移住者用住宅の改修設計委託料1,500万円と改修工事費4,000万円が載った。議会だより（2026年5月発行）によると、町所有の空き家を改修し、家族で移住する世帯向けの賃貸住宅にする。離島留学を、親子で移り住むファミリー留学に切り替えるための支援策の一つである。定住支援金にも今年度から、18歳未満の子ども1人につき100万円の加算ができた。"
+   ],
+   "added": [
+    {
+     "fact": "議会だより第215号:転入者は仕事の異動を含む。令和2年の転入者の定住率（転入後4年経過後）は66.3%。定住支援金の採用は令和3年から7、29、35、31件。八丈物語の閲覧数は目標1万件で令和4年から毎年1万件ほど。町長は、いつどこにどのような様式で建てるかは今後考える、補助の仕組みは居住年数が3年と限られ課題があると答弁。議員は空き家バンクがゼロ、町営住宅は所得制限があり利用料が跳ね上がる例があると指摘",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094050/r070825.pdf"
+    },
+    {
+     "fact": "2025年9月の第三回定例会で沖山昇議員が町所有の戸建て住宅の活用を質問。企画財政課長は、以前職員住宅だった富士見地区の空き家2軒に浄化槽設置などの整備をして移住者住宅として貸し出すことを考えており、空き家政策を10月までに整えて当初予算に計上したいと答えた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094052/r071125.pdf"
+    },
+    {
+     "fact": "令和8年度八丈町一般会計当初予算書（議案第12号）に移住者用住宅改修設計委託料15,000千円、移住者用住宅改修工事40,000千円を計上",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
+    },
+    {
+     "fact": "議会だより（2026年5月25日発行）:離島留学制度からファミリー留学への転換に関する支援策として、町所有の空き家を改修し家族で移住する世帯向けの賃貸住宅にする",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/05170246/r080525.pdf"
+    },
+    {
+     "fact": "八丈町定住支援金:都内条件不利地域以外から移住し就業またはテレワークをする人が対象。就業は単身60万円、2人以上の世帯100万円。令和8年度から18歳未満の世帯員1人につき100万円を加算",
+     "url": "https://www.town.hachijo.tokyo.jp/iju/iju-guide/teijuu-shienkin/"
+    },
+    {
+     "fact": "八丈町の人口は令和6年1月1日時点で6,795人（住民基本台帳）",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
+    },
+    {
+     "fact": "富士見地区公会堂は三根にある",
+     "url": "https://www.town.hachijo.tokyo.jp/"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町議会の会議録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24161653/20250610.pdf#page=44"
+    },
+    {
+     "label": "八丈町議会 議会だより",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/27094050/r070825.pdf"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
+    },
+    {
+     "label": "東京都保健医療局",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260816-59",
+   "id": "7a5ef9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7a5ef9.jpg?v=4a1f64",
+    "og": "/img/kiji/7a5ef9-og.jpg?v=4a1f64",
+    "s": "/img/kiji/7a5ef9-s.jpg?v=4a1f64",
+    "m": "/img/kiji/7a5ef9-m.jpg?v=4a1f64",
+    "caption": "八丈町営住宅",
+    "credit": "",
+    "file": "own/chouei-jutaku-3.jpg"
+   }
+  },
   {
    "headline": "観光協会の航空券販売に補助",
    "body": [
@@ -404,163 +525,5 @@
     "file": "ac/2478675.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-19",
-   "end": null,
-   "text": "第54回八丈島夏まつり商品引換券の期限",
-   "url": "https://x.com/hachisho8/status/2085510976636588316"
-  },
-  {
-   "date": "2026-08-21",
-   "end": null,
-   "text": "末吉応援ミニコンサート(末吉)",
-   "url": "https://x.com/8jobunka/status/2088060046538416621"
-  },
-  {
-   "date": "2026-08-22",
-   "end": null,
-   "text": "八丈島みんなで海あそび2026",
-   "url": "https://x.com/madoca_Okuyama/status/2077725986909765957"
-  },
-  {
-   "date": "2026-08-23",
-   "end": null,
-   "text": "八丈ウィンズフェス2026",
-   "url": "https://8jobunka.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E5%8D%94%E4%BC%9A%E4%B8%BB%E5%82%AC-%E5%85%AB%E4%B8%88%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BA%E3%83%95%E3%82%A7%E3%82%B92026%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "唾奇",
-  "title": "道 -TAO-",
-  "text": "唾奇の「道 -TAO-」には、前へ出ることだけを誇らないラップの身軽さがある。言葉を詰め込みすぎず、余った拍をそのまま残す。目的地を説く声より、歩いてきた道をひとつずつ確かめる声が聞こえます。道という言葉は誰にでも使えるけれど、この人のフロウに乗ると違う道になる。同じ速度のビートに、歩いてきた時間の凸凹が浮かぶ。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/27/2d/2a/272d2ac0-3a61-f317-755c-718faeceb308/4560230526870_cover.jpg/300x300bb.jpg",
-   "album": "Jasmine",
-   "url": "https://music.apple.com/jp/album/%E9%81%93-tao-soulera-remix/1555203769?i=1555204070&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-08-10",
-   "headline": "青ヶ島への船、2日から出ず",
-   "url": "/2026/08/10/"
-  },
-  {
-   "date": "2026-08-11",
-   "headline": "宵酔処らいす 31日で閉店",
-   "url": "/2026/08/11/"
-  },
-  {
-   "date": "2026-08-12",
-   "headline": "納涼花火、雨で開始を20時30分に",
-   "url": "/2026/08/12/"
-  },
-  {
-   "date": "2026-08-13",
-   "headline": "ムロアジ漁 8月に始まる",
-   "url": "/2026/08/13/"
-  },
-  {
-   "date": "2026-08-14",
-   "headline": "防災対策課の電話 9-5544に",
-   "url": "/2026/08/14/"
-  },
-  {
-   "date": "2026-08-15",
-   "headline": "東海汽船処分、21日に聴聞へ",
-   "url": "/2026/08/15/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-08-15",
-   "url": "/2026/08/15/63a61e/",
-   "headlines": [
-    "東海汽船処分、21日に聴聞へ"
-   ]
-  },
-  {
-   "date": "2026-08-14",
-   "url": "/2026/08/14/2f58b9/",
-   "headlines": [
-    "島内出産に医師3人・助産師4人"
-   ]
-  },
-  {
-   "date": "2026-08-13",
-   "url": "/2026/08/13/a808e6/",
-   "headlines": [
-    "ムロアジ漁 8月に始まる"
-   ]
-  },
-  {
-   "date": "2026-08-12",
-   "url": "/2026/08/12/c844cb/",
-   "headlines": [
-    "青ヶ島への船、10日間出ず"
-   ]
-  },
-  {
-   "date": "2026-08-11",
-   "url": "/2026/08/11/a5c8cd/",
-   "headlines": [
-    "宵酔処らいす 31日で閉店"
-   ]
-  },
-  {
-   "date": "2026-08-10",
-   "url": "/2026/08/10/1cf9e0/",
-   "headlines": [
-    "あしたば加工工場、来夏の復活へ"
-   ]
-  },
-  {
-   "date": "2026-08-09",
-   "url": "/2026/08/09/182816/",
-   "headlines": [
-    "花の会の介護人手調査 秋に公表"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月16日(月)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "31",
-   "lo": "25",
-   "rn": "雨 2.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月16日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "23",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

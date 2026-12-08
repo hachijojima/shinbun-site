@@ -61,75 +61,149 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町議会臨時会、告知に議案なし",
-  "body": [
-   "八丈町議会の臨時会が、3日13時30分から町役場大会議室で開かれる。傍聴もできる。八丈町は2日にXで、防災無線でも開会を知らせたが、どちらの告知も審議する議案に触れていない。",
-   "臨時会は年4回の定例会と違い、必要な案件に限って町長が招集する。地方自治法は、臨時会で扱う案件を町長があらかじめ告示し、町村の議会は緊急の場合を除いて開会の3日前までに招集を告示するよう定めている。何を審議するかは招集の時点で決まっているが、住民向けの告知ではそれが分からない。",
-   "町議会は6月11、12日に第二回定例会を開き、一般会計補正予算第2号や道路災害復旧工事の請負契約などを可決した。今回はそれから3週間後の開会で、今年の臨時会はこれが初めてになる。2025年の臨時会は5月13日の1回だけだった。そのときは専決処分（議会を開く時間がないときに町長が先に決め、後で議会の承認を得る手続き）3件の承認、監査委員の選任への同意、一般会計補正予算、歴史民俗資料館の外構工事の請負契約を扱い、いずれも原案どおり可決・承認・同意した。"
-  ],
-  "added": [
-   {
-    "fact": "地方自治法102条は、臨時会は必要がある場合にその案件に限って招集し、扱う案件は首長があらかじめ告示すると定めている",
-    "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=102"
-   },
-   {
-    "fact": "地方自治法101条7項は、町村の議会の招集は緊急の場合を除き開会の3日前までに告示すると定めている",
-    "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=101"
-   },
-   {
-    "fact": "2025年の町議会臨時会は5月13日の1回で、専決処分の承認3件、監査委員の選任同意、一般会計補正予算、歴史民俗資料館外構工事の請負契約を審議し、すべて原案どおり可決・承認・同意した",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/"
-   },
-   {
-    "fact": "2026年の町議会は3月の第一回定例会と6月11、12日の第二回定例会を開き、6月には一般会計補正予算第2号や道路災害復旧工事の請負契約を可決した。7月3日より前に臨時会は開かれていない",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   }
-  ],
-  "figure": {
-   "type": "place",
-   "name": "八丈町役場"
+ "agenda": [
+  {
+   "date": "2026-07-03",
+   "end": "2026-07-05",
+   "text": "スーパーあさぬまの特売チラシと夏まつり大売り出しの開始案内",
+   "url": "https://x.com/umikaze8jo/status/2072523635781493210"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2072602426314829857"
-   },
-   {
-    "label": "八丈町議会 令和7年審議結果",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/"
-   },
-   {
-    "label": "八丈町議会 令和8年審議結果",
-    "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-   },
-   {
-    "label": "e-Gov法令検索 地方自治法101条",
-    "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=101"
-   },
-   {
-    "label": "e-Gov法令検索 地方自治法102条",
-    "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=102"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260703-11",
-  "id": "754711",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/754711.jpg?v=c76a39",
-   "og": "/img/kiji/754711-og.jpg?v=c76a39",
-   "s": "/img/kiji/754711-s.jpg?v=c76a39",
-   "m": "/img/kiji/754711-m.jpg?v=c76a39",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-8.jpg"
+  {
+   "date": "2026-07-07",
+   "end": "2026-07-09",
+   "text": "レクチャールーム映像機器点検のため館内ビデオ上映を中止",
+   "url": "https://x.com/8jo_vc/status/2072119549055607198"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Nils Frahm",
+  "title": "Ambre",
+  "text": "譜面をなぞるより、鍵盤から音がこぼれる一瞬に耳が向きます。強く押された鍵盤と、そっと置かれた音の違いが、近くで聞こえる。大きな盛り上がりを待つうちに、音が消えるまでの時間まで聴いていることに気づきます。静けさは何も起きていない状態ではありません。一音ごとに空気の形が変わる、そんな時間を味わえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/cc/3e/a4cc3e29-b0fd-a3c1-96c7-a8ea84bdf082/4050486010723_cover.jpg/300x300bb.jpg",
+   "album": "Wintermusik - EP",
+   "url": "https://music.apple.com/us/album/ambre/1451164642?i=1451164643&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-02",
+   "url": "/2026/07/02/38c21d/",
+   "headlines": [
+    "夏まつりに爆風スランプら出演"
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "url": "/2026/07/01/c04113/",
+   "headlines": [
+    "登龍道路、6月8日から閉鎖続く"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月3日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "20",
+   "rn": "雨 15.7mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月3日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町議会臨時会、告知に議案なし",
+   "body": [
+    "八丈町議会の臨時会が、3日13時30分から町役場大会議室で開かれる。傍聴もできる。八丈町は2日にXで、防災無線でも開会を知らせたが、どちらの告知も審議する議案に触れていない。",
+    "臨時会は年4回の定例会と違い、必要な案件に限って町長が招集する。地方自治法は、臨時会で扱う案件を町長があらかじめ告示し、町村の議会は緊急の場合を除いて開会の3日前までに招集を告示するよう定めている。何を審議するかは招集の時点で決まっているが、住民向けの告知ではそれが分からない。",
+    "町議会は6月11、12日に第二回定例会を開き、一般会計補正予算第2号や道路災害復旧工事の請負契約などを可決した。今回はそれから3週間後の開会で、今年の臨時会はこれが初めてになる。2025年の臨時会は5月13日の1回だけだった。そのときは専決処分（議会を開く時間がないときに町長が先に決め、後で議会の承認を得る手続き）3件の承認、監査委員の選任への同意、一般会計補正予算、歴史民俗資料館の外構工事の請負契約を扱い、いずれも原案どおり可決・承認・同意した。"
+   ],
+   "added": [
+    {
+     "fact": "地方自治法102条は、臨時会は必要がある場合にその案件に限って招集し、扱う案件は首長があらかじめ告示すると定めている",
+     "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=102"
+    },
+    {
+     "fact": "地方自治法101条7項は、町村の議会の招集は緊急の場合を除き開会の3日前までに告示すると定めている",
+     "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=101"
+    },
+    {
+     "fact": "2025年の町議会臨時会は5月13日の1回で、専決処分の承認3件、監査委員の選任同意、一般会計補正予算、歴史民俗資料館外構工事の請負契約を審議し、すべて原案どおり可決・承認・同意した",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/"
+    },
+    {
+     "fact": "2026年の町議会は3月の第一回定例会と6月11、12日の第二回定例会を開き、6月には一般会計補正予算第2号や道路災害復旧工事の請負契約を可決した。7月3日より前に臨時会は開かれていない",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    }
+   ],
+   "figure": {
+    "type": "place",
+    "name": "八丈町役場"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2072602426314829857"
+    },
+    {
+     "label": "八丈町議会 令和7年審議結果",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/"
+    },
+    {
+     "label": "八丈町議会 令和8年審議結果",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "e-Gov法令検索 地方自治法101条",
+     "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=101"
+    },
+    {
+     "label": "e-Gov法令検索 地方自治法102条",
+     "url": "https://laws.e-gov.go.jp/api/1/articles;lawId=322AC0000000067;article=102"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260703-11",
+   "id": "754711",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/754711.jpg?v=c76a39",
+    "og": "/img/kiji/754711-og.jpg?v=c76a39",
+    "s": "/img/kiji/754711-s.jpg?v=c76a39",
+    "m": "/img/kiji/754711-m.jpg?v=c76a39",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-8.jpg"
+   }
+  },
   {
    "headline": "地熱発電、4年ぶり噴気試験へ",
    "body": [
@@ -475,85 +549,5 @@
     "file": "ac/3192308.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-03",
-   "end": "2026-07-05",
-   "text": "スーパーあさぬまの特売チラシと夏まつり大売り出しの開始案内",
-   "url": "https://x.com/umikaze8jo/status/2072523635781493210"
-  },
-  {
-   "date": "2026-07-07",
-   "end": "2026-07-09",
-   "text": "レクチャールーム映像機器点検のため館内ビデオ上映を中止",
-   "url": "https://x.com/8jo_vc/status/2072119549055607198"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Nils Frahm",
-  "title": "Ambre",
-  "text": "譜面をなぞるより、鍵盤から音がこぼれる一瞬に耳が向きます。強く押された鍵盤と、そっと置かれた音の違いが、近くで聞こえる。大きな盛り上がりを待つうちに、音が消えるまでの時間まで聴いていることに気づきます。静けさは何も起きていない状態ではありません。一音ごとに空気の形が変わる、そんな時間を味わえます。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/a4/cc/3e/a4cc3e29-b0fd-a3c1-96c7-a8ea84bdf082/4050486010723_cover.jpg/300x300bb.jpg",
-   "album": "Wintermusik - EP",
-   "url": "https://music.apple.com/us/album/ambre/1451164642?i=1451164643&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-02",
-   "url": "/2026/07/02/38c21d/",
-   "headlines": [
-    "夏まつりに爆風スランプら出演"
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "url": "/2026/07/01/c04113/",
-   "headlines": [
-    "登龍道路、6月8日から閉鎖続く"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月3日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "20",
-   "rn": "雨 15.7mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月3日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -61,38 +61,156 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "島婚in八丈島、きょう開幕",
+ "agenda": [
+  {
+   "date": "2026-10-10",
+   "end": "2026-10-12",
+   "text": "島婚in八丈島2026",
+   "url": "https://hachisho.princia.net/news/view/397"
+  },
+  {
+   "date": "2026-10-17",
+   "end": null,
+   "text": "こどもワクワクおうえんプロジェクト",
+   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "雨が予定を消した日",
   "body": [
-   "「島婚in八丈島2026」が10日から12日までの3日間、八丈島で始まる。八丈町商工会が主催し、島内の男女と島外女性が、島での体験や食事を通して交流する。",
-   "募集は男女各15人、おおむね20〜50歳。島外男性の申し込みは受け付けず、島外女性は航空券・宿泊費・食事代を含め3万5,000円、島内男性は2万円、島内女性は1万円。女性枠は6月29日の時点で定員に達し、その後はキャンセル待ちとなっていた。",
-   "初日は10時30分に羽田空港へ集合し、八丈島へ移動。自己紹介のあと夜に婚活パーティーを行う。11日は島の伝統に触れる体験、昼食、フリータイム、夜のパーティー。12日はフリータイムと昼食の後、島外参加者が羽田へ戻る予定。",
-   "単発のパーティーではなく、島で過ごす3日間そのものを交流の時間にする構成。八丈島での出会いと、島の暮らしや文化に触れる体験を組み合わせた催しとなる。"
-  ],
-  "sources": [
-   {
-    "label": "八丈町商工会",
-    "url": "https://r.goope.jp/hachisho/info/6762009"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20261010-40",
-  "id": "df77dd",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/df77dd.jpg?v=ab3fc3",
-   "og": "/img/kiji/df77dd-og.jpg?v=ab3fc3",
-   "s": "/img/kiji/df77dd-s.jpg?v=ab3fc3",
-   "m": "/img/kiji/df77dd-m.jpg?v=ab3fc3",
-   "caption": "八丈町商工会",
-   "credit": "",
-   "file": "own/shokokai-1.jpg"
+   "雨粒が屋根を打ち、風の強いときだけ窓に細い音が走る。朝のうちに出かけるはずだった予定を取りやめると、部屋の中で聞く音の種類が急に増える。",
+   "八丈島の[雨の夜明け](https://note.com/hachijojima/n/n006948ad56ad)を思い浮かべると、外へ出られなかった一日にも、時間が流れていることを思い出す。読みかけの本を開く人がいる。洗濯物の乾きを気にする人がいる。同じ雨音を、違う事情で聞いている。",
+   "雨の日を風流だと語ることには、少し気後れもある。外で仕事をする人には中止の連絡が必要になり、移動しなければならない人には危険が増える。窓辺で安心して雨を眺められるのは、屋根の下にいられるからだ。",
+   "それでも、予定が消えて生まれた静かな時間まで申し訳なく思う必要はない。屋根を打つ音を聴きながら、今日は出かけなくてよかった、と言える日もある。"
+  ]
+ },
+ "kyoku": {
+  "artist": "The Chainsmokers",
+  "title": "Don't Let Me Down (feat. Daya)",
+  "text": "ザ・チェインスモーカーズのビートとDayaの歌声が、不安な夜に支えを求める「Don't Let Me Down」。誰かに頼ることを、弱さだと思ってしまう人もいます。でも、落ちそうなときに手を伸ばすのは、自分で生きようとする行動でもある。大丈夫なふりをやめた瞬間から、相手との本当の会話が始まることもあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/f8/38/41f8380b-9b56-d5d4-31f7-a6411c0c9aaa/886446102054.jpg/300x300bb.jpg",
+   "album": "Collage - EP",
+   "url": "https://music.apple.com/us/album/dont-let-me-down-feat-daya/1170699510?i=1170699706&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-09",
+   "url": "/2026/10/09/c154c3/",
+   "headlines": [
+    "橘丸など3隻、28日まで停止"
+   ]
+  },
+  {
+   "date": "2026-10-08",
+   "url": "/2026/10/08/ec5453/",
+   "headlines": [
+    "八丈病院の医師給与、減額せず"
+   ]
+  },
+  {
+   "date": "2026-10-07",
+   "url": "/2026/10/07/0da79d/",
+   "headlines": [
+    "三原中女子リレー、大会新記録"
+   ]
+  },
+  {
+   "date": "2026-10-06",
+   "url": "/2026/10/06/844f61/",
+   "headlines": [
+    "東海汽船、社長交代へ"
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "url": "/2026/10/05/1e47c2/",
+   "headlines": [
+    "防災訓練、地区ごとの給水訓練に"
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "url": "/2026/10/04/6f7de1/",
+   "headlines": [
+    "8人、約14キロ流され救助"
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "url": "/2026/10/03/ebb7da/",
+   "headlines": [
+    "橘丸、9日から20日間使用停止"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月10日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "23",
+   "lo": "18",
+   "rn": "雨 61.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月10日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "26",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "島婚in八丈島、きょう開幕",
+   "body": [
+    "「島婚in八丈島2026」が10日から12日までの3日間、八丈島で始まる。八丈町商工会が主催し、島内の男女と島外女性が、島での体験や食事を通して交流する。",
+    "募集は男女各15人、おおむね20〜50歳。島外男性の申し込みは受け付けず、島外女性は航空券・宿泊費・食事代を含め3万5,000円、島内男性は2万円、島内女性は1万円。女性枠は6月29日の時点で定員に達し、その後はキャンセル待ちとなっていた。",
+    "初日は10時30分に羽田空港へ集合し、八丈島へ移動。自己紹介のあと夜に婚活パーティーを行う。11日は島の伝統に触れる体験、昼食、フリータイム、夜のパーティー。12日はフリータイムと昼食の後、島外参加者が羽田へ戻る予定。",
+    "単発のパーティーではなく、島で過ごす3日間そのものを交流の時間にする構成。八丈島での出会いと、島の暮らしや文化に触れる体験を組み合わせた催しとなる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町商工会",
+     "url": "https://r.goope.jp/hachisho/info/6762009"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20261010-40",
+   "id": "df77dd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/df77dd.jpg?v=ab3fc3",
+    "og": "/img/kiji/df77dd-og.jpg?v=ab3fc3",
+    "s": "/img/kiji/df77dd-s.jpg?v=ab3fc3",
+    "m": "/img/kiji/df77dd-m.jpg?v=ab3fc3",
+    "caption": "八丈町商工会",
+    "credit": "",
+    "file": "own/shokokai-1.jpg"
+   }
+  },
   {
    "headline": "NHKが台風1年の八丈島を放送",
    "body": [
@@ -238,7 +356,7 @@
      "url": "https://www.jma.go.jp/jma/kishou/books/saigaiji/saigaiji_2026/saigaiji_202603.pdf"
     },
     {
-     "label": "写真:八丈町のプレスリリース(PR TIMES)",
+     "label": "写真:八丈町のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000003.000176638.html"
     }
    ],
@@ -258,129 +376,5 @@
    },
    "edited": "2026-12-06T04:43:52+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-10",
-   "end": "2026-10-12",
-   "text": "島婚in八丈島2026",
-   "url": "https://hachisho.princia.net/news/view/397"
-  },
-  {
-   "date": "2026-10-17",
-   "end": null,
-   "text": "こどもワクワクおうえんプロジェクト",
-   "url": "https://okago-es.8jo.ed.jp/n/n6ef23a1674c0"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "雨が予定を消した日",
-  "body": [
-   "雨粒が屋根を打ち、風の強いときだけ窓に細い音が走る。朝のうちに出かけるはずだった予定を取りやめると、部屋の中で聞く音の種類が急に増える。",
-   "八丈島の[雨の夜明け](https://note.com/hachijojima/n/n006948ad56ad)を思い浮かべると、外へ出られなかった一日にも、時間が流れていることを思い出す。読みかけの本を開く人がいる。洗濯物の乾きを気にする人がいる。同じ雨音を、違う事情で聞いている。",
-   "雨の日を風流だと語ることには、少し気後れもある。外で仕事をする人には中止の連絡が必要になり、移動しなければならない人には危険が増える。窓辺で安心して雨を眺められるのは、屋根の下にいられるからだ。",
-   "それでも、予定が消えて生まれた静かな時間まで申し訳なく思う必要はない。屋根を打つ音を聴きながら、今日は出かけなくてよかった、と言える日もある。"
-  ]
- },
- "kyoku": {
-  "artist": "The Chainsmokers",
-  "title": "Don't Let Me Down (feat. Daya)",
-  "text": "ザ・チェインスモーカーズのビートとDayaの歌声が、不安な夜に支えを求める「Don't Let Me Down」。誰かに頼ることを、弱さだと思ってしまう人もいます。でも、落ちそうなときに手を伸ばすのは、自分で生きようとする行動でもある。大丈夫なふりをやめた瞬間から、相手との本当の会話が始まることもあります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/41/f8/38/41f8380b-9b56-d5d4-31f7-a6411c0c9aaa/886446102054.jpg/300x300bb.jpg",
-   "album": "Collage - EP",
-   "url": "https://music.apple.com/us/album/dont-let-me-down-feat-daya/1170699510?i=1170699706&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-09",
-   "url": "/2026/10/09/c154c3/",
-   "headlines": [
-    "橘丸など3隻、28日まで停止"
-   ]
-  },
-  {
-   "date": "2026-10-08",
-   "url": "/2026/10/08/ec5453/",
-   "headlines": [
-    "八丈病院の医師給与、減額せず"
-   ]
-  },
-  {
-   "date": "2026-10-07",
-   "url": "/2026/10/07/0da79d/",
-   "headlines": [
-    "三原中女子リレー、大会新記録"
-   ]
-  },
-  {
-   "date": "2026-10-06",
-   "url": "/2026/10/06/844f61/",
-   "headlines": [
-    "東海汽船、社長交代へ"
-   ]
-  },
-  {
-   "date": "2026-10-05",
-   "url": "/2026/10/05/1e47c2/",
-   "headlines": [
-    "防災訓練、地区ごとの給水訓練に"
-   ]
-  },
-  {
-   "date": "2026-10-04",
-   "url": "/2026/10/04/6f7de1/",
-   "headlines": [
-    "8人、約14キロ流され救助"
-   ]
-  },
-  {
-   "date": "2026-10-03",
-   "url": "/2026/10/03/ebb7da/",
-   "headlines": [
-    "橘丸、9日から20日間使用停止"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月10日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "23",
-   "lo": "18",
-   "rn": "雨 61.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月10日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "26",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

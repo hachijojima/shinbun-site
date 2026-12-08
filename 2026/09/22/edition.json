@@ -61,47 +61,186 @@
   "url": "https://x.com/ANA_flight_info/status/2101955843973316767",
   "at": "2026-09-21T17:45:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "台風25号が八丈島の近くを通過",
-  "body": [
-   "大型で強い台風25号は21日、八丈島のすぐ近くを北東へ進んだ。日本気象協会によると、13時現在の中心は八丈島の西約50キロにあり、1時間に約25キロの速さで北東へ進んでいた。",
-   "八丈町には暴風警報と波浪警報が出され、町は急ぎでない外出を控えるよう呼びかけた。避難が必要な人には、風雨がさらに強まる前に行動するよう求めた。",
-   "東京都は八丈町へ情報連絡要員を派遣し、避難所にも応援職員を送った。島では20日から航空・船便の欠航や施設休業、避難所の開設が相次いでおり、21日は台風本体の最接近で生活への影響がさらに広がる局面となった。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "日本気象協会",
-    "url": "https://tenki.jp/forecaster/deskpart/2026/09/21/40692.html"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2101838825907515514"
-   },
-   {
-    "label": "東京都防災",
-    "url": "https://x.com/tokyo_bousai/status/2102011251605872861"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260917-60",
-  "followup": true,
-  "id": "442dd6",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/442dd6.jpg?v=8198b0",
-   "og": "/img/kiji/442dd6-og.jpg?v=8198b0",
-   "s": "/img/kiji/442dd6-s.jpg?v=8198b0",
-   "m": "/img/kiji/442dd6-m.jpg?v=8198b0",
-   "caption": "東京都八丈支庁",
-   "credit": "",
-   "file": "own/shicho-4.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-22",
+   "end": null,
+   "text": "八丈混声合唱団 36周年記念コンサート",
+   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
+  },
+  {
+   "date": "2026-09-26",
+   "end": null,
+   "text": "第22回八丈島夢伝大会",
+   "url": "https://x.com/hachijomachi/status/2094254300696584606"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "健康づくり講演会（フェルデンクライス）",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
+  },
+  {
+   "date": "2026-09-27",
+   "end": null,
+   "text": "コーヒーハウスLLの朝ヨガ会",
+   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
+  },
+  {
+   "date": "2026-09-28",
+   "end": null,
+   "text": "講話と体験「牛で興す八丈島」",
+   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
+  },
+  {
+   "date": "2026-09-29",
+   "end": null,
+   "text": "大賀郷小 創立150周年 ANA航空教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
+  },
+  {
+   "date": "2026-09-29",
+   "end": "2026-09-30",
+   "text": "大賀郷小 2学期学校公開",
+   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "キセル",
+  "title": "窓に地球",
+  "text": "部屋の中の小さな窓と、あまりにも大きな地球を同じ題名に置きます。兄弟の声や素朴な楽器の響きが、その不釣り合いな二つを自然につないでしまう。遠くの世界を知ろうとするとき、いつも旅へ出なければならないわけではない。窓の外を見るだけで、見慣れた生活が突然大きなものの一部になることがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/24/6f/mzi.qkjwjlqn.jpg/300x300bb.jpg",
+   "album": "窓に地球",
+   "url": "https://music.apple.com/jp/album/%E7%AA%93%E3%81%AB%E5%9C%B0%E7%90%83/272152576?i=272153819&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-21",
+   "url": "/2026/09/21/6791c5/",
+   "headlines": [
+    "大賀郷中2年が3日間の職場体験"
+   ]
+  },
+  {
+   "date": "2026-09-20",
+   "url": "/2026/09/20/ec0e03/",
+   "headlines": [
+    "台風25号、明るいうちに避難を"
+   ]
+  },
+  {
+   "date": "2026-09-19",
+   "url": "/2026/09/19/f73869/",
+   "headlines": [
+    "ANA八丈島便 20日は全便欠航"
+   ]
+  },
+  {
+   "date": "2026-09-18",
+   "url": "/2026/09/18/ca67ab/",
+   "headlines": [
+    "台風25号、八丈島方面へ北上"
+   ]
+  },
+  {
+   "date": "2026-09-17",
+   "url": "/2026/09/17/ad4a56/",
+   "headlines": [
+    "防災無線の確認呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-16",
+   "url": "/2026/09/16/4bd5f6/",
+   "headlines": [
+    "台風の木材、廃棄物7年分"
+   ]
+  },
+  {
+   "date": "2026-09-15",
+   "url": "/2026/09/15/0adfb7/",
+   "headlines": [
+    "AIデマンドタクシー実証運行開始"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月22日(水)",
+   "pic": "",
+   "hi": "28",
+   "lo": "20",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月22日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "29",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "台風25号が八丈島の近くを通過",
+   "body": [
+    "大型で強い台風25号は21日、八丈島のすぐ近くを北東へ進んだ。日本気象協会によると、13時現在の中心は八丈島の西約50キロにあり、1時間に約25キロの速さで北東へ進んでいた。",
+    "八丈町には暴風警報と波浪警報が出され、町は急ぎでない外出を控えるよう呼びかけた。避難が必要な人には、風雨がさらに強まる前に行動するよう求めた。",
+    "東京都は八丈町へ情報連絡要員を派遣し、避難所にも応援職員を送った。島では20日から航空・船便の欠航や施設休業、避難所の開設が相次いでおり、21日は台風本体の最接近で生活への影響がさらに広がる局面となった。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "日本気象協会",
+     "url": "https://tenki.jp/forecaster/deskpart/2026/09/21/40692.html"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2101838825907515514"
+    },
+    {
+     "label": "東京都防災",
+     "url": "https://x.com/tokyo_bousai/status/2102011251605872861"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260917-60",
+   "followup": true,
+   "id": "442dd6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/442dd6.jpg?v=8198b0",
+    "og": "/img/kiji/442dd6-og.jpg?v=8198b0",
+    "s": "/img/kiji/442dd6-s.jpg?v=8198b0",
+    "m": "/img/kiji/442dd6-m.jpg?v=8198b0",
+    "caption": "東京都八丈支庁",
+    "credit": "",
+    "file": "own/shicho-4.jpg"
+   }
+  },
   {
    "headline": "八重根・甚太周辺で停電",
    "body": [
@@ -240,150 +379,5 @@
     "file": "own/shokokai-1.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-22",
-   "end": null,
-   "text": "八丈混声合唱団 36周年記念コンサート",
-   "url": "https://x.com/yamasita8jo/status/2097407642826351016"
-  },
-  {
-   "date": "2026-09-26",
-   "end": null,
-   "text": "第22回八丈島夢伝大会",
-   "url": "https://x.com/hachijomachi/status/2094254300696584606"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "健康づくり講演会（フェルデンクライス）",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260901/"
-  },
-  {
-   "date": "2026-09-27",
-   "end": null,
-   "text": "コーヒーハウスLLの朝ヨガ会",
-   "url": "https://x.com/CoffeeHouseLL/status/2098545046098415847"
-  },
-  {
-   "date": "2026-09-28",
-   "end": null,
-   "text": "講話と体験「牛で興す八丈島」",
-   "url": "https://x.com/enkel_to_hare/status/2097150434670702929"
-  },
-  {
-   "date": "2026-09-29",
-   "end": null,
-   "text": "大賀郷小 創立150周年 ANA航空教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n5a08d18d1f69"
-  },
-  {
-   "date": "2026-09-29",
-   "end": "2026-09-30",
-   "text": "大賀郷小 2学期学校公開",
-   "url": "https://okago-es.8jo.ed.jp/n/n9ab0724062d4"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "キセル",
-  "title": "窓に地球",
-  "text": "部屋の中の小さな窓と、あまりにも大きな地球を同じ題名に置きます。兄弟の声や素朴な楽器の響きが、その不釣り合いな二つを自然につないでしまう。遠くの世界を知ろうとするとき、いつも旅へ出なければならないわけではない。窓の外を見るだけで、見慣れた生活が突然大きなものの一部になることがあります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/fc/24/6f/mzi.qkjwjlqn.jpg/300x300bb.jpg",
-   "album": "窓に地球",
-   "url": "https://music.apple.com/jp/album/%E7%AA%93%E3%81%AB%E5%9C%B0%E7%90%83/272152576?i=272153819&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-21",
-   "url": "/2026/09/21/6791c5/",
-   "headlines": [
-    "大賀郷中2年が3日間の職場体験"
-   ]
-  },
-  {
-   "date": "2026-09-20",
-   "url": "/2026/09/20/ec0e03/",
-   "headlines": [
-    "台風25号、明るいうちに避難を"
-   ]
-  },
-  {
-   "date": "2026-09-19",
-   "url": "/2026/09/19/f73869/",
-   "headlines": [
-    "ANA八丈島便 20日は全便欠航"
-   ]
-  },
-  {
-   "date": "2026-09-18",
-   "url": "/2026/09/18/ca67ab/",
-   "headlines": [
-    "台風25号、八丈島方面へ北上"
-   ]
-  },
-  {
-   "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
-   "headlines": [
-    "防災無線の確認呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
-   "headlines": [
-    "台風の木材、廃棄物7年分"
-   ]
-  },
-  {
-   "date": "2026-09-15",
-   "url": "/2026/09/15/0adfb7/",
-   "headlines": [
-    "AIデマンドタクシー実証運行開始"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月22日(水)",
-   "pic": "",
-   "hi": "28",
-   "lo": "20",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月22日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "29",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

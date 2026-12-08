@@ -183,42 +183,267 @@
   "url": "https://x.com/ANA_flight_info/status/2125144892297150948",
   "at": "2026-11-24T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "実質公債費比率11.6%に上昇",
-  "body": [
-   "八丈町は18日、令和7年度決算に基づく健全化判断比率を公表した。町の借入金の返済負担を示す実質公債費比率は11.6%で、前年度から0.5ポイント上昇した。令和4年度は11.3%、5年度と6年度は11.1%で推移していた。",
-   "実質公債費比率は、町債の元金と利息の返済に加え、公営企業の借入金返済に充てる一般会計からの繰出金なども含め、町の財政規模に対する実質的な返済負担を3カ年平均で示す指標。比率が高くなるほど、行政サービスや新たな施設整備に充てられる財源が制約されやすくなる。",
-   "東京都が9月に公表した速報値によると、都内39市町村のうち、八丈町は三宅村（13.0%）、大島町（12.4%）に次いで3番目に高かった。都内町村の加重平均は5.7%で、八丈町はその約2倍にあたる。",
-   "2024年9月の町議会では、令和5年度決算の審査結果として、新クリーンセンターの建設などに伴い、今後も7億〜8億円規模の返済が続くとの見通しが示され、将来を見据えた計画的な財政運営が求められていた。",
-   "一方、一般会計等の実質赤字比率、全会計を対象とする連結実質赤字比率、基金などの充当可能財源を考慮した将来負担比率は、いずれも前年度に続いて算定上の負担額や赤字額がなく、全4指標が国の早期健全化基準を下回った。水道、町営バス、病院、浄化槽設置管理の4事業についても、法令上の資金不足は生じていない。",
-   "法定基準に抵触する状況にはないものの、過去の大型公共事業に伴う返済と、今後の公共施設の更新や災害復旧に必要な財源をどう両立させるかは、引き続き町の財政運営上の課題となる。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/18143839/%E5%81%A5%E5%85%A8%E5%8C%96%E5%88%A4%E6%96%AD%E6%AF%94%E7%8E%87%E7%AD%89%E3%81%AE%E5%85%AC%E8%A1%A8-1.pdf"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20261125-321",
-  "id": "91285f",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/91285f.jpg?v=d93eb3",
-   "og": "/img/kiji/91285f-og.jpg?v=d93eb3",
-   "s": "/img/kiji/91285f-s.jpg?v=d93eb3",
-   "m": "/img/kiji/91285f-m.jpg?v=d93eb3",
-   "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-   "credit": "",
-   "file": "own/yakuba-11.jpg"
+ "agenda": [
+  {
+   "date": "2026-11-25",
+   "end": null,
+   "text": "ザトウクジラ調査報告会2026",
+   "url": "https://x.com/Go_Hachijo_JP/status/2123252603979174351"
   },
-  "edited": "2026-11-25T08:41:20+09:00"
+  {
+   "date": "2026-11-26",
+   "end": null,
+   "text": "持久走記録会(大賀郷小ほか)",
+   "url": "https://okago-es.8jo.ed.jp/n/n40c128d3393e"
+  },
+  {
+   "date": "2026-11-26",
+   "end": null,
+   "text": "森川すいめいさんの会",
+   "url": "https://x.com/aomi_asa/status/2123017186696737276"
+  },
+  {
+   "date": "2026-11-28",
+   "end": null,
+   "text": "食育セミナー(包丁研ぎ・地産地消)",
+   "url": "https://x.com/hachijomachi/status/2117134618420023736"
+  },
+  {
+   "date": "2026-11-29",
+   "end": null,
+   "text": "中井貴惠さんの読み聞かせの会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
+  },
+  {
+   "date": "2026-11-29",
+   "end": "2026-11-30",
+   "text": "こころの健康づくり講演会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "三原小学校持久走大会の交通規制",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "大賀郷小学校創立150周年記念レモン教室",
+   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "今日の用事を始める前に",
+  "body": [
+   "目が覚めた途端、頭の中に今日の用事が並ぶ。あの書類を送る、昼までに電話する、夕方は買い物。まだ布団の中なのに、できていないことばかりが先に歩き出す。朝の忙しさは、実際の仕事が始まる前から始まっている。",
+   "朝の[最初の五分](https://note.com/urasettei/n/nf2c4da7bb614)に何をしないかを決めておく、という考え方がある。通知を見ないことに加えて、やることの一覧をすぐ数えないという提案も含まれる。今日の予定は消えない。だからこそ、目を覚ました直後の数分だけ棚へ置いておける。",
+   "もっとも、朝の支度で手がいっぱいの人もいる。余裕がない朝を失敗扱いしなくていい。急ぐ必要があるなら急ぐ。そのうえで、足を床につけたときに窓の色だけでも見ることができれば、その日の始まりが全部仕事の都合にならずに済む。",
+   "予定表は昨日のうちに書いてある。今朝は、まだ開かなくていい数秒がある。"
+  ]
  },
- "side": [],
- "shorts": [
+ "kyoku": {
+  "artist": "MGMT",
+  "title": "Kids",
+  "text": "遊び場から聞こえる声のようなシンセサイザーが、明るいのに妙に懐かしく響きます。MGMTのこの曲は、派手な電子音で身体を踊らせながら、子どもだった頃の不安や自由を同時に呼び戻す。あの時代が楽しかったかどうか、記憶はあてになりません。それでも最初の音が鳴れば、戻れないはずの場所が一瞬だけ目の前に現れます。踊りながら聴く、小さな時間旅行です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/f3/ed/72f3edba-cbb0-4887-bb89-4aedf97ecd12/888880287779.jpg/300x300bb.jpg",
+   "album": "Oracular Spectacular",
+   "url": "https://music.apple.com/jp/album/kids/264720008?i=264720124&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-11-24",
+   "url": "/2026/11/24/3b198b/",
+   "headlines": [
+    "樫立でお神輿、夜は大演芸会"
+   ]
+  },
+  {
+   "date": "2026-11-23",
+   "url": "/2026/11/23/df41de/",
+   "headlines": [
+    "愛らんどシャトル、収支改善協議"
+   ]
+  },
+  {
+   "date": "2026-11-22",
+   "url": "/2026/11/22/d5c1ac/",
+   "headlines": [
+    "旧末吉小、防災拠点化を提言"
+   ]
+  },
+  {
+   "date": "2026-11-21",
+   "url": "/2026/11/21/26817f/",
+   "headlines": [
+    "大賀郷小、縦割り班で校内かくれんぼ"
+   ]
+  },
+  {
+   "date": "2026-11-20",
+   "url": "/2026/11/20/6374f9/",
+   "headlines": [
+    "ザトウクジラ調査報告会 25日"
+   ]
+  },
+  {
+   "date": "2026-11-19",
+   "url": "/2026/11/19/6fb824/",
+   "headlines": [
+    "森川すいめいさんの会、26日夜に"
+   ]
+  },
+  {
+   "date": "2026-11-18",
+   "url": "/2026/11/18/fb1593/",
+   "headlines": [
+    "富士中、台風被災の体育館解体完了"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-23T19:07:37+09:00",
+   "url": "https://x.com/norikoba1014/status/2124807070616781308",
+   "what": "遊びのワークショップ",
+   "kind": "話題",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-23T10:18:49+09:00",
+   "url": "https://x.com/aomi_asa/status/2124673996121854007",
+   "what": "日常",
+   "kind": "話題",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 日常</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-22T08:33:24+09:00",
+   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
+   "what": "宇喜多秀家公巡り",
+   "kind": "話題",
+   "duty": false,
+   "when": "3日前",
+   "day": "2026-11-22",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-11-17T12:39:58+09:00",
+   "url": "https://x.com/ito_man1223/status/2122535191038329073",
+   "what": "週刊活動報告",
+   "kind": "活動",
+   "duty": true,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-11-17T21:55:48+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
+   "what": "U-JAPAN思い出",
+   "kind": "話題",
+   "duty": false,
+   "when": "11月17日",
+   "day": "2026-11-17",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年11月25日(木)",
+   "pic": "",
+   "hi": "17",
+   "lo": "12",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年11月25日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "15",
+   "lo": "12",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "実質公債費比率11.6%に上昇",
+   "body": [
+    "八丈町は18日、令和7年度決算に基づく健全化判断比率を公表した。町の借入金の返済負担を示す実質公債費比率は11.6%で、前年度から0.5ポイント上昇した。令和4年度は11.3%、5年度と6年度は11.1%で推移していた。",
+    "実質公債費比率は、町債の元金と利息の返済に加え、公営企業の借入金返済に充てる一般会計からの繰出金なども含め、町の財政規模に対する実質的な返済負担を3カ年平均で示す指標。比率が高くなるほど、行政サービスや新たな施設整備に充てられる財源が制約されやすくなる。",
+    "東京都が9月に公表した速報値によると、都内39市町村のうち、八丈町は三宅村（13.0%）、大島町（12.4%）に次いで3番目に高かった。都内町村の加重平均は5.7%で、八丈町はその約2倍にあたる。",
+    "2024年9月の町議会では、令和5年度決算の審査結果として、新クリーンセンターの建設などに伴い、今後も7億〜8億円規模の返済が続くとの見通しが示され、将来を見据えた計画的な財政運営が求められていた。",
+    "一方、一般会計等の実質赤字比率、全会計を対象とする連結実質赤字比率、基金などの充当可能財源を考慮した将来負担比率は、いずれも前年度に続いて算定上の負担額や赤字額がなく、全4指標が国の早期健全化基準を下回った。水道、町営バス、病院、浄化槽設置管理の4事業についても、法令上の資金不足は生じていない。",
+    "法定基準に抵触する状況にはないものの、過去の大型公共事業に伴う返済と、今後の公共施設の更新や災害復旧に必要な財源をどう両立させるかは、引き続き町の財政運営上の課題となる。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/18143839/%E5%81%A5%E5%85%A8%E5%8C%96%E5%88%A4%E6%96%AD%E6%AF%94%E7%8E%87%E7%AD%89%E3%81%AE%E5%85%AC%E8%A1%A8-1.pdf"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261125-321",
+   "id": "91285f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/91285f.jpg?v=d93eb3",
+    "og": "/img/kiji/91285f-og.jpg?v=d93eb3",
+    "s": "/img/kiji/91285f-s.jpg?v=d93eb3",
+    "m": "/img/kiji/91285f-m.jpg?v=d93eb3",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-11.jpg"
+   },
+   "edited": "2026-11-25T08:41:20+09:00"
+  },
   {
    "headline": "台風復旧で峯元電気に感謝状",
    "body": [
@@ -406,236 +631,5 @@
    },
    "edited": "2026-11-29T10:43:23+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-11-25",
-   "end": null,
-   "text": "ザトウクジラ調査報告会2026",
-   "url": "https://x.com/Go_Hachijo_JP/status/2123252603979174351"
-  },
-  {
-   "date": "2026-11-26",
-   "end": null,
-   "text": "持久走記録会(大賀郷小ほか)",
-   "url": "https://okago-es.8jo.ed.jp/n/n40c128d3393e"
-  },
-  {
-   "date": "2026-11-26",
-   "end": null,
-   "text": "森川すいめいさんの会",
-   "url": "https://x.com/aomi_asa/status/2123017186696737276"
-  },
-  {
-   "date": "2026-11-28",
-   "end": null,
-   "text": "食育セミナー(包丁研ぎ・地産地消)",
-   "url": "https://x.com/hachijomachi/status/2117134618420023736"
-  },
-  {
-   "date": "2026-11-29",
-   "end": null,
-   "text": "中井貴惠さんの読み聞かせの会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
-  },
-  {
-   "date": "2026-11-29",
-   "end": "2026-11-30",
-   "text": "こころの健康づくり講演会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261116/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "三原小学校持久走大会の交通規制",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "大賀郷小学校創立150周年記念レモン教室",
-   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "今日の用事を始める前に",
-  "body": [
-   "目が覚めた途端、頭の中に今日の用事が並ぶ。あの書類を送る、昼までに電話する、夕方は買い物。まだ布団の中なのに、できていないことばかりが先に歩き出す。朝の忙しさは、実際の仕事が始まる前から始まっている。",
-   "朝の[最初の五分](https://note.com/urasettei/n/nf2c4da7bb614)に何をしないかを決めておく、という考え方がある。通知を見ないことに加えて、やることの一覧をすぐ数えないという提案も含まれる。今日の予定は消えない。だからこそ、目を覚ました直後の数分だけ棚へ置いておける。",
-   "もっとも、朝の支度で手がいっぱいの人もいる。余裕がない朝を失敗扱いしなくていい。急ぐ必要があるなら急ぐ。そのうえで、足を床につけたときに窓の色だけでも見ることができれば、その日の始まりが全部仕事の都合にならずに済む。",
-   "予定表は昨日のうちに書いてある。今朝は、まだ開かなくていい数秒がある。"
-  ]
- },
- "kyoku": {
-  "artist": "MGMT",
-  "title": "Kids",
-  "text": "遊び場から聞こえる声のようなシンセサイザーが、明るいのに妙に懐かしく響きます。MGMTのこの曲は、派手な電子音で身体を踊らせながら、子どもだった頃の不安や自由を同時に呼び戻す。あの時代が楽しかったかどうか、記憶はあてになりません。それでも最初の音が鳴れば、戻れないはずの場所が一瞬だけ目の前に現れます。踊りながら聴く、小さな時間旅行です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/72/f3/ed/72f3edba-cbb0-4887-bb89-4aedf97ecd12/888880287779.jpg/300x300bb.jpg",
-   "album": "Oracular Spectacular",
-   "url": "https://music.apple.com/jp/album/kids/264720008?i=264720124&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-24",
-   "url": "/2026/11/24/3b198b/",
-   "headlines": [
-    "樫立でお神輿、夜は大演芸会"
-   ]
-  },
-  {
-   "date": "2026-11-23",
-   "url": "/2026/11/23/df41de/",
-   "headlines": [
-    "愛らんどシャトル、収支改善協議"
-   ]
-  },
-  {
-   "date": "2026-11-22",
-   "url": "/2026/11/22/d5c1ac/",
-   "headlines": [
-    "旧末吉小、防災拠点化を提言"
-   ]
-  },
-  {
-   "date": "2026-11-21",
-   "url": "/2026/11/21/26817f/",
-   "headlines": [
-    "八丈島、都内2会場へ出展"
-   ]
-  },
-  {
-   "date": "2026-11-20",
-   "url": "/2026/11/20/6374f9/",
-   "headlines": [
-    "ザトウクジラ調査報告会 25日"
-   ]
-  },
-  {
-   "date": "2026-11-19",
-   "url": "/2026/11/19/6fb824/",
-   "headlines": [
-    "森川すいめいさんの会、26日夜に"
-   ]
-  },
-  {
-   "date": "2026-11-18",
-   "url": "/2026/11/18/fb1593/",
-   "headlines": [
-    "富士中、台風被災の体育館解体完了"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-23T19:07:37+09:00",
-   "url": "https://x.com/norikoba1014/status/2124807070616781308",
-   "what": "遊びのワークショップ",
-   "kind": "話題",
-   "duty": false,
-   "when": "2日前",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-23T10:18:49+09:00",
-   "url": "https://x.com/aomi_asa/status/2124673996121854007",
-   "what": "日常",
-   "kind": "話題",
-   "duty": false,
-   "when": "2日前",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 日常</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-22T08:33:24+09:00",
-   "url": "https://x.com/greenblue8jo/status/2124285077148582393",
-   "what": "宇喜多秀家公巡り",
-   "kind": "話題",
-   "duty": false,
-   "when": "3日前",
-   "day": "2026-11-22",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 宇喜多秀家公巡り</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-11-17T12:39:58+09:00",
-   "url": "https://x.com/ito_man1223/status/2122535191038329073",
-   "what": "週刊活動報告",
-   "kind": "活動",
-   "duty": true,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 週刊活動報告</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-11-17T21:55:48+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2122675067738099761",
-   "what": "U-JAPAN思い出",
-   "kind": "話題",
-   "duty": false,
-   "when": "11月17日",
-   "day": "2026-11-17",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 U-JAPAN思い出</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年11月25日(木)",
-   "pic": "",
-   "hi": "17",
-   "lo": "12",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年11月25日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "15",
-   "lo": "12",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
- },
- "chrome": "9652066a95ed"
+ ]
 }

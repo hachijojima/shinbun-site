@@ -168,100 +168,279 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "町長、船停止で農漁協説明を要請",
-  "body": [
-   "八丈町の山下奉也町長は10月2日、船の使用停止命令を受けた東海汽船に対し、農協や漁協など第一次産業の関係者にも丁寧に説明するよう求めていた。広報はちじょう12月号の町長日誌で明らかにした。同日の島嶼町村長会議の後、同社が処分後の船の運航について説明した場で求めたという。",
-   "国土交通省関東運輸局は同じ2日、東海汽船の3隻に、10月9日から28日までの20日間、使用停止を命じた。違反と認めたのは、元日の航行中に乗組員が飲酒し、アルコール検査をしないまま航海当直に就いたことや、検査記録の不実記載などだ。東京―八丈島航路で止まったのは橘丸で、大島・神津島方面の航路ではジェット船のセブンアイランド結と友も対象になった。八丈島航路の違反点数は92点で、事業停止を検討する目安の16点を大きく上回った。それでも運輸局は、同社の改善計画に実効性があると認め、事業停止に代えて一部の船の使用停止とした。",
-   "東海汽船の貨物部が2日に出した代替輸送の案内によると、八丈島航路では橘丸の代わりにさるびあ丸が東京と三宅島、御蔵島、八丈島を結んだ。金曜夜に東京を出る便は大島に寄るため、八丈島着が通常の8時55分から11時10分に遅れた。土曜の上りは八丈島発が9時40分から11時45分に変わった。東京で受け付ける三宅島・八丈島行きの生鮮食品は、日曜・祝日と臨時休業の28日を除き、受け付けを続けるとした。",
-   "代替輸送の手当てが厚かったのは、さるびあ丸が抜けた大島・神津島方面だ。同社は、コンテナを片道38個積めるさるびあ丸に代えて25個のくろしお丸を毎日走らせ、貨物船2隻で補った。水曜は生鮮品の受け付けを止め、上り便では魚や花などの出荷物を優先して積むとした。八丈島向けの案内には、農水産物の出荷についての記述はない。",
-   "島の一次産業にどんな影響が出たかは、公表資料からは分かっていない。JA八丈島が11月11日に公表した10月23〜30日の切葉市況によると、主力のフェニックス・ロベレニーは集荷量が例年より少なかったが、理由は書かれていない。東京都八丈支庁の八丈島水産だより11月号は、10月前半は台風の影響で海況が安定せず、出漁できない日が続いたと伝えた。ムロアジ漁は10月で終わり、操業日数、水揚げ量とも前年度を下回った。同号は船の使用停止には触れていない。",
-   "東海汽船は11月19日、島しょ町村の町村長と議長に改善計画の進み具合を報告した。翌20日の同社の発表は、顔認証機能付きのアルコール検知器の導入や乗務中の禁酒ルールの厳格化、島民向けサービスなどを挙げたが、貨物や一次産業には触れていない。町長が求めた農協・漁協への説明があったかどうかは、同社、町、JA八丈島の公表資料には書かれていない。"
-  ],
-  "added": [
-   {
-    "fact": "10月2日の町長日誌の原文は「会議後、東海汽船株式会社より行政処分後の船舶対応説明がありました。第一次産業（農協・漁協）の方へも丁寧に説明するように依頼しました」（広報はちじょう12月号27ページ）",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30130518/hachijo2612.pdf"
-   },
-   {
-    "fact": "東海汽船貨物部の10月2日付案内によると、八丈島航路はさるびあ丸が代替した。金曜夜発は大島に寄るため八丈島着が11時10分、土曜の上りは八丈島発11時45分だった。三宅島・八丈島行き生鮮食品の受付は日曜・祝日と10月28日の臨時休業を除いて続けた。大島・神津島方面は水曜の生鮮品受付を止め、コンテナ積載が38個から25個のくろしお丸と貨物船で補った",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/8d7e18baa14c78dc22cd1fe6d1af993a.pdf"
-   },
-   {
-    "fact": "改善計画の別添4「貨物船代替輸送計画」は、各島発の代行船コンテナで魚や花などの出荷物を優先するとした。対象は大島〜神津島方面で、八丈島航路の記述はない",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/c7f1deedba690e11a5c2f4335d0e2796.pdf"
-   },
-   {
-    "fact": "東海汽船は11月20日、前日の町村長・議長への改善計画進捗報告を発表した。アルコール検知器や禁酒ルール、島民向けサービスなどを挙げたが、貨物や一次産業への言及はない",
-    "url": "https://www.tokaikisen.co.jp/news/848513/"
-   },
-   {
-    "fact": "八丈島水産だより11月号によると、10月前半は台風で出漁できない日が続き、ムロアジ漁は操業日数・水揚げ量とも前年度を下回った。船の使用停止には触れていない",
-    "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_11"
-   },
-   {
-    "fact": "JA八丈島の10月後半の切葉市況は、ロベレニーの集荷量が例年より少ないとしたが、理由や船便には触れていない",
-    "url": "https://www.jahachijo.jp/news/r8/month-11/sikyo20261111.html"
-   }
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-10-09",
-   "end": "2026-10-28",
-   "label": "橘丸の使用停止期間"
+ "agenda": [
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "三原小学校の持久走大会（三原）",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
   },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30130518/hachijo2612.pdf"
-   },
-   {
-    "label": "国土交通省",
-    "url": "https://www.mlit.go.jp/report/press/content/002025375.pdf"
-   },
-   {
-    "label": "URUCRAFTWORKS",
-    "url": "https://x.com/URUHACHI/status/2127402241086874008"
-   },
-   {
-    "label": "東海汽船貨物部　「くろしお丸」代替による貨物輸送について",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/8d7e18baa14c78dc22cd1fe6d1af993a.pdf"
-   },
-   {
-    "label": "東海汽船　八丈島・青ヶ島発着 2026年10月代替運航ダイヤ",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/428b1782e514156d8f0abd6cc8db463f-2.pdf"
-   },
-   {
-    "label": "東海汽船　改善計画書別添4 貨物船代替輸送計画",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/c7f1deedba690e11a5c2f4335d0e2796.pdf"
-   },
-   {
-    "label": "東海汽船　島しょ町村長、議長の皆様への改善計画進捗報告について",
-    "url": "https://www.tokaikisen.co.jp/news/848513/"
-   },
-   {
-    "label": "写真:Ishuty、CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20261201-499",
-  "id": "a02fde",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/a02fde.jpg?v=fd823b",
-   "og": "/img/kiji/a02fde-og.jpg?v=fd823b",
-   "s": "/img/kiji/a02fde-s.jpg?v=fd823b",
-   "m": "/img/kiji/a02fde-m.jpg?v=fd823b",
-   "caption": "東海汽船の「橘丸」(2014年竣工、伊豆七島航路)。資料写真",
-   "credit": "",
-   "file": "commons/Tachibana_maru__2014_.jpg"
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "大賀郷小学校創立150周年レモン教室（大賀郷）",
+   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
+  },
+  {
+   "date": "2026-12-01",
+   "end": null,
+   "text": "歴史民俗資料館の企画展示（秋冬編）",
+   "url": "https://x.com/hachijomachi/status/2127262069531816085"
+  },
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈おさかな朝市（漁協女性部）",
+   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
+  },
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈ハンドメイドマルシェ",
+   "url": "https://x.com/8johandmade/status/2121903486787096957"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "乾いた白い靴",
+  "body": [
+   "白いスニーカーを洗う。紐を抜き、爪先をブラシでこする。水を流すと汚れが落ちた部分と、どうしても薄く残る部分がある。時間をかけても、新品の白さには戻らない。",
+   "ベランダへ干した[白いスニーカー](https://note.com/rosy_rat/n/nb653472484c1)が乾くのを待つ。翌日、紐を通す。左右の長さが揃わず、いったん抜いてやり直す。靴を洗った日の仕上げは、思っていたより手がかかる。紐を結び終えると、乾いた布の固さが指に残った。最初に買った日には、こんなところまで気にしていなかったと思う。",
+   "玄関で履き、外へ出る。横断歩道の端には砂がたまり、歩道には小さな水たまりがある。汚さないように足の置き場を選んでいたが、角を曲がるころには普通に歩いていた。",
+   "帰宅して靴を見ると、かかとのそばに灰色の筋が一つ付いていた。朝にはなかった線だ。ブラシを取りに行くのはやめ、靴をいつもの場所に揃えた。"
+  ]
+ },
+ "kyoku": {
+  "artist": "JUDY AND MARY",
+  "title": "BLUE TEARS",
+  "text": "まだ荒削りなJUDY AND MARYの音には、甘いだけではない青春の痛みがあります。YUKIの声は無邪気に跳ね上がるのに、言葉が触れている場所は案外切ない。バンドが勢いよく走り抜けるからこそ、置いてきたものの輪郭がはっきりすることもある。泣きながら笑えた日のことを、あとになって一番よく覚えている。そんな不思議な明るさを持った曲です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/b5/de/fdb5de41-1c4e-dccc-ce42-721d8d29c86f/jacket_ESCB01466B00Z_550.jpg/300x300bb.jpg",
+   "album": "J・A・M",
+   "url": "https://music.apple.com/jp/album/blue-tears/1536199910?i=1536199915&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-11-30",
+   "url": "/2026/11/30/6d7fcc/",
+   "headlines": [
+    "1970年、八丈便の厚木移転計画"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "url": "/2026/11/29/353d51/",
+   "headlines": [
+    "FDA秋便終了、7空港と直結"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "url": "/2026/11/28/d165a4/",
+   "headlines": [
+    "西見の教職員住宅 11億円で新築へ"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "url": "/2026/11/27/f45518/",
+   "headlines": [
+    "フリージアまつり 3月20日から"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "url": "/2026/11/26/eab8f3/",
+   "headlines": [
+    "デマンドタクシー 夜は600円に"
+   ]
+  },
+  {
+   "date": "2026-11-25",
+   "url": "/2026/11/25/91285f/",
+   "headlines": [
+    "実質公債費比率11.6%に上昇"
+   ]
+  },
+  {
+   "date": "2026-11-24",
+   "url": "/2026/11/24/3b198b/",
+   "headlines": [
+    "樫立でお神輿、夜は大演芸会"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-11-28T21:45:17+09:00",
+   "url": "https://x.com/greenblue8jo/status/2126658688870134000",
+   "what": "長期出張からの帰島",
+   "kind": "話題",
+   "duty": false,
+   "when": "3日前",
+   "day": "2026-11-28",
+   "pt": 1,
+   "medal": "🥇",
+   "hs": "<span class=\"hs\">話題 長期出張からの帰島</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "5日前",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "🥈",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-11-23T19:07:37+09:00",
+   "url": "https://x.com/norikoba1014/status/2124807070616781308",
+   "what": "遊びのワークショップ",
+   "kind": "話題",
+   "duty": false,
+   "when": "11月23日",
+   "day": "2026-11-23",
+   "pt": 1,
+   "medal": "🥉",
+   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年12月1日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "19",
+   "lo": "10",
+   "rn": "雨 16.1mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年12月1日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "22",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "町長、船停止で農漁協説明を要請",
+   "body": [
+    "八丈町の山下奉也町長は10月2日、船の使用停止命令を受けた東海汽船に対し、農協や漁協など第一次産業の関係者にも丁寧に説明するよう求めていた。広報はちじょう12月号の町長日誌で明らかにした。同日の島嶼町村長会議の後、同社が処分後の船の運航について説明した場で求めたという。",
+    "国土交通省関東運輸局は同じ2日、東海汽船の3隻に、10月9日から28日までの20日間、使用停止を命じた。違反と認めたのは、元日の航行中に乗組員が飲酒し、アルコール検査をしないまま航海当直に就いたことや、検査記録の不実記載などだ。東京―八丈島航路で止まったのは橘丸で、大島・神津島方面の航路ではジェット船のセブンアイランド結と友も対象になった。八丈島航路の違反点数は92点で、事業停止を検討する目安の16点を大きく上回った。それでも運輸局は、同社の改善計画に実効性があると認め、事業停止に代えて一部の船の使用停止とした。",
+    "東海汽船の貨物部が2日に出した代替輸送の案内によると、八丈島航路では橘丸の代わりにさるびあ丸が東京と三宅島、御蔵島、八丈島を結んだ。金曜夜に東京を出る便は大島に寄るため、八丈島着が通常の8時55分から11時10分に遅れた。土曜の上りは八丈島発が9時40分から11時45分に変わった。東京で受け付ける三宅島・八丈島行きの生鮮食品は、日曜・祝日と臨時休業の28日を除き、受け付けを続けるとした。",
+    "代替輸送の手当てが厚かったのは、さるびあ丸が抜けた大島・神津島方面だ。同社は、コンテナを片道38個積めるさるびあ丸に代えて25個のくろしお丸を毎日走らせ、貨物船2隻で補った。水曜は生鮮品の受け付けを止め、上り便では魚や花などの出荷物を優先して積むとした。八丈島向けの案内には、農水産物の出荷についての記述はない。",
+    "島の一次産業にどんな影響が出たかは、公表資料からは分かっていない。JA八丈島が11月11日に公表した10月23〜30日の切葉市況によると、主力のフェニックス・ロベレニーは集荷量が例年より少なかったが、理由は書かれていない。東京都八丈支庁の八丈島水産だより11月号は、10月前半は台風の影響で海況が安定せず、出漁できない日が続いたと伝えた。ムロアジ漁は10月で終わり、操業日数、水揚げ量とも前年度を下回った。同号は船の使用停止には触れていない。",
+    "東海汽船は11月19日、島しょ町村の町村長と議長に改善計画の進み具合を報告した。翌20日の同社の発表は、顔認証機能付きのアルコール検知器の導入や乗務中の禁酒ルールの厳格化、島民向けサービスなどを挙げたが、貨物や一次産業には触れていない。町長が求めた農協・漁協への説明があったかどうかは、同社、町、JA八丈島の公表資料には書かれていない。"
+   ],
+   "added": [
+    {
+     "fact": "10月2日の町長日誌の原文は「会議後、東海汽船株式会社より行政処分後の船舶対応説明がありました。第一次産業（農協・漁協）の方へも丁寧に説明するように依頼しました」（広報はちじょう12月号27ページ）",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30130518/hachijo2612.pdf"
+    },
+    {
+     "fact": "東海汽船貨物部の10月2日付案内によると、八丈島航路はさるびあ丸が代替した。金曜夜発は大島に寄るため八丈島着が11時10分、土曜の上りは八丈島発11時45分だった。三宅島・八丈島行き生鮮食品の受付は日曜・祝日と10月28日の臨時休業を除いて続けた。大島・神津島方面は水曜の生鮮品受付を止め、コンテナ積載が38個から25個のくろしお丸と貨物船で補った",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/8d7e18baa14c78dc22cd1fe6d1af993a.pdf"
+    },
+    {
+     "fact": "改善計画の別添4「貨物船代替輸送計画」は、各島発の代行船コンテナで魚や花などの出荷物を優先するとした。対象は大島〜神津島方面で、八丈島航路の記述はない",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/c7f1deedba690e11a5c2f4335d0e2796.pdf"
+    },
+    {
+     "fact": "東海汽船は11月20日、前日の町村長・議長への改善計画進捗報告を発表した。アルコール検知器や禁酒ルール、島民向けサービスなどを挙げたが、貨物や一次産業への言及はない",
+     "url": "https://www.tokaikisen.co.jp/news/848513/"
+    },
+    {
+     "fact": "八丈島水産だより11月号によると、10月前半は台風で出漁できない日が続き、ムロアジ漁は操業日数・水揚げ量とも前年度を下回った。船の使用停止には触れていない",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_11"
+    },
+    {
+     "fact": "JA八丈島の10月後半の切葉市況は、ロベレニーの集荷量が例年より少ないとしたが、理由や船便には触れていない",
+     "url": "https://www.jahachijo.jp/news/r8/month-11/sikyo20261111.html"
+    }
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-10-09",
+    "end": "2026-10-28",
+    "label": "橘丸の使用停止期間"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30130518/hachijo2612.pdf"
+    },
+    {
+     "label": "国土交通省",
+     "url": "https://www.mlit.go.jp/report/press/content/002025375.pdf"
+    },
+    {
+     "label": "URUCRAFTWORKS",
+     "url": "https://x.com/URUHACHI/status/2127402241086874008"
+    },
+    {
+     "label": "東海汽船貨物部　「くろしお丸」代替による貨物輸送について",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/8d7e18baa14c78dc22cd1fe6d1af993a.pdf"
+    },
+    {
+     "label": "東海汽船　八丈島・青ヶ島発着 2026年10月代替運航ダイヤ",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/428b1782e514156d8f0abd6cc8db463f-2.pdf"
+    },
+    {
+     "label": "東海汽船　改善計画書別添4 貨物船代替輸送計画",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/10/c7f1deedba690e11a5c2f4335d0e2796.pdf"
+    },
+    {
+     "label": "東海汽船　島しょ町村長、議長の皆様への改善計画進捗報告について",
+     "url": "https://www.tokaikisen.co.jp/news/848513/"
+    },
+    {
+     "label": "写真:Ishuty、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20261201-499",
+   "id": "a02fde",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a02fde.jpg?v=fd823b",
+    "og": "/img/kiji/a02fde-og.jpg?v=fd823b",
+    "s": "/img/kiji/a02fde-s.jpg?v=fd823b",
+    "m": "/img/kiji/a02fde-m.jpg?v=fd823b",
+    "caption": "東海汽船の「橘丸」(2014年竣工、伊豆七島航路)。資料写真",
+    "credit": "",
+    "file": "commons/Tachibana_maru__2014_.jpg"
+   }
+  },
   {
    "headline": "三根小、教員3チームで授業研究",
    "body": [
@@ -531,190 +710,5 @@
     "file": "commons/Urami_Falls_after_the_typhoons_2026.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "三原小学校の持久走大会（三原）",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261102-01/"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "大賀郷小学校創立150周年レモン教室（大賀郷）",
-   "url": "https://okago-es.8jo.ed.jp/n/n2afded791bea"
-  },
-  {
-   "date": "2026-12-01",
-   "end": null,
-   "text": "歴史民俗資料館の企画展示（秋冬編）",
-   "url": "https://x.com/hachijomachi/status/2127262069531816085"
-  },
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈おさかな朝市（漁協女性部）",
-   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
-  },
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈ハンドメイドマルシェ",
-   "url": "https://x.com/8johandmade/status/2121903486787096957"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "乾いた白い靴",
-  "body": [
-   "白いスニーカーを洗う。紐を抜き、爪先をブラシでこする。水を流すと汚れが落ちた部分と、どうしても薄く残る部分がある。時間をかけても、新品の白さには戻らない。",
-   "ベランダへ干した[白いスニーカー](https://note.com/rosy_rat/n/nb653472484c1)が乾くのを待つ。翌日、紐を通す。左右の長さが揃わず、いったん抜いてやり直す。靴を洗った日の仕上げは、思っていたより手がかかる。紐を結び終えると、乾いた布の固さが指に残った。最初に買った日には、こんなところまで気にしていなかったと思う。",
-   "玄関で履き、外へ出る。横断歩道の端には砂がたまり、歩道には小さな水たまりがある。汚さないように足の置き場を選んでいたが、角を曲がるころには普通に歩いていた。",
-   "帰宅して靴を見ると、かかとのそばに灰色の筋が一つ付いていた。朝にはなかった線だ。ブラシを取りに行くのはやめ、靴をいつもの場所に揃えた。"
-  ]
- },
- "kyoku": {
-  "artist": "JUDY AND MARY",
-  "title": "BLUE TEARS",
-  "text": "まだ荒削りなJUDY AND MARYの音には、甘いだけではない青春の痛みがあります。YUKIの声は無邪気に跳ね上がるのに、言葉が触れている場所は案外切ない。バンドが勢いよく走り抜けるからこそ、置いてきたものの輪郭がはっきりすることもある。泣きながら笑えた日のことを、あとになって一番よく覚えている。そんな不思議な明るさを持った曲です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/fd/b5/de/fdb5de41-1c4e-dccc-ce42-721d8d29c86f/jacket_ESCB01466B00Z_550.jpg/300x300bb.jpg",
-   "album": "J・A・M",
-   "url": "https://music.apple.com/jp/album/blue-tears/1536199910?i=1536199915&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-11-30",
-   "url": "/2026/11/30/6d7fcc/",
-   "headlines": [
-    "1970年、八丈便の厚木移転計画"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "url": "/2026/11/29/353d51/",
-   "headlines": [
-    "FDA秋便終了、7空港と直結"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "url": "/2026/11/28/d165a4/",
-   "headlines": [
-    "西見の教職員住宅 11億円で新築へ"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "url": "/2026/11/27/f45518/",
-   "headlines": [
-    "フリージアまつり 3月20日から"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "url": "/2026/11/26/eab8f3/",
-   "headlines": [
-    "デマンドタクシー 夜は600円に"
-   ]
-  },
-  {
-   "date": "2026-11-25",
-   "url": "/2026/11/25/91285f/",
-   "headlines": [
-    "実質公債費比率11.6%に上昇"
-   ]
-  },
-  {
-   "date": "2026-11-24",
-   "url": "/2026/11/24/3b198b/",
-   "headlines": [
-    "樫立でお神輿、夜は大演芸会"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-11-28T21:45:17+09:00",
-   "url": "https://x.com/greenblue8jo/status/2126658688870134000",
-   "what": "長期出張からの帰島",
-   "kind": "話題",
-   "duty": false,
-   "when": "3日前",
-   "day": "2026-11-28",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 長期出張からの帰島</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-26T21:09:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2125924816679002479",
-   "what": "ゲートキーパーの会講演",
-   "kind": "地域",
-   "duty": true,
-   "when": "5日前",
-   "day": "2026-11-26",
-   "pt": 2,
-   "medal": "🥈",
-   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-11-23T19:07:37+09:00",
-   "url": "https://x.com/norikoba1014/status/2124807070616781308",
-   "what": "遊びのワークショップ",
-   "kind": "話題",
-   "duty": false,
-   "when": "11月23日",
-   "day": "2026-11-23",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">話題 遊びのワークショップ</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年12月1日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "19",
-   "lo": "10",
-   "rn": "雨 16.1mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年12月1日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "22",
-   "lo": "18",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -61,38 +61,134 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "東海汽船に停止処分の手続",
-  "body": [
-   "東海汽船株式会社は7月31日、国土交通省による停止処分等に向けた行政手続が行われていると発表した。海上運送法に基づく一般旅客定期航路事業の手続で、理由は船員の酒気帯び乗務など。処分の内容は発表の時点では決まっていない。",
-   "手続の対象は、東京と八丈島・大島・神津島を結ぶ3路線。理由には、酒気帯び乗務のほか、アルコール検査の代行（肩代わり）、舷門を閉めない状態での運航などが挙げられている。",
-   "東海汽船は外部専門家による調査委員会を設置し、原因究明と再発防止に取り組むとしている。",
-   "東京から八丈島に着く船は、7月26日から1日までの7日間、就航7日、欠航0日だった。"
-  ],
-  "sources": [
-   {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/803612/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260802-6",
-  "id": "d11163",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/d11163.jpg?v=041238",
-   "og": "/img/kiji/d11163-og.jpg?v=041238",
-   "s": "/img/kiji/d11163-s.jpg?v=041238",
-   "m": "/img/kiji/d11163-m.jpg?v=041238",
-   "caption": "竹芝埠頭に浮かぶ東海汽船の橘丸1",
-   "credit": "",
-   "file": "ac/26160871.jpg"
+ "agenda": [],
+ "column": null,
+ "kyoku": {
+  "artist": "Crystal Kay",
+  "title": "Boyfriend -part II-",
+  "text": "続編を作るほど、恋はわかりやすくなるだろうか。前の出来事が済んだあとにも、まだ話すことが残っている。続編という題名の中に、その気分が見えます。R&Bの滑らかなビートの上で、歌声は甘いだけの表情にとどまらない。憧れているときには見えなかった相手の姿が、親しくなってから見えてくることもある。続きがあるから、同じ人を違うふうに好きになる。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/ee/9f/aaee9f87-6ce2-c734-8b81-95c8d1fe43a3/jacket_ESCL02470B00Z_550.jpg/300x300bb.jpg",
+   "album": "4 REAL",
+   "url": "https://music.apple.com/jp/album/boyfriend-part-%E5%8E%9F%E9%A1%8C-what-makes-me-fall-in-love/1536224470?i=1536224471&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-01",
+   "url": "/2026/08/01/01dcfd/",
+   "headlines": [
+    "いまみれん、20日にメジャーへ"
+   ]
+  },
+  {
+   "date": "2026-07-31",
+   "url": "/2026/07/31/aebc24/",
+   "headlines": [
+    "台風13号、来週前半に小笠原接近"
+   ]
+  },
+  {
+   "date": "2026-07-30",
+   "url": "/2026/07/30/1ac809/",
+   "headlines": [
+    "ははじま丸、台風で5日間欠航"
+   ]
+  },
+  {
+   "date": "2026-07-29",
+   "url": "/2026/07/29/9400f6/",
+   "headlines": [
+    "台風13号発生、町が注意呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-07-28",
+   "url": "/2026/07/28/777524/",
+   "headlines": [
+    "愛らんどリーグ、大賀郷Aが優勝"
+   ]
+  },
+  {
+   "date": "2026-07-27",
+   "url": "/2026/07/27/2e1171/",
+   "headlines": [
+    "樫立の千両、創業65年に"
+   ]
+  },
+  {
+   "date": "2026-07-26",
+   "url": "/2026/07/26/e8a708/",
+   "headlines": [
+    "八丈島3チームそろって8強入り"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月2日(月)",
+   "pic": "",
+   "hi": "32",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月2日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "32",
+   "lo": "27",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船に停止処分の手続",
+   "body": [
+    "東海汽船株式会社は7月31日、国土交通省による停止処分等に向けた行政手続が行われていると発表した。海上運送法に基づく一般旅客定期航路事業の手続で、理由は船員の酒気帯び乗務など。処分の内容は発表の時点では決まっていない。",
+    "手続の対象は、東京と八丈島・大島・神津島を結ぶ3路線。理由には、酒気帯び乗務のほか、アルコール検査の代行（肩代わり）、舷門を閉めない状態での運航などが挙げられている。",
+    "東海汽船は外部専門家による調査委員会を設置し、原因究明と再発防止に取り組むとしている。",
+    "東京から八丈島に着く船は、7月26日から1日までの7日間、就航7日、欠航0日だった。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/803612/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260802-6",
+   "id": "d11163",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d11163.jpg?v=041238",
+    "og": "/img/kiji/d11163-og.jpg?v=041238",
+    "s": "/img/kiji/d11163-s.jpg?v=041238",
+    "m": "/img/kiji/d11163-m.jpg?v=041238",
+    "caption": "竹芝埠頭に浮かぶ東海汽船の橘丸1",
+    "credit": "",
+    "file": "ac/26160871.jpg"
+   }
+  },
   {
    "headline": "青ヶ島航路が3〜5日欠航",
    "body": [
@@ -253,92 +349,5 @@
     "file": "ac/33348311.jpg"
    }
   }
- ],
- "agenda": [],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Crystal Kay",
-  "title": "Boyfriend -part II-",
-  "text": "続編を作るほど、恋はわかりやすくなるだろうか。前の出来事が済んだあとにも、まだ話すことが残っている。続編という題名の中に、その気分が見えます。R&Bの滑らかなビートの上で、歌声は甘いだけの表情にとどまらない。憧れているときには見えなかった相手の姿が、親しくなってから見えてくることもある。続きがあるから、同じ人を違うふうに好きになる。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/aa/ee/9f/aaee9f87-6ce2-c734-8b81-95c8d1fe43a3/jacket_ESCL02470B00Z_550.jpg/300x300bb.jpg",
-   "album": "4 REAL",
-   "url": "https://music.apple.com/jp/album/boyfriend-part-%E5%8E%9F%E9%A1%8C-what-makes-me-fall-in-love/1536224470?i=1536224471&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-08-01",
-   "headline": "林道の全線通行止めを案内",
-   "url": "/2026/08/01/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-08-01",
-   "url": "/2026/08/01/01dcfd/",
-   "headlines": [
-    "いまみれん、20日にメジャーへ"
-   ]
-  },
-  {
-   "date": "2026-07-28",
-   "url": "/2026/07/28/777524/",
-   "headlines": [
-    "愛らんどリーグ、大賀郷Aが優勝"
-   ]
-  },
-  {
-   "date": "2026-07-27",
-   "url": "/2026/07/27/2e1171/",
-   "headlines": [
-    "樫立の千両、創業65年に"
-   ]
-  },
-  {
-   "date": "2026-07-26",
-   "url": "/2026/07/26/e8a708/",
-   "headlines": [
-    "八丈島3チームそろって8強入り"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月2日(月)",
-   "pic": "",
-   "hi": "32",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月2日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "32",
-   "lo": "27",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

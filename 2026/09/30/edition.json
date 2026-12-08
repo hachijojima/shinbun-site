@@ -61,38 +61,183 @@
   "url": "https://x.com/ANA_flight_info/status/2104851174239215944",
   "at": "2026-09-29T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "島寿司デリが27日で営業終了",
-  "body": [
-   "島寿司deli（sasaosouべんとう）が27日をもって営業を終えた。同店が29日に伝えた。「三年間ありがとうございました」と、食べた人への感謝を述べている。",
-   "同店は7月6日、9月末で閉店すると知らせていた。9月は11日と12日を休み、20日は予約でいっぱいになり受け付けを中止した。",
-   "同店は2024年1月13日から、毎週金土日の朝のみ島寿司弁当を売り始めた。予約は前日17時までとした。2月からは島のり弁当（650円）も加えた。12月には大人数の集まり向けに大皿での提供を始めた。",
-   "2025年10月には、支援や調査の方々から日替わり弁当の依頼があり、4人前以上で受けた。11月14日に島寿司デリを復活し、宿に配達する業者向けの朝食と夕食も受けた。"
-  ],
-  "sources": [
-   {
-    "label": "島寿司deli",
-    "url": "https://x.com/shimazushi_deli/status/2104852871162614107"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260930-104",
-  "id": "cc6c23",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/cc6c23.jpg?v=0a53c2",
-   "og": "/img/kiji/cc6c23-og.jpg?v=0a53c2",
-   "s": "/img/kiji/cc6c23-s.jpg?v=0a53c2",
-   "m": "/img/kiji/cc6c23-m.jpg?v=0a53c2",
-   "caption": "八丈島の島寿司",
-   "credit": "",
-   "file": "ac/28448499.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-30",
+   "end": "2026-10-01",
+   "text": "樫立踊り・八丈太鼓の休演と休業",
+   "url": "https://x.com/hattoriyashiki/status/2104707731148120306"
+  },
+  {
+   "date": "2026-10-01",
+   "end": null,
+   "text": "大賀郷小150周年運動会の準備・紅白決定",
+   "url": "https://okago-es.8jo.ed.jp/n/nc3ac89bcacd6"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の披露と行列",
+   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
+  },
+  {
+   "date": "2026-10-02",
+   "end": null,
+   "text": "くらしの法律・税金相談会",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902/"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "中学校陸上記録会(富士中ほか)",
+   "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
+  },
+  {
+   "date": "2026-10-03",
+   "end": null,
+   "text": "ちょんこめ感謝祭",
+   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
+  },
+  {
+   "date": "2026-10-04",
+   "end": null,
+   "text": "八丈町役場の防災イベント",
+   "url": "https://x.com/hachijomachi/status/2106568208245571691"
+  },
+  {
+   "date": "2026-10-06",
+   "end": null,
+   "text": "樫立踊り・八丈太鼓の休演",
+   "url": "https://x.com/hattoriyashiki/status/2107234166018646243"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "少年ナイフ",
+  "title": "ロケットにのって",
+  "text": "宇宙旅行を本当にできるかどうかという話より、ロケットを思い浮かべた瞬間に跳ねるギターの楽しさがある。英語題は「Riding on the Rocket」。2026年には現在のメンバーで再録した盤にも収められた。短いフレーズを繰り返すほど、曲が遠くまで飛んでいく。難しい空想を簡単な歌へ戻してしまう、その力が気持ちいいのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/a2/01/18/mzi.gvgokcqq.jpg/300x300bb.jpg",
+   "album": "PRETTY LITTLE BAKA GUY",
+   "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E3%81%AB%E3%81%AE%E3%81%A3%E3%81%A6/378772077?i=378772108&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-29",
+   "url": "/2026/09/29/dc592e/",
+   "headlines": [
+    "台風26号に備え町が呼びかけ"
+   ]
+  },
+  {
+   "date": "2026-09-28",
+   "url": "/2026/09/28/c32071/",
+   "headlines": [
+    "能登聲祭、最初の練習会は八丈島"
+   ]
+  },
+  {
+   "date": "2026-09-27",
+   "url": "/2026/09/27/f9b197/",
+   "headlines": [
+    "町の医療証 10月1日に更新"
+   ]
+  },
+  {
+   "date": "2026-09-26",
+   "url": "/2026/09/26/d7428e/",
+   "headlines": [
+    "住宅修理補助、30日に期限"
+   ]
+  },
+  {
+   "date": "2026-09-25",
+   "url": "/2026/09/25/05a2a8/",
+   "headlines": [
+    "台風被害、家屋は税務課へ"
+   ]
+  },
+  {
+   "date": "2026-09-24",
+   "url": "/2026/09/24/95601e/",
+   "headlines": [
+    "橘丸が6日ぶりに入港"
+   ]
+  },
+  {
+   "date": "2026-09-23",
+   "url": "/2026/09/23/06d62c/",
+   "headlines": [
+    "八丈島の停電、全域で復旧"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月30日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "25",
+   "lo": "20",
+   "rn": "雨 3.8mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月30日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "島寿司デリが27日で営業終了",
+   "body": [
+    "島寿司deli（sasaosouべんとう）が27日をもって営業を終えた。同店が29日に伝えた。「三年間ありがとうございました」と、食べた人への感謝を述べている。",
+    "同店は7月6日、9月末で閉店すると知らせていた。9月は11日と12日を休み、20日は予約でいっぱいになり受け付けを中止した。",
+    "同店は2024年1月13日から、毎週金土日の朝のみ島寿司弁当を売り始めた。予約は前日17時までとした。2月からは島のり弁当（650円）も加えた。12月には大人数の集まり向けに大皿での提供を始めた。",
+    "2025年10月には、支援や調査の方々から日替わり弁当の依頼があり、4人前以上で受けた。11月14日に島寿司デリを復活し、宿に配達する業者向けの朝食と夕食も受けた。"
+   ],
+   "sources": [
+    {
+     "label": "島寿司deli",
+     "url": "https://x.com/shimazushi_deli/status/2104852871162614107"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260930-104",
+   "id": "cc6c23",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/cc6c23.jpg?v=0a53c2",
+    "og": "/img/kiji/cc6c23-og.jpg?v=0a53c2",
+    "s": "/img/kiji/cc6c23-s.jpg?v=0a53c2",
+    "m": "/img/kiji/cc6c23-m.jpg?v=0a53c2",
+    "caption": "八丈島の島寿司",
+    "credit": "",
+    "file": "ac/28448499.jpg"
+   }
+  },
   {
    "headline": "2杯目は島焼酎、11月施行",
    "body": [
@@ -233,156 +378,5 @@
     "file": "own/mihara-chu-8.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-30",
-   "end": "2026-10-01",
-   "text": "樫立踊り・八丈太鼓の休演と休業",
-   "url": "https://x.com/hattoriyashiki/status/2104707731148120306"
-  },
-  {
-   "date": "2026-10-01",
-   "end": null,
-   "text": "大賀郷小150周年運動会の準備・紅白決定",
-   "url": "https://okago-es.8jo.ed.jp/n/nc3ac89bcacd6"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の披露と行列",
-   "url": "https://x.com/hattoriyashiki/status/2105794890575773767"
-  },
-  {
-   "date": "2026-10-02",
-   "end": null,
-   "text": "くらしの法律・税金相談会",
-   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260902/"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "中学校陸上記録会(富士中ほか)",
-   "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
-  },
-  {
-   "date": "2026-10-03",
-   "end": null,
-   "text": "ちょんこめ感謝祭",
-   "url": "https://x.com/umikaze8jo/status/2106179752918990883"
-  },
-  {
-   "date": "2026-10-04",
-   "end": null,
-   "text": "八丈町役場の防災イベント",
-   "url": "https://x.com/hachijomachi/status/2106568208245571691"
-  },
-  {
-   "date": "2026-10-06",
-   "end": null,
-   "text": "樫立踊り・八丈太鼓の休演",
-   "url": "https://x.com/hattoriyashiki/status/2107234166018646243"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "少年ナイフ",
-  "title": "ロケットにのって",
-  "text": "宇宙旅行を本当にできるかどうかという話より、ロケットを思い浮かべた瞬間に跳ねるギターの楽しさがある。英語題は「Riding on the Rocket」。2026年には現在のメンバーで再録した盤にも収められた。短いフレーズを繰り返すほど、曲が遠くまで飛んでいく。難しい空想を簡単な歌へ戻してしまう、その力が気持ちいいのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/a2/01/18/mzi.gvgokcqq.jpg/300x300bb.jpg",
-   "album": "PRETTY LITTLE BAKA GUY",
-   "url": "https://music.apple.com/jp/album/%E3%83%AD%E3%82%B1%E3%83%83%E3%83%88%E3%81%AB%E3%81%AE%E3%81%A3%E3%81%A6/378772077?i=378772108&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-29",
-   "url": "/2026/09/29/dc592e/",
-   "headlines": [
-    "台風26号に備え町が呼びかけ"
-   ]
-  },
-  {
-   "date": "2026-09-28",
-   "url": "/2026/09/28/c32071/",
-   "headlines": [
-    "能登聲祭、最初の練習会は八丈島"
-   ]
-  },
-  {
-   "date": "2026-09-27",
-   "url": "/2026/09/27/f9b197/",
-   "headlines": [
-    "町の医療証 10月1日に更新"
-   ]
-  },
-  {
-   "date": "2026-09-26",
-   "url": "/2026/09/26/d7428e/",
-   "headlines": [
-    "住宅修理補助、30日に期限"
-   ]
-  },
-  {
-   "date": "2026-09-25",
-   "url": "/2026/09/25/05a2a8/",
-   "headlines": [
-    "台風被害、家屋は税務課へ"
-   ]
-  },
-  {
-   "date": "2026-09-24",
-   "url": "/2026/09/24/95601e/",
-   "headlines": [
-    "橘丸が6日ぶりに入港"
-   ]
-  },
-  {
-   "date": "2026-09-23",
-   "url": "/2026/09/23/06d62c/",
-   "headlines": [
-    "八丈島の停電、全域で復旧"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月30日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "25",
-   "lo": "20",
-   "rn": "雨 3.8mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月30日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "22",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

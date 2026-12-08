@@ -61,79 +61,200 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "研究会が光るキノコBOXで展示",
-  "body": [
-   "NPO法人八丈島観光レクリエーション研究会は、中之郷の農産物直売所「えこ・あぐりまーと」に置いた「光るキノコBOX」で光るキノコを展示している。6日にXで案内した。研究会によると、キノコは日中は白く、暗くすると緑色に光る。キノコの出方によっては展示を休むことがある。",
-   "研究会が添えた2枚の写真では、木片から小さな白い傘のキノコがいくつも生えている。暗い中で撮った1枚では、傘の筋まで緑色に光っている。",
-   "研究会は2005年11月に設立され、中之郷に拠点を置く。「光るキノコの森」と「ヘゴの森遊歩道」を運営し、発光キノコの供給とPRも主な事業に挙げる。2025年10月の台風22号・23号では、光るキノコの森でビロウヤシが倒れ、散水装置が壊れた。研究会は同月20日に二つの森の休業を知らせた。今年1月8日から2月20日には、倒木の撤去や植栽、散水装置の整備などに充てるためクラウドファンディングを行い、目標400万円に対して78人から130万円が集まった。"
-  ],
-  "added": [
-   {
-    "fact": "研究会は2005年11月設立で、拠点は中之郷。光るキノコの森とヘゴの森遊歩道を運営し、発光キノコの供給とPRを主な事業に挙げている",
-    "url": "https://zaikei.co.jp/releases/3286805/"
-   },
-   {
-    "fact": "2025年10月の台風22号・23号で、光るキノコの森ではビロウヤシが倒れ、散水装置が壊れた",
-    "url": "https://zaikei.co.jp/releases/3286805/"
-   },
-   {
-    "fact": "研究会は2025年10月20日に、ヘゴの森遊歩道と光るキノコの森の休業を知らせた",
-    "url": "https://hachijo.org/"
-   },
-   {
-    "fact": "2026年1月8日〜2月20日の再生プロジェクトのクラウドファンディングは、目標400万円に対し、78人から130万円の支援で終わった",
-    "url": "https://camp-fire.jp/projects/909029/view"
-   },
-   {
-    "fact": "えこ・あぐりまーとは中之郷にあり、物産の直売所、温室、カフェを備えた施設",
-    "url": "https://4travel.jp/dm_shisetsu/11434118"
-   },
-   {
-    "fact": "研究会の投稿写真では、白い小さなキノコが木片から生え、暗い所では緑色に光っている",
-    "url": "https://x.com/hachijolab/status/2073940304122790032"
-   }
-  ],
-  "sources": [
-   {
-    "label": "八丈島観光レクリエーション研究会",
-    "url": "https://x.com/hachijolab/status/2073940304122790032"
-   },
-   {
-    "label": "八丈島観光レクリエーション研究会 発表",
-    "url": "https://zaikei.co.jp/releases/3286805/"
-   },
-   {
-    "label": "CAMPFIRE「八丈島の森を未来へつなぐ ヘゴと光るキノコの再生プロジェクト」",
-    "url": "https://camp-fire.jp/projects/909029/view"
-   },
-   {
-    "label": "4travel えこ・あぐりまーと",
-    "url": "https://4travel.jp/dm_shisetsu/11434118"
-   },
-   {
-    "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
-    "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
-   }
-  ],
-  "label": "文化",
-  "audience": "来島者",
-  "thread_id": "t20260714-52",
-  "id": "53ae3d",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/53ae3d.jpg?v=d69c2f",
-   "og": "/img/kiji/53ae3d-og.jpg?v=d69c2f",
-   "s": "/img/kiji/53ae3d-s.jpg?v=d69c2f",
-   "m": "/img/kiji/53ae3d-m.jpg?v=d69c2f",
-   "caption": "八丈島の光るキノコ",
-   "credit": "",
-   "file": "press/prt/000000001.000187831-06.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-18",
+   "end": "2026-07-19",
+   "text": "第54回八丈島夏まつり",
+   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈おさかな朝市",
+   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈DAY（18日に延期）",
+   "url": "https://x.com/umikaze8jo/status/2075739311753060356"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "リードパーク八丈島の星空観賞会",
+   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "いしだあゆみ",
+  "title": "あなたならどうする",
+  "text": "「あなたならどうする」と問われても、答えがあるとは限りません。相手へ尋ねる言葉が繰り返されるほど、ほんとうに聞きたい答えは言葉の外へ逃げていく。声を張って追い詰めるのではなく、控えめな歌い方で相手の返事を待つ。昭和歌謡の情念は、いつも大きな声で表現されたわけではない。問いを置いたあとに残る沈黙の長さにも、ドラマがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/dd/ae/88ddae40-687c-143c-a2e3-74fa73004d39/mzi.qdpivibc.jpg/300x300bb.jpg",
+   "album": "いしだあゆみ ゴールデンベスト 17 Songs",
+   "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AA%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B/299703392?i=299703450&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-13",
+   "url": "/2026/07/13/0c8e57/",
+   "headlines": [
+    "愛らんどリーグ、今年も八丈島で"
+   ]
+  },
+  {
+   "date": "2026-07-12",
+   "url": "/2026/07/12/bfec9b/",
+   "headlines": [
+    "末吉の移動販売車、16日始動"
+   ]
+  },
+  {
+   "date": "2026-07-11",
+   "url": "/2026/07/11/be3e94/",
+   "headlines": [
+    "社協のお米配布、全世帯に拡大"
+   ]
+  },
+  {
+   "date": "2026-07-10",
+   "url": "/2026/07/10/0df6f8/",
+   "headlines": [
+    "明日葉コーラ、今月下旬に復活へ"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "url": "/2026/07/09/03cbfb/",
+   "headlines": [
+    "地熱の追加掘削、業者確保に難航"
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "url": "/2026/07/08/d84be9/",
+   "headlines": [
+    "災害廃棄物の島外処理、計画の2%"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "url": "/2026/07/07/b5bf8d/",
+   "headlines": [
+    "三根の診療所に国・都の補助の道"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月14日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "26",
+   "lo": "23",
+   "rn": "雨 18.5mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月14日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "32",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "研究会が光るキノコBOXで展示",
+   "body": [
+    "NPO法人八丈島観光レクリエーション研究会は、中之郷の農産物直売所「えこ・あぐりまーと」に置いた「光るキノコBOX」で光るキノコを展示している。6日にXで案内した。研究会によると、キノコは日中は白く、暗くすると緑色に光る。キノコの出方によっては展示を休むことがある。",
+    "研究会が添えた2枚の写真では、木片から小さな白い傘のキノコがいくつも生えている。暗い中で撮った1枚では、傘の筋まで緑色に光っている。",
+    "研究会は2005年11月に設立され、中之郷に拠点を置く。「光るキノコの森」と「ヘゴの森遊歩道」を運営し、発光キノコの供給とPRも主な事業に挙げる。2025年10月の台風22号・23号では、光るキノコの森でビロウヤシが倒れ、散水装置が壊れた。研究会は同月20日に二つの森の休業を知らせた。今年1月8日から2月20日には、倒木の撤去や植栽、散水装置の整備などに充てるためクラウドファンディングを行い、目標400万円に対して78人から130万円が集まった。"
+   ],
+   "added": [
+    {
+     "fact": "研究会は2005年11月設立で、拠点は中之郷。光るキノコの森とヘゴの森遊歩道を運営し、発光キノコの供給とPRを主な事業に挙げている",
+     "url": "https://zaikei.co.jp/releases/3286805/"
+    },
+    {
+     "fact": "2025年10月の台風22号・23号で、光るキノコの森ではビロウヤシが倒れ、散水装置が壊れた",
+     "url": "https://zaikei.co.jp/releases/3286805/"
+    },
+    {
+     "fact": "研究会は2025年10月20日に、ヘゴの森遊歩道と光るキノコの森の休業を知らせた",
+     "url": "https://hachijo.org/"
+    },
+    {
+     "fact": "2026年1月8日〜2月20日の再生プロジェクトのクラウドファンディングは、目標400万円に対し、78人から130万円の支援で終わった",
+     "url": "https://camp-fire.jp/projects/909029/view"
+    },
+    {
+     "fact": "えこ・あぐりまーとは中之郷にあり、物産の直売所、温室、カフェを備えた施設",
+     "url": "https://4travel.jp/dm_shisetsu/11434118"
+    },
+    {
+     "fact": "研究会の投稿写真では、白い小さなキノコが木片から生え、暗い所では緑色に光っている",
+     "url": "https://x.com/hachijolab/status/2073940304122790032"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光レクリエーション研究会",
+     "url": "https://x.com/hachijolab/status/2073940304122790032"
+    },
+    {
+     "label": "八丈島観光レクリエーション研究会 発表",
+     "url": "https://zaikei.co.jp/releases/3286805/"
+    },
+    {
+     "label": "CAMPFIRE「八丈島の森を未来へつなぐ ヘゴと光るキノコの再生プロジェクト」",
+     "url": "https://camp-fire.jp/projects/909029/view"
+    },
+    {
+     "label": "4travel えこ・あぐりまーと",
+     "url": "https://4travel.jp/dm_shisetsu/11434118"
+    },
+    {
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
+     "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
+    }
+   ],
+   "label": "文化",
+   "audience": "来島者",
+   "thread_id": "t20260714-52",
+   "id": "53ae3d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/53ae3d.jpg?v=d69c2f",
+    "og": "/img/kiji/53ae3d-og.jpg?v=d69c2f",
+    "s": "/img/kiji/53ae3d-s.jpg?v=d69c2f",
+    "m": "/img/kiji/53ae3d-m.jpg?v=d69c2f",
+    "caption": "八丈島の光るキノコ",
+    "credit": "",
+    "file": "press/prt/000000001.000187831-06.jpg"
+   }
+  },
   {
    "headline": "定時制の進路学習、1学期に4団体",
    "body": [
@@ -408,132 +529,5 @@
     "file": "own/mihara-chu-9.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-18",
-   "end": "2026-07-19",
-   "text": "第54回八丈島夏まつり",
-   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈おさかな朝市",
-   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈DAY（18日に延期）",
-   "url": "https://x.com/umikaze8jo/status/2075739311753060356"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "リードパーク八丈島の星空観賞会",
-   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "いしだあゆみ",
-  "title": "あなたならどうする",
-  "text": "「あなたならどうする」と問われても、答えがあるとは限りません。相手へ尋ねる言葉が繰り返されるほど、ほんとうに聞きたい答えは言葉の外へ逃げていく。声を張って追い詰めるのではなく、控えめな歌い方で相手の返事を待つ。昭和歌謡の情念は、いつも大きな声で表現されたわけではない。問いを置いたあとに残る沈黙の長さにも、ドラマがあります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/88/dd/ae/88ddae40-687c-143c-a2e3-74fa73004d39/mzi.qdpivibc.jpg/300x300bb.jpg",
-   "album": "いしだあゆみ ゴールデンベスト 17 Songs",
-   "url": "https://music.apple.com/jp/album/%E3%81%82%E3%81%AA%E3%81%9F%E3%81%AA%E3%82%89%E3%81%A9%E3%81%86%E3%81%99%E3%82%8B/299703392?i=299703450&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-13",
-   "url": "/2026/07/13/0c8e57/",
-   "headlines": [
-    "愛らんどリーグ、今年も八丈島で"
-   ]
-  },
-  {
-   "date": "2026-07-12",
-   "url": "/2026/07/12/bfec9b/",
-   "headlines": [
-    "末吉の移動販売車、16日始動"
-   ]
-  },
-  {
-   "date": "2026-07-11",
-   "url": "/2026/07/11/be3e94/",
-   "headlines": [
-    "社協のお米配布、全世帯に拡大"
-   ]
-  },
-  {
-   "date": "2026-07-10",
-   "url": "/2026/07/10/0df6f8/",
-   "headlines": [
-    "明日葉コーラ、今月下旬に復活へ"
-   ]
-  },
-  {
-   "date": "2026-07-09",
-   "url": "/2026/07/09/03cbfb/",
-   "headlines": [
-    "地熱の追加掘削、業者確保に難航"
-   ]
-  },
-  {
-   "date": "2026-07-08",
-   "url": "/2026/07/08/d84be9/",
-   "headlines": [
-    "災害廃棄物の島外処理、計画の2%"
-   ]
-  },
-  {
-   "date": "2026-07-07",
-   "url": "/2026/07/07/b5bf8d/",
-   "headlines": [
-    "三根の診療所に国・都の補助の道"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月14日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "26",
-   "lo": "23",
-   "rn": "雨 18.5mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月14日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "32",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

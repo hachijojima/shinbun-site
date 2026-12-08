@@ -61,46 +61,164 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "三原中女子リレー、大会新記録",
+ "agenda": [
+  {
+   "date": "2026-10-09",
+   "end": null,
+   "text": "寄の郷土料理の催し",
+   "url": "https://x.com/sasaosou/status/2106178855216218308"
+  },
+  {
+   "date": "2026-10-10",
+   "end": "2026-10-12",
+   "text": "島婚 in 八丈島",
+   "url": "https://hachisho.princia.net/news/view/397"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "四粒目は後から",
   "body": [
-   "3日に開かれた管内中学校陸上競技記録会で、三原中学校の女子4×100メートルリレーが59秒9の大会新記録を出した。同校によると、今大会で更新された大会記録はこの1件だけだった。",
-   "当日は未明までの大雨でトラックがぬかるみ、東からの強風が吹く難しい条件だった。台風の接近も見込まれ、順延しにくい中での開催となった。",
-   "三原中では1学期から記録会を見据えて練習し、夏休みにも取り組んできた生徒がいた。個人種目だけでなく、バトンをつなぐ4人のリレーでその積み重ねが記録として残った。"
-  ],
-  "sources": [
-   {
-    "label": "三原中",
-    "url": "https://mihara-jhs.8jo.ed.jp/n/n370eaa8ab561"
-   },
-   {
-    "label": "富士中",
-    "url": "https://fuji-jhs.8jo.ed.jp/n/ncbc83ec2f142"
-   },
-   {
-    "label": "大賀郷中",
-    "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
-   }
-  ],
-  "label": "教育",
-  "audience": "島民",
-  "thread_id": "t20261005-24",
-  "followup": true,
-  "id": "0da79d",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/0da79d.jpg?v=1b0a0c",
-   "og": "/img/kiji/0da79d-og.jpg?v=1b0a0c",
-   "s": "/img/kiji/0da79d-s.jpg?v=1b0a0c",
-   "m": "/img/kiji/0da79d-m.jpg?v=1b0a0c",
-   "caption": "八丈町立三原中学校",
-   "credit": "",
-   "file": "own/mihara-chu-6.jpg"
+   "小さな箱にチョコレートが四粒。売り場には大きな箱もあったが、今日は四粒で十分だと思った。家に帰って蓋を開けると、仕切りの中にそれぞれ違う色が並んでいる。",
+   "[四粒のショコラ](https://note.com/rosy_rat/n/nb5e604e889d2)を、まず一つ食べる。薄い殻が割れ、中から柔らかい甘さが出る。二粒目はコーヒーを淹れてから。三粒目まで食べて、急に数が減ったことが気になり始めた。",
+   "四粒目は明日にしようか。ここまでくると、食べる前より食べない時間が長い。箱を閉じて棚に置く。少ししてコーヒーを淹れると、棚の中の箱がまた気になった。温かい飲み物が冷める前に食べるか、明日の楽しみに取っておくか。たった一粒のために、夜の予定が小さく二つに分かれる。しばらくしてまた開ける。何も変わっていない一粒が、さっきより少し大きく見える。",
+   "結局その夜のうちに食べた。空の仕切りが四つ並ぶ。誰かへの贈り物ではないのだから、どう食べてもよかったのだと気づく。なのに最後の一粒だけは、最初よりずっと時間がかかった。"
+  ]
+ },
+ "kyoku": {
+  "artist": "Tempalay",
+  "title": "そなちね",
+  "text": "Tempalayの「そなちね」は、ドラマ『サ道』のエンディングにも使われた一曲。タイトルは音楽用語の「ソナチネ」を思わせながら、どこか舌足らずで、夢の中の言葉のようです。暑い日の水風呂から上がったあと、肌にはまだ冷たさが残り、空気だけがやけにぬるい。夏の終わりも、そんなふうに身体の方が先に知るものです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9a/51/c2/9a51c236-2c60-b1a7-e587-f937774e022e/4538182815724_cov.jpg/300x300bb.jpg",
+   "album": "21世紀より愛をこめて",
+   "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AA%E3%81%A1%E3%81%AD/1460800456?i=1460800677&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-06",
+   "url": "/2026/10/06/844f61/",
+   "headlines": [
+    "東海汽船、社長交代へ"
+   ]
+  },
+  {
+   "date": "2026-10-05",
+   "url": "/2026/10/05/1e47c2/",
+   "headlines": [
+    "防災訓練、地区ごとの給水訓練に"
+   ]
+  },
+  {
+   "date": "2026-10-04",
+   "url": "/2026/10/04/6f7de1/",
+   "headlines": [
+    "8人、約14キロ流され救助"
+   ]
+  },
+  {
+   "date": "2026-10-03",
+   "url": "/2026/10/03/ebb7da/",
+   "headlines": [
+    "橘丸、9日から20日間使用停止"
+   ]
+  },
+  {
+   "date": "2026-10-02",
+   "url": "/2026/10/02/0cc87f/",
+   "headlines": [
+    "災害ごみ、5日から南原へ"
+   ]
+  },
+  {
+   "date": "2026-10-01",
+   "url": "/2026/10/01/bab712/",
+   "headlines": [
+    "9月の雨843ミリ、歴代5位"
+   ]
+  },
+  {
+   "date": "2026-09-30",
+   "url": "/2026/09/30/cc6c23/",
+   "headlines": [
+    "島寿司デリが27日で営業終了"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月7日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "27",
+   "lo": "20",
+   "rn": "雨 3.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月7日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "25",
+   "lo": "20",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "三原中女子リレー、大会新記録",
+   "body": [
+    "3日に開かれた管内中学校陸上競技記録会で、三原中学校の女子4×100メートルリレーが59秒9の大会新記録を出した。同校によると、今大会で更新された大会記録はこの1件だけだった。",
+    "当日は未明までの大雨でトラックがぬかるみ、東からの強風が吹く難しい条件だった。台風の接近も見込まれ、順延しにくい中での開催となった。",
+    "三原中では1学期から記録会を見据えて練習し、夏休みにも取り組んできた生徒がいた。個人種目だけでなく、バトンをつなぐ4人のリレーでその積み重ねが記録として残った。"
+   ],
+   "sources": [
+    {
+     "label": "三原中",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/n370eaa8ab561"
+    },
+    {
+     "label": "富士中",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/ncbc83ec2f142"
+    },
+    {
+     "label": "大賀郷中",
+     "url": "https://okago-jhs.8jo.ed.jp/n/na6e57864cd1f"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20261005-24",
+   "followup": true,
+   "id": "0da79d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0da79d.jpg?v=1b0a0c",
+    "og": "/img/kiji/0da79d-og.jpg?v=1b0a0c",
+    "s": "/img/kiji/0da79d-s.jpg?v=1b0a0c",
+    "m": "/img/kiji/0da79d-m.jpg?v=1b0a0c",
+    "caption": "八丈町立三原中学校",
+    "credit": "",
+    "file": "own/mihara-chu-6.jpg"
+   }
+  },
   {
    "headline": "富士牧場線の通行止め解除",
    "body": [
@@ -262,129 +380,5 @@
    },
    "edited": "2026-12-02T02:44:39+09:00"
   }
- ],
- "agenda": [
-  {
-   "date": "2026-10-09",
-   "end": null,
-   "text": "寄の郷土料理の催し",
-   "url": "https://x.com/sasaosou/status/2106178855216218308"
-  },
-  {
-   "date": "2026-10-10",
-   "end": "2026-10-12",
-   "text": "島婚 in 八丈島",
-   "url": "https://hachisho.princia.net/news/view/397"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "四粒目は後から",
-  "body": [
-   "小さな箱にチョコレートが四粒。売り場には大きな箱もあったが、今日は四粒で十分だと思った。家に帰って蓋を開けると、仕切りの中にそれぞれ違う色が並んでいる。",
-   "[四粒のショコラ](https://note.com/rosy_rat/n/nb5e604e889d2)を、まず一つ食べる。薄い殻が割れ、中から柔らかい甘さが出る。二粒目はコーヒーを淹れてから。三粒目まで食べて、急に数が減ったことが気になり始めた。",
-   "四粒目は明日にしようか。ここまでくると、食べる前より食べない時間が長い。箱を閉じて棚に置く。少ししてコーヒーを淹れると、棚の中の箱がまた気になった。温かい飲み物が冷める前に食べるか、明日の楽しみに取っておくか。たった一粒のために、夜の予定が小さく二つに分かれる。しばらくしてまた開ける。何も変わっていない一粒が、さっきより少し大きく見える。",
-   "結局その夜のうちに食べた。空の仕切りが四つ並ぶ。誰かへの贈り物ではないのだから、どう食べてもよかったのだと気づく。なのに最後の一粒だけは、最初よりずっと時間がかかった。"
-  ]
- },
- "kyoku": {
-  "artist": "Tempalay",
-  "title": "そなちね",
-  "text": "Tempalayの「そなちね」は、ドラマ『サ道』のエンディングにも使われた一曲。タイトルは音楽用語の「ソナチネ」を思わせながら、どこか舌足らずで、夢の中の言葉のようです。暑い日の水風呂から上がったあと、肌にはまだ冷たさが残り、空気だけがやけにぬるい。夏の終わりも、そんなふうに身体の方が先に知るものです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/9a/51/c2/9a51c236-2c60-b1a7-e587-f937774e022e/4538182815724_cov.jpg/300x300bb.jpg",
-   "album": "21世紀より愛をこめて",
-   "url": "https://music.apple.com/jp/album/%E3%81%9D%E3%81%AA%E3%81%A1%E3%81%AD/1460800456?i=1460800677&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-06",
-   "url": "/2026/10/06/844f61/",
-   "headlines": [
-    "東海汽船、社長交代へ"
-   ]
-  },
-  {
-   "date": "2026-10-05",
-   "url": "/2026/10/05/1e47c2/",
-   "headlines": [
-    "防災訓練、地区ごとの給水訓練に"
-   ]
-  },
-  {
-   "date": "2026-10-04",
-   "url": "/2026/10/04/6f7de1/",
-   "headlines": [
-    "8人、約14キロ流され救助"
-   ]
-  },
-  {
-   "date": "2026-10-03",
-   "url": "/2026/10/03/ebb7da/",
-   "headlines": [
-    "橘丸、9日から20日間使用停止"
-   ]
-  },
-  {
-   "date": "2026-10-02",
-   "url": "/2026/10/02/0cc87f/",
-   "headlines": [
-    "災害ごみ、5日から南原へ"
-   ]
-  },
-  {
-   "date": "2026-10-01",
-   "url": "/2026/10/01/bab712/",
-   "headlines": [
-    "9月の雨843ミリ、歴代5位"
-   ]
-  },
-  {
-   "date": "2026-09-30",
-   "url": "/2026/09/30/cc6c23/",
-   "headlines": [
-    "島寿司デリが27日で営業終了"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/10/30114611/hachijo2611.pdf",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月7日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "27",
-   "lo": "20",
-   "rn": "雨 3.2mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月7日(水)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "25",
-   "lo": "20",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- },
- "chrome": "9652066a95ed"
+ ]
 }

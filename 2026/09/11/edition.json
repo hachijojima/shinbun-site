@@ -61,38 +61,165 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "東海汽船問題、町長ら国へ要望",
-  "body": [
-   "八丈町長と町議会議長は9日、東京都島嶼の町村長・議長とともに国土交通省関東運輸局長、海事局長に面会し、東海汽船をめぐる一連の不適切事案について要望書を提出した。",
-   "町によると、要望では安全管理体制の抜本的な再構築と、島民生活や離島航路への影響を最小限にとどめる対応を求めた。町長は定期航路を「島民の生活を支える重要な社会基盤」と位置づけ、安全確保を最優先に関係機関と連携するとしている。",
-   "町と町議会は8月3日に東京都へ要望書を提出し、20日には他の島嶼町村とともに東海汽船社長にも面会している。今回の国への要望は、その後も続く一連の対応の一つとなる。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2097905794796954010"
-   }
-  ],
-  "label": "町政",
-  "audience": "両方",
-  "thread_id": "t20260911-40",
-  "id": "93b7b2",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/93b7b2.jpg?v=ffb63a",
-   "og": "/img/kiji/93b7b2-og.jpg?v=ffb63a",
-   "s": "/img/kiji/93b7b2-s.jpg?v=ffb63a",
-   "m": "/img/kiji/93b7b2-m.jpg?v=ffb63a",
-   "caption": "海を航行する東海汽船 橘丸",
-   "credit": "",
-   "file": "ac/32772250.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の探究学習中間発表(意見発表会)",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中学校の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "劇団かぶつ 第9回公演",
+   "url": "https://x.com/8jobunka/status/2097627930117718513"
+  },
+  {
+   "date": "2026-09-13",
+   "end": "2026-09-26",
+   "text": "八丈ビジターセンター 9月定例行事",
+   "url": "https://x.com/8jo_vc/status/2097888992519983469"
+  },
+  {
+   "date": "2026-09-14",
+   "end": "2027-01-11",
+   "text": "AIデマンドタクシー実証事業(～1/11)",
+   "url": "https://x.com/hachijodemand"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Nass El Ghiwane",
+  "title": "Mahmouma",
+  "text": "幾人もの声が呼びかけ合い、打楽器の反復が歌を遠くへ押し出します。モロッコのNass El Ghiwaneは、伝統の響きを都会の若者が生きる時代へ持ち込んだグループです。「Mahmouma」も、ひとりの名人芸を眺める歌ではありません。声が重なるたび、聴き手まで輪に加わったような力が生まれる。何度も繰り返すことが、音楽を大勢のものにしていくのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/47/92/92/4792925e-8766-ef71-4da3-025b43f84c27/3700551754557_cover.jpg/300x300bb.jpg",
+   "album": "Les stars du Maroc, 35 titres",
+   "url": "https://music.apple.com/jp/album/mahmouma/715462050?i=715462472&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "url": "/2026/09/07/274a18/",
+   "headlines": [
+    "八丈島で359.5ミリ 避難指示"
+   ]
+  },
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "url": "/2026/09/05/60bccb/",
+   "headlines": [
+    "移住ガイド刷新、島の全学校紹介"
+   ]
+  },
+  {
+   "date": "2026-09-04",
+   "url": "/2026/09/04/e6f428/",
+   "headlines": [
+    "しまぽ通貨 第2期は23日に"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月11日(土)",
+   "pic": "",
+   "hi": "30",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月11日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船問題、町長ら国へ要望",
+   "body": [
+    "八丈町長と町議会議長は9日、東京都島嶼の町村長・議長とともに国土交通省関東運輸局長、海事局長に面会し、東海汽船をめぐる一連の不適切事案について要望書を提出した。",
+    "町によると、要望では安全管理体制の抜本的な再構築と、島民生活や離島航路への影響を最小限にとどめる対応を求めた。町長は定期航路を「島民の生活を支える重要な社会基盤」と位置づけ、安全確保を最優先に関係機関と連携するとしている。",
+    "町と町議会は8月3日に東京都へ要望書を提出し、20日には他の島嶼町村とともに東海汽船社長にも面会している。今回の国への要望は、その後も続く一連の対応の一つとなる。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2097905794796954010"
+    }
+   ],
+   "label": "町政",
+   "audience": "両方",
+   "thread_id": "t20260911-40",
+   "id": "93b7b2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/93b7b2.jpg?v=ffb63a",
+    "og": "/img/kiji/93b7b2-og.jpg?v=ffb63a",
+    "s": "/img/kiji/93b7b2-s.jpg?v=ffb63a",
+    "m": "/img/kiji/93b7b2-m.jpg?v=ffb63a",
+    "caption": "海を航行する東海汽船 橘丸",
+    "credit": "",
+    "file": "ac/32772250.jpg"
+   }
+  },
   {
    "headline": "八丈富士山線の通行止め解除",
    "body": [
@@ -224,138 +351,5 @@
     "file": "ac/27266222.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の探究学習中間発表(意見発表会)",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中学校の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "劇団かぶつ 第9回公演",
-   "url": "https://x.com/8jobunka/status/2097627930117718513"
-  },
-  {
-   "date": "2026-09-13",
-   "end": "2026-09-26",
-   "text": "八丈ビジターセンター 9月定例行事",
-   "url": "https://x.com/8jo_vc/status/2097888992519983469"
-  },
-  {
-   "date": "2026-09-14",
-   "end": "2027-01-11",
-   "text": "AIデマンドタクシー実証事業(～1/11)",
-   "url": "https://x.com/hachijodemand"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Nass El Ghiwane",
-  "title": "Mahmouma",
-  "text": "幾人もの声が呼びかけ合い、打楽器の反復が歌を遠くへ押し出します。モロッコのNass El Ghiwaneは、伝統の響きを都会の若者が生きる時代へ持ち込んだグループです。「Mahmouma」も、ひとりの名人芸を眺める歌ではありません。声が重なるたび、聴き手まで輪に加わったような力が生まれる。何度も繰り返すことが、音楽を大勢のものにしていくのです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/47/92/92/4792925e-8766-ef71-4da3-025b43f84c27/3700551754557_cover.jpg/300x300bb.jpg",
-   "album": "Les stars du Maroc, 35 titres",
-   "url": "https://music.apple.com/jp/album/mahmouma/715462050?i=715462472&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "url": "/2026/09/07/274a18/",
-   "headlines": [
-    "八丈島で359.5ミリ 避難指示"
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "url": "/2026/09/05/60bccb/",
-   "headlines": [
-    "八丈島移住ガイドブック刷新"
-   ]
-  },
-  {
-   "date": "2026-09-04",
-   "url": "/2026/09/04/e6f428/",
-   "headlines": [
-    "しまぽ通貨 第2期は23日に"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月11日(土)",
-   "pic": "",
-   "hi": "30",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月11日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

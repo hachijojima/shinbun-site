@@ -61,47 +61,180 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "社協のお米配布、全世帯に拡大",
-  "body": [
-   "八丈町社会福祉協議会は11日から、島内に住む人を対象にお米を配る。1世帯に1kg入り1袋で、在庫がなくなった時点で終える。これまでは罹災証明か被災証明を持つ人に限って配っていたが、その配布は10日で締め切った。在庫に余裕があるとして、対象を島内の全世帯に広げる。社協が10日にXで知らせた。",
-   "配布場所は保健福祉センター内の社協事務所で、時間は10時から16時まで。運転免許証など、本人確認ができるものを持参する。本人が行けない場合は代理人でも受け取れる。",
-   "八丈町の案内によると、罹災証明は町が家屋の被害の程度を判定して交付する証明で、被災証明は車や家財などが被害を受けた事実を町が証明するものだ。これまでの配布は、家や持ち物に被害を受けた人に向けた支援だった。"
-  ],
-  "added": [
-   {
-    "fact": "八丈町によると、罹災証明書は家屋が対象で、町が内閣府の基準で被害の程度を判定する。被災証明書は車や家財などの動産が対象で、町が被災の事実だけを証明する。10日まで配布を受けられたのは、家や持ち物に被害を受けた人だったことが分かる",
-    "url": "https://www.town.hachijo.tokyo.jp/kurashi/zeikin/risai-shomeisho/"
-   }
-  ],
-  "sources": [
-   {
-    "label": "八丈町社会福祉協議会",
-    "url": "https://x.com/8jo_Syakyo/status/2075394198946361429"
-   },
-   {
-    "label": "八丈町「罹災証明書に関すること」",
-    "url": "https://www.town.hachijo.tokyo.jp/kurashi/zeikin/risai-shomeisho/"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260711-41",
-  "id": "be3e94",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/be3e94.jpg?v=1ce467",
-   "og": "/img/kiji/be3e94-og.jpg?v=1ce467",
-   "s": "/img/kiji/be3e94-s.jpg?v=1ce467",
-   "m": "/img/kiji/be3e94-m.jpg?v=1ce467",
-   "caption": "八丈町社会福祉協議会",
-   "credit": "",
-   "file": "own/shakyo-1.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-11",
+   "end": null,
+   "text": "おはなし会（坂上・坂下）、おはなしひろば「きこごん」",
+   "url": "https://x.com/hachijomachi/status/2075417224018641024"
+  },
+  {
+   "date": "2026-07-12",
+   "end": null,
+   "text": "ゆるり自然観察会（八丈植物公園）",
+   "url": "https://x.com/8jo_vc/status/2073593808378556620"
+  },
+  {
+   "date": "2026-07-12",
+   "end": null,
+   "text": "LIVE『Reborn』（おさかなバーガー販売）",
+   "url": "https://x.com/sasaosou/status/2075414797353705774"
+  },
+  {
+   "date": "2026-07-18",
+   "end": "2026-07-19",
+   "text": "第54回八丈島夏まつり",
+   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "八丈おさかな朝市",
+   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
+  },
+  {
+   "date": "2026-07-18",
+   "end": null,
+   "text": "夏の星空観賞会（リードパーク八丈島）",
+   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "andymori",
+  "title": "革命",
+  "text": "政治的な大きな標語を唱える前に、ギターが走り出します。小山田壮平は言葉をきれいに揃えず、次の小節を追い越しそうな勢いで歌います。演奏の荒さを整えてしまったら、この曲が持つ切実さも減ってしまう。何を変えるのかの答えを持つ前に、もう動いている。若さの危うさを回顧するのではなく、その只中で鳴っているロックです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/b6/9c/62b69c11-4b8f-78e1-183f-26eafda31203/4538182134313.png/300x300bb.jpg",
+   "album": "革命",
+   "url": "https://music.apple.com/jp/album/%E9%9D%A9%E5%91%BD/438404764?i=438404765&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-10",
+   "url": "/2026/07/10/0df6f8/",
+   "headlines": [
+    "明日葉コーラ、今月下旬に復活へ"
+   ]
+  },
+  {
+   "date": "2026-07-09",
+   "url": "/2026/07/09/03cbfb/",
+   "headlines": [
+    "地熱の追加掘削、業者確保に難航"
+   ]
+  },
+  {
+   "date": "2026-07-08",
+   "url": "/2026/07/08/d84be9/",
+   "headlines": [
+    "災害廃棄物の島外処理、計画の2%"
+   ]
+  },
+  {
+   "date": "2026-07-07",
+   "url": "/2026/07/07/b5bf8d/",
+   "headlines": [
+    "三根の診療所に国・都の補助の道"
+   ]
+  },
+  {
+   "date": "2026-07-06",
+   "url": "/2026/07/06/a5b6cb/",
+   "headlines": [
+    "橘丸、レーダー不具合で引き返し"
+   ]
+  },
+  {
+   "date": "2026-07-05",
+   "url": "/2026/07/05/74680b/",
+   "headlines": [
+    "定住支援金、子1人100万円加算"
+   ]
+  },
+  {
+   "date": "2026-07-04",
+   "url": "/2026/07/04/6e5537/",
+   "headlines": [
+    "アリ防除薬、6日に配布再開"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月11日(日)",
+   "pic": "",
+   "hi": "27",
+   "lo": "17",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月11日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "28",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "社協のお米配布、全世帯に拡大",
+   "body": [
+    "八丈町社会福祉協議会は11日から、島内に住む人を対象にお米を配る。1世帯に1kg入り1袋で、在庫がなくなった時点で終える。これまでは罹災証明か被災証明を持つ人に限って配っていたが、その配布は10日で締め切った。在庫に余裕があるとして、対象を島内の全世帯に広げる。社協が10日にXで知らせた。",
+    "配布場所は保健福祉センター内の社協事務所で、時間は10時から16時まで。運転免許証など、本人確認ができるものを持参する。本人が行けない場合は代理人でも受け取れる。",
+    "八丈町の案内によると、罹災証明は町が家屋の被害の程度を判定して交付する証明で、被災証明は車や家財などが被害を受けた事実を町が証明するものだ。これまでの配布は、家や持ち物に被害を受けた人に向けた支援だった。"
+   ],
+   "added": [
+    {
+     "fact": "八丈町によると、罹災証明書は家屋が対象で、町が内閣府の基準で被害の程度を判定する。被災証明書は車や家財などの動産が対象で、町が被災の事実だけを証明する。10日まで配布を受けられたのは、家や持ち物に被害を受けた人だったことが分かる",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/zeikin/risai-shomeisho/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈町社会福祉協議会",
+     "url": "https://x.com/8jo_Syakyo/status/2075394198946361429"
+    },
+    {
+     "label": "八丈町「罹災証明書に関すること」",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/zeikin/risai-shomeisho/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260711-41",
+   "id": "be3e94",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/be3e94.jpg?v=1ce467",
+    "og": "/img/kiji/be3e94-og.jpg?v=1ce467",
+    "s": "/img/kiji/be3e94-s.jpg?v=1ce467",
+    "m": "/img/kiji/be3e94-m.jpg?v=1ce467",
+    "caption": "八丈町社会福祉協議会",
+    "credit": "",
+    "file": "own/shakyo-1.jpg"
+   }
+  },
   {
    "headline": "八丈高、初戦で5回コールド負け",
    "body": [
@@ -376,144 +509,5 @@
     "file": "own/byoin-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-11",
-   "end": null,
-   "text": "おはなし会（坂上・坂下）、おはなしひろば「きこごん」",
-   "url": "https://x.com/hachijomachi/status/2075417224018641024"
-  },
-  {
-   "date": "2026-07-12",
-   "end": null,
-   "text": "ゆるり自然観察会（八丈植物公園）",
-   "url": "https://x.com/8jo_vc/status/2073593808378556620"
-  },
-  {
-   "date": "2026-07-12",
-   "end": null,
-   "text": "LIVE『Reborn』（おさかなバーガー販売）",
-   "url": "https://x.com/sasaosou/status/2075414797353705774"
-  },
-  {
-   "date": "2026-07-18",
-   "end": "2026-07-19",
-   "text": "第54回八丈島夏まつり",
-   "url": "https://www.hachijo.gr.jp/blogs/summer_festival_2026/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "八丈おさかな朝市",
-   "url": "https://www.hachijo.gr.jp/newsrelease/%e5%85%ab%e4%b8%88%e3%81%8a%e3%81%95%e3%81%8b%e3%81%aa%e6%9c%9d%e5%b8%82%e3%80%807-18%e5%9c%9f/"
-  },
-  {
-   "date": "2026-07-18",
-   "end": null,
-   "text": "夏の星空観賞会（リードパーク八丈島）",
-   "url": "https://x.com/lidohotels8jo/status/2074459916014870703"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "andymori",
-  "title": "革命",
-  "text": "政治的な大きな標語を唱える前に、ギターが走り出します。小山田壮平は言葉をきれいに揃えず、次の小節を追い越しそうな勢いで歌います。演奏の荒さを整えてしまったら、この曲が持つ切実さも減ってしまう。何を変えるのかの答えを持つ前に、もう動いている。若さの危うさを回顧するのではなく、その只中で鳴っているロックです。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/62/b6/9c/62b69c11-4b8f-78e1-183f-26eafda31203/4538182134313.png/300x300bb.jpg",
-   "album": "革命",
-   "url": "https://music.apple.com/jp/album/%E9%9D%A9%E5%91%BD/438404764?i=438404765&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-10",
-   "url": "/2026/07/10/0df6f8/",
-   "headlines": [
-    "明日葉コーラ、今月下旬に復活へ"
-   ]
-  },
-  {
-   "date": "2026-07-09",
-   "url": "/2026/07/09/03cbfb/",
-   "headlines": [
-    "地熱の追加掘削、業者確保に難航"
-   ]
-  },
-  {
-   "date": "2026-07-08",
-   "url": "/2026/07/08/d84be9/",
-   "headlines": [
-    "災害廃棄物の島外処理、計画の2%"
-   ]
-  },
-  {
-   "date": "2026-07-07",
-   "url": "/2026/07/07/b5bf8d/",
-   "headlines": [
-    "三根の診療所に国・都の補助の道"
-   ]
-  },
-  {
-   "date": "2026-07-06",
-   "url": "/2026/07/06/a5b6cb/",
-   "headlines": [
-    "橘丸、レーダー不具合で引き返し"
-   ]
-  },
-  {
-   "date": "2026-07-05",
-   "url": "/2026/07/05/74680b/",
-   "headlines": [
-    "定住支援金、子1人100万円加算"
-   ]
-  },
-  {
-   "date": "2026-07-04",
-   "url": "/2026/07/04/6e5537/",
-   "headlines": [
-    "アリ防除薬、6日に配布再開"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月11日(日)",
-   "pic": "",
-   "hi": "27",
-   "lo": "17",
-   "rn": "雨 0.0mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月11日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "28",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

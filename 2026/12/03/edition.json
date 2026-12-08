@@ -168,109 +168,277 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈沖の洋上風力、なお準備段階",
+ "agenda": [
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈おさかな朝市（漁協女性部）",
+   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
+  },
+  {
+   "date": "2026-12-05",
+   "end": null,
+   "text": "八丈ハンドメイドマルシェ",
+   "url": "https://x.com/8johandmade/status/2121903486787096957"
+  },
+  {
+   "date": "2026-12-06",
+   "end": "2026-12-08",
+   "text": "焼鳥店の感謝祭",
+   "url": "https://x.com/JSB44633301/status/2124780880665440284"
+  }
+ ],
+ "column": {
+  "name": "島のたより",
+  "title": "セーターの匂い",
   "body": [
-   "東京都環境局は10日から、伊豆諸島沖で検討している浮体式洋上風力発電を紹介する展示ブースを樫立と大賀郷で開く。八丈町沖は2025年6月に国の「準備区域」となった。都は国主導の風況・海底調査について2026年度に対象となることを目指していたが、10月に国が発表した対象には入らなかった。",
-   "ロベレニくんが1日に告知した。会場は、10〜12日が樫立公民館、13〜15日が大賀郷の八丈町商工会研修室。いずれも10時から17時までで、各会場とも初日は12時に開く。参加は無料。風車が建った場合の島の海の景色をゴーグルで見るVR体験（13歳以上に推奨）、海に浮かぶ風車の水中部分や、周りに魚が集まる様子を再現した模型、「台風が来ても大丈夫？」「島の景観や漁業への影響は？」といった疑問に答えるパネルを並べる。運営は都の委託を受けた株式会社TRICKが担う。",
-   "経済産業省と国土交通省は2025年6月26日、大島町、新島村、神津島村、三宅村、八丈町の各沖合の5海域を、再エネ海域利用法（現・海洋再エネ整備法）に基づく準備区域に整理した。いずれも海に浮かべる浮体式を想定している。都の資料によると、準備区域は、都道府県が協議会の設置を念頭に利害関係者との調整に着手した区域で、導入が決まっていない地域も含む。地元の受け入れ体制が整えば「有望区域」となり、関係者の同意を経て国が「促進区域」に指定する。その後、事業者の公募、建設と進む。都は伊豆諸島沖で、ギガワット級の風車群の導入を目指している。",
-   "国が主導し、エネルギー・金属鉱物資源機構が風況や海底地盤を調べる仕組みを「セントラル方式」と呼ぶ。伊豆諸島では2025年6月、新島村沖と神津島村沖がこの調査の対象に選ばれた。都は同年9月22日に八丈町役場で開いた地域研究・検討会議の資料で、八丈町沖について「令和8年度のセントラル方式の調査対象区域選定を目指し、引き続き国と調整を進める」としていた。しかし、経産省と国交省が2026年10月8日に発表した新たな調査対象は、5海域から寄せられた要望のうち和歌山県沖東側と鹿児島県いちき串木野市沖の2海域で、八丈町沖は入らなかった。国は、この調査が促進区域の指定に直接つながるものではないとしている。",
-   "都の「事業概要」令和8年版によると、都は2026年度、風車を設置した場合の船の航行シミュレーションや、地元住民の理解を深める取り組みを行う。促進区域の指定や事業者の公募に先立ち、風況などの調査と送電系統の調査も進める。今回の展示ブースは、都が今年度の広報として掲げた取り組みの一つだ。八丈町では2024年9月から町役場で地域研究・検討会議が開かれ、2025年度は地元漁業者との調整や振興策の検討方法が議題になった。都は、伊豆諸島と他県の漁業者に操業場所や漁法を尋ねる漁業実態調査を委託し、2025年9〜10月ごろに調査票を配ってから聞き取りをする予定を示していた。都が2026年に出した広報資料では、風車の周辺は安全のため船の進入が制約される可能性があり、回遊魚への影響はまだ明確でないとして、慎重に評価するとしている。",
-   "都の会議資料によると、風車で発電した電気は海底ケーブルで島に陸揚げし、島内に変電所、交直変換所、蓄電池を置く。必要な面積は、出力50万キロワット級で約4.8ヘクタール、100万キロワット級で約7.8ヘクタールとされた。都の広報資料では、1基1.5万〜2万キロワット級の風車の高さは230〜250メートルで、都庁第一本庁舎の243メートルとほぼ同じだ。事業が実現した場合は、発電事業者が地域のための基金を出す。都の資料によると、近年は出力1キロワット当たり年250円を30年間出すのが基本で、1.5万キロワットの風車なら1基で年375万円になる。基金を使う漁業振興策や地域振興策は、法定協議会で定める。"
-  ],
-  "added": [
-   {
-    "fact": "展示ブースの会場と日程は、樫立公民館が12月10〜12日、八丈町商工会研修室（大賀郷）が13〜15日。時間は10〜17時で、各会場とも初日は12時開場。運営は都の委託を受けた株式会社TRICK",
-    "url": "https://pbs.twimg.com/media/HWv67irbUAADQSd.jpg?name=orig"
-   },
-   {
-    "fact": "展示内容は、VR体験（13歳以上に推奨）、タブレット、景観・漁業・台風への疑問に答えるQ&Aパネル、海中部分の模型",
-    "url": "https://pbs.twimg.com/media/HWv67jaaUAAWlgs.jpg?name=orig"
-   },
-   {
-    "fact": "都は2025年9月22日の八丈町での地域研究・検討会議で、八丈町沖について令和8年度のセントラル方式調査対象区域の選定を目指すと説明した",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
-   },
-   {
-    "fact": "2026年10月8日、経産省と国交省はセントラル方式の新たな調査対象として和歌山県沖東側といちき串木野市沖の2海域を選んだ。要望は5海域からあり、八丈町沖は含まれなかった",
-    "url": "https://windjournal.jp/128390/"
-   },
-   {
-    "fact": "都は2026年度、船の航行シミュレーション、住民の理解促進、風況などの調査、送電系統の調査を行う",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/2026-10-26-141807-071"
-   },
-   {
-    "fact": "島内に必要な変電所・交直変換所・蓄電池の面積は、50万kW級で約4.8ha、100万kW級で約7.8ha。基金は出力1kW当たり年250円を30年間出すのが基本で、15MW風車1基なら年375万円",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
-   },
-   {
-    "fact": "都の広報資料によると、風車の周辺では船の進入が制約される可能性があり、回遊魚への影響はまだ明確でない",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-2nd-01"
-   }
-  ],
-  "figure": {
-   "type": "period",
-   "start": "2026-12-10",
-   "end": "2026-12-15",
-   "label": "洋上風力展示ブースの開設期間"
-  },
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2128038579867980058"
-   },
-   {
-    "label": "八丈町公式キャラクター（ロベレニくん）Xの12月1日投稿",
-    "url": "https://x.com/hachijomachi/status/2127601076543057931"
-   },
-   {
-    "label": "東京都環境局 地域研究・検討会議（八丈町）開催状況",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/climate/renewable_energy/offshore_wind/stakeholder_committees/hachijo"
-   },
-   {
-    "label": "東京都環境局 令和7年度第2回地域研究・検討会議資料",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
-   },
-   {
-    "label": "東京都環境局 令和7年度第1回地域研究・検討会議（八丈町）議事要旨",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-1st-02"
-   },
-   {
-    "label": "東京都環境局 事業概要 令和8年版",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/2026-10-26-141807-071"
-   },
-   {
-    "label": "東京都環境局 広報連載「洋上風力と歩む伊豆諸島のあした」第1回",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-1st-01"
-   },
-   {
-    "label": "東京都環境局 広報連載「洋上風力と歩む伊豆諸島のあした」第2回",
-    "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-2nd-01"
-   },
-   {
-    "label": "写真:Simonjon、CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Goto_Islands_floating_offshore_wind_turbine.jpg"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20261203-575",
-  "id": "c3eb2a",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/c3eb2a.jpg?v=a77915",
-   "og": "/img/kiji/c3eb2a-og.jpg?v=a77915",
-   "s": "/img/kiji/c3eb2a-s.jpg?v=a77915",
-   "m": "/img/kiji/c3eb2a-m.jpg?v=a77915",
-   "caption": "長崎県五島市沖の浮体式洋上風力発電設備(資料写真。八丈町沖の設備ではない)",
-   "credit": "",
-   "file": "commons/Goto_Islands_floating_offshore_wind_turbine.jpg"
-  },
-  "edited": "2026-12-03T06:20:39+09:00"
+   "久しぶりに出したセーターから、防虫剤の匂いがした。去年、しまう前に何を考えていたのかは思い出せない。それでも袖を通した瞬間、寒い朝の空気だけが先に戻ってきた。",
+   "[秋の窓辺](https://note.com/hachijojima/n/n1e56c02955c1)では、風の冷たさに気づいて窓を閉め、服を一枚足す。その何げない作業に、過ぎた季節の匂いが混じることがある。音楽を聴いて昔を思い出すように、布の匂いから記憶が動き出す。",
+   "なつかしいのは、特別な出来事とは限らない。学校から帰った道、夕飯を待った台所、誰かが呼んだ声。何年も忘れていた時間が、衣類の折り目から顔を出す。何を思い出したのか、名前がつかないままでもいい。",
+   "衣替えをするたび、一緒にしまっていた紙片や古い切符が見つかることもある。手に取って、また引き出しへ戻す。その小さな寄り道が、片づけを遅らせる。",
+   "服は今年も着られる。ただ、同じ匂いの向こうにいた自分だけは、去年のままではない。"
+  ]
  },
- "side": [],
- "shorts": [
+ "kyoku": {
+  "artist": "Hi-STANDARD",
+  "title": "DEAR MY FRIEND",
+  "text": "最初のギターが鳴っただけで、遠くにいる友達の顔が浮かびます。Hi-STANDARDの速いパンクは、感謝や別れを気取った言葉に直しません。普段ふざけ合ってばかりで、面と向かって礼を言えない人もいる。バンドと一緒なら、その照れくさい一言を思い切り歌える。大勢の客席で声を合わせるうち、たった一人へ宛てた手紙になっていく曲です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/3a/c5/bf3ac557-82eb-b5f8-e3e7-70960b862a3a/23UM1IM57226.rgb.jpg/300x300bb.jpg",
+   "album": "MAKING THE ROAD",
+   "url": "https://music.apple.com/jp/album/dear-my-friend/1718765652?i=1718766106&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-12-02",
+   "url": "/2026/12/02/cbaaac/",
+   "headlines": [
+    "町議会、改選後初の論戦"
+   ]
+  },
+  {
+   "date": "2026-12-01",
+   "url": "/2026/12/01/a02fde/",
+   "headlines": [
+    "町長、船停止で農漁協説明を要請"
+   ]
+  },
+  {
+   "date": "2026-11-30",
+   "url": "/2026/11/30/6d7fcc/",
+   "headlines": [
+    "1970年、八丈便の厚木移転計画"
+   ]
+  },
+  {
+   "date": "2026-11-29",
+   "url": "/2026/11/29/353d51/",
+   "headlines": [
+    "FDA秋便終了、7空港と直結"
+   ]
+  },
+  {
+   "date": "2026-11-28",
+   "url": "/2026/11/28/d165a4/",
+   "headlines": [
+    "西見の教職員住宅 11億円で新築へ"
+   ]
+  },
+  {
+   "date": "2026-11-27",
+   "url": "/2026/11/27/f45518/",
+   "headlines": [
+    "フリージアまつり 3月20日から"
+   ]
+  },
+  {
+   "date": "2026-11-26",
+   "url": "/2026/11/26/eab8f3/",
+   "headlines": [
+    "デマンドタクシー 夜は600円に"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-11-01",
+  "people": 6495,
+  "people_diff": -4,
+  "households": null,
+  "households_diff": null,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 16,
+   "birth": 4,
+   "out": 12,
+   "death": 12
+  }
+ },
+ "giin": [
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-12-02T09:24:20+09:00",
+   "url": "https://note.com/sasaki8joe/n/n06d8e0698e7c",
+   "what": "修景美化審議会",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-12-02",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 修景美化審議会</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-12-01T09:19:36+09:00",
+   "url": "https://x.com/norikoba1014/status/2127558195761816004",
+   "what": "園芸科の大根とカブ",
+   "kind": "話題",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-12-01",
+   "pt": 1,
+   "medal": "🥈",
+   "hs": "<span class=\"hs\">話題 園芸科の大根とカブ</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "11月26日",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "🥉",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
+  }
+ ],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年12月3日(金)",
+   "pic": "",
+   "hi": "18",
+   "lo": "12",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年12月3日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "15",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈沖の洋上風力、なお準備段階",
+   "body": [
+    "東京都環境局は10日から、伊豆諸島沖で検討している浮体式洋上風力発電を紹介する展示ブースを樫立と大賀郷で開く。八丈町沖は2025年6月に国の「準備区域」となった。都は国主導の風況・海底調査について2026年度に対象となることを目指していたが、10月に国が発表した対象には入らなかった。",
+    "ロベレニくんが1日に告知した。会場は、10〜12日が樫立公民館、13〜15日が大賀郷の八丈町商工会研修室。いずれも10時から17時までで、各会場とも初日は12時に開く。参加は無料。風車が建った場合の島の海の景色をゴーグルで見るVR体験（13歳以上に推奨）、海に浮かぶ風車の水中部分や、周りに魚が集まる様子を再現した模型、「台風が来ても大丈夫？」「島の景観や漁業への影響は？」といった疑問に答えるパネルを並べる。運営は都の委託を受けた株式会社TRICKが担う。",
+    "経済産業省と国土交通省は2025年6月26日、大島町、新島村、神津島村、三宅村、八丈町の各沖合の5海域を、再エネ海域利用法（現・海洋再エネ整備法）に基づく準備区域に整理した。いずれも海に浮かべる浮体式を想定している。都の資料によると、準備区域は、都道府県が協議会の設置を念頭に利害関係者との調整に着手した区域で、導入が決まっていない地域も含む。地元の受け入れ体制が整えば「有望区域」となり、関係者の同意を経て国が「促進区域」に指定する。その後、事業者の公募、建設と進む。都は伊豆諸島沖で、ギガワット級の風車群の導入を目指している。",
+    "国が主導し、エネルギー・金属鉱物資源機構が風況や海底地盤を調べる仕組みを「セントラル方式」と呼ぶ。伊豆諸島では2025年6月、新島村沖と神津島村沖がこの調査の対象に選ばれた。都は同年9月22日に八丈町役場で開いた地域研究・検討会議の資料で、八丈町沖について「令和8年度のセントラル方式の調査対象区域選定を目指し、引き続き国と調整を進める」としていた。しかし、経産省と国交省が2026年10月8日に発表した新たな調査対象は、5海域から寄せられた要望のうち和歌山県沖東側と鹿児島県いちき串木野市沖の2海域で、八丈町沖は入らなかった。国は、この調査が促進区域の指定に直接つながるものではないとしている。",
+    "都の「事業概要」令和8年版によると、都は2026年度、風車を設置した場合の船の航行シミュレーションや、地元住民の理解を深める取り組みを行う。促進区域の指定や事業者の公募に先立ち、風況などの調査と送電系統の調査も進める。今回の展示ブースは、都が今年度の広報として掲げた取り組みの一つだ。八丈町では2024年9月から町役場で地域研究・検討会議が開かれ、2025年度は地元漁業者との調整や振興策の検討方法が議題になった。都は、伊豆諸島と他県の漁業者に操業場所や漁法を尋ねる漁業実態調査を委託し、2025年9〜10月ごろに調査票を配ってから聞き取りをする予定を示していた。都が2026年に出した広報資料では、風車の周辺は安全のため船の進入が制約される可能性があり、回遊魚への影響はまだ明確でないとして、慎重に評価するとしている。",
+    "都の会議資料によると、風車で発電した電気は海底ケーブルで島に陸揚げし、島内に変電所、交直変換所、蓄電池を置く。必要な面積は、出力50万キロワット級で約4.8ヘクタール、100万キロワット級で約7.8ヘクタールとされた。都の広報資料では、1基1.5万〜2万キロワット級の風車の高さは230〜250メートルで、都庁第一本庁舎の243メートルとほぼ同じだ。事業が実現した場合は、発電事業者が地域のための基金を出す。都の資料によると、近年は出力1キロワット当たり年250円を30年間出すのが基本で、1.5万キロワットの風車なら1基で年375万円になる。基金を使う漁業振興策や地域振興策は、法定協議会で定める。"
+   ],
+   "added": [
+    {
+     "fact": "展示ブースの会場と日程は、樫立公民館が12月10〜12日、八丈町商工会研修室（大賀郷）が13〜15日。時間は10〜17時で、各会場とも初日は12時開場。運営は都の委託を受けた株式会社TRICK",
+     "url": "https://pbs.twimg.com/media/HWv67irbUAADQSd.jpg?name=orig"
+    },
+    {
+     "fact": "展示内容は、VR体験（13歳以上に推奨）、タブレット、景観・漁業・台風への疑問に答えるQ&Aパネル、海中部分の模型",
+     "url": "https://pbs.twimg.com/media/HWv67jaaUAAWlgs.jpg?name=orig"
+    },
+    {
+     "fact": "都は2025年9月22日の八丈町での地域研究・検討会議で、八丈町沖について令和8年度のセントラル方式調査対象区域の選定を目指すと説明した",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
+    },
+    {
+     "fact": "2026年10月8日、経産省と国交省はセントラル方式の新たな調査対象として和歌山県沖東側といちき串木野市沖の2海域を選んだ。要望は5海域からあり、八丈町沖は含まれなかった",
+     "url": "https://windjournal.jp/128390/"
+    },
+    {
+     "fact": "都は2026年度、船の航行シミュレーション、住民の理解促進、風況などの調査、送電系統の調査を行う",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/2026-10-26-141807-071"
+    },
+    {
+     "fact": "島内に必要な変電所・交直変換所・蓄電池の面積は、50万kW級で約4.8ha、100万kW級で約7.8ha。基金は出力1kW当たり年250円を30年間出すのが基本で、15MW風車1基なら年375万円",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
+    },
+    {
+     "fact": "都の広報資料によると、風車の周辺では船の進入が制約される可能性があり、回遊魚への影響はまだ明確でない",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-2nd-01"
+    }
+   ],
+   "figure": {
+    "type": "period",
+    "start": "2026-12-10",
+    "end": "2026-12-15",
+    "label": "洋上風力展示ブースの開設期間"
+   },
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2128038579867980058"
+    },
+    {
+     "label": "八丈町公式キャラクター（ロベレニくん）Xの12月1日投稿",
+     "url": "https://x.com/hachijomachi/status/2127601076543057931"
+    },
+    {
+     "label": "東京都環境局 地域研究・検討会議（八丈町）開催状況",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/climate/renewable_energy/offshore_wind/stakeholder_committees/hachijo"
+    },
+    {
+     "label": "東京都環境局 令和7年度第2回地域研究・検討会議資料",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-2nd-01"
+    },
+    {
+     "label": "東京都環境局 令和7年度第1回地域研究・検討会議（八丈町）議事要旨",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-stakeholder_committees-hachijo-r7-1st-02"
+    },
+    {
+     "label": "東京都環境局 事業概要 令和8年版",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/2026-10-26-141807-071"
+    },
+    {
+     "label": "東京都環境局 広報連載「洋上風力と歩む伊豆諸島のあした」第1回",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-1st-01"
+    },
+    {
+     "label": "東京都環境局 広報連載「洋上風力と歩む伊豆諸島のあした」第2回",
+     "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-publications-all-r8-2nd-01"
+    },
+    {
+     "label": "写真:Simonjon、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Goto_Islands_floating_offshore_wind_turbine.jpg"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261203-575",
+   "id": "c3eb2a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c3eb2a.jpg?v=a77915",
+    "og": "/img/kiji/c3eb2a-og.jpg?v=a77915",
+    "s": "/img/kiji/c3eb2a-s.jpg?v=a77915",
+    "m": "/img/kiji/c3eb2a-m.jpg?v=a77915",
+    "caption": "長崎県五島市沖の浮体式洋上風力発電設備(資料写真。八丈町沖の設備ではない)",
+    "credit": "",
+    "file": "commons/Goto_Islands_floating_offshore_wind_turbine.jpg"
+   },
+   "edited": "2026-12-03T06:20:39+09:00"
+  },
   {
    "headline": "大賀郷東里で住宅火災、未明に鎮火",
    "body": [
@@ -572,179 +740,5 @@
     "file": "ac/28831034.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈おさかな朝市（漁協女性部）",
-   "url": "https://x.com/8gyokyoujoseibu/status/2120775919275299272"
-  },
-  {
-   "date": "2026-12-05",
-   "end": null,
-   "text": "八丈ハンドメイドマルシェ",
-   "url": "https://x.com/8johandmade/status/2121903486787096957"
-  },
-  {
-   "date": "2026-12-06",
-   "end": "2026-12-08",
-   "text": "焼鳥店の感謝祭",
-   "url": "https://x.com/JSB44633301/status/2124780880665440284"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "セーターの匂い",
-  "body": [
-   "久しぶりに出したセーターから、防虫剤の匂いがした。去年、しまう前に何を考えていたのかは思い出せない。それでも袖を通した瞬間、寒い朝の空気だけが先に戻ってきた。",
-   "[秋の窓辺](https://note.com/hachijojima/n/n1e56c02955c1)では、風の冷たさに気づいて窓を閉め、服を一枚足す。その何げない作業に、過ぎた季節の匂いが混じることがある。音楽を聴いて昔を思い出すように、布の匂いから記憶が動き出す。",
-   "なつかしいのは、特別な出来事とは限らない。学校から帰った道、夕飯を待った台所、誰かが呼んだ声。何年も忘れていた時間が、衣類の折り目から顔を出す。何を思い出したのか、名前がつかないままでもいい。",
-   "衣替えをするたび、一緒にしまっていた紙片や古い切符が見つかることもある。手に取って、また引き出しへ戻す。その小さな寄り道が、片づけを遅らせる。",
-   "服は今年も着られる。ただ、同じ匂いの向こうにいた自分だけは、去年のままではない。"
-  ]
- },
- "kyoku": {
-  "artist": "Hi-STANDARD",
-  "title": "DEAR MY FRIEND",
-  "text": "最初のギターが鳴っただけで、遠くにいる友達の顔が浮かびます。Hi-STANDARDの速いパンクは、感謝や別れを気取った言葉に直しません。普段ふざけ合ってばかりで、面と向かって礼を言えない人もいる。バンドと一緒なら、その照れくさい一言を思い切り歌える。大勢の客席で声を合わせるうち、たった一人へ宛てた手紙になっていく曲です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/bf/3a/c5/bf3ac557-82eb-b5f8-e3e7-70960b862a3a/23UM1IM57226.rgb.jpg/300x300bb.jpg",
-   "album": "MAKING THE ROAD",
-   "url": "https://music.apple.com/jp/album/dear-my-friend/1718765652?i=1718766106&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-12-02",
-   "url": "/2026/12/02/cbaaac/",
-   "headlines": [
-    "町議会、改選後初の論戦"
-   ]
-  },
-  {
-   "date": "2026-12-01",
-   "url": "/2026/12/01/a02fde/",
-   "headlines": [
-    "町長、船停止で農漁協説明を要請"
-   ]
-  },
-  {
-   "date": "2026-11-30",
-   "url": "/2026/11/30/6d7fcc/",
-   "headlines": [
-    "1970年、八丈便の厚木移転計画"
-   ]
-  },
-  {
-   "date": "2026-11-29",
-   "url": "/2026/11/29/353d51/",
-   "headlines": [
-    "FDA秋便終了、7空港と直結"
-   ]
-  },
-  {
-   "date": "2026-11-28",
-   "url": "/2026/11/28/d165a4/",
-   "headlines": [
-    "西見の教職員住宅 11億円で新築へ"
-   ]
-  },
-  {
-   "date": "2026-11-27",
-   "url": "/2026/11/27/f45518/",
-   "headlines": [
-    "フリージアまつり 3月20日から"
-   ]
-  },
-  {
-   "date": "2026-11-26",
-   "url": "/2026/11/26/eab8f3/",
-   "headlines": [
-    "デマンドタクシー 夜は600円に"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-11-01",
-  "people": 6495,
-  "people_diff": -4,
-  "households": null,
-  "households_diff": null,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 16,
-   "birth": 4,
-   "out": 12,
-   "death": 12
-  }
- },
- "giin": [
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-12-02T09:24:20+09:00",
-   "url": "https://note.com/sasaki8joe/n/n06d8e0698e7c",
-   "what": "修景美化審議会",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-12-02",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 修景美化審議会</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-12-01T09:19:36+09:00",
-   "url": "https://x.com/norikoba1014/status/2127558195761816004",
-   "what": "園芸科の大根とカブ",
-   "kind": "話題",
-   "duty": false,
-   "when": "2日前",
-   "day": "2026-12-01",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 園芸科の大根とカブ</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-11-26T21:09:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2125924816679002479",
-   "what": "ゲートキーパーの会講演",
-   "kind": "地域",
-   "duty": true,
-   "when": "11月26日",
-   "day": "2026-11-26",
-   "pt": 2,
-   "medal": "🥉",
-   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
-  }
- ],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年12月3日(金)",
-   "pic": "",
-   "hi": "18",
-   "lo": "12",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年12月3日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "21",
-   "lo": "15",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
- },
- "chrome": "9652066a95ed"
+ ]
 }

@@ -185,37 +185,262 @@
   "url": "https://x.com/ANA_flight_info/status/2114635648187367927",
   "at": "2026-10-26T17:30:01+09:00"
  },
- "number": null,
- "top": {
-  "headline": "橘丸、28日出渠を目指す",
-  "body": [
-   "修理中の大型客船「橘丸」は、尾道市の造船所でプロペラ翼の組み立て・復旧作業に入り、28日の出渠を目指している。東海汽船が明らかにした。",
-   "橘丸は9月28日、船尾の可変ピッチプロペラ翼の取付部から潤滑油が漏れ、旅客運航を休止。21日に造船所へ入り、23日までに全ての翼を外して内部を点検し、必要な部品を交換した。",
-   "予定どおり進めば29日夕方に東京港へ戻り、同日22時30分東京発の三宅島・御蔵島・八丈島航路から復帰する。約1か月続いた離脱が、出渠と営業航海復帰を見通せる段階まで進んだ。"
-  ],
-  "sources": [
+ "agenda": {
+  "today": [],
+  "soon": [
    {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/835173/"
+    "date": "2026-10-31",
+    "end": null,
+    "what": "東京文化財ウィーク2026公開事業 八丈島の民謡（大賀郷公民館）",
+    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-01",
+    "end": null,
+    "what": "クルーズ客船「三井オーシャンサクラ」寄港",
+    "url": "https://www.mitsuioceancruises.com/",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-01",
+    "end": null,
+    "what": "発酵中フェス2026",
+    "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/",
+    "src": "八丈島観光協会"
+   },
+   {
+    "date": "2026-11-07",
+    "end": null,
+    "what": "優婆夷宝明神社例祭 （7日神輿､8日芸能大会､13日例祭式典）",
+    "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20",
+    "src": "八丈島観光協会"
    }
   ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20261027-6",
-  "id": "2b621d",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/2b621d.jpg?v=321274",
-   "og": "/img/kiji/2b621d-og.jpg?v=321274",
-   "s": "/img/kiji/2b621d-s.jpg?v=321274",
-   "m": "/img/kiji/2b621d-m.jpg?v=321274",
-   "caption": "風景 東京 竹芝客船ターミナル 橘丸",
-   "credit": "",
-   "file": "ac/28438942.jpg"
+  "ongoing": [
+   {
+    "date": "2026-09-14",
+    "end": "2027-01-11",
+    "what": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
+    "url": "https://x.com/hachijodemand",
+    "src": "八丈島観光協会",
+    "left": 77
+   },
+   {
+    "date": "2026-10-26",
+    "end": "2026-10-27",
+    "what": "服部屋敷のショメ節と踊りの催し",
+    "url": "https://x.com/hattoriyashiki/status/2114643202837750241",
+    "left": 1
+   }
+  ]
+ },
+ "column": {
+  "name": "島のたより",
+  "title": "説明がつかないまま",
+  "body": [
+   "初対面の人の声が、なぜか懐かしく聞こえる。似た声の知人がいたのかもしれないし、話す速さが心地よかったのかもしれない。思い当たる理由がなくても、親しみを覚えたことは本人にとって本当だろう。",
+   "そんな[説明しきれない感覚](https://note.com/uchu0216/n/ncad856db1546)を、すぐに特別な縁だと呼びたくなる場合がある。だが、親しみを感じた自分と、まだ相手のことを知らない自分は同じ席にいる。前から知っていた気がすることは、知っていることではない。",
+   "話を重ねれば、最初の印象とは違う一面が見つかる。気が合うと思った人と意見が対立することもあれば、最初はよそよそしかった相手と長く付き合うこともある。",
+   "不思議な親しさを感じたら、その感覚を大切にしながら、相手を知る楽しみを先取りしないでおこう。初対面には、まだ始まっていない話がたくさん残っている。"
+  ]
+ },
+ "kyoku": {
+  "artist": "家主",
+  "title": "家主のテーマ",
+  "text": "バンド名をそのまま冠したテーマ曲は、家主の1stアルバム『生活の礎』の2曲目に置かれました。壮大な自己紹介ではなく、ひとまず「ここにいます」と声をかけるような親しさがある。生活には決まった主題歌なんてなくても困らないけれど、自分たちの名で鳴らすと、部屋の広さが変わる。看板を掲げることと、居場所をつくること。その間にある一曲です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/86/a5/1d86a5d3-d6df-82f5-a52c-c035d0dec937/4550753876354_cover.png/300x300bb.jpg",
+   "album": "生活の礎",
+   "url": "https://music.apple.com/jp/album/%E5%AE%B6%E4%B8%BB%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E/1880396344?i=1880396350&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-10-26",
+   "url": "/2026/10/26/08c682/",
+   "headlines": [
+    "ホエールツアー、今季予約開始"
+   ]
+  },
+  {
+   "date": "2026-10-25",
+   "url": "/2026/10/25/35d678/",
+   "headlines": [
+    "八丈高校、アシタバ料理で銅賞"
+   ]
+  },
+  {
+   "date": "2026-10-24",
+   "url": "/2026/10/24/024e63/",
+   "headlines": [
+    "歴史民俗資料館がグッドデザイン賞"
+   ]
+  },
+  {
+   "date": "2026-10-23",
+   "url": "/2026/10/23/41ec0a/",
+   "headlines": [
+    "ミス八丈島、観光大使へ改称"
+   ]
+  },
+  {
+   "date": "2026-10-22",
+   "url": "/2026/10/22/4b2b67/",
+   "headlines": [
+    "こどもワクワク応援に400人"
+   ]
+  },
+  {
+   "date": "2026-10-21",
+   "url": "/2026/10/21/6286be/",
+   "headlines": [
+    "橘丸、21日に尾道で入渠予定"
+   ]
+  },
+  {
+   "date": "2026-10-20",
+   "url": "/2026/10/20/f601d6/",
+   "headlines": [
+    "ネパール中学生が八高生と交流"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-10-01",
+  "people": 6499,
+  "people_diff": -24,
+  "households": 4028,
+  "households_diff": -21,
+  "url": "https://www.town.hachijo.tokyo.jp/",
+  "ido": {
+   "in": 6,
+   "birth": 2,
+   "out": 19,
+   "death": 10
+  }
+ },
+ "giin": [
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-10-26T21:56:23+09:00",
+   "url": "https://x.com/aomi_asa/status/2114702682510565624",
+   "what": "東海汽船アンケート",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-10-26T21:32:55+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
+   "what": "樫立大演芸会実行委員会",
+   "kind": "地域",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
+  },
+  {
+   "name": "佐々木丈",
+   "slug": "sasaki-takeshi",
+   "at": "2026-10-26T20:26:42+09:00",
+   "url": "https://note.com/sasaki8joe/n/nfedcd94f2d46",
+   "what": "一般質問の相談",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-26",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 一般質問の相談</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-10-26T22:47:56+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2114715656532922752",
+   "what": "東海汽船アンケート",
+   "kind": "話題",
+   "duty": false,
+   "when": "きのう",
+   "day": "2026-10-26",
+   "pt": 1,
+   "medal": "",
+   "hs": "<span class=\"hs\">話題 東海汽船アンケート</span>"
+  },
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-25T20:48:54+09:00",
+   "url": "https://x.com/ito_man1223/status/2114323312075755983",
+   "what": "町民との意見交換会",
+   "kind": "活動",
+   "duty": true,
+   "when": "2日前",
+   "day": "2026-10-25",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 町民との意見交換会</span>"
+  }
+ ],
+ "chrome": "86813a51f49e",
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年10月27日(水)",
+   "pic": "",
+   "hi": "23",
+   "lo": "16",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年10月27日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "27",
+   "lo": "—",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
+ },
+ "articles": [
+  {
+   "headline": "橘丸、28日出渠を目指す",
+   "body": [
+    "修理中の大型客船「橘丸」は、尾道市の造船所でプロペラ翼の組み立て・復旧作業に入り、28日の出渠を目指している。東海汽船が明らかにした。",
+    "橘丸は9月28日、船尾の可変ピッチプロペラ翼の取付部から潤滑油が漏れ、旅客運航を休止。21日に造船所へ入り、23日までに全ての翼を外して内部を点検し、必要な部品を交換した。",
+    "予定どおり進めば29日夕方に東京港へ戻り、同日22時30分東京発の三宅島・御蔵島・八丈島航路から復帰する。約1か月続いた離脱が、出渠と営業航海復帰を見通せる段階まで進んだ。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/835173/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20261027-6",
+   "id": "2b621d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2b621d.jpg?v=321274",
+    "og": "/img/kiji/2b621d-og.jpg?v=321274",
+    "s": "/img/kiji/2b621d-s.jpg?v=321274",
+    "m": "/img/kiji/2b621d-m.jpg?v=321274",
+    "caption": "風景 東京 竹芝客船ターミナル 橘丸",
+    "credit": "",
+    "file": "ac/28438942.jpg"
+   }
+  },
   {
    "headline": "八丈島でも船舶停止の影響調査",
    "body": [
@@ -359,236 +584,5 @@
    },
    "edited": "2026-12-07T04:44:00+09:00"
   }
- ],
- "agenda": {
-  "today": [],
-  "soon": [
-   {
-    "date": "2026-10-31",
-    "end": null,
-    "what": "東京文化財ウィーク2026公開事業 八丈島の民謡（大賀郷公民館）",
-    "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_propert/week/2026",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-01",
-    "end": null,
-    "what": "クルーズ客船「三井オーシャンサクラ」寄港",
-    "url": "https://www.mitsuioceancruises.com/",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-01",
-    "end": null,
-    "what": "発酵中フェス2026",
-    "url": "https://www.hachijo.gr.jp/blogs/fermentation-fes-2026/",
-    "src": "八丈島観光協会"
-   },
-   {
-    "date": "2026-11-07",
-    "end": null,
-    "what": "優婆夷宝明神社例祭 （7日神輿､8日芸能大会､13日例祭式典）",
-    "url": "https://x.com/go_sha1113/status/2108363943085539389?s=20",
-    "src": "八丈島観光協会"
-   }
-  ],
-  "ongoing": [
-   {
-    "date": "2026-09-14",
-    "end": "2027-01-11",
-    "what": "実証事業 AIデマンドタクシー （9月14日～1月11日）",
-    "url": "https://x.com/hachijodemand",
-    "src": "八丈島観光協会",
-    "left": 77
-   },
-   {
-    "date": "2026-10-26",
-    "end": "2026-10-27",
-    "what": "服部屋敷のショメ節と踊りの催し",
-    "url": "https://x.com/hattoriyashiki/status/2114643202837750241",
-    "left": 1
-   }
-  ]
- },
- "letters": [],
- "corrections": [],
- "column": {
-  "name": "島のたより",
-  "title": "説明がつかないまま",
-  "body": [
-   "初対面の人の声が、なぜか懐かしく聞こえる。似た声の知人がいたのかもしれないし、話す速さが心地よかったのかもしれない。思い当たる理由がなくても、親しみを覚えたことは本人にとって本当だろう。",
-   "そんな[説明しきれない感覚](https://note.com/uchu0216/n/ncad856db1546)を、すぐに特別な縁だと呼びたくなる場合がある。だが、親しみを感じた自分と、まだ相手のことを知らない自分は同じ席にいる。前から知っていた気がすることは、知っていることではない。",
-   "話を重ねれば、最初の印象とは違う一面が見つかる。気が合うと思った人と意見が対立することもあれば、最初はよそよそしかった相手と長く付き合うこともある。",
-   "不思議な親しさを感じたら、その感覚を大切にしながら、相手を知る楽しみを先取りしないでおこう。初対面には、まだ始まっていない話がたくさん残っている。"
-  ]
- },
- "kyoku": {
-  "artist": "家主",
-  "title": "家主のテーマ",
-  "text": "バンド名をそのまま冠したテーマ曲は、家主の1stアルバム『生活の礎』の2曲目に置かれました。壮大な自己紹介ではなく、ひとまず「ここにいます」と声をかけるような親しさがある。生活には決まった主題歌なんてなくても困らないけれど、自分たちの名で鳴らすと、部屋の広さが変わる。看板を掲げることと、居場所をつくること。その間にある一曲です。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/86/a5/1d86a5d3-d6df-82f5-a52c-c035d0dec937/4550753876354_cover.png/300x300bb.jpg",
-   "album": "生活の礎",
-   "url": "https://music.apple.com/jp/album/%E5%AE%B6%E4%B8%BB%E3%81%AE%E3%83%86%E3%83%BC%E3%83%9E/1880396344?i=1880396350&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-10-26",
-   "url": "/2026/10/26/08c682/",
-   "headlines": [
-    "ホエールツアー、今季予約開始"
-   ]
-  },
-  {
-   "date": "2026-10-25",
-   "url": "/2026/10/25/35d678/",
-   "headlines": [
-    "八丈高校、アシタバ料理で銅賞"
-   ]
-  },
-  {
-   "date": "2026-10-24",
-   "url": "/2026/10/24/024e63/",
-   "headlines": [
-    "資料館がグッドデザイン賞に"
-   ]
-  },
-  {
-   "date": "2026-10-23",
-   "url": "/2026/10/23/41ec0a/",
-   "headlines": [
-    "ミス八丈島、観光大使へ改称"
-   ]
-  },
-  {
-   "date": "2026-10-22",
-   "url": "/2026/10/22/4b2b67/",
-   "headlines": [
-    "こどもワクワク応援に400人"
-   ]
-  },
-  {
-   "date": "2026-10-21",
-   "url": "/2026/10/21/6286be/",
-   "headlines": [
-    "橘丸、21日に尾道で入渠予定"
-   ]
-  },
-  {
-   "date": "2026-10-20",
-   "url": "/2026/10/20/f601d6/",
-   "headlines": [
-    "ネパール中学生が八高生と交流"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-10-01",
-  "people": 6499,
-  "people_diff": -24,
-  "households": 4028,
-  "households_diff": -21,
-  "url": "https://www.town.hachijo.tokyo.jp/",
-  "ido": {
-   "in": 6,
-   "birth": 2,
-   "out": 19,
-   "death": 10
-  }
- },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-26T21:56:23+09:00",
-   "url": "https://x.com/aomi_asa/status/2114702682510565624",
-   "what": "東海汽船アンケート",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 東海汽船アンケート</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-10-26T21:32:55+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2114696775303082310",
-   "what": "樫立大演芸会実行委員会",
-   "kind": "地域",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 樫立大演芸会実行委員会</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-26T20:26:42+09:00",
-   "url": "https://note.com/sasaki8joe/n/nfedcd94f2d46",
-   "what": "一般質問の相談",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-26",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 一般質問の相談</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-26T22:47:56+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2114715656532922752",
-   "what": "東海汽船アンケート",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-26",
-   "pt": 1,
-   "medal": "",
-   "hs": "<span class=\"hs\">話題 東海汽船アンケート</span>"
-  },
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-25T20:48:54+09:00",
-   "url": "https://x.com/ito_man1223/status/2114323312075755983",
-   "what": "町民との意見交換会",
-   "kind": "活動",
-   "duty": true,
-   "when": "2日前",
-   "day": "2026-10-25",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 町民との意見交換会</span>"
-  }
- ],
- "chrome": "9652066a95ed",
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年10月27日(水)",
-   "pic": "",
-   "hi": "23",
-   "lo": "16",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年10月27日(火)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span><i class=c>→</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "27",
-   "lo": "—",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
- }
+ ]
 }

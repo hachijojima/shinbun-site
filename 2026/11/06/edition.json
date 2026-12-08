@@ -194,178 +194,6 @@
   "url": "https://x.com/ANA_flight_info/status/2118259522540097585",
   "at": "2026-11-05T17:30:00+09:00"
  },
- "number": null,
- "top": {
-  "headline": "東海汽船、島民割引きっぷ発売",
-  "body": [
-   "東海汽船は、島しょ在住者向けの「島民特別割引 往復きっぷ」を期間限定で発売している。八丈島発着は、往路2等・復路2等が大人13,000円、復路特2等が17,500円、復路1等が20,000円。子どもはそれぞれ6,500円、8,750円、10,000円。",
-   "設定日は6日から2027年1月31日帰着分まで。有効期間は出発日から最大7日間で、大型客船の運休日などは対象外となる。",
-   "予約は出発日前日まで。東海汽船お客様センターかインターネットで受け付ける。"
-  ],
-  "sources": [
-   {
-    "label": "東海汽船",
-    "url": "https://www.tokaikisen.co.jp/news/840711/"
-   },
-   {
-    "label": "東海汽船「島民特別割引往復きっぷ運賃表」",
-    "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/11/45bf68ecdaeabe5e88356d5565e4c6a3.pdf"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20261106-42",
-  "id": "ad8076",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/ad8076.jpg?v=f170fc",
-   "og": "/img/kiji/ad8076-og.jpg?v=f170fc",
-   "s": "/img/kiji/ad8076-s.jpg?v=f170fc",
-   "m": "/img/kiji/ad8076-m.jpg?v=f170fc",
-   "caption": "橘丸 八丈島 八重根港",
-   "credit": "",
-   "file": "ac/34194384.jpg"
-  }
- },
- "side": [],
- "shorts": [
-  {
-   "headline": "優婆夷例祭、米100キロ景品に",
-   "body": [
-    "優婆夷宝明神社の例祭で8日に行われる大抽選会に、米100キロが景品として出る。沖山興業の社長が提供した。",
-    "抽選会には、大吉丸からお食事券、Guesthouse sasaosouから島レモンリキュール「エイト」など、多数の景品が提供される。抽選券の配布は8日の16時から17時まで。8日は演芸と夜店もある。",
-    "令和八年の例祭は、7日に神輿、8日に演芸・夜店・抽選会、13日に式典がある。優婆夷宝明神社は、八丈島・八丈小島・青ヶ島の総鎮守。"
-   ],
-   "sources": [
-    {
-     "label": "優婆夷宝明神社",
-     "url": "https://x.com/go_sha1113/status/2118146277955272791"
-    },
-    {
-     "label": "内閣府",
-     "url": "https://www8.cao.go.jp/ocean/kokkyouritou/ritou_kankou/event/event_8.html"
-    },
-    {
-     "label": "Guest house sasaosou",
-     "url": "https://x.com/sasaosou/status/2118274867057566094"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261026-3",
-   "followup": true,
-   "edited": "2026-11-06T08:41:59+09:00",
-   "id": "44d450",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/44d450.jpg?v=2efec8",
-    "og": "/img/kiji/44d450-og.jpg?v=2efec8",
-    "s": "/img/kiji/44d450-s.jpg?v=2efec8",
-    "m": "/img/kiji/44d450-m.jpg?v=2efec8",
-    "caption": "八丈島・優婆夷宝明神社の社殿",
-    "credit": "",
-    "file": "ac/24824871.jpg"
-   }
-  },
-  {
-   "headline": "あしたば加工工場の一部商品休止",
-   "body": [
-    "八丈島の「あしたば加工工場」は、2025年10月の台風被災から1年を迎えたが、元の工場の再開時期はなお決まっていない。一部商品の製造・販売を休止しながら、別拠点で営業を続けている。",
-    "同工場は台風22号・23号で被害を受けた後、三根の拠点「結ノ葉」などを使って活動を継続。手元の在庫や限られた設備を使いながら、催事への出店や新しい明日葉商品の開発も進めてきた。",
-    "「元通り」になるのを待つのではなく、営業を続けながら再建する状態が長期化している。休止商品の再開は設備の復旧状況を見ながら判断する。"
-   ],
-   "sources": [
-    {
-     "label": "あしたば加工工場",
-     "url": "https://x.com/ashitabaya8jo/status/2118141742818238956"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20261106-43",
-   "id": "f83412",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/f83412.jpg?v=09f9e1",
-    "og": "/img/kiji/f83412-og.jpg?v=09f9e1",
-    "s": "/img/kiji/f83412-s.jpg?v=09f9e1",
-    "m": "/img/kiji/f83412-m.jpg?v=09f9e1",
-    "caption": "明日葉",
-    "credit": "",
-    "file": "ac/4086596.jpg"
-   }
-  },
-  {
-   "headline": "生徒がショメ節を創作、大賀郷中",
-   "body": [
-    "八丈町立大賀郷中学校の2年生が、島言葉を使って八丈島の民謡「ショメ節」の歌詞をつくった。島言葉辞典を引きながら、七・七・七・五の調子に言葉を組み合わせた。",
-    "ショメ節は八丈島を代表する民謡の一つで、東京都の無形民俗文化財に指定されている。八丈語はユネスコが消滅の危機にある言語として挙げており、学校や地域で継承の取り組みが続く。",
-    "辞書で意味を覚えるだけでなく、今も踊りや行事で使われる民謡の歌詞を自分たちでつくることで、島言葉を「使う」学習につなげた。"
-   ],
-   "sources": [
-    {
-     "label": "大賀郷中",
-     "url": "https://okago-jhs.8jo.ed.jp/n/ncbd49c792d9b"
-    },
-    {
-     "label": "広報はちじょう 2025年2月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114354/hachijo2502.pdf"
-    },
-    {
-     "label": "東京都教育委員会",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_property"
-    },
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/hachijo-hougen/shimakotoba/"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20261028-10",
-   "followup": true,
-   "id": "24e58e",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/24e58e.jpg?v=d53855",
-    "og": "/img/kiji/24e58e-og.jpg?v=d53855",
-    "s": "/img/kiji/24e58e-s.jpg?v=d53855",
-    "m": "/img/kiji/24e58e-m.jpg?v=d53855",
-    "caption": "八丈町立大賀郷中学校",
-    "credit": "",
-    "file": "own/okago-chu-1.jpg"
-   }
-  },
-  {
-   "headline": "いまみれん 新曲11日に配信",
-   "body": [
-    "八丈島出身のシンガーソングライター、いまみれんが11日、新曲「泣くなよレイデー」を配信リリースする。この日は本人の誕生日にあたる。",
-    "新曲は、弱さや情けなさを抱えながらも生きていく人々に向けた人生讃歌。生きづらさや葛藤を飾らない言葉で歌い、悲しさを笑い飛ばすようなユーモアも込められている。作詞・作曲はいまみれん、編曲とサウンドプロデュースは松本ジュンが担当。ジャケットにはピエロと並んでベンチに座る姿が使われている。",
-    "いまみれんは7月に東京・渋谷で初のワンマンライブを開催。8月20日にはユニバーサルミュージックのCapitol Recordsから「休もう！」でメジャーデビューした。新曲について本人は、歌詞をほぼ殴り書きで仕上げたと明かしている。"
-   ],
-   "sources": [
-    {
-     "label": "JOYSOUND",
-     "url": "https://news.joysound.com/article/696621"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261106-44",
-   "id": "0ef1ab",
-   "edited": "2026-11-06T08:47:38+09:00",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/0ef1ab.jpg?v=a99df3",
-    "og": "/img/kiji/0ef1ab-og.jpg?v=a99df3",
-    "s": "/img/kiji/0ef1ab-s.jpg?v=a99df3",
-    "m": "/img/kiji/0ef1ab-m.jpg?v=a99df3",
-    "caption": "八丈島の風景",
-    "credit": "",
-    "file": "ac/4084401.jpg"
-   }
-  }
- ],
  "agenda": [
   {
    "date": "2026-11-06",
@@ -398,8 +226,6 @@
    "url": "https://x.com/XJ400ZE/status/2118282754131661269"
   }
  ],
- "letters": [],
- "corrections": [],
  "column": {
   "name": "島のたより",
   "title": "差し出された手の前で",
@@ -420,8 +246,6 @@
    "url": "https://music.apple.com/jp/album/%E5%8F%B0%E9%A2%A8%E9%8A%80%E5%BA%A7/1880896117?i=1880896130&uo=4"
   }
  },
- "ronten": null,
- "weekly": [],
  "ichimen_week": [
   {
    "date": "2026-11-05",
@@ -578,5 +402,175 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "9652066a95ed"
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "東海汽船、島民割引きっぷ発売",
+   "body": [
+    "東海汽船は、島しょ在住者向けの「島民特別割引 往復きっぷ」を期間限定で発売している。八丈島発着は、往路2等・復路2等が大人13,000円、復路特2等が17,500円、復路1等が20,000円。子どもはそれぞれ6,500円、8,750円、10,000円。",
+    "設定日は6日から2027年1月31日帰着分まで。有効期間は出発日から最大7日間で、大型客船の運休日などは対象外となる。",
+    "予約は出発日前日まで。東海汽船お客様センターかインターネットで受け付ける。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船",
+     "url": "https://www.tokaikisen.co.jp/news/840711/"
+    },
+    {
+     "label": "東海汽船「島民特別割引往復きっぷ運賃表」",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/11/45bf68ecdaeabe5e88356d5565e4c6a3.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20261106-42",
+   "id": "ad8076",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ad8076.jpg?v=f170fc",
+    "og": "/img/kiji/ad8076-og.jpg?v=f170fc",
+    "s": "/img/kiji/ad8076-s.jpg?v=f170fc",
+    "m": "/img/kiji/ad8076-m.jpg?v=f170fc",
+    "caption": "橘丸 八丈島 八重根港",
+    "credit": "",
+    "file": "ac/34194384.jpg"
+   }
+  },
+  {
+   "headline": "優婆夷例祭、米100キロ景品に",
+   "body": [
+    "優婆夷宝明神社の例祭で8日に行われる大抽選会に、米100キロが景品として出る。沖山興業の社長が提供した。",
+    "抽選会には、大吉丸からお食事券、Guesthouse sasaosouから島レモンリキュール「エイト」など、多数の景品が提供される。抽選券の配布は8日の16時から17時まで。8日は演芸と夜店もある。",
+    "令和八年の例祭は、7日に神輿、8日に演芸・夜店・抽選会、13日に式典がある。優婆夷宝明神社は、八丈島・八丈小島・青ヶ島の総鎮守。"
+   ],
+   "sources": [
+    {
+     "label": "優婆夷宝明神社",
+     "url": "https://x.com/go_sha1113/status/2118146277955272791"
+    },
+    {
+     "label": "内閣府",
+     "url": "https://www8.cao.go.jp/ocean/kokkyouritou/ritou_kankou/event/event_8.html"
+    },
+    {
+     "label": "Guest house sasaosou",
+     "url": "https://x.com/sasaosou/status/2118274867057566094"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261026-3",
+   "followup": true,
+   "edited": "2026-11-06T08:41:59+09:00",
+   "id": "44d450",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/44d450.jpg?v=2efec8",
+    "og": "/img/kiji/44d450-og.jpg?v=2efec8",
+    "s": "/img/kiji/44d450-s.jpg?v=2efec8",
+    "m": "/img/kiji/44d450-m.jpg?v=2efec8",
+    "caption": "八丈島・優婆夷宝明神社の社殿",
+    "credit": "",
+    "file": "ac/24824871.jpg"
+   }
+  },
+  {
+   "headline": "あしたば加工工場の一部商品休止",
+   "body": [
+    "八丈島の「あしたば加工工場」は、2025年10月の台風被災から1年を迎えたが、元の工場の再開時期はなお決まっていない。一部商品の製造・販売を休止しながら、別拠点で営業を続けている。",
+    "同工場は台風22号・23号で被害を受けた後、三根の拠点「結ノ葉」などを使って活動を継続。手元の在庫や限られた設備を使いながら、催事への出店や新しい明日葉商品の開発も進めてきた。",
+    "「元通り」になるのを待つのではなく、営業を続けながら再建する状態が長期化している。休止商品の再開は設備の復旧状況を見ながら判断する。"
+   ],
+   "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2118141742818238956"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20261106-43",
+   "id": "f83412",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f83412.jpg?v=09f9e1",
+    "og": "/img/kiji/f83412-og.jpg?v=09f9e1",
+    "s": "/img/kiji/f83412-s.jpg?v=09f9e1",
+    "m": "/img/kiji/f83412-m.jpg?v=09f9e1",
+    "caption": "明日葉",
+    "credit": "",
+    "file": "ac/4086596.jpg"
+   }
+  },
+  {
+   "headline": "生徒がショメ節を創作、大賀郷中",
+   "body": [
+    "八丈町立大賀郷中学校の2年生が、島言葉を使って八丈島の民謡「ショメ節」の歌詞をつくった。島言葉辞典を引きながら、七・七・七・五の調子に言葉を組み合わせた。",
+    "ショメ節は八丈島を代表する民謡の一つで、東京都の無形民俗文化財に指定されている。八丈語はユネスコが消滅の危機にある言語として挙げており、学校や地域で継承の取り組みが続く。",
+    "辞書で意味を覚えるだけでなく、今も踊りや行事で使われる民謡の歌詞を自分たちでつくることで、島言葉を「使う」学習につなげた。"
+   ],
+   "sources": [
+    {
+     "label": "大賀郷中",
+     "url": "https://okago-jhs.8jo.ed.jp/n/ncbd49c792d9b"
+    },
+    {
+     "label": "広報はちじょう 2025年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114354/hachijo2502.pdf"
+    },
+    {
+     "label": "東京都教育委員会",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/about/hatijyou/cultural_property"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/hachijo-hougen/shimakotoba/"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20261028-10",
+   "followup": true,
+   "id": "24e58e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/24e58e.jpg?v=d53855",
+    "og": "/img/kiji/24e58e-og.jpg?v=d53855",
+    "s": "/img/kiji/24e58e-s.jpg?v=d53855",
+    "m": "/img/kiji/24e58e-m.jpg?v=d53855",
+    "caption": "八丈町立大賀郷中学校",
+    "credit": "",
+    "file": "own/okago-chu-1.jpg"
+   }
+  },
+  {
+   "headline": "いまみれん 新曲11日に配信",
+   "body": [
+    "八丈島出身のシンガーソングライター、いまみれんが11日、新曲「泣くなよレイデー」を配信リリースする。この日は本人の誕生日にあたる。",
+    "新曲は、弱さや情けなさを抱えながらも生きていく人々に向けた人生讃歌。生きづらさや葛藤を飾らない言葉で歌い、悲しさを笑い飛ばすようなユーモアも込められている。作詞・作曲はいまみれん、編曲とサウンドプロデュースは松本ジュンが担当。ジャケットにはピエロと並んでベンチに座る姿が使われている。",
+    "いまみれんは7月に東京・渋谷で初のワンマンライブを開催。8月20日にはユニバーサルミュージックのCapitol Recordsから「休もう！」でメジャーデビューした。新曲について本人は、歌詞をほぼ殴り書きで仕上げたと明かしている。"
+   ],
+   "sources": [
+    {
+     "label": "JOYSOUND",
+     "url": "https://news.joysound.com/article/696621"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261106-44",
+   "id": "0ef1ab",
+   "edited": "2026-11-06T08:47:38+09:00",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0ef1ab.jpg?v=a99df3",
+    "og": "/img/kiji/0ef1ab-og.jpg?v=a99df3",
+    "s": "/img/kiji/0ef1ab-s.jpg?v=a99df3",
+    "m": "/img/kiji/0ef1ab-m.jpg?v=a99df3",
+    "caption": "八丈島の風景",
+    "credit": "",
+    "file": "ac/4084401.jpg"
+   }
+  }
+ ]
 }

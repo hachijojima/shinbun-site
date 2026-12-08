@@ -61,43 +61,152 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "しまぽ通貨 第2期は23日に",
-  "body": [
-   "八丈島観光協会は、令和8年度のしまぽ通貨の第2期を23日正午に販売すると案内した。販売数は25,000セット。第3期は12月21日正午から、15,000セットを販売する。",
-   "購入の上限は、令和9年3月31日までに累計8セットで、第1期の購入分も含む。使用期間は第2期、第3期とも、購入日から180日か令和9年3月31日のうち、先に来る日までとなる。",
-   "第1期は5月14日正午に販売を始め、1万円分を1セット7,000円で売った。80,000セットの販売を予定し、今年度は計12万セットとしている。観光協会は8月10日付のお知らせで、第1期の完売を案内した。",
-   "令和7年度の第1期は、2025年4月18日に2025年5月14日正午の販売開始が案内された。案内では、販売数は70,000セット。令和6年度の第2期は、2025年1月22日正午に10,000セットを販売すると2024年12月16日に案内された。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈島観光協会",
-    "url": "https://www.hachijo.gr.jp/newsrelease/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%8c%e3%81%97%e3%81%be%e3%81%bd%e9%80%9a%e8%b2%a8%e3%80%8d%ef%bc%88%e7%ac%ac%ef%bc%92%e6%9c%9f%ef%bc%89%e4%bb%a5%e9%99%8d%e3%81%ae%e8%b2%a9%e5%a3%b2/"
-   },
-   {
-    "label": "しまぽ通貨",
-    "url": "https://shimapo.metro.tokyo.lg.jp/news/"
-   }
-  ],
-  "label": "産業",
-  "audience": "両方",
-  "thread_id": "t20260904-16",
-  "id": "e6f428",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/e6f428.jpg?v=bfcb06",
-   "og": "/img/kiji/e6f428-og.jpg?v=bfcb06",
-   "s": "/img/kiji/e6f428-s.jpg?v=bfcb06",
-   "m": "/img/kiji/e6f428-m.jpg?v=bfcb06",
-   "caption": "八丈島 八丈島空港",
-   "credit": "",
-   "file": "ac/27920122.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-05",
+   "end": "2026-09-06",
+   "text": "都立八丈高校の八高祭",
+   "url": "https://x.com/tokyo8jouhs/status/2094680584543228289"
+  },
+  {
+   "date": "2026-09-11",
+   "end": null,
+   "text": "三原中学校の意見発表会",
+   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Nujabes",
+  "title": "Horizon",
+  "text": "穏やかなビートへ短い旋律を重ねることで、同じ拍の中に遠さと近さを作る。大きな展開がなくても、音が少し入れ替わるだけで聞こえる景色は変わる。地平線という言葉を夕焼けの絵へ変えるより、ループがどの瞬間に違って聞こえ始めるかを聴きたい。静かな反復の精度があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/7e/a1/797ea11f-b90c-c4c5-f874-6a6ccd2c22a7/HPD5.jpg/300x300bb.jpg",
+   "album": "Modal Soul",
+   "url": "https://music.apple.com/jp/album/horizon/1078914477?i=1078915010&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-03",
+   "url": "/2026/09/03/786be3/",
+   "headlines": [
+    "災害ごみ処理、完了を28年3月に"
+   ]
+  },
+  {
+   "date": "2026-09-02",
+   "url": "/2026/09/02/5ec605/",
+   "headlines": [
+    "八丈高の八高祭、6日公開"
+   ]
+  },
+  {
+   "date": "2026-09-01",
+   "url": "/2026/09/01/6ca429/",
+   "headlines": [
+    "シルバーパス、PASMOへ"
+   ]
+  },
+  {
+   "date": "2026-08-31",
+   "url": "/2026/08/31/4382c9/",
+   "headlines": [
+    "宵酔処らいす 30日で営業終了"
+   ]
+  },
+  {
+   "date": "2026-08-30",
+   "url": "/2026/08/30/e85141/",
+   "headlines": [
+    "樫立踊りと太鼓、9月5日再開へ"
+   ]
+  },
+  {
+   "date": "2026-08-29",
+   "url": "/2026/08/29/2ad14f/",
+   "headlines": [
+    "東海汽船に安全責任者の解任命令"
+   ]
+  },
+  {
+   "date": "2026-08-28",
+   "url": "/2026/08/28/5ad32b/",
+   "headlines": [
+    "農業研修生3人募集 来春入所"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月4日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "29",
+   "lo": "26",
+   "rn": "雨 2.9mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月4日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "31",
+   "lo": "26",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "しまぽ通貨 第2期は23日に",
+   "body": [
+    "八丈島観光協会は、令和8年度のしまぽ通貨の第2期を23日正午に販売すると案内した。販売数は25,000セット。第3期は12月21日正午から、15,000セットを販売する。",
+    "購入の上限は、令和9年3月31日までに累計8セットで、第1期の購入分も含む。使用期間は第2期、第3期とも、購入日から180日か令和9年3月31日のうち、先に来る日までとなる。",
+    "第1期は5月14日正午に販売を始め、1万円分を1セット7,000円で売った。80,000セットの販売を予定し、今年度は計12万セットとしている。観光協会は8月10日付のお知らせで、第1期の完売を案内した。",
+    "令和7年度の第1期は、2025年4月18日に2025年5月14日正午の販売開始が案内された。案内では、販売数は70,000セット。令和6年度の第2期は、2025年1月22日正午に10,000セットを販売すると2024年12月16日に案内された。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈島観光協会",
+     "url": "https://www.hachijo.gr.jp/newsrelease/%e4%bb%a4%e5%92%8c%ef%bc%98%e5%b9%b4%e5%ba%a6%e3%80%8c%e3%81%97%e3%81%be%e3%81%bd%e9%80%9a%e8%b2%a8%e3%80%8d%ef%bc%88%e7%ac%ac%ef%bc%92%e6%9c%9f%ef%bc%89%e4%bb%a5%e9%99%8d%e3%81%ae%e8%b2%a9%e5%a3%b2/"
+    },
+    {
+     "label": "しまぽ通貨",
+     "url": "https://shimapo.metro.tokyo.lg.jp/news/"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260904-16",
+   "id": "e6f428",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e6f428.jpg?v=bfcb06",
+    "og": "/img/kiji/e6f428-og.jpg?v=bfcb06",
+    "s": "/img/kiji/e6f428-s.jpg?v=bfcb06",
+    "m": "/img/kiji/e6f428-m.jpg?v=bfcb06",
+    "caption": "八丈島 八丈島空港",
+    "credit": "",
+    "file": "ac/27920122.jpg"
+   }
+  },
   {
    "headline": "ちょんこめの大感謝祭 延期に",
    "body": [
@@ -223,120 +332,5 @@
     "file": "own/okago-chu-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-05",
-   "end": "2026-09-06",
-   "text": "都立八丈高校の八高祭",
-   "url": "https://x.com/tokyo8jouhs/status/2094680584543228289"
-  },
-  {
-   "date": "2026-09-11",
-   "end": null,
-   "text": "三原中学校の意見発表会",
-   "url": "https://mihara-jhs.8jo.ed.jp/n/ne7492eb4770c"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "Nujabes",
-  "title": "Horizon",
-  "text": "穏やかなビートへ短い旋律を重ねることで、同じ拍の中に遠さと近さを作る。大きな展開がなくても、音が少し入れ替わるだけで聞こえる景色は変わる。地平線という言葉を夕焼けの絵へ変えるより、ループがどの瞬間に違って聞こえ始めるかを聴きたい。静かな反復の精度があります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/79/7e/a1/797ea11f-b90c-c4c5-f874-6a6ccd2c22a7/HPD5.jpg/300x300bb.jpg",
-   "album": "Modal Soul",
-   "url": "https://music.apple.com/jp/album/horizon/1078914477?i=1078915010&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-03",
-   "url": "/2026/09/03/786be3/",
-   "headlines": [
-    "災害ごみ処理、完了を28年3月に"
-   ]
-  },
-  {
-   "date": "2026-09-02",
-   "url": "/2026/09/02/5ec605/",
-   "headlines": [
-    "八丈高の八高祭、6日公開"
-   ]
-  },
-  {
-   "date": "2026-09-01",
-   "url": "/2026/09/01/6ca429/",
-   "headlines": [
-    "シルバーパス、PASMOへ"
-   ]
-  },
-  {
-   "date": "2026-08-31",
-   "url": "/2026/08/31/4382c9/",
-   "headlines": [
-    "宵酔処らいす 30日で営業終了"
-   ]
-  },
-  {
-   "date": "2026-08-30",
-   "url": "/2026/08/30/e85141/",
-   "headlines": [
-    "樫立踊りと太鼓、9月5日再開へ"
-   ]
-  },
-  {
-   "date": "2026-08-29",
-   "url": "/2026/08/29/2ad14f/",
-   "headlines": [
-    "東海汽船に安全責任者の解任命令"
-   ]
-  },
-  {
-   "date": "2026-08-28",
-   "url": "/2026/08/28/5ad32b/",
-   "headlines": [
-    "農業研修生3人募集 来春入所"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月4日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
-   "hi": "29",
-   "lo": "26",
-   "rn": "雨 2.9mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月4日(金)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "31",
-   "lo": "26",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }

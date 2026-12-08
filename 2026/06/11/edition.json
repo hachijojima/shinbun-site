@@ -61,68 +61,171 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "登龍道路の通行止め続く",
-  "body": [
-   "三根と末吉を結ぶ都道の登龍道路は、8日9時に土砂崩れで通行止めになった。11日朝の時点でも、都と八丈町から解除の知らせは出ていない。この間も雨はやまず、気象庁の八丈島の観測では9日と10日の2日間で計117ミリが降った。6月1日から10日までの雨量は255.5ミリで、同じ期間の平年値の約2.2倍になった。",
-   "東京都は8日9時19分、公式Xの「東京都 島しょ」で、登龍道路の一部で土砂崩れが起きたため9時から通行止めにしたと知らせた。解除の目処は「未定」とした。町も同じ日の10時に防災八丈で伝えた。八丈島観光協会も「6/8（月）～」として、終わりの日を示さずに案内している。登龍道路は昨年10月の台風22号・23号で50か所以上が被災した。そのため198日間閉じられ、4月24日に通れるようになったばかりだった。今回の土砂崩れは、再開から45日後に起きた。",
-   "10日は前線の影響で、未明から雨が降り続いた。町は9時15分、夕方まで強い雨が予想されるとして、防災八丈で注意を呼びかけた。八丈島の観測では、10日の雨量は76.5ミリで、6月に入って最も多かった。1時間の雨量は最大12.0ミリで、雨は16時ごろまでにやんだ。都と町が10日に出した知らせに、新たな道路の通行止めはなかった。",
-   "今年の6月は、上旬から雨が多い。気象庁の日別の平年値を1日から10日まで本紙が足し合わせると117.1ミリになるが、今年はその2倍余りが降った。八丈島の6月1か月の平年値は390.3ミリで、10日間でその3分の2近くに達した。3日に36ミリ、7日に47.5ミリが降り、8日から10日までも30ミリ以上の日が3日続いた。",
-   "本紙が9日に報じたとおり、登龍道路は2021年7月、22年7月、24年10月にも土砂崩れで止まり、いずれも長くて1週間ほどで解除されている。閉じている間、三根と末吉の間を車で行き来するには、循環線の反対側の大賀郷・樫立・中之郷を回ることになる。"
-  ],
-  "figure": {
-   "type": "place",
-   "name": "登龍道路"
-  },
-  "sources": [
-   {
-    "label": "八丈島観光協会",
-    "url": "https://www.hachijo.gr.jp/newsrelease/%e7%99%bb%e9%be%8d%e9%81%93%e8%b7%af%e3%80%80%e9%80%9a%e8%a1%8c%e6%ad%a2%e3%82%81%e3%80%806-8%e6%9c%88%ef%bd%9e/"
-   },
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2064501547678187973"
-   },
-   {
-    "label": "東京都",
-    "url": "https://x.com/ogasawarashicho/status/2063777823152574749"
-   },
-   {
-    "label": "気象庁 八丈島 日ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島 1時間ごとの値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=10&view="
-   },
-   {
-    "label": "気象庁 八丈島 日別平年値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_d.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
-   },
-   {
-    "label": "気象庁 八丈島 月別平年値",
-    "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
-   }
-  ],
-  "label": "くらし",
-  "audience": "両方",
-  "thread_id": "t20260608-22",
-  "followup": true,
-  "id": "3ef569",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/3ef569.jpg?v=2a0975",
-   "og": "/img/kiji/3ef569-og.jpg?v=2a0975",
-   "s": "/img/kiji/3ef569-s.jpg?v=2a0975",
-   "m": "/img/kiji/3ef569-m.jpg?v=2a0975",
-   "caption": "八丈島の登龍道路とシンボルの龍",
-   "credit": "",
-   "file": "ac/24651869.jpg"
+ "agenda": [
+  {
+   "date": "2026-06-13",
+   "end": "2026-06-14",
+   "text": "酒漫才ライブ・焼酎ミニ講座",
+   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "南佳孝",
+  "title": "スタンダード・ナンバー",
+  "text": "軽やかな演奏の向こうに、もう戻らない恋の時間がある。端正な声は感情を露骨に押し出さず、メロディーの曲がり角だけに苦みを置く。お洒落な大人の歌という印象は、表面の半分にすぎない。平気な顔で会話を続けながら、もう終わったことを知っている人の声がします。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/55/4d/45554db0-4c3b-07a0-ac8e-13ca2de557ec/00044002903983.rgb.jpg/300x300bb.jpg",
+   "album": "ボクのこころ~Meu Coracao(メウ コラソン)デジタルアルバム",
+   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%89-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC/1444163448?i=1444163731&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-06-10",
+   "url": "/2026/06/10/a85a0e/",
+   "headlines": [
+    "町議会あす開会、7人が一般質問"
+   ]
+  },
+  {
+   "date": "2026-06-09",
+   "url": "/2026/06/09/e756b2/",
+   "headlines": [
+    "津波注意報、八丈島で観測値なし"
+   ]
+  },
+  {
+   "date": "2026-06-08",
+   "url": "/2026/06/08/668bce/",
+   "headlines": [
+    "橘丸5日ぶり入港、次の便は欠航"
+   ]
+  },
+  {
+   "date": "2026-06-07",
+   "url": "/2026/06/07/681a08/",
+   "headlines": [
+    "第70代ミス八丈島に山下玲佳さん"
+   ]
+  },
+  {
+   "date": "2026-06-06",
+   "url": "/2026/06/06/a67d11/",
+   "headlines": [
+    "菜々屋が8か月ぶり再開"
+   ]
+  },
+  {
+   "date": "2026-06-05",
+   "url": "/2026/06/05/967ccc/",
+   "headlines": [
+    "八丈町が世田谷区民まつりに出店"
+   ]
+  },
+  {
+   "date": "2026-06-04",
+   "url": "/2026/06/04/fe75c9/",
+   "headlines": [
+    "都の台風復旧補助、3月末で交付37件"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月11日(金)",
+   "pic": "",
+   "hi": "24",
+   "lo": "20",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月11日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "24",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "登龍道路の通行止め続く",
+   "body": [
+    "三根と末吉を結ぶ都道の登龍道路は、8日9時に土砂崩れで通行止めになった。11日朝の時点でも、都と八丈町から解除の知らせは出ていない。この間も雨はやまず、気象庁の八丈島の観測では9日と10日の2日間で計117ミリが降った。6月1日から10日までの雨量は255.5ミリで、同じ期間の平年値の約2.2倍になった。",
+    "東京都は8日9時19分、公式Xの「東京都 島しょ」で、登龍道路の一部で土砂崩れが起きたため9時から通行止めにしたと知らせた。解除の目処は「未定」とした。町も同じ日の10時に防災八丈で伝えた。八丈島観光協会も「6/8（月）～」として、終わりの日を示さずに案内している。登龍道路は昨年10月の台風22号・23号で50か所以上が被災した。そのため198日間閉じられ、4月24日に通れるようになったばかりだった。今回の土砂崩れは、再開から45日後に起きた。",
+    "10日は前線の影響で、未明から雨が降り続いた。町は9時15分、夕方まで強い雨が予想されるとして、防災八丈で注意を呼びかけた。八丈島の観測では、10日の雨量は76.5ミリで、6月に入って最も多かった。1時間の雨量は最大12.0ミリで、雨は16時ごろまでにやんだ。都と町が10日に出した知らせに、新たな道路の通行止めはなかった。",
+    "今年の6月は、上旬から雨が多い。気象庁の日別の平年値を1日から10日まで本紙が足し合わせると117.1ミリになるが、今年はその2倍余りが降った。八丈島の6月1か月の平年値は390.3ミリで、10日間でその3分の2近くに達した。3日に36ミリ、7日に47.5ミリが降り、8日から10日までも30ミリ以上の日が3日続いた。",
+    "本紙が9日に報じたとおり、登龍道路は2021年7月、22年7月、24年10月にも土砂崩れで止まり、いずれも長くて1週間ほどで解除されている。閉じている間、三根と末吉の間を車で行き来するには、循環線の反対側の大賀郷・樫立・中之郷を回ることになる。"
+   ],
+   "figure": {
+    "type": "place",
+    "name": "登龍道路"
+   },
+   "sources": [
+    {
+     "label": "八丈島観光協会",
+     "url": "https://www.hachijo.gr.jp/newsrelease/%e7%99%bb%e9%be%8d%e9%81%93%e8%b7%af%e3%80%80%e9%80%9a%e8%a1%8c%e6%ad%a2%e3%82%81%e3%80%806-8%e6%9c%88%ef%bd%9e/"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2064501547678187973"
+    },
+    {
+     "label": "東京都",
+     "url": "https://x.com/ogasawarashicho/status/2063777823152574749"
+    },
+    {
+     "label": "気象庁 八丈島 日ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 1時間ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=10&view="
+    },
+    {
+     "label": "気象庁 八丈島 日別平年値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_d.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 月別平年値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    }
+   ],
+   "label": "くらし",
+   "audience": "両方",
+   "thread_id": "t20260608-22",
+   "followup": true,
+   "id": "3ef569",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3ef569.jpg?v=2a0975",
+    "og": "/img/kiji/3ef569-og.jpg?v=2a0975",
+    "s": "/img/kiji/3ef569-s.jpg?v=2a0975",
+    "m": "/img/kiji/3ef569-m.jpg?v=2a0975",
+    "caption": "八丈島の登龍道路とシンボルの龍",
+    "credit": "",
+    "file": "ac/24651869.jpg"
+   }
+  },
   {
    "headline": "八丈高生、都の海外研修に2年連続参加",
    "body": [
@@ -153,7 +256,7 @@
      "url": "https://www.metro.ed.jp/mukogaoka-h/news/2025/11/7_2.html"
     },
     {
-     "label": "写真:Ricardo Liberato、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ricardo Liberato、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
     }
    ],
@@ -192,7 +295,7 @@
      "url": "https://x.com/Go_Hachijo_JP/status/2064485287196266726"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Yaene_fishing_port_in_Hachijojima_02.jpg"
     }
    ],
@@ -299,7 +402,7 @@
      "url": "https://note.com/8jojima2110/n/n9eb1665e4550"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -318,114 +421,5 @@
     "file": "commons/Tachibana_maru__2014_.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-06-13",
-   "end": "2026-06-14",
-   "text": "酒漫才ライブ・焼酎ミニ講座",
-   "url": "https://www.hachijo.gr.jp/blogs/comedy-shochu_lecture/"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "南佳孝",
-  "title": "スタンダード・ナンバー",
-  "text": "軽やかな演奏の向こうに、もう戻らない恋の時間がある。端正な声は感情を露骨に押し出さず、メロディーの曲がり角だけに苦みを置く。お洒落な大人の歌という印象は、表面の半分にすぎない。平気な顔で会話を続けながら、もう終わったことを知っている人の声がします。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/45/55/4d/45554db0-4c3b-07a0-ac8e-13ca2de557ec/00044002903983.rgb.jpg/300x300bb.jpg",
-   "album": "ボクのこころ~Meu Coracao(メウ コラソン)デジタルアルバム",
-   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%82%BF%E3%83%B3%E3%83%80%E3%83%BC%E3%83%89-%E3%83%8A%E3%83%B3%E3%83%90%E3%83%BC/1444163448?i=1444163731&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-06-10",
-   "url": "/2026/06/10/a85a0e/",
-   "headlines": [
-    "町議会あす開会、7人が一般質問"
-   ]
-  },
-  {
-   "date": "2026-06-09",
-   "url": "/2026/06/09/e756b2/",
-   "headlines": [
-    "津波注意報、八丈島で観測値なし"
-   ]
-  },
-  {
-   "date": "2026-06-08",
-   "url": "/2026/06/08/668bce/",
-   "headlines": [
-    "橘丸5日ぶり入港、次の便は欠航"
-   ]
-  },
-  {
-   "date": "2026-06-07",
-   "url": "/2026/06/07/681a08/",
-   "headlines": [
-    "第70代ミス八丈島に山下玲佳さん"
-   ]
-  },
-  {
-   "date": "2026-06-06",
-   "url": "/2026/06/06/a67d11/",
-   "headlines": [
-    "菜々屋が8か月ぶり再開"
-   ]
-  },
-  {
-   "date": "2026-06-05",
-   "url": "/2026/06/05/967ccc/",
-   "headlines": [
-    "八丈町が世田谷区民まつりに出店"
-   ]
-  },
-  {
-   "date": "2026-06-04",
-   "url": "/2026/06/04/fe75c9/",
-   "headlines": [
-    "都の台風復旧補助、3月末で交付37件"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-06-01",
-  "people": 6551,
-  "people_diff": -14,
-  "households": 4059,
-  "households_diff": -7,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 2,
-   "out": 14,
-   "death": 14
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年6月11日(金)",
-   "pic": "",
-   "hi": "24",
-   "lo": "20",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年6月11日(木)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "24",
-   "lo": "18",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
- },
- "chrome": "9652066a95ed"
+ ]
 }

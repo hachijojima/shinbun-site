@@ -61,86 +61,161 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "アリ防除薬、6日に配布再開",
-  "body": [
-   "八丈町は3日18時15分の防災行政無線で、6月29日14時から止めていたアシジロヒラフシアリ一斉防除試験のベイト剤配布を、6日9時から再開すると伝えた。配布場所は町役場と坂上の出張所。7〜9月に使う後半分の薬剤で、受け取りには広報はちじょう6月号の引換券が要る。29日14時までに受け取れなかった世帯は、7月に入ってから薬剤を手にすることになる。",
-   "試験では、700グラム入りのチューブ1本を1カ月で使う。約2週間ごとに、チューブ半分ほどにあたる350グラムをアリの通り道などに置く。前半の3本は3月に配り、4月から使い始めるよう求めていた。後半の3本は7月から使う分だ。町は広報はちじょう4月号で「島内一斉に実施することでより効果が高まります」と協力を求めた。後半分の配布開始は昨年が2025年6月18日だったのに対し、今年は10日遅い6月28日だった。そこへ中断が重なった。",
-   "散布の間隔には、住民の観察も反映されている。町は広報はちじょう1月号に、昨年度の試験のアンケート結果を載せた。散布後にアリの活動が戻ってくる時期は「2週間後」という答えが最も多かった。アリが前年の同じ時期より「だいぶ減っている（半滅かそれ以上）」と答えた人は約4割、「少し減っている」は約3割だった。また9割以上が、次年度以降も薬剤の配布を続けてほしいと答えている。",
-   "3日の放送は、届いた薬剤の量や、再開後いつまで配るかには触れていない。町は6月29日と30日の放送で、台風の影響で納品が遅れて在庫が足りなくなったと説明し、再開時期は「薬剤が届き次第」知らせるとしていた。後半の案内を載せた町の公式サイトは6月29日の更新が最後だ。そこには、配布日に来られない人は7月31日まで住民課環境係の窓口と坂上各出張所で引き換えられるとある。三根出張所では配らない。問い合わせは住民課環境係、04996-2-1123。"
-  ],
-  "added": [
-   {
-    "fact": "町は3日18時15分の防災行政無線で、一時中断していたアリの薬剤配布を7月6日9時から町役場と坂上出張所で再開すると告知した。中断理由、入荷量、配布期限には触れていない",
-    "url": "https://x.com/HachijoTown/status/2072972364506374438"
-   },
-   {
-    "fact": "広報はちじょう2026年4月号は、3月のベイト剤引き換えの際に案内した設置要領を確認したうえで4月から実施するよう求め、「島内一斉に実施することでより効果が高まります」と呼びかけた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
-   },
-   {
-    "fact": "広報はちじょう2026年6月号によると、後半7〜9月分の薬剤は引換券方式で配り、受け取り場所は役場か各出張所。三根出張所は除く。参加者には散布前後のアリの行列や数の変化の観察を求めた",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
-   },
-   {
-    "fact": "広報はちじょう2026年1月号に載った昨年度のアンケート結果では、アリが昨年の同じ時期より「だいぶ減っている（半滅かそれ以上）」が約4割、「少し減っている」が約3割だった。散布後に活動が戻る時期は「2週間後」が最多で、9割以上が配布の継続を希望した",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
-   },
-   {
-    "fact": "昨年度は、後半分の薬剤の引き換えを2025年6月18日9時から町役場庁舎と坂上地域の各出張所で始めた",
-    "url": "https://x.com/i/web/status/1934906363362332816"
-   }
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/HachijoTown/status/2072972364506374438"
-   },
-   {
-    "label": "八丈町 防災行政無線",
-    "url": "https://x.com/HachijoTown/status/2071474427402097093"
-   },
-   {
-    "label": "八丈町 令和8年度アシジロヒラフシアリ一斉防除試験",
-    "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/ashihiraari/r8boujoshi/"
-   },
-   {
-    "label": "八丈町 広報はちじょう2026年6月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
-   },
-   {
-    "label": "八丈町 広報はちじょう2026年4月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
-   },
-   {
-    "label": "八丈町 広報はちじょう2026年1月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
-   },
-   {
-    "label": "写真:portioid、CC BY-SA 4.0",
-    "url": "https://commons.wikimedia.org/wiki/File:Technomyrmex_brunneus_123370476.jpg"
-   }
-  ],
-  "label": "くらし",
-  "audience": "島民",
-  "thread_id": "t20260701-2",
-  "followup": true,
-  "id": "6e5537",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/6e5537.jpg?v=ad2474",
-   "og": "/img/kiji/6e5537-og.jpg?v=ad2474",
-   "s": "/img/kiji/6e5537-s.jpg?v=ad2474",
-   "m": "/img/kiji/6e5537-m.jpg?v=ad2474",
-   "caption": "アシジロヒラフシアリ(Technomyrmex brunneus)。資料写真で、八丈島で撮影したものではない",
-   "credit": "",
-   "file": "commons/Technomyrmex_brunneus_123370476.jpg"
+ "agenda": [
+  {
+   "date": "2026-07-07",
+   "end": "2026-07-09",
+   "text": "館内ビデオ上映（中止）",
+   "url": "https://x.com/8jo_vc/status/2072119549055607198"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "松田聖子",
+  "title": "青い珊瑚礁",
+  "text": "明るい海の景色だけを歌っているわけではない。声がサビへ向かって高く開くと、目の前にいる相手へ向けた気持ちまで一気に大きくなる。若さの勢いを誇張しているようで、旋律の進み方は細かく計算されている。作られた開放感だと分かっていても、その高音に何度でも耳を向けたくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/f4/c7/3cf4c729-f378-c900-572d-d37e7d244ad2/jacket_MHCL20146B00Z_550.jpg/300x300bb.jpg",
+   "album": "SQUALL",
+   "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E7%8F%8A%E7%91%9A%E7%A4%81/1536760538?i=1536760546&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-07-03",
+   "url": "/2026/07/03/754711/",
+   "headlines": [
+    "町議会臨時会、告知に議案なし"
+   ]
+  },
+  {
+   "date": "2026-07-02",
+   "url": "/2026/07/02/38c21d/",
+   "headlines": [
+    "夏まつりに爆風スランプら出演"
+   ]
+  },
+  {
+   "date": "2026-07-01",
+   "url": "/2026/07/01/c04113/",
+   "headlines": [
+    "登龍道路、6月8日から閉鎖続く"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-07-01",
+  "people": 6554,
+  "people_diff": 3,
+  "households": 4060,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
+  "ido": {
+   "in": 30,
+   "birth": 1,
+   "out": 20,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年7月4日(日)",
+   "pic": "",
+   "hi": "24",
+   "lo": "21",
+   "rn": "雨 0.1mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年7月4日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "26",
+   "lo": "21",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "アリ防除薬、6日に配布再開",
+   "body": [
+    "八丈町は3日18時15分の防災行政無線で、6月29日14時から止めていたアシジロヒラフシアリ一斉防除試験のベイト剤配布を、6日9時から再開すると伝えた。配布場所は町役場と坂上の出張所。7〜9月に使う後半分の薬剤で、受け取りには広報はちじょう6月号の引換券が要る。29日14時までに受け取れなかった世帯は、7月に入ってから薬剤を手にすることになる。",
+    "試験では、700グラム入りのチューブ1本を1カ月で使う。約2週間ごとに、チューブ半分ほどにあたる350グラムをアリの通り道などに置く。前半の3本は3月に配り、4月から使い始めるよう求めていた。後半の3本は7月から使う分だ。町は広報はちじょう4月号で「島内一斉に実施することでより効果が高まります」と協力を求めた。後半分の配布開始は昨年が2025年6月18日だったのに対し、今年は10日遅い6月28日だった。そこへ中断が重なった。",
+    "散布の間隔には、住民の観察も反映されている。町は広報はちじょう1月号に、昨年度の試験のアンケート結果を載せた。散布後にアリの活動が戻ってくる時期は「2週間後」という答えが最も多かった。アリが前年の同じ時期より「だいぶ減っている（半滅かそれ以上）」と答えた人は約4割、「少し減っている」は約3割だった。また9割以上が、次年度以降も薬剤の配布を続けてほしいと答えている。",
+    "3日の放送は、届いた薬剤の量や、再開後いつまで配るかには触れていない。町は6月29日と30日の放送で、台風の影響で納品が遅れて在庫が足りなくなったと説明し、再開時期は「薬剤が届き次第」知らせるとしていた。後半の案内を載せた町の公式サイトは6月29日の更新が最後だ。そこには、配布日に来られない人は7月31日まで住民課環境係の窓口と坂上各出張所で引き換えられるとある。三根出張所では配らない。問い合わせは住民課環境係、04996-2-1123。"
+   ],
+   "added": [
+    {
+     "fact": "町は3日18時15分の防災行政無線で、一時中断していたアリの薬剤配布を7月6日9時から町役場と坂上出張所で再開すると告知した。中断理由、入荷量、配布期限には触れていない",
+     "url": "https://x.com/HachijoTown/status/2072972364506374438"
+    },
+    {
+     "fact": "広報はちじょう2026年4月号は、3月のベイト剤引き換えの際に案内した設置要領を確認したうえで4月から実施するよう求め、「島内一斉に実施することでより効果が高まります」と呼びかけた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "fact": "広報はちじょう2026年6月号によると、後半7〜9月分の薬剤は引換券方式で配り、受け取り場所は役場か各出張所。三根出張所は除く。参加者には散布前後のアリの行列や数の変化の観察を求めた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
+    },
+    {
+     "fact": "広報はちじょう2026年1月号に載った昨年度のアンケート結果では、アリが昨年の同じ時期より「だいぶ減っている（半滅かそれ以上）」が約4割、「少し減っている」が約3割だった。散布後に活動が戻る時期は「2週間後」が最多で、9割以上が配布の継続を希望した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
+    },
+    {
+     "fact": "昨年度は、後半分の薬剤の引き換えを2025年6月18日9時から町役場庁舎と坂上地域の各出張所で始めた",
+     "url": "https://x.com/i/web/status/1934906363362332816"
+    }
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2072972364506374438"
+    },
+    {
+     "label": "八丈町 防災行政無線",
+     "url": "https://x.com/HachijoTown/status/2071474427402097093"
+    },
+    {
+     "label": "八丈町 令和8年度アシジロヒラフシアリ一斉防除試験",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/ashihiraari/r8boujoshi/"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年1月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
+    },
+    {
+     "label": "写真:portioid、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Technomyrmex_brunneus_123370476.jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260701-2",
+   "followup": true,
+   "id": "6e5537",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6e5537.jpg?v=ad2474",
+    "og": "/img/kiji/6e5537-og.jpg?v=ad2474",
+    "s": "/img/kiji/6e5537-s.jpg?v=ad2474",
+    "m": "/img/kiji/6e5537-m.jpg?v=ad2474",
+    "caption": "アシジロヒラフシアリ(Technomyrmex brunneus)。資料写真で、八丈島で撮影したものではない",
+    "credit": "",
+    "file": "commons/Technomyrmex_brunneus_123370476.jpg"
+   }
+  },
   {
    "headline": "姉妹島の中学生、樫立でショメ節",
    "body": [
@@ -477,86 +552,5 @@
     "file": "own/shokokai-2.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-07-07",
-   "end": "2026-07-09",
-   "text": "館内ビデオ上映（中止）",
-   "url": "https://x.com/8jo_vc/status/2072119549055607198"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "松田聖子",
-  "title": "青い珊瑚礁",
-  "text": "明るい海の景色だけを歌っているわけではない。声がサビへ向かって高く開くと、目の前にいる相手へ向けた気持ちまで一気に大きくなる。若さの勢いを誇張しているようで、旋律の進み方は細かく計算されている。作られた開放感だと分かっていても、その高音に何度でも耳を向けたくなります。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3c/f4/c7/3cf4c729-f378-c900-572d-d37e7d244ad2/jacket_MHCL20146B00Z_550.jpg/300x300bb.jpg",
-   "album": "SQUALL",
-   "url": "https://music.apple.com/jp/album/%E9%9D%92%E3%81%84%E7%8F%8A%E7%91%9A%E7%A4%81/1536760538?i=1536760546&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-07-03",
-   "url": "/2026/07/03/754711/",
-   "headlines": [
-    "町議会臨時会、告知に議案なし"
-   ]
-  },
-  {
-   "date": "2026-07-02",
-   "url": "/2026/07/02/38c21d/",
-   "headlines": [
-    "夏まつりに爆風スランプら出演"
-   ]
-  },
-  {
-   "date": "2026-07-01",
-   "url": "/2026/07/01/c04113/",
-   "headlines": [
-    "登龍道路、6月8日から閉鎖続く"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-07-01",
-  "people": 6554,
-  "people_diff": 3,
-  "households": 4060,
-  "households_diff": 1,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf",
-  "ido": {
-   "in": 30,
-   "birth": 1,
-   "out": 20,
-   "death": 7
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年7月4日(日)",
-   "pic": "",
-   "hi": "24",
-   "lo": "21",
-   "rn": "雨 0.1mm"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年7月4日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
-   "hi": "26",
-   "lo": "21",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
- },
- "chrome": "9652066a95ed"
+ ]
 }

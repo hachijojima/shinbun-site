@@ -57,101 +57,222 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "八丈の海も高温、平年差3.4℃",
-  "body": [
-   "八丈島の海は7月下旬、平年より3℃以上高い状態だった。東京都島しょ農林水産総合センター八丈事業所の「八丈海洋ニュース」によると、三根の神湊港で毎朝9時に測る水温は、7月23日に29.0℃、24日に28.9℃だった。両日とも平年を3.4℃上回った。東京都小笠原支庁は20日、7月の小笠原の水温が過去最高を上回ったと伝えたが、八丈島の海も同じ時期に高水温になっていた。",
-   "神湊港の水温は7月に入って上がり続けた。1日は24.5℃で、平年より1.3℃高かった。10日には26.7℃、21日には28.3℃になり、平年との差も2℃台へ広がった。月末の31日も28.5℃で、平年より2.4℃高かった。同センターは7月24日から29日まで、島の周りの海面水温を「28〜30℃台」としていた。調査指導船「たくなん」が27日に島の周辺で測った表層水温は30.0℃だった。",
-   "昨年の夏とは大きく違う。同じ八丈海洋ニュースによると、2025年7月23日の神湊港の水温は22.1℃で、平年より3.2℃低かった。今年の同じ日はこれより6.9℃高い。7月31日で比べても、昨年は23.7℃、今年は28.5℃で、差は4.8℃あった。黒潮の流れ方も違った。センターの海況図では、今年7月下旬の黒潮は御前埼沖から御蔵島と八丈島の間を通り、房総半島沖へ流れていた。昨年7月23日の黒潮は野島埼の南の北緯31度30分付近から北へ向かっており、八丈島の周りの水温は22〜27℃台だった。",
-   "8月に入ると、3日は28.4℃、10日は28.2℃で、平年より約2℃高かった。12日からの3日間は26.5℃、25.5℃、26.2℃となり、平年を0.5〜1.1℃下回った。その後は再び上がり、21日は28.2℃で平年より1.4℃高かった。",
-   "小笠原の高水温は、別の資料でも確かめられる。東京都小笠原水産センターの「おがさわら海の情報」7月号によると、父島の二見湾の7月の平均水温は28.8℃で、過去の平均より2.0℃高かった。7月中旬以降は過去最高値を上回った。気象庁が8月20日に公表した7月の日本近海の海面水温の概況でも、父島と南鳥島の近海は広い範囲で平年よりかなり高かった。八丈島についてセンターの日報が示すのは平年との差で、過去の最高値との比較は載せていない。今年7月の値が八丈島での記録を更新したかどうかは分からない。"
-  ],
-  "added": [
-   {
-    "fact": "神湊港の定地水温は2026年7月23日9時に29.0℃で、平年差は+3.4℃。同じ日の海況図では、黒潮が御前埼沖から八丈島と御蔵島の間を通っていた",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0723.gif"
-   },
-   {
-    "fact": "2026年7月24日の神湊港は28.9℃で、平年差は+3.4℃。八丈島周辺の海面水温は28〜30℃台",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0724.gif"
-   },
-   {
-    "fact": "2026年7月1日の神湊港は24.5℃で、平年差は+1.3℃",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0701.gif"
-   },
-   {
-    "fact": "2026年7月27日、たくなんが測った調査地点の表層水温は30.0℃。八丈島周辺は28〜30℃台",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0727.gif"
-   },
-   {
-    "fact": "2026年7月31日の神湊港は28.5℃で、平年差は+2.4℃",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0731.gif"
-   },
-   {
-    "fact": "2025年7月23日の神湊港は22.1℃で、平年差は−3.2℃。八丈島周辺は22〜27℃台で、黒潮は野島埼沖の北緯31度30分付近から北上していた",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2025_0723.gif"
-   },
-   {
-    "fact": "2025年7月31日の神湊港は23.7℃で、平年差は−2.4℃",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2025_0731.gif"
-   },
-   {
-    "fact": "2026年8月13日の神湊港は25.5℃で、平年差は−1.1℃。12日は26.5℃（−0.5℃）、14日は26.2℃（−0.7℃）",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0813.gif"
-   },
-   {
-    "fact": "2026年8月21日の神湊港は28.2℃で、平年差は+1.4℃",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0821.gif"
-   },
-   {
-    "fact": "父島の二見湾の2026年7月の平均水温は28.8℃で、過去平均より2.0℃高かった。中旬以降は過去最高値を上回った（2026年8月5日作成）",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/7e5ce58855a3383239770ad93e985c23.pdf"
-   },
-   {
-    "fact": "気象庁の2026年7月の海面水温の概況（8月20日発表）によると、父島と南鳥島の近海は広い範囲で平年よりかなり高かった",
-    "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/archive/c_1/jpn_monthly/2026/07/jpn_monthly_sst.html"
-   }
-  ],
-  "sources": [
-   {
-    "label": "東京都",
-    "url": "https://x.com/ogasawarashicho/status/2090363249153782118"
-   },
-   {
-    "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」2026年7・8月",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/07/index.html"
-   },
-   {
-    "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」2026年8月",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/08/index.html"
-   },
-   {
-    "label": "東京都小笠原水産センター「おがさわら海の情報」2026年7月号",
-    "url": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/7e5ce58855a3383239770ad93e985c23.pdf"
-   },
-   {
-    "label": "気象庁 日本近海の海面水温 月の診断",
-    "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/archive/c_1/jpn_monthly/2026/07/jpn_monthly_sst.html"
-   }
-  ],
-  "label": "産業",
-  "audience": "島民",
-  "thread_id": "t20260823-84",
-  "id": "f66f3b",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/f66f3b.jpg?v=bd7a87",
-   "og": "/img/kiji/f66f3b-og.jpg?v=bd7a87",
-   "s": "/img/kiji/f66f3b-s.jpg?v=bd7a87",
-   "m": "/img/kiji/f66f3b-m.jpg?v=bd7a87",
-   "caption": "神湊漁港",
-   "credit": "",
-   "file": "own/kaminato-gyoko-4.jpg"
+ "agenda": [
+  {
+   "date": "2026-08-23",
+   "end": null,
+   "text": "八丈ウインズフェス2026",
+   "url": "https://8jobunka.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E5%8D%94%E4%BC%9A%E4%B8%BB%E5%82%AC-%E5%85%AB%E4%B8%88%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BA%E3%83%95%E3%82%A7%E3%82%B92026%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/"
+  },
+  {
+   "date": "2026-08-23",
+   "end": null,
+   "text": "子供クラフト(ビジターセンター)",
+   "url": "https://x.com/8jo_vc/status/2090616606460366940"
+  },
+  {
+   "date": "2026-08-24",
+   "end": null,
+   "text": "星空上映会(八丈島・野外)",
+   "url": "https://x.com/maimai_shinko/status/2083085588148985877"
+  },
+  {
+   "date": "2026-08-28",
+   "end": null,
+   "text": "神湊(底土)港の工事見学会",
+   "url": "https://x.com/ogasawarashicho/status/2090698597444505825"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "佐野元春",
+  "title": "ヤングブラッズ",
+  "text": "佐野元春の「ヤングブラッズ」には、若さを無邪気に褒めるのでなく、街の中で互いを見つけようとする人たちの姿があります。跳ねるビートと勢いのある言葉が、聴き手を立ち止まらせない。英語と日本語が入り交じる歌唱も、この時代の東京でロックを鳴らすための言葉の発明です。誰かに贈られる応援歌である前に、一緒に動き始める歌なのだと思います。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/61/6c/ab/mzi.kzamsttp.jpg/300x300bb.jpg",
+   "album": "月と専制君主",
+   "url": "https://music.apple.com/jp/album/%E3%83%A4%E3%83%B3%E3%82%B0%E3%83%96%E3%83%A9%E3%83%83%E3%82%BA/412789659?i=412789686&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-08-22",
+   "url": "/2026/08/22/f98c27/",
+   "headlines": [
+    "離島甲子園、八丈島から優秀選手"
+   ]
+  },
+  {
+   "date": "2026-08-21",
+   "url": "/2026/08/21/b9597e/",
+   "headlines": [
+    "底土港護岸、24日に21m延伸予定"
+   ]
+  },
+  {
+   "date": "2026-08-20",
+   "url": "/2026/08/20/97bbce/",
+   "headlines": [
+    "空の日催しに白バイ演技走行"
+   ]
+  },
+  {
+   "date": "2026-08-19",
+   "url": "/2026/08/19/49156a/",
+   "headlines": [
+    "離島甲子園、八丈島は初戦敗退"
+   ]
+  },
+  {
+   "date": "2026-08-18",
+   "url": "/2026/08/18/147820/",
+   "headlines": [
+    "物流センター、機器のみ更新せず"
+   ]
+  },
+  {
+   "date": "2026-08-17",
+   "url": "/2026/08/17/4fc858/",
+   "headlines": [
+    "八丈島選抜、隠岐の島町に到着"
+   ]
+  },
+  {
+   "date": "2026-08-16",
+   "url": "/2026/08/16/7a5ef9/",
+   "headlines": [
+    "転入者の33.7%が4年で島外へ"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-08-01",
+  "people": 6541,
+  "people_diff": -13,
+  "households": 4054,
+  "households_diff": -6,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 5,
+   "out": 22,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年8月23日(月)",
+   "pic": "",
+   "hi": "29",
+   "lo": "25",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年8月23日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "30",
+   "lo": "24",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "八丈の海も高温、平年差3.4℃",
+   "body": [
+    "八丈島の海は7月下旬、平年より3℃以上高い状態だった。東京都島しょ農林水産総合センター八丈事業所の「八丈海洋ニュース」によると、三根の神湊港で毎朝9時に測る水温は、7月23日に29.0℃、24日に28.9℃だった。両日とも平年を3.4℃上回った。東京都小笠原支庁は20日、7月の小笠原の水温が過去最高を上回ったと伝えたが、八丈島の海も同じ時期に高水温になっていた。",
+    "神湊港の水温は7月に入って上がり続けた。1日は24.5℃で、平年より1.3℃高かった。10日には26.7℃、21日には28.3℃になり、平年との差も2℃台へ広がった。月末の31日も28.5℃で、平年より2.4℃高かった。同センターは7月24日から29日まで、島の周りの海面水温を「28〜30℃台」としていた。調査指導船「たくなん」が27日に島の周辺で測った表層水温は30.0℃だった。",
+    "昨年の夏とは大きく違う。同じ八丈海洋ニュースによると、2025年7月23日の神湊港の水温は22.1℃で、平年より3.2℃低かった。今年の同じ日はこれより6.9℃高い。7月31日で比べても、昨年は23.7℃、今年は28.5℃で、差は4.8℃あった。黒潮の流れ方も違った。センターの海況図では、今年7月下旬の黒潮は御前埼沖から御蔵島と八丈島の間を通り、房総半島沖へ流れていた。昨年7月23日の黒潮は野島埼の南の北緯31度30分付近から北へ向かっており、八丈島の周りの水温は22〜27℃台だった。",
+    "8月に入ると、3日は28.4℃、10日は28.2℃で、平年より約2℃高かった。12日からの3日間は26.5℃、25.5℃、26.2℃となり、平年を0.5〜1.1℃下回った。その後は再び上がり、21日は28.2℃で平年より1.4℃高かった。",
+    "小笠原の高水温は、別の資料でも確かめられる。東京都小笠原水産センターの「おがさわら海の情報」7月号によると、父島の二見湾の7月の平均水温は28.8℃で、過去の平均より2.0℃高かった。7月中旬以降は過去最高値を上回った。気象庁が8月20日に公表した7月の日本近海の海面水温の概況でも、父島と南鳥島の近海は広い範囲で平年よりかなり高かった。八丈島についてセンターの日報が示すのは平年との差で、過去の最高値との比較は載せていない。今年7月の値が八丈島での記録を更新したかどうかは分からない。"
+   ],
+   "added": [
+    {
+     "fact": "神湊港の定地水温は2026年7月23日9時に29.0℃で、平年差は+3.4℃。同じ日の海況図では、黒潮が御前埼沖から八丈島と御蔵島の間を通っていた",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0723.gif"
+    },
+    {
+     "fact": "2026年7月24日の神湊港は28.9℃で、平年差は+3.4℃。八丈島周辺の海面水温は28〜30℃台",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0724.gif"
+    },
+    {
+     "fact": "2026年7月1日の神湊港は24.5℃で、平年差は+1.3℃",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0701.gif"
+    },
+    {
+     "fact": "2026年7月27日、たくなんが測った調査地点の表層水温は30.0℃。八丈島周辺は28〜30℃台",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0727.gif"
+    },
+    {
+     "fact": "2026年7月31日の神湊港は28.5℃で、平年差は+2.4℃",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0731.gif"
+    },
+    {
+     "fact": "2025年7月23日の神湊港は22.1℃で、平年差は−3.2℃。八丈島周辺は22〜27℃台で、黒潮は野島埼沖の北緯31度30分付近から北上していた",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2025_0723.gif"
+    },
+    {
+     "fact": "2025年7月31日の神湊港は23.7℃で、平年差は−2.4℃",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2025_0731.gif"
+    },
+    {
+     "fact": "2026年8月13日の神湊港は25.5℃で、平年差は−1.1℃。12日は26.5℃（−0.5℃）、14日は26.2℃（−0.7℃）",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0813.gif"
+    },
+    {
+     "fact": "2026年8月21日の神湊港は28.2℃で、平年差は+1.4℃",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/uploads/2026_0821.gif"
+    },
+    {
+     "fact": "父島の二見湾の2026年7月の平均水温は28.8℃で、過去平均より2.0℃高かった。中旬以降は過去最高値を上回った（2026年8月5日作成）",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/7e5ce58855a3383239770ad93e985c23.pdf"
+    },
+    {
+     "fact": "気象庁の2026年7月の海面水温の概況（8月20日発表）によると、父島と南鳥島の近海は広い範囲で平年よりかなり高かった",
+     "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/archive/c_1/jpn_monthly/2026/07/jpn_monthly_sst.html"
+    }
+   ],
+   "sources": [
+    {
+     "label": "東京都",
+     "url": "https://x.com/ogasawarashicho/status/2090363249153782118"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」2026年7・8月",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/07/index.html"
+    },
+    {
+     "label": "東京都島しょ農林水産総合センター八丈事業所「八丈海洋ニュース」2026年8月",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/08/index.html"
+    },
+    {
+     "label": "東京都小笠原水産センター「おがさわら海の情報」2026年7月号",
+     "url": "https://www.ifarc.metro.tokyo.lg.jp/survey/uploads/7e5ce58855a3383239770ad93e985c23.pdf"
+    },
+    {
+     "label": "気象庁 日本近海の海面水温 月の診断",
+     "url": "https://ds.data.jma.go.jp/kaiyou/data/db/kaikyo/archive/c_1/jpn_monthly/2026/07/jpn_monthly_sst.html"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260823-84",
+   "id": "f66f3b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f66f3b.jpg?v=bd7a87",
+    "og": "/img/kiji/f66f3b-og.jpg?v=bd7a87",
+    "s": "/img/kiji/f66f3b-s.jpg?v=bd7a87",
+    "m": "/img/kiji/f66f3b-m.jpg?v=bd7a87",
+    "caption": "神湊漁港",
+    "credit": "",
+    "file": "own/kaminato-gyoko-4.jpg"
+   }
+  },
   {
    "headline": "星空上映会 椅子の持ち込み可",
    "body": [
@@ -447,163 +568,5 @@
     "file": "commons/Urami_Falls_after_the_typhoons_2026.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-08-23",
-   "end": null,
-   "text": "八丈ウインズフェス2026",
-   "url": "https://8jobunka.jimdofree.com/%E3%82%A4%E3%83%99%E3%83%B3%E3%83%88/%E5%8D%94%E4%BC%9A%E4%B8%BB%E5%82%AC-%E5%85%AB%E4%B8%88%E3%82%A6%E3%82%A4%E3%83%B3%E3%82%BA%E3%83%95%E3%82%A7%E3%82%B92026%E5%8F%82%E5%8A%A0%E8%80%85%E5%8B%9F%E9%9B%86/"
-  },
-  {
-   "date": "2026-08-23",
-   "end": null,
-   "text": "子供クラフト(ビジターセンター)",
-   "url": "https://x.com/8jo_vc/status/2090616606460366940"
-  },
-  {
-   "date": "2026-08-24",
-   "end": null,
-   "text": "星空上映会(八丈島・野外)",
-   "url": "https://x.com/maimai_shinko/status/2083085588148985877"
-  },
-  {
-   "date": "2026-08-28",
-   "end": null,
-   "text": "神湊(底土)港の工事見学会",
-   "url": "https://x.com/ogasawarashicho/status/2090698597444505825"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "佐野元春",
-  "title": "ヤングブラッズ",
-  "text": "佐野元春の「ヤングブラッズ」には、若さを無邪気に褒めるのでなく、街の中で互いを見つけようとする人たちの姿があります。跳ねるビートと勢いのある言葉が、聴き手を立ち止まらせない。英語と日本語が入り交じる歌唱も、この時代の東京でロックを鳴らすための言葉の発明です。誰かに贈られる応援歌である前に、一緒に動き始める歌なのだと思います。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/61/6c/ab/mzi.kzamsttp.jpg/300x300bb.jpg",
-   "album": "月と専制君主",
-   "url": "https://music.apple.com/jp/album/%E3%83%A4%E3%83%B3%E3%82%B0%E3%83%96%E3%83%A9%E3%83%83%E3%82%BA/412789659?i=412789686&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [
-  {
-   "date": "2026-08-17",
-   "headline": "八丈島選抜、隠岐の島町に到着",
-   "url": "/2026/08/17/"
-  },
-  {
-   "date": "2026-08-18",
-   "headline": "物流センター、機器のみ更新せず",
-   "url": "/2026/08/18/"
-  },
-  {
-   "date": "2026-08-19",
-   "headline": "離島甲子園、八丈島は初戦敗退",
-   "url": "/2026/08/19/"
-  },
-  {
-   "date": "2026-08-20",
-   "headline": "八丈病院の耳鼻科、きょうあす",
-   "url": "/2026/08/20/"
-  },
-  {
-   "date": "2026-08-21",
-   "headline": "底土港護岸、24日に21m延伸予定",
-   "url": "/2026/08/21/"
-  },
-  {
-   "date": "2026-08-22",
-   "headline": "台風18号でははじま丸欠航",
-   "url": "/2026/08/22/"
-  }
- ],
- "ichimen_week": [
-  {
-   "date": "2026-08-22",
-   "url": "/2026/08/22/f98c27/",
-   "headlines": [
-    "離島甲子園、八丈島から優秀選手"
-   ]
-  },
-  {
-   "date": "2026-08-21",
-   "url": "/2026/08/21/b9597e/",
-   "headlines": [
-    "底土港護岸、24日に21m延伸予定"
-   ]
-  },
-  {
-   "date": "2026-08-20",
-   "url": "/2026/08/20/97bbce/",
-   "headlines": [
-    "空の日催しに白バイ演技走行"
-   ]
-  },
-  {
-   "date": "2026-08-19",
-   "url": "/2026/08/19/49156a/",
-   "headlines": [
-    "離島甲子園、八丈島は初戦敗退"
-   ]
-  },
-  {
-   "date": "2026-08-18",
-   "url": "/2026/08/18/147820/",
-   "headlines": [
-    "物流センター、機器のみ更新せず"
-   ]
-  },
-  {
-   "date": "2026-08-17",
-   "url": "/2026/08/17/4fc858/",
-   "headlines": [
-    "八丈島選抜、隠岐の島町に到着"
-   ]
-  },
-  {
-   "date": "2026-08-16",
-   "url": "/2026/08/16/7a5ef9/",
-   "headlines": [
-    "転入者の33.7%が4年で島外へ"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-08-01",
-  "people": 6541,
-  "people_diff": -13,
-  "households": 4054,
-  "households_diff": -6,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/07/31155211/hachijo2609.pdf",
-  "ido": {
-   "in": 12,
-   "birth": 5,
-   "out": 22,
-   "death": 8
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年8月23日(月)",
-   "pic": "",
-   "hi": "29",
-   "lo": "25",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年8月23日(日)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "30",
-   "lo": "24",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
- },
- "chrome": "9652066a95ed"
+ ]
 }

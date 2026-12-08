@@ -61,43 +61,182 @@
   "url": "https://www.ana.co.jp/fs/dom/jp/",
   "at": null
  },
- "number": null,
- "top": {
-  "headline": "島焼酎推す条例、11月1日施行",
-  "body": [
-   "八丈町議会は7日、「2杯目は八丈島焼酎にしようを推進する条例」を可決した。条例は11月1日に施行される。町は全国で初めての条例としている。町が11日付のお知らせで公表した。",
-   "町によると、条例は八丈島焼酎を結節点に、くさややあしたばなど島の食への関心を広げることを目的とする。島の食文化の保存と発展、次世代への継承、食の生産者と飲食店への支援、観光の魅力づくりをめざす。",
-   "11月1日の10時から17時まで、町役場の多目的ホール「おじゃれ」で、施行を告げる催しを開く。主催は町、共催は東京七島酒造協同組合八丈支部と八丈島水産加工業協同組合で、くさやと焼酎の試食・試飲がある。条文は町のページにPDFで載っている。問い合わせは町企画財政課企画係（電話04996-2-1120）へ。",
-   "3月27日には、質問に答えると合う焼酎と飲み方が分かる「焼酎診断」ができた。その後、フリージアまつりや東京駅KITTE丸の内、夏まつりなどの会場で体験できた。広報はちじょう2016年4月号によると、八丈島歴史民俗資料館は企画展示で製法の伝来を紹介した。流罪となった船頭の丹宗庄右衛門が、八丈島焼酎の製法を伝えたという。"
-  ],
-  "figure": null,
-  "sources": [
-   {
-    "label": "八丈町",
-    "url": "https://x.com/hachijomachi/status/2098344095773237693"
-   },
-   {
-    "label": "広報はちじょう 2016年4月号",
-    "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23135955/hachijo1604.pdf"
-   }
-  ],
-  "label": "町政",
-  "audience": "島民",
-  "thread_id": "t20260912-42",
-  "id": "524fa8",
-  "photo": {
-   "type": "img",
-   "src": "/img/kiji/524fa8.jpg?v=f5b221",
-   "og": "/img/kiji/524fa8-og.jpg?v=f5b221",
-   "s": "/img/kiji/524fa8-s.jpg?v=f5b221",
-   "m": "/img/kiji/524fa8-m.jpg?v=f5b221",
-   "caption": "八丈島の焼酎",
-   "credit": "",
-   "file": "own/shochu-3.jpg"
+ "agenda": [
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "富士中学校の運動会",
+   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "劇団かぶつ第9回公演",
+   "url": "https://x.com/8jobunka/status/2097627930117718513"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "おはなしひろば きこごん",
+   "url": "https://x.com/hachijomachi/status/2098247659782082963"
+  },
+  {
+   "date": "2026-09-12",
+   "end": null,
+   "text": "八丈島漁協女性部の朝市",
+   "url": "https://x.com/ogasawarashicho/status/2098245235599905020"
+  },
+  {
+   "date": "2026-09-12",
+   "end": "2026-09-13",
+   "text": "読み聞かせ・お話会",
+   "url": "https://x.com/253nico8jo/status/2098231095351484866"
+  },
+  {
+   "date": "2026-09-13",
+   "end": "2026-09-26",
+   "text": "八丈ビジターセンターの9月定例行事",
+   "url": "https://x.com/8jo_vc/status/2097888992519983469"
+  },
+  {
+   "date": "2026-09-14",
+   "end": "2027-01-11",
+   "text": "AIデマンドタクシー実証事業",
+   "url": "https://x.com/hachijodemand"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "森田童子",
+  "title": "蒼き夜は",
+  "text": "森田童子の声には、夜をきれいな色に塗り直すつもりがありません。誰かを待っているのか、何かが終わったあとにいるのか。歌われない部分の方が大きく聞こえる夜があります。伴奏は控えめで、言葉を言い切らないまま次の音へ渡していく。歌を聴いているあいだより、声が消えたあとの部屋の方が深く静かになる。そんな余韻を、急いで消したくありません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/95/b0/6d95b0d9-2fc9-7236-da49-c0c2bd6b2dce/23UM1IM35450.rgb.jpg/300x300bb.jpg",
+   "album": "セルロイドの少女 - Single",
+   "url": "https://music.apple.com/jp/album/%E8%92%BC%E3%81%8D%E5%A4%9C%E3%81%AF/1716541802?i=1716541806&uo=4"
   }
  },
- "side": [],
- "shorts": [
+ "ichimen_week": [
+  {
+   "date": "2026-09-11",
+   "url": "/2026/09/11/93b7b2/",
+   "headlines": [
+    "東海汽船問題、町長ら国へ要望"
+   ]
+  },
+  {
+   "date": "2026-09-10",
+   "url": "/2026/09/10/c13d67/",
+   "headlines": [
+    "劇団かぶつ 12日に第9回公演"
+   ]
+  },
+  {
+   "date": "2026-09-09",
+   "url": "/2026/09/09/58a1bd/",
+   "headlines": [
+    "八丈富士 全面通行止めに"
+   ]
+  },
+  {
+   "date": "2026-09-08",
+   "url": "/2026/09/08/1afe6e/",
+   "headlines": [
+    "八丈島の24時間雨量 史上1位"
+   ]
+  },
+  {
+   "date": "2026-09-07",
+   "url": "/2026/09/07/274a18/",
+   "headlines": [
+    "八丈島で359.5ミリ 避難指示"
+   ]
+  },
+  {
+   "date": "2026-09-06",
+   "url": "/2026/09/06/cc7dd3/",
+   "headlines": [
+    "八高祭、定時制が作品展示"
+   ]
+  },
+  {
+   "date": "2026-09-05",
+   "url": "/2026/09/05/60bccb/",
+   "headlines": [
+    "移住ガイド刷新、島の全学校紹介"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-09-01",
+  "people": 6523,
+  "people_diff": -18,
+  "households": 4049,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
+  "ido": {
+   "in": 22,
+   "birth": 3,
+   "out": 31,
+   "death": 11
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年9月12日(日)",
+   "pic": "",
+   "hi": "30",
+   "lo": "26",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年9月12日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "31",
+   "lo": "25",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
+ },
+ "chrome": "86813a51f49e",
+ "articles": [
+  {
+   "headline": "島焼酎推す条例、11月1日施行",
+   "body": [
+    "八丈町議会は7日、「2杯目は八丈島焼酎にしようを推進する条例」を可決した。条例は11月1日に施行される。町は全国で初めての条例としている。町が11日付のお知らせで公表した。",
+    "町によると、条例は八丈島焼酎を結節点に、くさややあしたばなど島の食への関心を広げることを目的とする。島の食文化の保存と発展、次世代への継承、食の生産者と飲食店への支援、観光の魅力づくりをめざす。",
+    "11月1日の10時から17時まで、町役場の多目的ホール「おじゃれ」で、施行を告げる催しを開く。主催は町、共催は東京七島酒造協同組合八丈支部と八丈島水産加工業協同組合で、くさやと焼酎の試食・試飲がある。条文は町のページにPDFで載っている。問い合わせは町企画財政課企画係（電話04996-2-1120）へ。",
+    "3月27日には、質問に答えると合う焼酎と飲み方が分かる「焼酎診断」ができた。その後、フリージアまつりや東京駅KITTE丸の内、夏まつりなどの会場で体験できた。広報はちじょう2016年4月号によると、八丈島歴史民俗資料館は企画展示で製法の伝来を紹介した。流罪となった船頭の丹宗庄右衛門が、八丈島焼酎の製法を伝えたという。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2098344095773237693"
+    },
+    {
+     "label": "広報はちじょう 2016年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23135955/hachijo1604.pdf"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260912-42",
+   "id": "524fa8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/524fa8.jpg?v=f5b221",
+    "og": "/img/kiji/524fa8-og.jpg?v=f5b221",
+    "s": "/img/kiji/524fa8-s.jpg?v=f5b221",
+    "m": "/img/kiji/524fa8-m.jpg?v=f5b221",
+    "caption": "八丈島の焼酎",
+    "credit": "",
+    "file": "own/shochu-3.jpg"
+   }
+  },
   {
    "headline": "漁協女性部の朝市、きょう底土で",
    "body": [
@@ -243,150 +382,5 @@
     "file": "own/ashiyu-kirameki-3.jpg"
    }
   }
- ],
- "agenda": [
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "富士中学校の運動会",
-   "url": "https://fuji-jhs.8jo.ed.jp/n/nb46d4e2d33ea"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "劇団かぶつ第9回公演",
-   "url": "https://x.com/8jobunka/status/2097627930117718513"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "おはなしひろば きこごん",
-   "url": "https://x.com/hachijomachi/status/2098247659782082963"
-  },
-  {
-   "date": "2026-09-12",
-   "end": null,
-   "text": "八丈島漁協女性部の朝市",
-   "url": "https://x.com/ogasawarashicho/status/2098245235599905020"
-  },
-  {
-   "date": "2026-09-12",
-   "end": "2026-09-13",
-   "text": "読み聞かせ・お話会",
-   "url": "https://x.com/253nico8jo/status/2098231095351484866"
-  },
-  {
-   "date": "2026-09-13",
-   "end": "2026-09-26",
-   "text": "八丈ビジターセンターの9月定例行事",
-   "url": "https://x.com/8jo_vc/status/2097888992519983469"
-  },
-  {
-   "date": "2026-09-14",
-   "end": "2027-01-11",
-   "text": "AIデマンドタクシー実証事業",
-   "url": "https://x.com/hachijodemand"
-  }
- ],
- "letters": [],
- "corrections": [],
- "column": null,
- "kyoku": {
-  "artist": "森田童子",
-  "title": "蒼き夜は",
-  "text": "森田童子の声には、夜をきれいな色に塗り直すつもりがありません。誰かを待っているのか、何かが終わったあとにいるのか。歌われない部分の方が大きく聞こえる夜があります。伴奏は控えめで、言葉を言い切らないまま次の音へ渡していく。歌を聴いているあいだより、声が消えたあとの部屋の方が深く静かになる。そんな余韻を、急いで消したくありません。",
-  "art": {
-   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/6d/95/b0/6d95b0d9-2fc9-7236-da49-c0c2bd6b2dce/23UM1IM35450.rgb.jpg/300x300bb.jpg",
-   "album": "セルロイドの少女 - Single",
-   "url": "https://music.apple.com/jp/album/%E8%92%BC%E3%81%8D%E5%A4%9C%E3%81%AF/1716541802?i=1716541806&uo=4"
-  }
- },
- "ronten": null,
- "weekly": [],
- "ichimen_week": [
-  {
-   "date": "2026-09-11",
-   "url": "/2026/09/11/93b7b2/",
-   "headlines": [
-    "東海汽船問題、町長ら国へ要望"
-   ]
-  },
-  {
-   "date": "2026-09-10",
-   "url": "/2026/09/10/c13d67/",
-   "headlines": [
-    "劇団かぶつ 12日に第9回公演"
-   ]
-  },
-  {
-   "date": "2026-09-09",
-   "url": "/2026/09/09/58a1bd/",
-   "headlines": [
-    "八丈富士 全面通行止めに"
-   ]
-  },
-  {
-   "date": "2026-09-08",
-   "url": "/2026/09/08/1afe6e/",
-   "headlines": [
-    "八丈島の24時間雨量 史上1位"
-   ]
-  },
-  {
-   "date": "2026-09-07",
-   "url": "/2026/09/07/274a18/",
-   "headlines": [
-    "八丈島で359.5ミリ 避難指示"
-   ]
-  },
-  {
-   "date": "2026-09-06",
-   "url": "/2026/09/06/cc7dd3/",
-   "headlines": [
-    "八高祭、定時制が作品展示"
-   ]
-  },
-  {
-   "date": "2026-09-05",
-   "url": "/2026/09/05/60bccb/",
-   "headlines": [
-    "八丈島移住ガイドブック刷新"
-   ]
-  }
- ],
- "population": {
-  "as_of": "2026-09-01",
-  "people": 6523,
-  "people_diff": -18,
-  "households": 4049,
-  "households_diff": -5,
-  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/02163126/hachijo2610.pdf",
-  "ido": {
-   "in": 22,
-   "birth": 3,
-   "out": 31,
-   "death": 11
-  }
- },
- "giin": [],
- "hyakunen": {
-  "then": {
-   "ago": "100年前",
-   "dt": "1926年9月12日(日)",
-   "pic": "",
-   "hi": "30",
-   "lo": "26",
-   "rn": "降水なし"
-  },
-  "now": {
-   "ago": "きょう",
-   "dt": "2026年9月12日(土)",
-   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
-   "hi": "31",
-   "lo": "25",
-   "rn": ""
-  },
-  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
- },
- "chrome": "9652066a95ed"
+ ]
 }
