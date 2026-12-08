@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T05:10:07+09:00",
+ "built": "2026-12-09T06:25:55+09:00",
  "prev": "/2026/12/08/",
  "next": null,
  "alerts": [
@@ -239,7 +239,7 @@
      "url": "https://koubo.jp/contest/335449"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -402,7 +402,7 @@
      "url": "https://www.jfa.maff.go.jp/j/bousai/hamaplan/honcho_area/attach/pdf/honcho_area-129.pdf"
     },
     {
-     "label": "写真:Julien Bidet、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Julien Bidet、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Decapterus_macarellus_Maldives.JPG"
     }
    ],
