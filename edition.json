@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-08T12:22:39+09:00",
+ "built": "2026-12-08T12:36:28+09:00",
  "prev": "/2026/12/07/",
  "next": null,
  "alerts": [
@@ -382,7 +382,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "86813a51f49e",
+ "chrome": "95d994d1321a",
  "articles": [
   {
    "headline": "12月の最高気温、73年ぶり更新",
