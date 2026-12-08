@@ -1,0 +1,450 @@
+{
+ "date": "2026-06-22",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-08T14:16:38+09:00",
+ "prev": "/2026/06/21/",
+ "next": "/2026/07/01/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-06-22T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり",
+    "main": "くもり",
+    "hachijo": "くもり",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 22,
+    "max": 26
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:32",
+  "sunset": "18:53",
+  "moon": 6.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "10:29",
+     101
+    ],
+    [
+     "22:52",
+     121
+    ]
+   ],
+   "low": [
+    [
+     "4:52",
+     72
+    ],
+    [
+     "16:10",
+     67
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": {
+  "status": "条件付きの可能性",
+  "reason": "強風",
+  "url": "https://x.com/ANA_flight_info/status/2068616159889707458",
+  "at": "2026-06-21T17:45:00+09:00"
+ },
+ "articles": [
+  {
+   "headline": "町議会、災害復旧契約を可決",
+   "body": [
+    "八丈町議会の6月定例会は12日、道路の災害復旧工事「町災第20号道路災害復旧工事（中－03）」の請負契約を原案通り可決した。同じ日に町が公表した審議結果によると、11・12日の2日間で扱った23件のうち、報告4件を除く19件が採決などにかけられた。原案通りにならなかったのは、議員を第75回全国漁港漁場大会に派遣する承認案1件だけで、不承認となった。",
+    "12日には、2026年度の補正予算4件も原案通り可決された。一般会計の第2号、介護保険特別会計の第1号、後期高齢者医療特別会計の第1号、水道事業会計の第3号である。町のサイトに載った介護保険特別会計の予算書によると、補正額は355万1千円で、全額が介護保険システムの改修委託料にあたる。財源は、国の介護保険事業補助金177万5千円と一般会計からの繰入金177万6千円で、補正後の総額は10億8782万4千円となった。",
+    "条例の改正も2件可決された。一つは、町議会議員と町長の選挙で選挙運動の費用の一部を町が負担する条例の改正で、10月の町議選に関わる。もう一つは火災予防条例の改正である。",
+    "議員派遣の承認案は2件あった。東京都道路整備事業推進大会への派遣は承認され、全国漁港漁場大会への派遣は認められなかった。町の審議結果によると、2025年6月の定例会では東京都道路整備事業推進大会への議員派遣が不承認となっていた。",
+    "初日の11日には、町長が議会にかけずに処理した専決処分5件が承認された。内訳は、2025年度一般会計補正予算（第11号）、2026年度水道事業会計補正予算（第2号）、町税条例、国民健康保険税条例、貸切自動車条例の改正である。2025年度に終わらず今年度へ繰り越した事業費の報告3件があり、職員懲戒審査委員会の委員と補充員の選任にも同意した。12日には、損害賠償の額を決めて和解したことの専決処分報告があったほか、総務文教、経済企業、議会運営、議会改革特別の4委員会が閉会中に調査活動をすることも認められた。"
+   ],
+   "figure": null,
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2065204932526092474"
+    },
+    {
+     "label": "八丈町「令和8年第二回八丈町議会定例会 審議結果」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/06/12164714/R8%E5%B9%B46%E6%9C%88%E5%AE%9A%E4%BE%8B%E4%BC%9A%E5%AF%A9%E8%AD%B0%E7%B5%90%E6%9E%9C.pdf"
+    },
+    {
+     "label": "八丈町「令和8年度八丈町介護保険特別会計補正予算書」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/06/15114404/R8%E4%BB%8B%E8%AD%B7%E8%A3%9C%E6%AD%A3%E4%BA%88%E7%AE%97%E6%9B%B86%E6%9C%88-2-1.pdf"
+    },
+    {
+     "label": "八丈町議会 審議結果",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r7-shingikekka/"
+    },
+    {
+     "label": "八丈町 町議会定例会の開催案内",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260609-02/"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
+    }
+   ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20260610-27",
+   "followup": true,
+   "id": "a64de3",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a64de3.jpg?v=8232e6",
+    "og": "/img/kiji/a64de3-og.jpg?v=8232e6",
+    "s": "/img/kiji/a64de3-s.jpg?v=8232e6",
+    "m": "/img/kiji/a64de3-m.jpg?v=8232e6",
+    "caption": "八丈町役場(東京都八丈町)",
+    "credit": "",
+    "file": "commons/Hachijo_Town_Office.jpg"
+   }
+  },
+  {
+   "headline": "地熱の仮噴気2日間、結果はまだ",
+   "body": [
+    "中之郷で進む八丈島地熱発電利用事業で、新しく掘った生産井から蒸気が出るかを確かめる仮噴気作業が、町の告知によると13日と15日に行われた。町が2月に「2日程度」と予告していた作業で、15日より後の作業日は告知されていない。井戸から蒸気が出たか、どれだけ出たかについて、町も事業者のオリックスも21日までに発表していない。",
+    "結果が待たれるのは、前回掘った井戸が期待に届かなかったためだ。町とオリックスは2021年度に、蒸気を取り出す生産井と、使った熱水を地下に戻す還元井を1本ずつ掘り、2022年6月に約2週間の噴気試験を行った。オリックスで八丈島を担当する奥田翔子さんは広報はちじょう4月号のインタビューで、2021年の掘削では「思ったような結果が得られず」、掘り直しに向けた社内外の調整に時間がかかったと述べている。町も2月号で、発電に必要な蒸気を確保するために生産井を追加で掘る必要が生じたと説明した。掘削会社を確保できなかったことや物価高騰への対応で、着手までに時間を要したという。",
+    "追加の生産井は1月に掘り始め、春ごろまでに2本を掘る計画だった。町は、掘り終えた後に井戸から蒸気が出るかを仮噴気で確かめるとしていた。今回の作業は、蒸気が足りなかった前回の井戸に代わる新しい井戸の最初の確認にあたる。",
+    "オリックスが4月号で説明した計画では、旧地熱発電所から八丈島内燃力発電所まで引かれている地熱専用の送電線の容量3,800キロワットを、最大限いかす規模の発電所を造る。蒸気や熱水に含まれる硫化水素は、全量を地下に戻して外に出さない。蓄電池と組み合わせて、地熱の発電量を増やすことも計画している。2017年3月に結んだ協定では、出力4,444キロワットの発電所を、試運転を含めて2022年度に動かす計画だった。",
+    "この予定はすでに過ぎたが、新しい運転開始時期は示されていない。町の事業ページの開発工程表（5月7日更新）は、いまを「坑井掘削・試験」の段階としている。この後に「発電所設計・建設」と「試運転・運転開始」が続くが、どの段階にも年度は書かれていない。4月号のインタビューにも、時期についての説明はない。",
+    "町は、仮噴気の間は住宅地でも硫化水素のにおいがする可能性があると予告していた。現場と周辺で測った硫化水素の濃度は、役場の企画財政課の窓口と各出張所に置かれたファイルで見られる。問い合わせは町企画財政課（電話2-1120）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2066292096030704038"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/i/web/status/2065343348148232434"
+    },
+    {
+     "label": "防災八丈",
+     "url": "https://x.com/HachijoTown/status/2065567320282660945"
+    },
+    {
+     "label": "広報はちじょう2026年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
+    },
+    {
+     "label": "広報はちじょう2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "label": "八丈町「開発工程・進捗状況」",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/keikakuseisaku/chinetsu-jigyou/kaihatsu-sinchoku/"
+    },
+    {
+     "label": "八丈町「協定の締結について」",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/keikakuseisaku/chinetsu-jigyou/kyoutei-teiketsu/"
+    },
+    {
+     "label": "写真:Rjglewis、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Geothermal_drilling_at_Te_Mihi_NZ.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260613-39",
+   "followup": true,
+   "id": "75cbbc",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/75cbbc.jpg?v=74cb89",
+    "og": "/img/kiji/75cbbc-og.jpg?v=74cb89",
+    "s": "/img/kiji/75cbbc-s.jpg?v=74cb89",
+    "m": "/img/kiji/75cbbc-m.jpg?v=74cb89",
+    "caption": "地熱井の掘削現場(ニュージーランド・テミヒ地区、八丈島とは別の場所の資料写真)",
+    "credit": "",
+    "file": "commons/Geothermal_drilling_at_Te_Mihi_NZ.jpg"
+   }
+  },
+  {
+   "headline": "7月2日の年金相談会、予約は30日まで",
+   "body": [
+    "港年金事務所の職員が7月2日、八丈町役場に来て年金の相談に応じる。相談は予約した人に限られ、予約の締め切りは30日。町が9日、Xで告知した。日本年金機構の出張相談予定表によると、相談を受ける時間は10時から15時までで、12時から13時は除く。",
+    "予約は港年金事務所の代表電話03-5401-3211で受け付ける。かけると自動音声が流れるので、「1」を選んでから「2」を選ぶ。電話の受付は平日の8時30分から17時15分まで。当日は、年金証書や振込通知書など基礎年金番号が分かるものと、本人確認ができる書類を持って行く。家族などの代理人が相談する場合は、委任状と、代理人本人の運転免許証などの身分証明書が要る。",
+    "島には年金事務所がなく、八丈町の年金相談は、東京都港区にある港年金事務所が受け持っている。町のホームページも、年金の相談はこの事務所にするよう案内している。職員が伊豆諸島の役場を回る出張相談は、今年度は三宅村で6月4日、大島町で6月18日に予定されていた。八丈町では、町が2023年6月21日と2025年12月11日にも同じような相談会を案内していた。2025年の案内では、1人あたり30分ほどで、年金全般の相談を受け付けるとしていた。",
+    "予定表には、天災などで予告なく日時が変わったり、中止になったりする場合があると書かれている。町は2022年9月にも港年金事務所の相談会を予定していたが、「都合により」中止した。制度の手続きは、町の住民課医療年金係（電話04996-2-1123）でも尋ねられる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2064167938031276238"
+    },
+    {
+     "label": "日本年金機構 港年金事務所 出張相談のご案内",
+     "url": "https://www.nenkin.go.jp/section/soudan/tokyo/index.files/tokyo.pdf"
+    },
+    {
+     "label": "八丈町 年金制度全般についてのご相談",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/kokumin-nenkin/n-soudan/"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年11月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114515/hachijo2511.pdf"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/1668808218964033536"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260622-67",
+   "id": "b9dc52",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/b9dc52.jpg?v=8232e6",
+    "og": "/img/kiji/b9dc52-og.jpg?v=8232e6",
+    "s": "/img/kiji/b9dc52-s.jpg?v=8232e6",
+    "m": "/img/kiji/b9dc52-m.jpg?v=8232e6",
+    "caption": "八丈町役場(東京都八丈町)。年金相談会の会場",
+    "credit": "",
+    "file": "commons/Hachijo_Town_Office.jpg"
+   }
+  },
+  {
+   "headline": "おがさわら丸、25日に底土港寄港",
+   "body": [
+    "小笠原海運のおがさわら丸が25日夕、八丈島の底土港に寄港する。おがさわら丸は東京・竹芝と父島を結ぶ定期船で、八丈島に寄るのは年に一度、八丈町と友好都市の小笠原村を訪ねる「小笠原親善訪問」の便だけになる。訪問団は父島・母島を巡り、30日朝に底土港へ戻る。募集人数は300人で、八丈島―父島の片道運賃は2等和室の大人で2万1580円。",
+    "船の情報サイト「funeco」が4月14日に伝えた小笠原海運の案内によると、25日10時に竹芝を出た船は17時30分に底土港に着き、訪問団を乗せて17時50分に出港する。26日10時40分に父島の二見港に着き、その後は自由行動になる。27日は父島で、27・28日の夜は母島で歓迎祭が開かれる予定で、天候などによって変更や中止になることがある。帰りは29日15時に二見港を出て、30日7時30分に底土港に着いたところで解散する。船は同日15時40分に竹芝へ戻る。",
+    "八丈島―父島の片道運賃は、等級に応じて大人2万1580円から6万4290円まで。学生と小学生には別の料金があり、障害者割引を使うと運賃は半額になる。船内の食事や島での宿泊、バスの代金は含まれない。販売は4月27日に始まった。八丈町も4月20日に公式Xで参加者を募り、日程と定員300人を案内した。",
+    "親善訪問は1981年に始まった。八丈町と小笠原村は1988年6月26日に友好都市になった。新型コロナの影響で2020〜22年は行われず、4年ぶりだった2023年の参加者は83人、町制施行70周年の2024年は109人、44回目の2025年は137人と、再開後は年々増えている。往路の船上では毎年、「青龍丸戦没者追悼式」が開かれる。青龍丸は第二次世界大戦中に小笠原方面へ向かう途中で潜水艦の攻撃を受けた輸送船で、乗っていた八丈島出身者57人が亡くなった。",
+    "12日夕には、島の沖を進むおがさわら丸を見たという投稿がXに相次いだ。小笠原海運は4月2日、6月12〜17日に南硫黄島・硫黄島・北硫黄島を海上から巡る「硫黄島3島クルーズ」を発表しており、12日はその出発日にあたる。同クルーズを伝えた報道に、八丈島への寄港は書かれていない。"
+   ],
+   "sources": [
+    {
+     "label": "funeco",
+     "url": "https://funeco.jp/news/news-31027/"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/2046169164935827730"
+    },
+    {
+     "label": "乗りものニュース",
+     "url": "https://trafficnews.jp/post/651758"
+    },
+    {
+     "label": "広報はちじょう2025年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114435/hachijo2508.pdf"
+    },
+    {
+     "label": "広報はちじょう2024年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121923/hachijo2408.pdf"
+    },
+    {
+     "label": "広報はちじょう2023年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23122659/hachijo2308.pdf"
+    },
+    {
+     "label": "広報はちじょう2022年5月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23125702/hachijo2205.pdf"
+    },
+    {
+     "label": "写真:Ootahara、CC0(Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Ogasawara_Maru_3rd_JAPAN_at_Chichijima_20160918_at_pier.jpg"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260622-68",
+   "id": "9fcfe9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9fcfe9.jpg?v=18bf3b",
+    "og": "/img/kiji/9fcfe9-og.jpg?v=18bf3b",
+    "s": "/img/kiji/9fcfe9-s.jpg?v=18bf3b",
+    "m": "/img/kiji/9fcfe9-m.jpg?v=18bf3b",
+    "caption": "父島・二見港に停泊するおがさわら丸(3代目、2016年9月撮影の資料写真)",
+    "credit": "",
+    "file": "commons/Ogasawara_Maru_3rd_JAPAN_at_Chichijima_20160918_at_pier.jpg"
+   }
+  },
+  {
+   "headline": "八丈高女子バレー、森郁郎杯で3位",
+   "body": [
+    "都立八丈高校の女子バレーボール部は21日、同校で開かれた八丈島バレーボール協会主催の森郁郎杯に出場し、3位だった。同校がXで伝えた。目標にしていた優勝には届かず、フルセットやデュースにもつれる試合が続いたという。",
+    "同部は5月24日、全国高校総体（インターハイ）の東京都予選で東亜学園に1―2で敗れ、3年生が中心となって臨む最後の大会を終えていた。同校はこのとき、3年生の姿を2年生が受け継ぐとして、新しいチームへの応援を呼びかけていた。",
+    "同校は今回の結果を「悔しい結果」とし、夏休みの夏季大会で巻き返しを目指すとしている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2068621283609493856"
+    },
+    {
+     "label": "都立八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2058831881228145006"
+    },
+    {
+     "label": "写真:Ekoehler、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:High_School_Volleyball.jpg"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260622-69",
+   "id": "a9b1d3",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a9b1d3.jpg?v=34cc67",
+    "og": "/img/kiji/a9b1d3-og.jpg?v=34cc67",
+    "s": "/img/kiji/a9b1d3-s.jpg?v=34cc67",
+    "m": "/img/kiji/a9b1d3-m.jpg?v=34cc67",
+    "caption": "高校の女子バレーボールの試合(資料写真、八丈高校の試合ではない)",
+    "credit": "",
+    "file": "commons/High_School_Volleyball.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-06-22",
+   "end": "2026-07-03",
+   "text": "スマートフォン教室（各地域の公民館等）",
+   "url": "https://x.com/HachijoTown/status/2066804660074418676"
+  },
+  {
+   "date": "2026-06-23",
+   "end": null,
+   "text": "養和会の演芸大会（7年ぶり）",
+   "url": "https://x.com/yowakai_hachijo/status/2073975782075257342"
+  },
+  {
+   "date": "2026-06-23",
+   "end": null,
+   "text": "木の絵合わせ作り（ビジターセンター）",
+   "url": "https://x.com/8jo_vc/status/2066015602360393843"
+  },
+  {
+   "date": "2026-06-25",
+   "end": null,
+   "text": "八重椿のワークショップ（第1回）",
+   "url": "https://x.com/yaetsubaki_yado/status/2064895902691864975"
+  },
+  {
+   "date": "2026-06-27",
+   "end": null,
+   "text": "八丈学講座「着生植物」（ビジターセンター）",
+   "url": "https://x.com/8jo_vc/status/2066764351797854300"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Charles Mingus",
+  "title": "Fables of Faubus",
+  "text": "チャールズ・ミンガスの「Fables of Faubus」では、管楽器の掛け合いに鋭い皮肉が潜んでいます。差別的な政治への怒りを、ただ厳しい音で表すのではありません。ふざけているような節回しの奥で、合奏は少しも手を緩めない。笑いと憤りが隣り合い、音楽としての面白さが批評の力を強めていく。演奏家が自分の時代へ向けて残した、忘れがたい応答です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/cf/b6/14/mzi.ablvfewc.jpg/300x300bb.jpg",
+   "album": "Smooth Jazz",
+   "url": "https://music.apple.com/jp/album/fables-of-faubus/316069924?i=316070193&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-06-21",
+   "url": "/2026/06/21/1053da/",
+   "headlines": [
+    "空の便、今月の欠航10往復に"
+   ]
+  },
+  {
+   "date": "2026-06-20",
+   "url": "/2026/06/20/d8196b/",
+   "headlines": [
+    "みはらしの湯、きょう営業再開"
+   ]
+  },
+  {
+   "date": "2026-06-19",
+   "url": "/2026/06/19/843acc/",
+   "headlines": [
+    "空の便、今月3度目の終日欠航"
+   ]
+  },
+  {
+   "date": "2026-06-18",
+   "url": "/2026/06/18/082188/",
+   "headlines": [
+    "植物公園温室の補修シート、強風で剥がれ"
+   ]
+  },
+  {
+   "date": "2026-06-17",
+   "url": "/2026/06/17/371164/",
+   "headlines": [
+    "裏見ヶ滝温泉が今月2度目の休業"
+   ]
+  },
+  {
+   "date": "2026-06-16",
+   "url": "/2026/06/16/fe7a99/",
+   "headlines": [
+    "空の便が終日欠航、船も2晩連続"
+   ]
+  },
+  {
+   "date": "2026-06-15",
+   "url": "/2026/06/15/594f4f/",
+   "headlines": [
+    "地熱の仮噴気作業、きょう2回目"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-06-01",
+  "people": 6551,
+  "people_diff": -14,
+  "households": 4059,
+  "households_diff": -7,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31160020/hachijo2607.pdf",
+  "ido": {
+   "in": 12,
+   "birth": 2,
+   "out": 14,
+   "death": 14
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年6月22日(火)",
+   "pic": "",
+   "hi": "23",
+   "lo": "19",
+   "rn": "降水なし"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年6月22日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "26",
+   "lo": "22",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
+ },
+ "chrome": "95d994d1321a"
+}
