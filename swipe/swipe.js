@@ -36,7 +36,7 @@
       if (!m) return Promise.reject(new Error("no edition"));
       const u = `/${m[1]}/${m[2]}/${m[3]}/edition.json`;
       eds[u] = eds[u] || fetch(u).then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); });
-      return eds[u].then((ed) => [ed.top, ...(ed.side || []), ...(ed.shorts || [])].find((a) => a && a.id === c.id) || Promise.reject(new Error("no article")));
+      return eds[u].then((ed) => (ed.articles || []).find((a) => a.id === c.id) || Promise.reject(new Error("no article")));
     };
     const tk = {};
     const toku = (c) => {
