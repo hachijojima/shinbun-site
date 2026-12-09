@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-07T07:11:41+09:00",
+ "built": "2026-12-09T13:34:39+09:00",
  "prev": "/2026/12/06/",
  "next": "/2026/12/08/",
  "alerts": [
@@ -276,16 +276,16 @@
   {
    "name": "佐々木丈",
    "slug": "sasaki-takeshi",
-   "at": "2026-12-06T19:31:51+09:00",
-   "url": "https://note.com/sasaki8joe/n/nb46839a0cd2d",
-   "what": "高齢者演芸大会の手伝い",
+   "at": "2026-12-06T19:44:04+09:00",
+   "url": "https://x.com/greenblue8jo/status/2129527287921971298",
+   "what": "高齢者園芸大会の手伝い",
    "kind": "地域",
    "duty": true,
    "when": "きのう",
    "day": "2026-12-06",
    "pt": 2,
    "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 高齢者演芸大会の手伝い</span>"
+   "hs": "<span class=\"hs ten2\">地域 高齢者園芸大会の手伝い</span>"
   },
   {
    "name": "山下則子",
@@ -636,17 +636,7 @@
    "label": "文化",
    "audience": "島民",
    "thread_id": "t20261207-710",
-   "id": "d0f753",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/d0f753.jpg?v=63fafa",
-    "og": "/img/kiji/d0f753-og.jpg?v=63fafa",
-    "s": "/img/kiji/d0f753-s.jpg?v=63fafa",
-    "m": "/img/kiji/d0f753-m.jpg?v=63fafa",
-    "caption": "ホットドッグ",
-    "credit": "",
-    "file": "ac/35403410.jpg"
-   }
+   "id": "d0f753"
   }
  ]
 }
