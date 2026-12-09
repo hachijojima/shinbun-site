@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T13:25:45+09:00",
+ "built": "2026-12-09T14:10:32+09:00",
  "prev": "/2026/12/08/",
  "next": null,
  "alerts": [
@@ -264,6 +264,10 @@
     {
      "label": "写真:Julien Bidet、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Decapterus_macarellus_Maldives.JPG"
+    },
+    {
+     "label": "写真:Wie146、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
     }
    ],
    "label": "産業",
@@ -273,13 +277,13 @@
    "id": "f09ecd",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/f09ecd.jpg?v=84727d",
-    "og": "/img/kiji/f09ecd-og.jpg?v=84727d",
-    "s": "/img/kiji/f09ecd-s.jpg?v=84727d",
-    "m": "/img/kiji/f09ecd-m.jpg?v=84727d",
-    "caption": "ムロアジ(クサヤモロ)の群れ",
+    "src": "/img/kiji/f09ecd.jpg?v=9f96e4",
+    "og": "/img/kiji/f09ecd-og.jpg?v=9f96e4",
+    "s": "/img/kiji/f09ecd-s.jpg?v=9f96e4",
+    "m": "/img/kiji/f09ecd-m.jpg?v=9f96e4",
+    "caption": "市場に並んだムロアジ(クサヤモロ)",
     "credit": "",
-    "file": "commons/Decapterus_macarellus_Maldives.jpg"
+    "file": "commons/Decapt_macar_121019-29161_tdp.jpg"
    }
   },
   {
@@ -330,13 +334,13 @@
    "id": "8d7bc2",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/8d7bc2.jpg?v=6aea60",
-    "og": "/img/kiji/8d7bc2-og.jpg?v=6aea60",
-    "s": "/img/kiji/8d7bc2-s.jpg?v=6aea60",
-    "m": "/img/kiji/8d7bc2-m.jpg?v=6aea60",
+    "src": "/img/kiji/8d7bc2.jpg?v=3ebb69",
+    "og": "/img/kiji/8d7bc2-og.jpg?v=3ebb69",
+    "s": "/img/kiji/8d7bc2-s.jpg?v=3ebb69",
+    "m": "/img/kiji/8d7bc2-m.jpg?v=3ebb69",
     "caption": "東京都立八丈高等学校",
     "credit": "",
-    "file": "own/hachijo-koko-2.jpg"
+    "file": "own/hachijo-koko-1.jpg"
    }
   },
   {
@@ -421,13 +425,13 @@
    "id": "03a91d",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/03a91d.jpg?v=9e77c6",
-    "og": "/img/kiji/03a91d-og.jpg?v=9e77c6",
-    "s": "/img/kiji/03a91d-s.jpg?v=9e77c6",
-    "m": "/img/kiji/03a91d-m.jpg?v=9e77c6",
-    "caption": "八丈町立三原中学校",
+    "src": "/img/kiji/03a91d.jpg?v=e36879",
+    "og": "/img/kiji/03a91d-og.jpg?v=e36879",
+    "s": "/img/kiji/03a91d-s.jpg?v=e36879",
+    "m": "/img/kiji/03a91d-m.jpg?v=e36879",
+    "caption": "掲示された「今週の島ことば」(2026年11月)",
     "credit": "",
-    "file": "own/mihara-chu-13.jpg"
+    "file": "own/shimakotoba-2.jpg"
    }
   }
  ],
