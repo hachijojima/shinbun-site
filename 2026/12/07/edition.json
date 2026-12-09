@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T13:34:39+09:00",
+ "built": "2026-12-09T13:46:47+09:00",
  "prev": "/2026/12/06/",
  "next": "/2026/12/08/",
  "alerts": [
@@ -636,7 +636,17 @@
    "label": "文化",
    "audience": "島民",
    "thread_id": "t20261207-710",
-   "id": "d0f753"
+   "id": "d0f753",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d0f753.jpg?v=c8027b",
+    "og": "/img/kiji/d0f753-og.jpg?v=c8027b",
+    "s": "/img/kiji/d0f753-s.jpg?v=c8027b",
+    "m": "/img/kiji/d0f753-m.jpg?v=c8027b",
+    "caption": "八丈町中之郷出張所・中之郷公民館",
+    "credit": "",
+    "file": "own/nakanogo-shucchojo-4.jpg"
+   }
   }
  ]
 }
