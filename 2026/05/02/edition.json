@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T09:27:27+09:00",
+ "built": "2026-12-09T16:49:01+09:00",
  "prev": "/2026/05/01/",
  "next": "/2026/05/03/",
  "alerts": [],
@@ -87,7 +87,7 @@
      "url": "https://x.com/miyakejimaTA/status/2050063135722405918"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -149,7 +149,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
     },
     {
-     "label": "写真:Geomr、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Geomr、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_taiko_2007-03-21.jpg"
     }
    ],
@@ -311,7 +311,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23134231/hachijo1804.pdf"
     },
     {
-     "label": "写真:Gilgongo、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Gilgongo、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Recycling_boxes_of_Aluminum_cans_and_Foam_trays_and_Milk_cartons_in_Japan_2007.jpg"
     }
    ],

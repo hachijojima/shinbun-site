@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-08T20:02:06+09:00",
+ "built": "2026-12-09T16:50:34+09:00",
  "prev": "/2026/06/25/",
  "next": "/2026/06/27/",
  "alerts": [],
@@ -192,7 +192,7 @@
      "url": "https://x.com/HachijoTown"
     },
     {
-     "label": "写真:National Institute of Standards and Technology、Public domain(Wikimedia Commons)",
+     "label": "写真:National Institute of Standards and Technology、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Gasoline-powered_portable_generators_(5884715763).jpg"
     }
    ],
@@ -245,7 +245,7 @@
      "url": "https://matcha-jp.com/jp/3882?amp=true"
     },
     {
-     "label": "写真:Ootahara、CC0(Wikimedia Commons)",
+     "label": "写真:Ootahara、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Ogasawara_Maru_3rd_JAPAN_at_Chichijima_20160918.jpg"
     }
    ],
@@ -282,7 +282,7 @@
      "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/6157/20100223-161729.pdf"
     },
     {
-     "label": "写真:Geomr、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Geomr、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_tamaishigaki_2007-03-20.jpg"
     }
    ],
