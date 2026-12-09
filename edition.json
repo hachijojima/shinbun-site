@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T14:10:32+09:00",
+ "built": "2026-12-09T14:23:30+09:00",
  "prev": "/2026/12/08/",
  "next": null,
  "alerts": [
@@ -266,7 +266,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:Decapterus_macarellus_Maldives.JPG"
     },
     {
-     "label": "写真:Wie146、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Wie146、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
     }
    ],
