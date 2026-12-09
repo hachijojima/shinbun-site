@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-08T19:29:12+09:00",
+ "built": "2026-12-09T17:12:04+09:00",
  "prev": "/2026/06/24/",
  "next": "/2026/06/26/",
  "alerts": [],
@@ -105,7 +105,7 @@
      "url": "https://x.com/8gyokyoujoseibu/status/2069586596769452219"
     },
     {
-     "label": "写真:Alan Wilson from Peterborough, Cambs, UK、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Alan Wilson from Peterborough, Cambs, UK、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Boeing_737-881_%E2%80%98JA83AN%E2%80%99_ANA_All_Nippon_Airways_(47586275422).jpg"
     }
    ],
@@ -158,7 +158,7 @@
     "og": "/img/kiji/981679-og.jpg?v=5d0a54",
     "s": "/img/kiji/981679-s.jpg?v=5d0a54",
     "m": "/img/kiji/981679-m.jpg?v=5d0a54",
-    "caption": "水道管埋設工事(横位置)",
+    "caption": "水道管埋設工事 001(横位置)",
     "credit": "",
     "file": "ac/23053232.jpg"
    }
@@ -240,7 +240,7 @@
      "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
     },
     {
-     "label": "写真:NEO-NEED、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:NEO-NEED、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:YOKOHAMA_HAMMERHEAD_-_Asuka_II.jpg"
     }
    ],

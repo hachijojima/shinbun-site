@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T16:43:35+09:00",
+ "built": "2026-12-09T17:19:42+09:00",
  "prev": "/2026/09/27/",
  "next": "/2026/09/29/",
  "alerts": [],
@@ -231,7 +231,7 @@
     "og": "/img/kiji/c32071-og.jpg?v=f43334",
     "s": "/img/kiji/c32071-s.jpg?v=f43334",
     "m": "/img/kiji/c32071-m.jpg?v=f43334",
-    "caption": "音楽 SING+SONG",
+    "caption": "音楽 SING SONG",
     "credit": "",
     "file": "ac/25430666.jpg"
    }
@@ -363,7 +363,7 @@
      "url": "https://x.com/i/web/status/1913450053282169273"
     },
     {
-     "label": "写真:NOAA、Public domain(Wikimedia Commons)",
+     "label": "写真:NOAA、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Triaenodon_obesus_moc.jpg"
     }
    ],
