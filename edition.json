@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-09T17:08:58+09:00",
+ "built": "2026-12-09T18:21:00+09:00",
  "prev": "/2026/12/08/",
  "next": null,
  "alerts": [
@@ -277,13 +277,13 @@
    "id": "f09ecd",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/f09ecd.jpg?v=9f96e4",
-    "og": "/img/kiji/f09ecd-og.jpg?v=9f96e4",
-    "s": "/img/kiji/f09ecd-s.jpg?v=9f96e4",
-    "m": "/img/kiji/f09ecd-m.jpg?v=9f96e4",
-    "caption": "市場に並んだムロアジ(クサヤモロ)",
+    "src": "/img/kiji/f09ecd.jpg?v=84727d",
+    "og": "/img/kiji/f09ecd-og.jpg?v=84727d",
+    "s": "/img/kiji/f09ecd-s.jpg?v=84727d",
+    "m": "/img/kiji/f09ecd-m.jpg?v=84727d",
+    "caption": "ムロアジ(クサヤモロ)の群れ",
     "credit": "",
-    "file": "commons/Decapt_macar_121019-29161_tdp.jpg"
+    "file": "commons/Decapterus_macarellus_Maldives.jpg"
    }
   },
   {
