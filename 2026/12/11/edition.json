@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-11T06:34:21+09:00",
+ "built": "2026-12-11T06:41:29+09:00",
  "prev": "/2026/12/10/",
  "next": null,
  "alerts": [
@@ -226,13 +226,13 @@
    "id": "1304ff",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/1304ff.jpg?v=d2d4af",
-    "og": "/img/kiji/1304ff-og.jpg?v=d2d4af",
-    "s": "/img/kiji/1304ff-s.jpg?v=d2d4af",
-    "m": "/img/kiji/1304ff-m.jpg?v=d2d4af",
-    "caption": "八丈町立大賀郷小学校",
+    "src": "/img/kiji/1304ff.jpg?v=55c6b5",
+    "og": "/img/kiji/1304ff-og.jpg?v=55c6b5",
+    "s": "/img/kiji/1304ff-s.jpg?v=55c6b5",
+    "m": "/img/kiji/1304ff-m.jpg?v=55c6b5",
+    "caption": "体育館を解体したあとの富士中学校",
     "credit": "",
-    "file": "own/okago-sho-2.jpg"
+    "file": "own/fuji-chu-9.jpg"
    },
    "edited": "2026-12-11T06:34:21+09:00"
   },
