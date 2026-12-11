@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-11T06:56:43+09:00",
+ "built": "2026-12-11T10:10:01+09:00",
  "prev": "/2026/12/10/",
  "next": null,
  "alerts": [
@@ -669,6 +669,20 @@
    "pt": 1,
    "medal": "",
    "hs": "<span class=\"hs\">話題 八丈高校へのお祝い</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-11-26T21:09:08+09:00",
+   "url": "https://x.com/aomi_asa/status/2125924816679002479",
+   "what": "ゲートキーパーの会講演",
+   "kind": "地域",
+   "duty": true,
+   "when": "11月26日",
+   "day": "2026-11-26",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">地域 ゲートキーパーの会講演</span>"
   }
  ],
  "hyakunen": {
