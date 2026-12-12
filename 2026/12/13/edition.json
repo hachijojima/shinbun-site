@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-13T06:44:38+09:00",
+ "built": "2026-12-13T06:51:48+09:00",
  "prev": "/2026/12/12/",
  "next": null,
  "alerts": [],
@@ -211,6 +211,10 @@
     {
      "label": "OpenStreetMap",
      "url": "https://www.openstreetmap.org/"
+    },
+    {
+     "label": "写真:United States Army Map Service、Public domain(Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_by_the_US_Army_Map_Service_-_Hachijo-jima_-_central_honshu_-_txu-pclmaps-oclc-6615273-hachijo-jima-6046-2-1945.jpg"
     }
    ],
    "figure": {
@@ -223,13 +227,13 @@
    "id": "437c81",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/437c81.jpg?v=288866",
-    "og": "/img/kiji/437c81-og.jpg?v=288866",
-    "s": "/img/kiji/437c81-s.jpg?v=288866",
-    "m": "/img/kiji/437c81-m.jpg?v=288866",
-    "caption": "八丈町立富士中学校",
+    "src": "/img/kiji/437c81.jpg?v=bd403d",
+    "og": "/img/kiji/437c81-og.jpg?v=bd403d",
+    "s": "/img/kiji/437c81-s.jpg?v=bd403d",
+    "m": "/img/kiji/437c81-m.jpg?v=bd403d",
+    "caption": "米陸軍地図局が1945年に作った八丈島の5万分の1地図(資料)",
     "credit": "",
-    "file": "own/fuji-chu-1.jpg"
+    "file": "commons/Map_by_the_US_Army_Map_Service_-_Hachijo-jima_-_central_honshu_-_txu-pclmaps-ocl.jpg"
    }
   },
   {
