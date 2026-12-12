@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-10T14:45:38+09:00",
+ "built": "2026-12-12T19:36:13+09:00",
  "prev": "/2026/10/13/",
  "next": "/2026/10/15/",
  "alerts": [],
@@ -155,7 +155,78 @@
    "death": 10
   }
  },
- "giin": [],
+ "giin": [
+  {
+   "name": "伊藤奨",
+   "slug": "ito-sho",
+   "at": "2026-10-13T23:50:12+09:00",
+   "url": "https://x.com/ito_man1223/status/2110020282639618090",
+   "what": "町議選への立候補",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 町議選への立候補</span>"
+  },
+  {
+   "name": "浅沼碧海",
+   "slug": "asanuma-aomi",
+   "at": "2026-10-13T19:50:19+09:00",
+   "url": "https://x.com/aomi_asa/status/2109959914617737407",
+   "what": "町議選の立候補",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 町議選の立候補</span>"
+  },
+  {
+   "name": "山下則子",
+   "slug": "yamashita-noriko",
+   "at": "2026-10-13T18:01:15+09:00",
+   "url": "https://x.com/norikoba1014/status/2109932466568065426",
+   "what": "選挙告示・街頭演説",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 選挙告示・街頭演説</span>"
+  },
+  {
+   "name": "伊勢崎唯",
+   "slug": "isezaki-yui",
+   "at": "2026-10-13T17:41:24+09:00",
+   "url": "https://x.com/YuiIsezaki8jo/status/2109927473127493991",
+   "what": "街頭演説の予告",
+   "kind": "活動",
+   "duty": true,
+   "when": "きのう",
+   "day": "2026-10-13",
+   "pt": 2,
+   "medal": "🥇",
+   "hs": "<span class=\"hs ten2\">活動 街頭演説の予告</span>"
+  },
+  {
+   "name": "岩崎由美",
+   "slug": "iwasaki-yumi",
+   "at": "2026-09-09T06:11:11+09:00",
+   "url": "https://x.com/yumi_iwasaki/status/2097432583844036981",
+   "what": "焼酎推進条例の可決",
+   "kind": "活動",
+   "duty": true,
+   "when": "9月9日",
+   "day": "2026-09-09",
+   "pt": 2,
+   "medal": "",
+   "hs": "<span class=\"hs ten2\">活動 焼酎推進条例の可決</span>"
+  }
+ ],
  "hyakunen": {
   "then": {
    "ago": "100年前",
@@ -209,20 +280,79 @@
    }
   },
   {
-   "headline": "中之郷の温泉2施設が営業再開",
+   "headline": "裏見ヶ滝温泉、85日で再開",
    "body": [
-    "臨時休業していた中之郷の「裏見ヶ滝温泉」と「尾越温泉スタンド」が10日、営業を再開した。八丈町が13日に発表した。",
-    "裏見ヶ滝温泉は、中之郷の森の中にある露天の公共温泉。尾越温泉スタンドは温泉水をくみ取って利用するための施設で、いずれも島南部の温泉利用を支える。",
-    "町は臨時休業からの再開を告知し、利用者に案内した。観光施設としてだけでなく、島民が日常的に使う温泉関連施設が戻った形となる。"
+    "中之郷の裏見ヶ滝温泉と、温泉の湯をくんで持ち帰れる尾越温泉スタンドが10日、営業を再開した。7月17日から、湯をくみ上げる井戸ポンプの故障で休んでいた。本紙の計算では、温泉に入れなかった期間は9日までの85日間になる。八丈町は9日夕方と10日朝に防災行政無線とXで再開を知らせた。13日には町のウェブサイトにも載せた。",
+    "町の温泉案内によると、裏見ヶ滝温泉は9時から21時まで、年中無休で開いている。料金は無料で、運営は中之郷自治会。泉温61.1度のナトリウム－塩化物強塩温泉だ。混浴のため水着を着て入り、せっけんやシャンプーは使えない。尾越温泉スタンドを使うときは、湯を入れる容器を持っていく。問い合わせ先は中之郷出張所で、電話は04996-7-0002。",
+    "休業中、町は8月10日から9月23日まで、浴槽に水道水を張った「水風呂」として裏見ヶ滝温泉を開けた。これを除くと、7月17日から8月9日までの24日間と、9月24日から10月9日までの16日間は、施設そのものが閉まっていた。",
+    "この2施設が設備の故障や工事で休んだのは、今年に入って4回目になる。3月15日から18日までは配管の故障で休んだ。6月2日と18日には、給湯配管の工事で1日ずつ休んだ。本紙の集計では、今年1月1日から再開前日の10月9日までの282日のうち、延べ約90日、ほぼ3割の日は温泉に入れなかった。前年の2025年にも、10月の台風22号の後、裏見ヶ滝温泉の再開は12月8日までかかった。",
+    "町の9月補正予算書には、「温泉井戸ポンプ復旧工事」の費用として315万7,000円が計上されている。予算書の項目名に、どの井戸の工事かは書かれていない。町が今年、井戸ポンプの故障を理由に休業を知らせた温泉施設は、裏見ヶ滝温泉と尾越温泉スタンドだけだ。",
+    "尾越温泉の井戸ポンプは以前にも故障している。2021年10月7日から休業したときは、町が11月1日にJX金属探開と191万4,000円で復旧工事の随意契約を結び、2施設は11月20日に再開した。2022年4月10日からの休業では、町が4月に点検工事を177万1,000円、7月に復旧工事を913万円で、いずれも同じ会社と随意契約した。費用は合わせて約1,090万円になる。町は6月の町議会で、この工事費は裏見ヶ滝温泉のためのものだと説明していた。このとき2施設が再開したのは8月6日だった。町の入札結果によると、2012年、13年、15年にも、ほかの温泉の工事とあわせて尾越温泉のポンプを交換している。"
    ],
    "sources": [
     {
-     "label": "八丈町",
+     "label": "八丈町 温泉施設の営業再開について（裏見ヶ滝温泉及び尾越温泉スタンド）2026年10月13日",
      "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261013/"
     },
     {
-     "label": "広報はちじょう 2015年11月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23141556/hachijo1511.pdf"
+     "label": "八丈町 中之郷「裏見ヶ滝温泉」および「尾越温泉スタンド」の臨時休業について",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260717/"
+    },
+    {
+     "label": "八丈町 裏見ヶ滝温泉の案内",
+     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/kanko/onsen/uramigataki/"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2026年10月9日",
+     "url": "https://x.com/HachijoTown/status/2108490149839450386"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2026年10月10日",
+     "url": "https://x.com/HachijoTown/status/2108701544556159253"
+    },
+    {
+     "label": "八丈町公式X 2026年10月9日",
+     "url": "https://x.com/hachijomachi/status/2108478754310045916"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2026年3月15日",
+     "url": "https://x.com/HachijoTown/status/2033100542776607045"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2026年6月2日",
+     "url": "https://x.com/HachijoTown/status/2061587345372004595"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2026年6月17日",
+     "url": "https://x.com/HachijoTown/status/2067160543467831794"
+    },
+    {
+     "label": "八丈町 令和8年度9月補正予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/09/22135658/R8-9%E6%9C%88%E8%A3%9C%E6%AD%A3%E4%BA%88%E7%AE%97%E6%9B%B8-6.pdf"
+    },
+    {
+     "label": "八丈町 令和3年度契約台帳",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/25144829/nyuusatsu_kekka_r03_z.pdf"
+    },
+    {
+     "label": "八丈町 令和4年度契約台帳",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/25144821/nyuusatsu_kekka_r04_z.pdf"
+    },
+    {
+     "label": "八丈町議会 令和4年第二回定例会会議録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/25174922/20220201.pdf"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2021年10月7日",
+     "url": "https://x.com/HachijoTown/status/1445909240657244164"
+    },
+    {
+     "label": "八丈町（防災八丈）X 2022年4月10日",
+     "url": "https://x.com/HachijoTown/status/1512939669297983491"
+    },
+    {
+     "label": "八丈町公式X 2022年8月5日",
+     "url": "https://x.com/hachijomachi/status/1555455649894760449"
     }
    ],
    "label": "くらし",
@@ -231,14 +361,15 @@
    "id": "db5f09",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/db5f09.jpg?v=73b0d6",
-    "og": "/img/kiji/db5f09-og.jpg?v=73b0d6",
-    "s": "/img/kiji/db5f09-s.jpg?v=73b0d6",
-    "m": "/img/kiji/db5f09-m.jpg?v=73b0d6",
+    "src": "/img/kiji/db5f09.jpg?v=9d5d79",
+    "og": "/img/kiji/db5f09-og.jpg?v=9d5d79",
+    "s": "/img/kiji/db5f09-s.jpg?v=9d5d79",
+    "m": "/img/kiji/db5f09-m.jpg?v=9d5d79",
     "caption": "裏見ヶ滝温泉",
     "credit": "",
-    "file": "own/uramigataki-onsen-2.jpg"
-   }
+    "file": "own/uramigataki-onsen-5.jpg"
+   },
+   "edited": "2026-12-12T19:36:02+09:00"
   },
   {
    "headline": "あさぬま、牛乳など入荷",
