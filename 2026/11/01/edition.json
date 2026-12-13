@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-11-28T17:14:32+09:00",
+ "built": "2026-12-13T19:14:45+09:00",
  "prev": "/2026/10/31/",
  "next": "/2026/11/02/",
  "alerts": [
@@ -450,24 +450,37 @@
    }
   },
   {
-   "headline": "三井オーシャンサクラ、八丈島へ",
+   "headline": "三井オーシャンサクラ、寄港中止",
    "body": [
-    "クルーズ客船「三井オーシャンサクラ」が1日、八丈島に9時から17時まで寄港する予定となっている。宮古市が公表したデビュークルーズの予定では、10月30日に宮古港を出発し、31日に大洗、1日に八丈島、2日に横浜へ入る4日間の航程。",
-    "三井オーシャンサクラは日本船籍で、総トン数3万2,477トン、全長198メートル、全幅25メートル。乗客定員458人、客室229室、乗組員330人で、航海速力は19ノットとしている。",
-    "八丈島観光協会も1日の寄港予定を年間イベント情報に掲載している。"
+    "1日に八丈島へ寄港する予定だったクルーズ客船「三井オーシャンサクラ」は、高波のため寄港をとりやめた。八丈町が前日の10月31日15時すぎにXで知らせた。4月14日に3代目「にっぽん丸」が八丈島に最後の寄港をしてから、大型客船の寄港はこれが初めてになるはずだった。町は10月23日に「にっぽん丸の引退後、初めてとなる大型客船の寄港」と紹介し、9時入港、18時出港の予定を案内していた。",
+    "船は商船三井クルーズが運航し、9月19日に就航したばかり。乗客定員は458人、全長は約198メートルある。東京都港湾局によると、大型船では寄港が難しい港や離島を回れる大きさの船だ。宮古市が10月20日に公表した行程では、今回の航海は宮古港を10月30日に出るデビュークルーズで、31日に大洗、1日に八丈島、2日に横浜に入る4日間の予定だった。",
+    "町は寄港に合わせて、島の特産品を売る物産店の出店者を募っていた。出店料は無料で、売り場は神湊漁港、八重根漁港、洞輪沢漁港の岸壁のいずれかを寄港当日に決める。募集要項には、寄港時間の変更や欠航でかかった経費は町が補償しないと書かれている。",
+    "町が公表している寄港予定一覧表には、同じ船の次の八丈島寄港も載っている。2027年3月16日で、横浜から来て8時に入港し、17時に大洗へ向けて出港する予定だ。出店の申し込みは出店希望日の3週間前までとされ、この日なら2月23日が締め切りになる。窓口は町産業観光課観光係。"
    ],
    "sources": [
     {
-     "label": "八丈島観光協会",
-     "url": "https://www.hachijo.gr.jp/2026?post_type=events"
+     "label": "八丈町のX投稿",
+     "url": "https://x.com/hachijomachi/status/2116412563017843034"
     },
     {
-     "label": "三井オーシャンサクラ デビュークルーズ概要",
+     "label": "八丈町「クルーズ客船八丈島寄港における物産店出店について」",
+     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/shuttennsha-jouho/k-busshan/"
+    },
+    {
+     "label": "八丈町「八丈島クルーズ客船寄港予定一覧表」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/09/24155420/hachijojima.cruise.pdf"
+    },
+    {
+     "label": "宮古市「客船入港歓迎事業の実施について」",
      "url": "https://www.city.miyako.iwate.jp/material/files/group/1/portfes2026.pdf"
     },
     {
-     "label": "写真:Piergiuliano Chesi、CC BY 3.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Seabourn_Sojourn_04_IMO_9417098_@chesi.JPG"
+     "label": "東京都港湾局「晴海客船ターミナルに新クルーズ船『MITSUI OCEAN SAKURA』初入港」",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/09/2026092503"
+    },
+    {
+     "label": "東京都八丈支庁「八丈島水産だより」2026年5月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_5"
     }
    ],
    "label": "産業",
@@ -475,16 +488,16 @@
    "thread_id": "t20261028-10",
    "followup": true,
    "id": "543a97",
-   "edited": "2026-11-03T18:34:59+09:00",
+   "edited": "2026-12-13T19:14:30+09:00",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/543a97.jpg?v=9bc4b7",
-    "og": "/img/kiji/543a97-og.jpg?v=9bc4b7",
-    "s": "/img/kiji/543a97-s.jpg?v=9bc4b7",
-    "m": "/img/kiji/543a97-m.jpg?v=9bc4b7",
-    "caption": "客船「三井オーシャンサクラ」(シーボーン・ソジャーンの名で運航していたころ)",
+    "src": "/img/kiji/543a97.jpg?v=6a5f24",
+    "og": "/img/kiji/543a97-og.jpg?v=6a5f24",
+    "s": "/img/kiji/543a97-s.jpg?v=6a5f24",
+    "m": "/img/kiji/543a97-m.jpg?v=6a5f24",
+    "caption": "神湊漁港",
     "credit": "",
-    "file": "commons/Seabourn_Sojourn_04_IMO_9417098_chesi.jpg"
+    "file": "own/kaminato-gyoko-1.jpg"
    }
   },
   {
