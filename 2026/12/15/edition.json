@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T05:10:09+09:00",
+ "built": "2026-12-15T10:16:44+09:00",
  "prev": "/2026/12/14/",
  "next": null,
  "alerts": [
@@ -236,7 +236,7 @@
      "url": "https://www.jma.go.jp/bosai/forecast/data/forecast/130000.json"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -319,7 +319,7 @@
      "url": "https://www.jahachijo.jp/news/r8/month-12/sikyo20261214.html"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cultivation_of_Phoenix_Roebelenii_in_Hachijo_Island_01.jpg"
     }
    ],
@@ -429,7 +429,7 @@
      "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-04-23-134834-605"
     },
     {
-     "label": "写真:Ricardo Liberato、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ricardo Liberato、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg"
     }
    ],
