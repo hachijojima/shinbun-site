@@ -5,7 +5,7 @@
  "proof": false,
  "built": "2026-12-16T16:43:32+09:00",
  "prev": "/2026/04/16/",
- "next": "/2026/05/01/",
+ "next": "/2026/04/18/",
  "alerts": [],
  "weather": {
   "issued": "2026-04-17T05:00",
@@ -506,5 +506,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "95d994d1321a"
+ "chrome": "87bd7d89c949"
 }
