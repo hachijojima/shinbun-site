@@ -215,7 +215,7 @@
      "url": "https://esj.ne.jp/meeting/abst/73/P1-048.html"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:View_from_the_sea_on_the_east_side_of_Hachijo-Kojima_Island_01.jpg"
     }
    ],
@@ -469,5 +469,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "95d994d1321a"
+ "chrome": "87bd7d89c949"
 }

@@ -76,7 +76,7 @@
      "url": "https://www.jsece.or.jp/event/conf/abstract/2026/index.html"
     },
     {
-     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース(PR TIMES)",
+     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000047.000122205.html"
     }
    ],
@@ -411,5 +411,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "95d994d1321a"
+ "chrome": "87bd7d89c949"
 }

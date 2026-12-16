@@ -180,7 +180,7 @@
      "url": "https://www.museum.kagoshima-u.ac.jp/ichthy/INHFJ_2025_059_014.pdf"
     },
     {
-     "label": "写真:JIBON、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:JIBON、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Chelonodontops_patoca_-_Milkspotted_puffer_(%E0%A6%B8%E0%A6%BE%E0%A6%A6%E0%A6%BE%E0%A6%AB%E0%A7%8B%E0%A6%9F%E0%A6%BE_%E0%A6%AA%E0%A6%9F%E0%A6%95%E0%A6%BE_%E0%A6%AE%E0%A6%BE%E0%A6%9B)_01.jpg"
     }
    ],
@@ -457,5 +457,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "95d994d1321a"
+ "chrome": "87bd7d89c949"
 }

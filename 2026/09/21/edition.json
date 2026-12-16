@@ -243,7 +243,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "95d994d1321a",
+ "chrome": "87bd7d89c949",
  "articles": [
   {
    "headline": "台風前に収穫、椎茸発送は通過後",
@@ -366,7 +366,7 @@
      "url": "https://www.pref.hokkaido.lg.jp/ks/skn/alien/toad/azuma.html"
     },
     {
-     "label": "写真:Alpsdake、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Alpsdake、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s15.jpg"
     }
    ],

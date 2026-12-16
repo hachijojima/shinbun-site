@@ -5,7 +5,7 @@
  "proof": false,
  "built": "2026-12-16T20:24:41+09:00",
  "prev": "/2026/12/15/",
- "next": null,
+ "next": "/2026/12/17/",
  "alerts": [
   {
    "kind": "波浪注意報",
@@ -692,5 +692,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "95d994d1321a"
+ "chrome": "87bd7d89c949"
 }
