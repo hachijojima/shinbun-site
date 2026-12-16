@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-16T05:10:08+09:00",
+ "built": "2026-12-16T10:15:33+09:00",
  "prev": "/2026/12/15/",
  "next": null,
  "alerts": [
@@ -423,7 +423,7 @@
      "url": "https://shinbun.hachijojima.jp/2026/10/06/"
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
     }
    ],
