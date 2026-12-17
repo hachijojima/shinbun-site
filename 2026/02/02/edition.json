@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:26+09:00",
+ "built": "2026-12-17T15:10:34+09:00",
  "prev": "/2026/02/01/",
  "next": "/2026/02/03/",
  "alerts": [],
@@ -58,7 +58,7 @@
  "sora": null,
  "articles": [
   {
-   "headline": "秋の観光客、町が6405人下方訂正",
+   "headline": "昨秋の観光客数、町が6405人下方訂正",
    "body": [
     "昨年10、11月に八丈島を訪れた観光客は、合わせて4199人だった。八丈町が1日発行の「広報はちじょう」で、当初の推計から計6405人を減らす訂正をした。台風22号、23号が相次いで島を襲った10月は前年同月の約4分の1、11月も4割に届かなかった。",
     "町が昨年12月号と今年1月号に載せた10月の推計は4888人。前年同月比27.5％減としていた。訂正後は1698人で、減少率は74.8％に広がった。11月も5716人から2501人に改め、16.8％減が63.6％減になった。",
@@ -93,7 +93,8 @@
     "caption": "八丈島観光協会",
     "credit": "",
     "file": "own/kanko-kyokai-1.jpg"
-   }
+   },
+   "edited": "2026-12-17T15:10:34+09:00"
   },
   {
    "headline": "八丈病院、対象限定の訪問看護開始",
@@ -114,7 +115,7 @@
      "url": "https://www.mhlw.go.jp/content/10802000/001477711.pdf#page=5"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Hachijyo_Hospital.jpg"
     }
    ],
@@ -242,7 +243,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=23"
     },
     {
-     "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Daibo Taku、CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(17).jpg"
     }
    ],
