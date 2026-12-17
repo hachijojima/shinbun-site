@@ -1,0 +1,403 @@
+{
+ "date": "2026-03-14",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:39:15+09:00",
+ "prev": "/2026/03/13/",
+ "next": "/2026/03/15/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-03-14T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "雨",
+    "main": "雨",
+    "hachijo": "雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 9,
+    "max": 14
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "5:54",
+  "sunset": "17:47",
+  "moon": 25.0,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "4:14",
+     98
+    ],
+    [
+     "13:04",
+     87
+    ]
+   ],
+   "low": [
+    [
+     "9:48",
+     83
+    ],
+    [
+     "20:46",
+     25
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "荒天、八重根と藍ヶ江立入禁止",
+   "body": [
+    "低気圧の影響で八丈島周辺は波が高く、東京都は13日夕、八重根港と中之郷（藍ヶ江）漁港で車両の通行を止め、歩行者の立ち入りも禁止していると発表した。解除の見通しは立っていない。島では13日から14日午前5時までの雨量が128.5ミリに達した。",
+    "都の発表は午後4時27分。波浪警報が出ており、港に近づくだけでも危険だとしている。島の東側では12日に汐間道路の通行止めも発表された。",
+    "気象庁の八丈島の観測では、13日の雨量は97ミリ。14日午前5時までの29時間、毎正時の観測でいずれも前の1時間に0.5ミリ以上の雨を記録した。14日午前2時からの1時間は8ミリ降った。",
+    "13日の最大瞬間風速は毎秒28.1メートル。14日未明も北東から強い風が吹き続けた。",
+    "海の便は、13日午後10時半に東京・竹芝を出る予定だった八丈島行きの橘丸が前夜に続き欠航した。空の便は13日、羽田を出た全日空の3便とも島に到着した。14日は強風のため、条件付き運航となる可能性がある。",
+    "八丈町は防災行政無線で海岸に近づかないよう呼びかけた。14日に予定していたちょんこめ会の草取りボランティアは15日に延期された。"
+   ],
+   "sources": [
+    {
+     "label": "東京都「八丈島・八重根港／中之郷（藍ヶ江）漁港通行止め」",
+     "url": "https://x.com/ogasawarashicho/status/2032357855634837666"
+    },
+    {
+     "label": "東京都「八丈島・汐間道路通行止め」",
+     "url": "https://x.com/ogasawarashicho/status/2032003660218073393"
+    },
+    {
+     "label": "八丈町「防災八丈」気象情報",
+     "url": "https://x.com/HachijoTown/status/2032364801880703118"
+    },
+    {
+     "label": "気象庁「八丈島 3月13日 1時間ごとの値」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=13&view="
+    },
+    {
+     "label": "同「八丈島 3月14日 1時間ごとの値」午前5時まで",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=14&view="
+    },
+    {
+     "label": "同「八丈島 2026年3月 日ごとの値」13日",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=&view="
+    },
+    {
+     "label": "八丈島観光協会「交通機関運航情報」橘丸",
+     "url": "https://x.com/Go_Hachijo_JP/status/2032292152840241465"
+    },
+    {
+     "label": "同・前夜の橘丸",
+     "url": "https://x.com/Go_Hachijo_JP/status/2031989278520328459"
+    },
+    {
+     "label": "同・ANA1891便",
+     "url": "https://x.com/Go_Hachijo_JP/status/2032237112314212608"
+    },
+    {
+     "label": "同・ANA1893便",
+     "url": "https://x.com/Go_Hachijo_JP/status/2032315493001150876"
+    },
+    {
+     "label": "同・ANA1895便",
+     "url": "https://x.com/Go_Hachijo_JP/status/2032364687191572703"
+    },
+    {
+     "label": "ANA運航の見通し",
+     "url": "https://x.com/ANA_flight_info/status/2032373600985235805"
+    },
+    {
+     "label": "八丈町「ちょんこめ会草取りボランティアの順延」",
+     "url": "https://x.com/HachijoTown/status/2032384923173294540"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "0456c2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0456c2.jpg?v=75ff6b",
+    "og": "/img/kiji/0456c2-og.jpg?v=75ff6b",
+    "s": "/img/kiji/0456c2-s.jpg?v=75ff6b",
+    "m": "/img/kiji/0456c2-m.jpg?v=75ff6b",
+    "caption": "【資料写真】藍ヶ江漁港の防波堤(立入禁止当時の様子ではない)",
+    "credit": "",
+    "file": "own/aigae-gyoko-4.jpg"
+   }
+  },
+  {
+   "headline": "被災企業の給与補助、19日まで",
+   "body": [
+    "東京都は昨秋の台風22号、23号で施設や設備を損傷した八丈町と青ヶ島村の中小企業などに従業員の給与の一部を補助する事業で、申請期限を13日から19日に延ばした。復旧の途中で人を雇い直した場合、給与に加え、補助の対象期間中に退職して島を離れた従業員が元の職場に戻る交通費も対象になり得る。",
+    "都の「地域企業再建緊急特別雇用支援事業」の13日付募集要項によると、事業者は八丈町か青ヶ島村に住所か主な事務所があり、主に両町村のいずれかで事業を営むことが条件。従業員も主に八丈町か青ヶ島村で働いている必要がある。昨年10月から今年3月に支払った給与など最大6カ月分について、従業員ではなく雇い主に補助金を支給する。申請は2回に分けられる。",
+    "1人ごとに、基本給に通勤手当や休業手当などを足した月額の8割を計算し、千円未満を切り捨てる。上限は月30万円。対象額が月25万円なら20万円、月40万円なら上限の30万円になる。",
+    "都の質疑応答集によると、被災後に新たに採用した従業員の分も対象になり得る。家族経営でも勤務実態や賃金の支払いなどを確認できれば申請でき、青色事業専従者も含む。代表権のある役員への報酬は対象外だ。",
+    "原則として施設や設備の復旧費を補助する都の「地域企業再建支援事業」の交付決定も必要になる。給与の補助を先に申し込む場合は都商工部に事前に相談する。建物の復旧費を全額保険でまかない、都が復旧費の申請は不要と認めた場合には、給与分だけで申請できる。",
+    "都産業労働局が郵送かメールで受け付ける。郵送は19日の消印まで有効。八丈支庁産業課、町産業観光課にも持ち込める。問い合わせは同局（03・5000・8014）で平日午前9時から午後5時まで。"
+   ],
+   "sources": [
+    {
+     "label": "東京都産業労働局「地域企業再建緊急特別雇用支援事業補助金 募集要項」3月13日現在",
+     "url": "https://www.hataraku.metro.tokyo.lg.jp/koyoetc/koyoetc/e993456aad1fff38ccbf80c614cce437.pdf"
+    },
+    {
+     "label": "同「事前に頂いている主なご質問」問2、3、5、7～9",
+     "url": "https://www.hataraku.metro.tokyo.lg.jp/koyoetc/koyoetc/Q%EF%BC%86A.pdf"
+    },
+    {
+     "label": "同「地域企業再建緊急特別雇用支援事業」案内",
+     "url": "https://www.hataraku.metro.tokyo.lg.jp/koyoetc/koyoetc/2e9efcc5dc5b40cd460ce1173f9d1046_5.pdf"
+    },
+    {
+     "label": "八丈島観光協会掲載の都産業労働局「地域企業再建緊急特別雇用支援事業」旧募集期間、3枚目",
+     "url": "https://x.com/Go_Hachijo_JP/status/2027528220573372764"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "83dd07",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/83dd07.jpg?v=e51268",
+    "og": "/img/kiji/83dd07-og.jpg?v=e51268",
+    "s": "/img/kiji/83dd07-s.jpg?v=e51268",
+    "m": "/img/kiji/83dd07-m.jpg?v=e51268",
+    "caption": "八丈町商工会の入口",
+    "credit": "",
+    "file": "own/shokokai-2.jpg"
+   }
+  },
+  {
+   "headline": "クロマグロ、2月は50尾以上",
+   "body": [
+    "八丈島で2月に水揚げされたクロマグロは50尾以上に上った。東京都が13日にXで紹介した八丈支庁の「八丈島水産だより」3月号で分かった。今季の初漁から3カ月で、少なくとも110尾が揚がった計算になる。",
+    "八丈支庁によると、最初の1尾が揚がったのは昨年12月1日。12月と今年1月はいずれも30尾以上を漁獲した。2月には大きな魚体が相次いで荷さばき所に運び込まれたという。",
+    "クロマグロには資源回復のために年間の漁獲枠があり、漁業者は枠を超えないよう連絡を取り合う。島で揚がったクロマグロの多くは東京・豊洲市場に出荷され、一部は島内で販売される。",
+    "3月は例年、ハマトビウオが島に近づく時期に当たる。近年は漁獲量が減っており、同支庁は黒潮の大蛇行が終わったことが今季の漁にどう影響するかに注目している。"
+   ],
+   "sources": [
+    {
+     "label": "東京都 島しょ「八丈島 水産だより3月号」",
+     "url": "https://x.com/ogasawarashicho/status/2032381240091775435"
+    },
+    {
+     "label": "東京都八丈支庁産業課「八丈島水産だより」2026年3月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_3"
+    },
+    {
+     "label": "同2026年2月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2026_2-1"
+    },
+    {
+     "label": "東京都 島しょ「八丈島漁協女性部主催の朝市」",
+     "url": "https://x.com/ogasawarashicho/status/2032381261440798842"
+    },
+    {
+     "label": "八丈島漁協女性部「八丈おさかな朝市」3月14日のポスター",
+     "url": "https://pbs.twimg.com/media/HDR3_LOXIAAg9L_.jpg"
+    },
+    {
+     "label": "東京都八丈支庁産業課「八丈島水産だより」2025年10月号",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-suisan2025_10"
+    },
+    {
+     "label": "GO TOKYO Gourmet「八丈島の豊かな食文化を体感」漁協の小崎新一さんの説明、2月25日",
+     "url": "https://www.gourmet.gotokyo.org/jp/article/52.html"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "e3a14e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e3a14e.jpg?v=21c004",
+    "og": "/img/kiji/e3a14e-og.jpg?v=21c004",
+    "s": "/img/kiji/e3a14e-s.jpg?v=21c004",
+    "m": "/img/kiji/e3a14e-m.jpg?v=21c004",
+    "caption": "神湊漁港に並ぶ漁船",
+    "credit": "",
+    "file": "own/kaminato-gyoko-3.jpg"
+   }
+  },
+  {
+   "headline": "島を離れる卒業生、学園歌で送る",
+   "body": [
+    "今月八丈島を離れる三原学園の卒業生が13日、三原小学校を訪ね、後輩たちと学園歌「島に生まれて」を歌った。同じ島で学んだ生徒が2010年に作詞し、歌い継がれてきた曲だ。",
+    "三原小によると、この日は三原学園の「歌おう会」が小学校で歌を披露した。学園歌の合唱には児童と卒業生のほか、保護者や地域の人も加わった。",
+    "曲ができたのは2010年。神津島出身のシンガー・ソングライター、石野田奈津代さんが、文部科学省の舞台芸術体験事業の講師として八丈島にやって来た。当時の三原中2年生が島で育ったことへの感謝や島への思いを言葉にし、石野田さんが曲を付けた。",
+    "歌は3番まである。島を離れた時に何を自慢するかを歌う2番には、春のフリージアから夏の天の川、秋の夕焼けと、季節ごとの風景が続く。3番には裏見ヶ滝や黒砂も登場する。",
+    "感謝を伝える時、人を島へ誘う時、そして島に生まれてよかったと歌い納める時に使うのは、いずれも八丈の言葉だ。文化庁が公開した2024年度の「危機的な状況にある言語・方言サミット」八丈島大会の資料集には、八丈方言の部分に共通語の訳を添えた歌詞が収められた。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町立三原小学校「歌おう会集会」3月13日",
+     "url": "https://mihara-es.8jo.ed.jp/n/n99343763f807"
+    },
+    {
+     "label": "文化庁「令和6年度 危機的な状況にある言語・方言サミット（八丈島大会）資料集」95、96ページ",
+     "url": "https://www.bunka.go.jp/seisaku/kokugo_nihongo/kokugo_shisaku/kikigengo/summit/pdf/94142601_01.pdf#page=99"
+    }
+   ],
+   "figure": null,
+   "label": "文化",
+   "audience": "島民",
+   "id": "3e7794",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3e7794.jpg?v=573b80",
+    "og": "/img/kiji/3e7794-og.jpg?v=573b80",
+    "s": "/img/kiji/3e7794-s.jpg?v=573b80",
+    "m": "/img/kiji/3e7794-m.jpg?v=573b80",
+    "caption": "三原学園の校舎の玄関庇",
+    "credit": "",
+    "file": "own/mihara-chu-10.jpg"
+   }
+  },
+  {
+   "headline": "大賀郷中2年、原稿を見ず英語発表",
+   "body": [
+    "八丈町立大賀郷中学校の2年梅組が、外国語指導助手（ALT）と学ぶ今年度最後の授業で、今年度一番の思い出と新年度の抱負を英語で発表した。生徒が話し始める前にそろって閉じたのは、スピーチの原稿を打ち込んだタブレットだった。",
+    "同校が13日に授業の様子を紹介した。教員が事前に求めたのは、スピーチが短くなっても、原稿に頼らず相手の目を見て話すこと。「Good morning.」「Hello, everyone.」と、生徒の口からは自然にあいさつが出た。教員によると、声は聞き手に十分に届き、発音も英語らしかったという。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町立大賀郷中学校「【２梅】英語スピーチ」3月13日",
+     "url": "https://okago-jhs.8jo.ed.jp/n/n1ea1baed135c"
+    },
+    {
+     "label": "八丈町立大賀郷中学校「【１梅】TGG VR体験」3月3日",
+     "url": "https://okago-jhs.8jo.ed.jp/n/n3f170a82d20b"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "93c1e6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/93c1e6.jpg?v=d53855",
+    "og": "/img/kiji/93c1e6-og.jpg?v=d53855",
+    "s": "/img/kiji/93c1e6-s.jpg?v=d53855",
+    "m": "/img/kiji/93c1e6-m.jpg?v=d53855",
+    "caption": "八丈町立大賀郷中学校の校舎と八丈富士",
+    "credit": "",
+    "file": "own/okago-chu-1.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-03-20",
+   "end": "2026-04-05",
+   "text": "第60回八丈島フリージアまつり （3月20日～4月5日）",
+   "url": "https://www.freesiafesta.com/"
+  },
+  {
+   "date": "2026-03-20",
+   "end": null,
+   "text": "陸上自衛隊第１師団 第１音楽隊演奏会",
+   "url": "https://www.hachijo.gr.jp/blogs/japan_ground_self-defense_force_1st-division_1st-band_concert/"
+  }
+ ],
+ "column": null,
+ "kyoku": null,
+ "ichimen_week": [
+  {
+   "date": "2026-03-13",
+   "url": "/2026/03/13/e98fa8/",
+   "headlines": [
+    "給食センター築33年、更新が課題"
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "url": "/2026/03/12/18e438/",
+   "headlines": [
+    "親子の離島留学、4月受け入れ"
+   ]
+  },
+  {
+   "date": "2026-03-11",
+   "url": "/2026/03/11/a40b76/",
+   "headlines": [
+    "八丈の農地復旧、国補助上積みへ"
+   ]
+  },
+  {
+   "date": "2026-03-10",
+   "url": "/2026/03/10/e121b8/",
+   "headlines": [
+    "八丈病院、産婦人科16～19日休診"
+   ]
+  },
+  {
+   "date": "2026-03-09",
+   "url": "/2026/03/09/1b6fed/",
+   "headlines": [
+    "中之郷の処分場、大型車通れず"
+   ]
+  },
+  {
+   "date": "2026-03-08",
+   "url": "/2026/03/08/ac888e/",
+   "headlines": [
+    "南原球場、再開はごみ撤去後"
+   ]
+  },
+  {
+   "date": "2026-03-07",
+   "url": "/2026/03/07/554229/",
+   "headlines": [
+    "春トビ初漁、神湊で1隻約350尾"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-03-01",
+  "people": 6622,
+  "people_diff": -17,
+  "households": 4058,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf",
+  "ido": {
+   "in": 8,
+   "birth": 4,
+   "out": 20,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年3月14日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "19",
+   "lo": "14",
+   "rn": "雨 44.8mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年3月14日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "14",
+   "lo": "9",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=3"
+ },
+ "chrome": "87bd7d89c949"
+}

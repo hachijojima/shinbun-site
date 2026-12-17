@@ -1,0 +1,358 @@
+{
+ "date": "2026-04-29",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:40:03+09:00",
+ "prev": "/2026/04/28/",
+ "next": "/2026/04/30/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-04-29T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり",
+    "main": "くもり",
+    "hachijo": "くもり",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 18,
+    "max": 23
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:56",
+  "sunset": "18:20",
+  "moon": 11.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "3:28",
+     112
+    ],
+    [
+     "16:21",
+     109
+    ]
+   ],
+   "low": [
+    [
+     "9:56",
+     26
+    ],
+    [
+     "21:55",
+     50
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "第二八丈老人ホーム、東館も面会休止",
+   "body": [
+    "社会福祉法人養和会は29日から、大賀郷の特別養護老人ホーム「第二八丈老人ホーム」東館の面会を休止すると28日に知らせた。西館もすでに面会を休止しており、東西両館にわたって面会ができないことになる。",
+    "休止の理由と再開日について、28日の告知では示されていない。通常の面会も予約制で、連休中の帰省に合わせて入所者を訪ねる予定の家族は、施設に状況を問い合わせる必要がある。連絡先は同ホーム（04996-2-0770）。"
+   ],
+   "sources": [
+    {
+     "label": "社会福祉法人養和会 4月28日X",
+     "url": "https://x.com/yowakai_hachijo/status/2048978204443189261"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "9b9504",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9b9504.jpg?v=1ce467",
+    "og": "/img/kiji/9b9504-og.jpg?v=1ce467",
+    "s": "/img/kiji/9b9504-s.jpg?v=1ce467",
+    "m": "/img/kiji/9b9504-m.jpg?v=1ce467",
+    "caption": "八丈町社会福祉協議会の入口",
+    "credit": "",
+    "file": "own/shakyo-1.jpg"
+   }
+  },
+  {
+   "headline": "八丈島アマーロ、第2弾29日発売",
+   "body": [
+    "三根の西野ファームが企画した薬草酒「八丈島アマーロ」の2026年版が29日から販売される。明日葉や島産レモン、バニラ、在来のハーブなどを使い、今回は坂下酒造の焼酎「N-33」をベースにした。",
+    "島の植物と島焼酎を組み合わせた商品で、実際の製造は神奈川県相模原市の伊勢屋酒造が担う。昨秋の台風で被害を受けた畑やハウスの修復と、将来の島内製造に向けた資金を募る取り組みも続いている。",
+    "商品は350ミリリットル入り。"
+   ],
+   "sources": [
+    {
+     "label": "西野ファーム「八丈島AMARO（350ml）2026年版」",
+     "url": "https://nishinofarm-hachijo.raku-uru.jp/item-detail/1836025"
+    },
+    {
+     "label": "CAMPFIRE プロジェクトページ",
+     "url": "https://camp-fire.jp/projects/931021/view"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "1022a8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1022a8.jpg?v=0beb0f",
+    "og": "/img/kiji/1022a8-og.jpg?v=0beb0f",
+    "s": "/img/kiji/1022a8-s.jpg?v=0beb0f",
+    "m": "/img/kiji/1022a8-m.jpg?v=0beb0f",
+    "caption": "アシタバの葉",
+    "credit": "",
+    "file": "ac/35294928.jpg"
+   }
+  },
+  {
+   "headline": "康取の排水改良、災害復旧後に検討",
+   "body": [
+    "樫立の康取地区で大雨の際に町道が水につかる問題について、住民から側溝の整備を求める要望が出された。町は応急的な維持管理を続け、抜本的な改良は台風災害の復旧にめどが立ってから検討する方針を示した。2月11日の自治会との対話を記録した広報4月号で明らかになった。",
+    "町によると、現地は道幅が狭い坂道で、一部のくぼ地では排水路が道路端より低い位置を通る構造になっている。専門業者に排水の調査・設計を依頼した上で工事を行う考えだ。",
+    "それまでは巡回と維持管理を継続し、雨水が側溝に流れやすい状態を保つとしている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=19"
+    },
+    {
+     "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "0f990e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0f990e.jpg?v=7e8567",
+    "og": "/img/kiji/0f990e-og.jpg?v=7e8567",
+    "s": "/img/kiji/0f990e-s.jpg?v=7e8567",
+    "m": "/img/kiji/0f990e-m.jpg?v=7e8567",
+    "caption": "樫立の風景(資料写真)",
+    "credit": "",
+    "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio.jpg"
+   }
+  },
+  {
+   "headline": "葛西臨海公園で島酒と八丈島の催し",
+   "body": [
+    "東京島酒と八丈島ふれあい祭りが29日から5月10日まで、江戸川区の葛西臨海公園日本庭園横広場で開かれる予定だ。実行側の案内によると、東京都の島しょ部で造られる焼酎の認知度を高め、八丈島の魅力を伝えるための企画だ。",
+    "昨秋の台風で落ち込んだ島への旅行需要を呼び戻す取り組みが続くなか、大型連休を利用して都内で島の産品や文化を知ってもらう機会となる。"
+   ],
+   "sources": [
+    {
+     "label": "東京島酒と八丈島ふれあい祭り 公式告知",
+     "url": "https://shimazake-hatijohureai.themedia.jp/posts/58773385/"
+    },
+    {
+     "label": "写真:荻野目さん、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kasai_Rinkai_Park_20090815.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "032e46",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/032e46.jpg?v=a89835",
+    "og": "/img/kiji/032e46-og.jpg?v=a89835",
+    "s": "/img/kiji/032e46-s.jpg?v=a89835",
+    "m": "/img/kiji/032e46-m.jpg?v=a89835",
+    "caption": "【資料写真】葛西臨海公園の芝生と大観覧車(2009年撮影)",
+    "credit": "",
+    "file": "commons/Kasai_Rinkai_Park_20090815.jpg"
+   }
+  },
+  {
+   "headline": "し尿収集、祝日・時間外は9200円加算",
+   "body": [
+    "八丈町のし尿・雑排水の収集運搬業務は、日曜、祝日、第2・4土曜日が休みとなる。29日は昭和の日に当たり、通常業務は休業日。大型連休中に利用を予定する家庭や事業者は、事前に日程を調整する必要がある。",
+    "広報4月号によると、休業日や通常時間外にくみ取りを行う場合には、通常の手数料に加えて1カ所につき9200円の時間外収集手数料がかかる。",
+    "収集依頼先は八丈衛生総合企画（04996-2-0855）、受付時間は8～12時と13～16時。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=29"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "17d3ec",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/17d3ec.jpg?v=6acaf6",
+    "og": "/img/kiji/17d3ec-og.jpg?v=6acaf6",
+    "s": "/img/kiji/17d3ec-s.jpg?v=6acaf6",
+    "m": "/img/kiji/17d3ec-m.jpg?v=6acaf6",
+    "caption": "浄化槽の維持管理などに使うバキューム式の車(八丈町のものではない)",
+    "credit": "",
+    "file": "ac/35506662.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-04-29",
+   "end": null,
+   "text": "八丈富士ハイキングの開催案内",
+   "url": "https://x.com/8jo_vc/status/2044654887653556333"
+  },
+  {
+   "date": "2026-04-30",
+   "end": null,
+   "text": "雑貨屋ラミ＆うみがめ屋の体験教室の予約状況",
+   "url": "https://x.com/rami8jo/status/2049698677837746238"
+  },
+  {
+   "date": "2026-05-01",
+   "end": null,
+   "text": "第70代ミス八丈島の再募集を公式アカウントが案内",
+   "url": "https://x.com/hachijomachi/status/2050168354145698254"
+  },
+  {
+   "date": "2026-05-02",
+   "end": "2026-05-06",
+   "text": "八丈ビジターセンターがGW期間の特別ガイドウォークを開催",
+   "url": "https://x.com/8jo_vc/status/2050074333083799877"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭 （5月3日～5日）",
+   "url": "https://www.hachijo.gr.jp/events"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "大島公園動物園がゴールデンウイーク期間中のイベントを案内",
+   "url": "https://x.com/ogasawarashicho/status/2049730582385508407"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭（5月3日〜5日）の情報を協会HPに掲載",
+   "url": "https://x.com/8jobunka/status/2050505755443495266"
+  },
+  {
+   "date": "2026-05-03",
+   "end": null,
+   "text": "八丈祭で「おさかなキッチン」が出店と告知",
+   "url": "https://x.com/osakana8kitchen/status/2050852895617376707"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "ストレイテナー",
+  "title": "REMINDER",
+  "text": "思い出を静かに眺める曲にはならない。ギターが前へ走り、ドラムがそこへ拍を刻むと、過去へ向かう歌詞も現在の身体を動かす力を持つ。もう一度思い出すとは、同じ場面へ戻ることではない。いまの自分がその出来事をどう受け取るかを、疾走する演奏の中で試しています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/1e/65/7d/1e657d7c-a873-2760-04d6-8be4ab4a73a8/00094631456350.jpg/300x300bb.jpg",
+   "album": "TITLE",
+   "url": "https://music.apple.com/jp/album/reminder/724964128?i=724964657&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-04-28",
+   "url": "/2026/04/28/133818/",
+   "headlines": [
+    "末吉の水道工事、規制は5月9日まで延長"
+   ]
+  },
+  {
+   "date": "2026-04-27",
+   "url": "/2026/04/27/ca933e/",
+   "headlines": [
+    "都管理の林道6路線、全線通行止め"
+   ]
+  },
+  {
+   "date": "2026-04-26",
+   "url": "/2026/04/26/c5e884/",
+   "headlines": [
+    "定期船、3日ぶりに八重根へ入港"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "url": "/2026/04/25/76e48d/",
+   "headlines": [
+    "定期船、24・25日と島へ着かず"
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "url": "/2026/04/24/ad9409/",
+   "headlines": [
+    "登龍道路、198日ぶり通行再開"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "url": "/2026/04/23/77899c/",
+   "headlines": [
+    "三原中、長崎で異文化に触れる"
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "url": "/2026/04/22/8e0db4/",
+   "headlines": [
+    "日テレ、台風後の八丈観光を放送"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-04-01",
+  "people": 6457,
+  "people_diff": -165,
+  "households": 3990,
+  "households_diff": -68,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf",
+  "ido": {
+   "in": 55,
+   "birth": 0,
+   "out": 210,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年4月29日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "11",
+   "rn": "雨 30.6mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年4月29日(水)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "23",
+   "lo": "18",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
+ },
+ "chrome": "87bd7d89c949"
+}

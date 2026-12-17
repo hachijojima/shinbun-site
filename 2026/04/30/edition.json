@@ -1,0 +1,352 @@
+{
+ "date": "2026-04-30",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:40:05+09:00",
+ "prev": "/2026/04/29/",
+ "next": "/2026/05/01/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-04-30T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "雨",
+    "main": "雨",
+    "hachijo": "雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 16,
+    "max": 23
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:55",
+  "sunset": "18:21",
+  "moon": 12.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "3:49",
+     116
+    ],
+    [
+     "17:02",
+     115
+    ]
+   ],
+   "low": [
+    [
+     "10:22",
+     16
+    ],
+    [
+     "22:28",
+     55
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "橘丸、八丈寄港を取りやめ",
+   "body": [
+    "東海汽船の橘丸は30日夜の竹芝発便で、八丈島への寄港を取りやめることになった。現地の海上状況が悪いためで、5月1日は八丈島発着の上下便とも欠航する。三宅島と御蔵島へは条件付きで向かう予定だ。八丈島観光協会が30日夕方に知らせた。",
+    "スーパーあさぬまは同日夕、5月1～3日の特売について、荒天で商品の入荷が遅れる可能性を案内した。間に合わなかった商品は、入荷後に特売価格で販売するという。大型連休を前に、旅行者の移動や島内の荷物の輸送にも影響が出る。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光協会 4月30日運航情報",
+     "url": "https://x.com/Go_Hachijo_JP/status/2049760883921010724"
+    },
+    {
+     "label": "スーパーあさぬま 4月30日告知",
+     "url": "https://x.com/umikaze8jo/status/2049756978554208521"
+    },
+    {
+     "label": "写真:聖石大戦ぶぅぶぅ、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_coming_alongside_the_pier_in_Mikurajima_port.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "5460a0",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5460a0.jpg?v=11e92a",
+    "og": "/img/kiji/5460a0-og.jpg?v=11e92a",
+    "s": "/img/kiji/5460a0-s.jpg?v=11e92a",
+    "m": "/img/kiji/5460a0-m.jpg?v=11e92a",
+    "caption": "【資料写真】御蔵島の港に接岸する橘丸",
+    "credit": "",
+    "file": "commons/Tachibana_maru_coming_alongside_the_pier_in_Mikurajima_port.jpg"
+   }
+  },
+  {
+   "headline": "デマンドタクシー実証、利用3708人",
+   "body": [
+    "東京都は30日、昨年度に八丈島で実施したAIデマンドタクシーの実証運行について、利用者数が3708人だったと公表した。運行区域は島内全域で、期間は昨年7月1日から今年1月31日まで。島の子どもの移動手段としても使われたという。",
+    "一方、樫立のふれあいの湯と末吉のみはらしの湯を結んで昨年7月19日から8月17日まで運行した自動運転バスは、134人が利用した。都は八丈島での実験で得た知見を今年度、新島にも展開する方針を示した。",
+    "八丈島の二つの実証運行に関する報告であり、同島での恒久的な運行の開始を発表したものではない。"
+   ],
+   "sources": [
+    {
+     "label": "東京都「デジタル×共創による島しょ地域の課題解決モデル創出プロジェクト」2026年4月30日",
+     "url": "https://shintosei.metro.tokyo.lg.jp/2025_lp02/"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "57d376",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/57d376.jpg?v=7a0393",
+    "og": "/img/kiji/57d376-og.jpg?v=7a0393",
+    "s": "/img/kiji/57d376-s.jpg?v=7a0393",
+    "m": "/img/kiji/57d376-m.jpg?v=7a0393",
+    "caption": "樫立向里温泉ふれあいの湯",
+    "credit": "",
+    "file": "ac/34536114.jpg"
+   }
+  },
+  {
+   "headline": "衛星Wi-Fi、おじゃれと末吉公民館に常設",
+   "body": [
+    "八丈町は30日、多目的ホール「おじゃれ」と末吉公民館に衛星通信を利用した無料Wi-Fiを常設したと知らせた。平時にも使え、災害により地上の通信回線が途絶したときの通信手段となる。",
+    "昨秋の台風後には島の通信が長期間途絶し、末吉公民館などにも臨時の通信設備が設けられた。利用には東京都の無料Wi-Fiサービス「TOKYO FREE Wi-Fi」への登録が必要。接続の設定は、通信が利用できるうちに確認しておくとよい。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町 4月30日公式X",
+     "url": "https://x.com/hachijomachi/status/2049805979089346625"
+    },
+    {
+     "label": "東京都 TOKYO FREE Wi-Fi",
+     "url": "https://wi-fi.metro.tokyo.lg.jp/"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "6c7941",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6c7941.jpg?v=d4ca53",
+    "og": "/img/kiji/6c7941-og.jpg?v=d4ca53",
+    "s": "/img/kiji/6c7941-s.jpg?v=d4ca53",
+    "m": "/img/kiji/6c7941-m.jpg?v=d4ca53",
+    "caption": "八丈町役場・多目的ホール「おじゃれ」の館名板",
+    "credit": "",
+    "file": "own/yakuba-5.jpg"
+   }
+  },
+  {
+   "headline": "国民年金保険料、4月から月1万7920円",
+   "body": [
+    "2026年度の国民年金保険料は月額1万7920円となった。八丈町が広報4月号で、一定期間の保険料をまとめて納める前納制度を案内した。",
+    "1年分を毎月納めると21万5040円。1年分を前納する場合、口座振替では21万530円、現金・クレジットカードでは21万1220円となる。割引額は順に4510円、3820円。",
+    "老齢基礎年金は満額の場合、前年度の月6万9308円から7万608円に増額された。4月分の年金が支払われる通常の時期は6月。個別の年金額は6月に届く通知で確認できる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=24"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "263aad",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/263aad.jpg?v=f9e6a6",
+    "og": "/img/kiji/263aad-og.jpg?v=f9e6a6",
+    "s": "/img/kiji/263aad-s.jpg?v=f9e6a6",
+    "m": "/img/kiji/263aad-m.jpg?v=f9e6a6",
+    "caption": "八丈町役場のロビー",
+    "credit": "",
+    "file": "own/yakuba-naka-4.jpg"
+   }
+  },
+  {
+   "headline": "言語機能訓練、30日が5月分の申込期限",
+   "body": [
+    "言語聴覚士による言語機能訓練を八丈町が5月15日に保健福祉センターで行う予定だ。時間は9時15分～16時で、予約制。申込期限は30日となっている。",
+    "町は月1回、言語聴覚士による訓練の機会を設けている。希望者は町福祉健康課保健係（04996-2-5570）に問い合わせ、対象や空き状況を確認できる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=28"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "880841",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/880841.jpg?v=877950",
+    "og": "/img/kiji/880841-og.jpg?v=877950",
+    "s": "/img/kiji/880841-s.jpg?v=877950",
+    "m": "/img/kiji/880841-m.jpg?v=877950",
+    "caption": "八丈町保健福祉センターの入口",
+    "credit": "",
+    "file": "own/hoken-fukushi-2.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-04-30",
+   "end": null,
+   "text": "雑貨屋ラミ＆うみがめ屋の体験教室の予約状況",
+   "url": "https://x.com/rami8jo/status/2049698677837746238"
+  },
+  {
+   "date": "2026-05-01",
+   "end": null,
+   "text": "第70代ミス八丈島の再募集を公式アカウントが案内",
+   "url": "https://x.com/hachijomachi/status/2050168354145698254"
+  },
+  {
+   "date": "2026-05-02",
+   "end": "2026-05-06",
+   "text": "八丈ビジターセンターがGW期間の特別ガイドウォークを開催",
+   "url": "https://x.com/8jo_vc/status/2050074333083799877"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭 （5月3日～5日）",
+   "url": "https://www.hachijo.gr.jp/events"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "大島公園動物園がゴールデンウイーク期間中のイベントを案内",
+   "url": "https://x.com/ogasawarashicho/status/2049730582385508407"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭（5月3日〜5日）の情報を協会HPに掲載",
+   "url": "https://x.com/8jobunka/status/2050505755443495266"
+  },
+  {
+   "date": "2026-05-03",
+   "end": null,
+   "text": "八丈祭で「おさかなキッチン」が出店と告知",
+   "url": "https://x.com/osakana8kitchen/status/2050852895617376707"
+  },
+  {
+   "date": "2026-05-03",
+   "end": null,
+   "text": "八丈祭で「おうちカフェなないろ」が出店と告知",
+   "url": "https://x.com/himitsukichi8jo/status/2050850777288294868"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "Awich",
+  "title": "Queendom",
+  "text": "いったんEPとして準備された『Queendom』を、Awichは2022年にアルバムへ仕立て直しました。冒頭に置かれた同名曲を手がけたのはChaki Zulu。沖縄で育ち、家族をつくり、喪失を経て音楽へ戻ってきた彼女にとって、女王という言葉は単なる勝者の冠ではない。自分を小さくするよう求める声に、もう従わない。その決意が響いています。武道館公演へ向かう節目に、この曲を一曲目へ置いた重みがあります。"
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-04-29",
+   "url": "/2026/04/29/9b9504/",
+   "headlines": [
+    "第二八丈老人ホーム、東館も面会休止"
+   ]
+  },
+  {
+   "date": "2026-04-28",
+   "url": "/2026/04/28/133818/",
+   "headlines": [
+    "末吉の水道工事、規制は5月9日まで延長"
+   ]
+  },
+  {
+   "date": "2026-04-27",
+   "url": "/2026/04/27/ca933e/",
+   "headlines": [
+    "都管理の林道6路線、全線通行止め"
+   ]
+  },
+  {
+   "date": "2026-04-26",
+   "url": "/2026/04/26/c5e884/",
+   "headlines": [
+    "定期船、3日ぶりに八重根へ入港"
+   ]
+  },
+  {
+   "date": "2026-04-25",
+   "url": "/2026/04/25/76e48d/",
+   "headlines": [
+    "定期船、24・25日と島へ着かず"
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "url": "/2026/04/24/ad9409/",
+   "headlines": [
+    "登龍道路、198日ぶり通行再開"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "url": "/2026/04/23/77899c/",
+   "headlines": [
+    "三原中、長崎で異文化に触れる"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-04-01",
+  "people": 6457,
+  "people_diff": -165,
+  "households": 3990,
+  "households_diff": -68,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf",
+  "ido": {
+   "in": 55,
+   "birth": 0,
+   "out": 210,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年4月30日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "18",
+   "lo": "10",
+   "rn": "雨 11.1mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年4月30日(木)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "23",
+   "lo": "16",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
+ },
+ "chrome": "87bd7d89c949"
+}

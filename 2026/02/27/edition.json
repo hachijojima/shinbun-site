@@ -1,0 +1,379 @@
+{
+ "date": "2026-02-27",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:38:58+09:00",
+ "prev": "/2026/02/26/",
+ "next": "/2026/02/28/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-02-27T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり",
+    "main": "くもり",
+    "hachijo": "くもり",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 12,
+    "max": 17
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "6:13",
+  "sunset": "17:35",
+  "moon": 10.0,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "4:35",
+     103
+    ],
+    [
+     "12:51",
+     94
+    ]
+   ],
+   "low": [
+    [
+     "9:50",
+     90
+    ],
+    [
+     "20:47",
+     9
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "羽田便再開、船は2夜連続欠航",
+   "body": [
+    "八丈島と羽田を結ぶ全日空便は26日、昼の第2便が島に到着し、25日朝から4往復続いた欠航が途切れた。一方、東京・竹芝を26日夜に出て27日朝に島に着く東海汽船の橘丸は、港内の状況が悪く欠航となった。東京発の定期船が出なかったのは2夜連続だ。",
+    "25日に南から吹き付けた強い風は、26日には北寄りに変わった。気象庁によると、26日午前6時42分、八丈島で北北東から最大瞬間風速毎秒20.4メートルを観測。25日の毎秒18.5メートルを上回った。両日の雨量は合わせて95.5ミリだった。",
+    "26日も朝の羽田便は強風で欠航。昼の羽田発1893便は出発後も、風次第では引き返す可能性があった。八丈島観光協会が到着を知らせたのは午後1時22分。同協会は午後5時2分に第3便の到着を、2分後に夜の竹芝発の欠航を知らせた。",
+    "風向きが変わり、島の東西で海の様子は一変した。ダイビング店のアルケロンによると、25日に潜れた底土は26日、強風で海が荒れ、店にいても潮のにおいがした。一方、八重根ではうねりが残るものの次第に波が収まり、午後遅くに海中を調べることができたという。",
+    "全日空は26日夜、27日も八丈島空港では強風のため、条件付きの運航になる可能性があると発表した。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光協会「羽田線3往復の欠航」2月25日",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026436763359817867"
+    },
+    {
+     "label": "八丈島観光協会「25日竹芝発橘丸の欠航」2月25日",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026520018419331188"
+    },
+    {
+     "label": "八丈島観光協会「1便欠航」2月26日",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026795388091642013"
+    },
+    {
+     "label": "八丈島観光協会「1893便の飛行状況」2月26日午後1時2分",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026870494243467663"
+    },
+    {
+     "label": "八丈島観光協会「1893便到着」2月26日午後1時22分",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026875506709434470"
+    },
+    {
+     "label": "八丈島観光協会「1895便到着」2月26日午後5時2分",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026930785094349311"
+    },
+    {
+     "label": "八丈島観光協会「26日竹芝発橘丸の欠航」2月26日午後5時4分",
+     "url": "https://x.com/Go_Hachijo_JP/status/2026931299358032279"
+    },
+    {
+     "label": "全日本空輸「27日の国内線運航の見通し」2月26日",
+     "url": "https://x.com/ANA_flight_info/status/2026966217882567110"
+    },
+    {
+     "label": "気象庁「八丈島 2026年2月の日ごとの値」25、26日、風向・風速",
+     "url": "https://ds.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=2&day=&view=a3"
+    },
+    {
+     "label": "気象庁「八丈島 2026年2月の日ごとの値」25、26日、降水量",
+     "url": "https://ds.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=2&day=&view=a1"
+    },
+    {
+     "label": "八丈島アルケロンダイビングクラブ、2月25日の底土潜水記録",
+     "url": "https://archelon-8jo.com/?p=2972"
+    },
+    {
+     "label": "八丈島アルケロンダイビングクラブ「回復した八重根で午後から調査ダイブ！」2月26日",
+     "url": "https://archelon-8jo.com/?p=2985"
+    },
+    {
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:2F%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89ANA%E6%A9%9F%E3%82%92%E6%9C%9B%E3%82%80.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "d3dc3e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d3dc3e.jpg?v=fb669a",
+    "og": "/img/kiji/d3dc3e-og.jpg?v=fb669a",
+    "s": "/img/kiji/d3dc3e-s.jpg?v=fb669a",
+    "m": "/img/kiji/d3dc3e-m.jpg?v=fb669a",
+    "caption": "【資料写真】八丈島空港のANA機(撮影日は異なる)",
+    "credit": "",
+    "file": "commons/2F_______ANA____.jpg"
+   }
+  },
+  {
+   "headline": "JA八丈島、ICカード原則50万円に",
+   "body": [
+    "八丈島農業協同組合（JA八丈島）が特殊詐欺を防ぐため、ICキャッシュカードとIC一体型カードの1日当たりの利用限度額を、5月11日に100万円から50万円に引き下げる。出金限度額を個別に設定している人は対象外となる。",
+    "同組合が25日に発表した。磁気キャッシュカードの上限は既に50万円で、変更しない。標準の上限をカードの種類によらず50万円にそろえる。",
+    "同組合は、現金自動預払機（ATM）から不正に貯金を引き出される被害が増えているとし、金融庁などの要請も踏まえた対応と説明した。発表文では管内の被害件数には触れていない。",
+    "一方、法人JAネットバンクは、電話で情報を聞き出す詐欺などへの対策で、他行宛ての当日振り込みを停止してから初めて月末を迎える。JAバンクが2月3日から当面、別のJAへの振り込みも含めて停止すると告知した。翌営業日以降を指定する予約扱いは利用できる。同じJA内なら当日分も扱う。どうしても当日振り込む必要がある場合は、取引先のJAに相談するよう求めている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島農業協同組合「特殊詐欺被害防止に向けたキャッシュカードご利用限度額変更のお知らせ」2月25日",
+     "url": "https://www.jahachijo.jp/news/r8/month-02/gendogakuhenko.pdf"
+    },
+    {
+     "label": "JA八丈島「お知らせ一覧」2月25日・1月15日",
+     "url": "https://www.jahachijo.jp/news/"
+    },
+    {
+     "label": "JA八丈島掲載「法人JAネットバンクをご利用のお客さまへ 他行あての当日振込の停止に関するお知らせ」1月15日",
+     "url": "https://www.jahachijo.jp/news/r8/month-01/hojinnetbank.pdf"
+    },
+    {
+     "label": "警察庁「令和7年における特殊詐欺及びSNS型投資・ロマンス詐欺の認知・検挙状況等について（暫定値）」2月13日",
+     "url": "https://www.npa.go.jp/bureau/safetylife/sos47/new-topics/260213/03.html"
+    },
+    {
+     "label": "警察庁「令和7年における特殊詐欺及びSNS型投資・ロマンス詐欺の認知・検挙状況等について（暫定値）」資料1、1、4ページ",
+     "url": "https://www.npa.go.jp/bureau/safetylife/sos47/assets/img/new-topics/detail/260213/03/r7_sagi_data_01.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "9ed9c4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9ed9c4.jpg?v=74c56d",
+    "og": "/img/kiji/9ed9c4-og.jpg?v=74c56d",
+    "s": "/img/kiji/9ed9c4-s.jpg?v=74c56d",
+    "m": "/img/kiji/9ed9c4-m.jpg?v=74c56d",
+    "caption": "JAの八丈島の事務所(ロゴ)",
+    "credit": "",
+    "file": "own/ja-2.jpg"
+   }
+  },
+  {
+   "headline": "八高の防球ネット、更新工事へ",
+   "body": [
+    "都立八丈高校（大賀郷）の防球ネットなどを更新する工事の開札が26日に行われた。都の入札結果をまとめた公開データでは、平光建設が1936万円（税込み）で落札した。",
+    "主な工事内容は防球ネット、防塵ネットと、天井ネット、その設備を動かすウィンチの更新。入札には6者が参加し、予定価格約1971万円に対し、落札率は約98.2％だった。",
+    "今回の開札結果には更新する設備の種類が記載されているが、学校活動に伴う使用制限の日程までは示されていない。"
+   ],
+   "sources": [
+    {
+     "label": "東京都電子調達システム 入札情報サービス（契約番号07-00126、2026年2月26日開札）を集約した東京都入札情報ビューア",
+     "url": "https://bid.const-ai.com/tokyo/?id=5266&p=project"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "0b0af6",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0b0af6.jpg?v=245d05",
+    "og": "/img/kiji/0b0af6-og.jpg?v=245d05",
+    "s": "/img/kiji/0b0af6-s.jpg?v=245d05",
+    "m": "/img/kiji/0b0af6-m.jpg?v=245d05",
+    "caption": "都立八丈高校の構内案内図",
+    "credit": "",
+    "file": "own/hachijo-koko-5.jpg"
+   }
+  },
+  {
+   "headline": "ドコモの緊急速報、3日まで試験",
+   "body": [
+    "八丈町は26日、NTTドコモが緊急速報「エリアメール」の試験配信を同日から3月3日までの間に行うと、防災行政無線で知らせた。一部の端末では警報の音が鳴る。",
+    "エリアメールは、住所や電話番号で受信者を選ぶのではなく、対象地域にいる人の携帯電話に一斉に情報を送る。申し込みは不要で、受信料もかからない。気象庁が出す緊急地震速報や津波警報のほか、国や自治体からの災害・避難情報も届く。",
+    "町の放送では、音が鳴る端末や試験を行う時刻は示していない。試験か実際の災害を知らせる情報か、画面に表示される内容の確認が必要だ。"
+   ],
+   "sources": [
+    {
+     "label": "防災八丈「エリアメールの試験配信について」2月26日",
+     "url": "https://x.com/HachijoTown/status/2026824538483290169"
+    },
+    {
+     "label": "NTTドコモ「緊急速報『エリアメール』」配信される情報・利用方法",
+     "url": "https://www.docomo.ne.jp/service/areamail/"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "ceda53",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ceda53.jpg?v=96537f",
+    "og": "/img/kiji/ceda53-og.jpg?v=96537f",
+    "s": "/img/kiji/ceda53-s.jpg?v=96537f",
+    "m": "/img/kiji/ceda53-m.jpg?v=96537f",
+    "caption": "ドコモショップ八丈島店の看板",
+    "credit": "",
+    "file": "own/docomo-2.jpg"
+   }
+  },
+  {
+   "headline": "N高生、取材したくさや職人に手紙",
+   "body": [
+    "島の生産者の仕事を記事にするため、八丈島を再び訪れたN高グループの生徒が25日、取材に応じたくさやの製造元、長田商店に手紙を届けた。27日午前10時半から八丈支庁で、島での取材を通じて見つけたことを発表する予定だ。",
+    "取材を受けた長田隆弘さんが26日、店の日記に記した。25日に生徒と再会した長田さんは、取材の時に余計な話ばかりしてしまったのではないかと気になっていたと打ち明けた。大丈夫だと答えた生徒から手紙を受け取ると、照れくさくてそのまま妻に渡したという。",
+    "自分で目を通したのは夜、一人で焼きくさやを作る合間だった。生徒の原稿について、長田さんはくさやの魅力が伝わる記事になっていると喜んだ。",
+    "長田さんが初めて取材を受けた5日の前夜は乾燥機が止まり、加工場に泊まり込んだ。今回、生徒が手紙を届けた25日も、翌朝までくさやを焼いて身をほぐす作業が続いた。",
+    "生徒が参加したのは、角川ドワンゴ学園のN、S、R各高校とN中等部の体験学習だ。1～6日の前半と23日からの後半に分けて取材や撮影、執筆にあたる。記事は「離島経済新聞」と学内の「N高グループ新聞」で配信する計画だ。"
+   ],
+   "sources": [
+    {
+     "label": "長田商店「今日も焼きくさやの製造！」2月26日追記",
+     "url": "https://kusayaya.com/blog-260226/"
+    },
+    {
+     "label": "長田商店「『くさや』の伝統が繋がりましたね。」2月5日",
+     "url": "https://kusayaya.com/blog-260205"
+    },
+    {
+     "label": "長田商店「123日振りに『くさや』ができました！」2月6日",
+     "url": "https://kusayaya.com/123%e6%97%a5%e6%8c%af%e3%82%8a%e3%81%ab%e3%80%8c%e3%81%8f%e3%81%95%e3%82%84%e3%80%8d%e3%81%8c%e3%81%a7%e3%81%8d%e3%81%be%e3%81%97%e3%81%9f%ef%bc%81"
+    },
+    {
+     "label": "角川ドワンゴ学園「中高生が『島の仕事と暮らし』を記者として取材」2月4日、実施概要・主な行程",
+     "url": "https://www.nnn.ed.jp/news/1cxowy0cezr6/"
+    },
+    {
+     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Kusaya_lunch_set_-_hachijojima_-_2018_5_5.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "6b9042",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6b9042.jpg?v=310739",
+    "og": "/img/kiji/6b9042-og.jpg?v=310739",
+    "s": "/img/kiji/6b9042-s.jpg?v=310739",
+    "m": "/img/kiji/6b9042-m.jpg?v=310739",
+    "caption": "【資料写真】八丈島で提供される焼きくさやの定食(2018年撮影。長田商店の品ではない)",
+    "credit": "",
+    "file": "commons/Kusaya_lunch_set_-_hachijojima_-_2018_5_5.jpg"
+   }
+  }
+ ],
+ "agenda": [],
+ "column": null,
+ "kyoku": null,
+ "ichimen_week": [
+  {
+   "date": "2026-02-26",
+   "url": "/2026/02/26/577c9c/",
+   "headlines": [
+    "島しょ水道施設、都が補助拡充へ"
+   ]
+  },
+  {
+   "date": "2026-02-25",
+   "url": "/2026/02/25/cbd5ce/",
+   "headlines": [
+    "復旧費抱え、町議会3月2日招集"
+   ]
+  },
+  {
+   "date": "2026-02-24",
+   "url": "/2026/02/24/250120/",
+   "headlines": [
+    "末吉4斜面、擁壁・落石対策設計"
+   ]
+  },
+  {
+   "date": "2026-02-23",
+   "url": "/2026/02/23/0cb87d/",
+   "headlines": [
+    "末吉の土砂災害、婦人会で語る"
+   ]
+  },
+  {
+   "date": "2026-02-22",
+   "url": "/2026/02/22/79228b/",
+   "headlines": [
+    "末吉の移動販売車に250万円"
+   ]
+  },
+  {
+   "date": "2026-02-21",
+   "url": "/2026/02/21/15eeaa/",
+   "headlines": [
+    "東京ポイント申請、ドコモが支援"
+   ]
+  },
+  {
+   "date": "2026-02-20",
+   "url": "/2026/02/20/c23115/",
+   "headlines": [
+    "八丈島旅行、代金最大4割引き"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-02-01",
+  "people": 6639,
+  "people_diff": -13,
+  "households": 4063,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf",
+  "ido": {
+   "in": 16,
+   "birth": 1,
+   "out": 23,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年2月27日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "16",
+   "lo": "10",
+   "rn": "雨 29.6mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年2月27日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "17",
+   "lo": "12",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=2"
+ },
+ "chrome": "87bd7d89c949"
+}

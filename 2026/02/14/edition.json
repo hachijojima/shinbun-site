@@ -1,0 +1,404 @@
+{
+ "date": "2026-02-14",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:38:42+09:00",
+ "prev": "/2026/02/13/",
+ "next": "/2026/02/15/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-02-14T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "晴れ",
+    "main": "晴れ",
+    "hachijo": "晴れ",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 6,
+    "max": 16
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "6:26",
+  "sunset": "17:24",
+  "moon": 26.5,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "5:00",
+     106
+    ],
+    [
+     "14:47",
+     102
+    ]
+   ],
+   "low": [
+    [
+     "10:08",
+     80
+    ],
+    [
+     "21:59",
+     8
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "歴史民俗資料館、再開後5千人超",
+   "body": [
+    "大賀郷の八丈島歴史民俗資料館を訪れた人が昨年10月の再開から延べ5000人を超えた。八丈町が13日、公表した。耐震性に問題のあった戦前の木造庁舎を補強し、展示も一新した。約7年ぶりに元の建物に戻ってから4カ月余りでの到達となった。",
+    "本館は1939年に建てられた旧八丈支庁庁舎。文化庁の記録では先代の庁舎が台風で大破した直後に建てられた、ほぼ左右対称のH字形の建物だ。新館は43年に建った木造平屋。",
+    "本館は1999年、新館は2021年に国の登録有形文化財になった。建物を直す間、展示の一部は八丈支庁の展示ホールに移った。仮の資料館は2018年6月から24年11月末まで開き、その後は大賀郷での再開に向けた準備に入った。",
+    "昨年10月1日に開いた新展示の主題は「人々の暮らしが織りなす八丈島ストーリー」。町民は100円、一般は500円で、中学生以下と障害のある人、その付き添いは無料だ。開館は午前9時～午後4時半。",
+    "町は来館者への謝意と災害からの復興への願いを込め、16日から応援のメッセージを入れたオリジナルのクリアファイルを配る。入館者を対象に先着200枚を用意する。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「れきみん来館者5000名突破」",
+     "url": "https://x.com/hachijomachi/status/2022138660033114289"
+    },
+    {
+     "label": "八丈町「れきみんオリジナルクリアファイル進呈」",
+     "url": "https://x.com/hachijomachi/status/2022227172472324320"
+    },
+    {
+     "label": "文化庁・国指定文化財等データベース「八丈島歴史民俗資料館（旧八丈支庁庁舎）」",
+     "url": "https://kunishitei.bunka.go.jp/heritage/detail/101/00001185"
+    },
+    {
+     "label": "同「旧八丈支庁庁舎新館（八丈島歴史民俗資料館新館）」",
+     "url": "https://kunishitei.bunka.go.jp/bsys/maindetails/101/00013511"
+    },
+    {
+     "label": "八丈島観光協会「八丈支庁展示ホール内の八丈島歴史民俗資料館の閉館について」",
+     "url": "https://www.hachijo.gr.jp/blogs/rekishiminzokushiryoukan-closed/"
+    },
+    {
+     "label": "八丈島観光協会「八丈島歴史民俗資料館リニューアルオープン」",
+     "url": "https://www.hachijo.gr.jp/blogs/history-and-folklore-museum_reopens/"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2025年10月号表紙",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf#page=1"
+    }
+   ],
+   "figure": null,
+   "label": "文化",
+   "audience": "両方",
+   "id": "8fe93c",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8fe93c.jpg?v=680e4c",
+    "og": "/img/kiji/8fe93c-og.jpg?v=680e4c",
+    "s": "/img/kiji/8fe93c-s.jpg?v=680e4c",
+    "m": "/img/kiji/8fe93c-m.jpg?v=680e4c",
+    "caption": "八丈島歴史民俗資料館の本館",
+    "credit": "",
+    "file": "own/rekimin-1.jpg"
+   }
+  },
+  {
+   "headline": "八高の入試、併合科3人で確定",
+   "body": [
+    "都立八丈高校全日制の今春の入試で、学力検査に基づく第1次募集の応募者が普通科29人、園芸科と家政科を合わせて募る併合科3人の計32人に確定した。9日発表の願書受け付け時から両科とも人数は変わらなかった。都教育庁が13日、願書の取り下げと再提出を経た学校別の人数を発表した。",
+    "普通科は募集人員80人に対し応募倍率が0.36倍、併合科は35人に対し0.09倍だった。都は12日に願書の取り下げを受け付け、13日正午に再提出を締め切った。",
+    "昨春の第1次募集は普通科が77人の枠に28人、併合科は35人に1人だった。今回は普通科で1人、併合科で2人多い。ただ、昨春は第1次募集に先立ち、普通科に5％、併合科に8％の推薦枠があった。今春、八高はどちらも推薦入試を行わず、全日制の募集人員全てを第1次募集に充てている。",
+    "学力検査は21日。全日制の合格発表は3月2日で、午前8時半から合否照会サイトで結果を確認できる。校内ではその1時間後の午前9時半に掲示する。"
+   ],
+   "sources": [
+    {
+     "label": "東京都教育庁「令和8年度都立高校入学者選抜応募状況（最終応募状況）」2月13日",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021605"
+    },
+    {
+     "label": "同「普通科」",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_02"
+    },
+    {
+     "label": "同「専門学科・定時制課程」併合科",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_04"
+    },
+    {
+     "label": "東京都教育庁「都立高校入学者選抜応募状況（学力検査入学願書受付）」2月9日",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021015"
+    },
+    {
+     "label": "都立八丈高校「令和8年度入学者選抜 推薦に基づく選抜の不実施について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/news/2025/10/newsentry_184.html"
+    },
+    {
+     "label": "都立八丈高校「全日制課程 第一学年生徒の募集人員等について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8%E3%80%80HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%B9%B4%E5%8B%9F%E9%9B%86%E4%BA%BA%E5%93%A1.pdf"
+    },
+    {
+     "label": "東京都教育庁「令和7年度最終応募状況」普通科",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/07_02-1-1"
+    },
+    {
+     "label": "東京都教育委員会「令和7年度東京都立高等学校入学者選抜実施要綱・同細目」普通科",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/10_56"
+    },
+    {
+     "label": "同「専門教育を主とする学科・併合科」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/12_56"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "c948bf",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c948bf.jpg?v=24b011",
+    "og": "/img/kiji/c948bf-og.jpg?v=24b011",
+    "s": "/img/kiji/c948bf-s.jpg?v=24b011",
+    "m": "/img/kiji/c948bf-m.jpg?v=24b011",
+    "caption": "東京都立八丈高等学校の校舎",
+    "credit": "",
+    "file": "own/hachijo-koko-4.jpg"
+   }
+  },
+  {
+   "headline": "台風で延期の5歳児健診、きょう",
+   "body": [
+    "八丈町は14日、昨年10月の台風22号、23号の影響で延期していた5歳児健診を保健福祉センターで行う。昨年10月25日の予定からちょうど16週間遅れた。対象の子どもは当初と変わらず、2020年4月2日から21年4月1日までに生まれた幼児だ。",
+    "午前と午後に分けて実施する。受付時刻は一律ではなく、町が各家庭に送った通知で確認する。今回の対象には、これから5歳の誕生日を迎える子も含まれる。",
+    "こども家庭庁によると、多くの自治体では3歳児健診を過ぎると小学校に入る前の就学時健診まで、発達を総合的にみる健診の機会がない。国は23年度補正予算で、市町村が5歳児健診を実施する際の費用を助成する事業を設けた。",
+    "身長や体重だけでなく、言葉や体の動き、人との関わり方などの発達を確かめ、子育ての相談も受ける。支援が必要な場合には、就学までの期間を使って療育などにつなぐのが狙いだ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年2月号21ページ「健康診査・相談会など」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=21"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2025年10月号16ページ「健康診査」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf#page=16"
+    },
+    {
+     "label": "こども家庭庁「5歳児健康診査マニュアルについて」2024年3月29日",
+     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d0eb1a48-cf1d-4f57-ac60-e55f28a5ab22/0ea767f6/20251028_policies_boshihoken_nyuyojikenshin_16.pdf"
+    },
+    {
+     "label": "こども家庭審議会成育医療等分科会「乳幼児健診について」2024年11月20日",
+     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0238af12-b583-4c09-9a67-0f2f7cb19c1c/d4613b70/20250415_councils_shingikai_seiiku_iryou_0238af12_16.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "b7b268",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/b7b268.jpg?v=d1547c",
+    "og": "/img/kiji/b7b268-og.jpg?v=d1547c",
+    "s": "/img/kiji/b7b268-s.jpg?v=d1547c",
+    "m": "/img/kiji/b7b268-m.jpg?v=d1547c",
+    "caption": "八丈町保健福祉センター",
+    "credit": "",
+    "file": "own/hoken-fukushi-1.jpg"
+   }
+  },
+  {
+   "headline": "声楽ConAnima、今夜最後の公演",
+   "body": [
+    "小児科医の呼びかけで始まり、八丈島で歌い続けてきた声楽アンサンブル「ConAnima」が14日夜、都立八丈高校の視聴覚ホールで最後のコンサートを開く。10周年を記念する舞台に、これまで歌ってきた曲を中心に、日本とドイツの作品など計20曲を選んだ。",
+    "グループは小児科医の藤井さんが仲間を募って発足し、今年で11年を迎えたという。島内の演奏会や音楽祭で歌声を披露してきた。",
+    "昨年2月に町多目的ホール「おじゃれ」で企画したのは、島外で活動する音鼓会との合同公演だった。斉藤和義さんの「歩いて帰ろう」と、歌劇「セビリアの理髪師」の一曲が同じプログラムに並んだ。",
+    "今回は「心をこめて」と題し、歌泡沫（うたかた）をゲストに迎える。武満徹作曲の「島へ」、木下牧子作曲の「おんがく」、髙田三郎の混声合唱組曲「水のいのち」のほか、ブラームスやメンデルスゾーンの作品を予定する。「水のいのち」は原田敬大さんが指揮する。",
+    "開演は午後7時、入場無料。主催者の案内と観光協会の紹介ページでは開場時刻が異なるため、来場前に確認したい。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光協会掲載「ConAnima10周年コンサート」出演団体の案内",
+     "url": "https://www.hachijo.gr.jp/blogs/conanima_concert_2026/"
+    },
+    {
+     "label": "声楽アンサンブルConAnima「10周年Finalコンサート～心をこめて～」チラシ",
+     "url": "https://www.hachijo.gr.jp/39rhf0e/wp-content/uploads/2026/02/fe7ea20a264c28b57aa4dd9a15511859.png"
+    },
+    {
+     "label": "八丈島観光協会「ConAnima×音鼓会 コラボコンサート」2025年2月",
+     "url": "https://www.hachijo.gr.jp/blogs/conanima_concert_2025/"
+    }
+   ],
+   "figure": null,
+   "label": "文化",
+   "audience": "両方",
+   "id": "9f9357",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9f9357.jpg?v=c040ac",
+    "og": "/img/kiji/9f9357-og.jpg?v=c040ac",
+    "s": "/img/kiji/9f9357-s.jpg?v=c040ac",
+    "m": "/img/kiji/9f9357-m.jpg?v=c040ac",
+    "caption": "東京都立八丈高等学校の校名板",
+    "credit": "",
+    "file": "own/hachijo-koko-3.jpg"
+   }
+  },
+  {
+   "headline": "八重根港・藍ヶ江、車規制解除",
+   "body": [
+    "東京都は13日、波が高く危険なため八重根港と中之郷の藍ヶ江漁港で実施していた車両の通行止めを解除したと発表した。",
+    "都は波浪警報が出ていた8日午前、両港が車両通行止めになっていることを公表した。歩行者についても港に近づくと危険だとして、立ち入りを禁じた。この時点では解除の見通しを示していなかった。",
+    "島の西側には、八重根の名を冠した二つの港がある。規制の対象として都が挙げた八重根港は、東側の神湊港を補う港で、大型定期船が接岸できる岸壁を備える。",
+    "八重根港は、地元の漁船が利用する八重根漁港とは別の港だ。両者は隣接するが、船の乗り場も異なる。"
+   ],
+   "sources": [
+    {
+     "label": "東京都 島しょ「八重根港及び中之郷（藍ヶ江）漁港通行止め解除」",
+     "url": "https://x.com/ogasawarashicho/status/2022193900841025949"
+    },
+    {
+     "label": "東京都 島しょ「八重根港及び中之郷（藍ヶ江）漁港通行止め」",
+     "url": "https://x.com/ogasawarashicho/status/2020298658063769860"
+    },
+    {
+     "label": "八丈マリンサービス「八重根漁港より条件付き就航」",
+     "url": "https://x.com/hachijomarine/status/2020996615474143657"
+    },
+    {
+     "label": "東京都八丈支庁港湾課「八重根港」",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/kakuka_top/d-top/d-yaene"
+    },
+    {
+     "label": "同「八重根漁港」",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/09hatijou/kakuka_top/d-top/d-yaenekou"
+    },
+    {
+     "label": "伊豆諸島開発「八重根漁港での発券場所変更のお知らせ」乗り場案内",
+     "url": "https://izu-syotou.jp/images/notice/yaene0304.pdf#page=1"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Yaene_Port,_Hachijo_Island_01.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "600549",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/600549.jpg?v=338b3f",
+    "og": "/img/kiji/600549-og.jpg?v=338b3f",
+    "s": "/img/kiji/600549-s.jpg?v=338b3f",
+    "m": "/img/kiji/600549-m.jpg?v=338b3f",
+    "caption": "八重根港(八丈町)",
+    "credit": "",
+    "file": "commons/Yaene_Port__Hachijo_Island_01.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-02-14",
+   "end": null,
+   "text": "声楽アンサンブルConAnima10周年 Finaiコンサート～心を込めて～",
+   "url": "https://www.hachijo.gr.jp/blogs/conanima_concert_2026/"
+  }
+ ],
+ "column": null,
+ "kyoku": null,
+ "ichimen_week": [
+  {
+   "date": "2026-02-13",
+   "url": "/2026/02/13/5b77bc/",
+   "headlines": [
+    "フリージアまつり、3月20日開幕へ"
+   ]
+  },
+  {
+   "date": "2026-02-12",
+   "url": "/2026/02/12/b8aadb/",
+   "headlines": [
+    "八高の移動教室、強風で船に変更"
+   ]
+  },
+  {
+   "date": "2026-02-11",
+   "url": "/2026/02/11/48c479/",
+   "headlines": [
+    "火災で町立小中学校の給食中止"
+   ]
+  },
+  {
+   "date": "2026-02-10",
+   "url": "/2026/02/10/25bfe9/",
+   "headlines": [
+    "町の比例、自民38％、中道24.9％"
+   ]
+  },
+  {
+   "date": "2026-02-09",
+   "url": "/2026/02/09/02eaae/",
+   "headlines": [
+    "東京3区で石原氏当選、町でも首位"
+   ]
+  },
+  {
+   "date": "2026-02-08",
+   "url": "/2026/02/08/accdb7/",
+   "headlines": [
+    "衆院選、町の投票は午後6時まで"
+   ]
+  },
+  {
+   "date": "2026-02-07",
+   "url": "/2026/02/07/bcc2bc/",
+   "headlines": [
+    "長田商店、123日ぶり試験製造"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-02-01",
+  "people": 6639,
+  "people_diff": -13,
+  "households": 4063,
+  "households_diff": 1,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf",
+  "ido": {
+   "in": 16,
+   "birth": 1,
+   "out": 23,
+   "death": 7
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年2月14日(日)",
+   "pic": "",
+   "hi": "16",
+   "lo": "7",
+   "rn": "雨 0.9mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年2月14日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><g stroke=\"#f08c00\" stroke-width=\"3.2\" stroke-linecap=\"round\"><path d=\"M24 3v6M24 39v6M3 24h6M39 24h6M9.2 9.2l4.2 4.2M34.6 34.6l4.2 4.2M9.2 38.8l4.2-4.2M34.6 13.4l4.2-4.2\"/></g><circle cx=\"24\" cy=\"24\" r=\"10\" fill=\"#f7a21b\"/></svg></span>",
+   "hi": "16",
+   "lo": "6",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=2"
+ },
+ "chrome": "87bd7d89c949"
+}

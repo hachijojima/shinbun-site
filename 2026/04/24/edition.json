@@ -1,0 +1,342 @@
+{
+ "date": "2026-04-24",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:39:56+09:00",
+ "prev": "/2026/04/23/",
+ "next": "/2026/04/25/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-04-24T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "雨",
+    "main": "雨",
+    "hachijo": "雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 16,
+    "max": 21
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "5:01",
+  "sunset": "18:17",
+  "moon": 6.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "0:12",
+     94
+    ],
+    [
+     "8:01",
+     97
+    ]
+   ],
+   "low": [
+    [
+     "3:29",
+     91
+    ],
+    [
+     "16:49",
+     25
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "登龍道路、198日ぶり通行再開",
+   "body": [
+    "三根と末吉を結ぶ都道の登龍道路は24日10時、通行止めが解除された。昨年10月8日に台風22号の接近に備えて閉鎖して以来、198日ぶりの再開となる。八丈町が24日10時5分の防災行政無線で知らせた。",
+    "登龍道路では台風により倒木や斜面崩壊が相次いだ。島を一周する都道が途切れたため、三根と末吉の間を車で移動する際は大賀郷、坂上地区を経由していた。",
+    "通行止めの解除後も車線を規制している箇所が残る。町は注意して通るよう呼びかけている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町 防災八丈 2026年4月24日10時05分",
+     "url": "https://x.com/HachijoTown/status/2047481901217366034"
+    },
+    {
+     "label": "八丈町防災行政無線・交通記録",
+     "url": "https://shinbun.hachijojima.jp/life/town-broadcast/kind/transport/"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "ad9409",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ad9409.jpg?v=aefbb7",
+    "og": "/img/kiji/ad9409-og.jpg?v=aefbb7",
+    "s": "/img/kiji/ad9409-s.jpg?v=aefbb7",
+    "m": "/img/kiji/ad9409-m.jpg?v=aefbb7",
+    "caption": "曲がりくねった八丈島の登龍道路",
+    "credit": "",
+    "file": "ac/24644167.jpg"
+   }
+  },
+  {
+   "headline": "温泉3施設、25日から連休中は無休",
+   "body": [
+    "八丈町の温泉3施設は25日から5月6日まで、大型連休に合わせて定休日を設けずに営業する予定だ。町が広報4月号の休業日カレンダーで案内した。",
+    "対象は樫立のふれあいの湯、中之郷のやすらぎの湯、末吉のみはらしの湯。通常の定休日は順に月曜、木曜、火曜だが、期間中は営業する。洞輪沢温泉は今回の連続営業の対象として挙げられていない。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=32"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "0f4f04",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0f4f04.jpg?v=71810b",
+    "og": "/img/kiji/0f4f04-og.jpg?v=71810b",
+    "s": "/img/kiji/0f4f04-s.jpg?v=71810b",
+    "m": "/img/kiji/0f4f04-m.jpg?v=71810b",
+    "caption": "中之郷温泉 やすらぎの湯",
+    "credit": "",
+    "file": "own/yasuragi-no-yu-4.jpg"
+   }
+  },
+  {
+   "headline": "連休前、サザエなどの採捕禁止に注意",
+   "body": [
+    "東京都八丈支庁は4月1日付で、八丈島と八丈小島周辺の海での遊漁ルールをまとめた資料を公表した。海水浴や釣りの客が増える大型連休を前に、漁業権による制限や採捕方法を確認しておきたい。",
+    "遊漁者はサザエ、トコブシ、アワビ、ウニ、イセエビなどを採ってはならない。海藻類のイワノリやテングサなども対象となる。魚種によっては採捕できる大きさや時期の制限があり、アカハタとカサゴは原則として生き餌による釣りが認められていない（甲虫類は除く）。",
+    "クロマグロの遊漁には別途、全国の採捕規制が設けられている。支庁は釣り人に救命胴衣の着用や釣り糸、針などのごみの持ち帰りも求めている。"
+   ],
+   "sources": [
+    {
+     "label": "東京都八丈支庁「八丈島周辺海域における遊漁ルール」令和8年4月1日",
+     "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/b-hachiyuugyo20260401#page=1"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "221243",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/221243.jpg?v=c9e2cc",
+    "og": "/img/kiji/221243-og.jpg?v=c9e2cc",
+    "s": "/img/kiji/221243-s.jpg?v=c9e2cc",
+    "m": "/img/kiji/221243-m.jpg?v=c9e2cc",
+    "caption": "東京都八丈支庁",
+    "credit": "",
+    "file": "own/shicho-2.jpg"
+   }
+  },
+  {
+   "headline": "八高1年、24日から宿泊防災訓練",
+   "body": [
+    "都立八丈高校の全日制は24日午後から、1年生を対象に宿泊防災訓練を行う予定だ。25日には2・3年生の校外学習も計画している。同校が17日付のお知らせで日程を示した。",
+    "雨天時も別の計画で実施するとしている。25日の活動に伴い、28日は振替休業日となる。27日はオンライン学習日、5月1日は開校記念日。5月6日は通常どおり6時間の授業を予定する。"
+   ],
+   "sources": [
+    {
+     "label": "都立八丈高校「宿泊防災訓練・校外学習実施に伴う授業日の変更について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/news/2026/04/newsentry_194.html"
+    },
+    {
+     "label": "同通知PDF",
+     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8GW%E5%89%8D%E5%BE%8C%E3%81%AE%E6%99%82%E7%A8%8B%EF%BC%88%E6%A0%A1%E5%A4%96%E5%AD%A6%E7%BF%92%EF%BC%89_3.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "fcb731",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/fcb731.jpg?v=c040ac",
+    "og": "/img/kiji/fcb731-og.jpg?v=c040ac",
+    "s": "/img/kiji/fcb731-s.jpg?v=c040ac",
+    "m": "/img/kiji/fcb731-m.jpg?v=c040ac",
+    "caption": "東京都立八丈高等学校",
+    "credit": "",
+    "file": "own/hachijo-koko-3.jpg"
+   }
+  },
+  {
+   "headline": "島外での小児定期接種、費用扶助を継続",
+   "body": [
+    "八丈町は、里帰り出産や長期入院などで島外に滞在し、島内で子どもの定期予防接種を受けることが難しい家庭に、接種費用を扶助する制度を今年度も設けている。旅行やレジャーでの滞在は対象外だ。",
+    "希望者は接種前に町福祉健康課保健係へ連絡し、接種する医療機関と依頼書の送付先を確認して申請する。町からの依頼書の作成には約1週間かかるため、早めに手続きする必要がある。",
+    "接種後は領収書などと母子健康手帳、振込先が分かるもの、印鑑を用意して支給を申請する。扶助額には上限があり、接種日から1年間は請求できる。接種と申請が異なる年度の場合は申請年度の上限が適用される。問い合わせは同係（04996-2-5570）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=11"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "0a50da",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0a50da.jpg?v=d1547c",
+    "og": "/img/kiji/0a50da-og.jpg?v=d1547c",
+    "s": "/img/kiji/0a50da-s.jpg?v=d1547c",
+    "m": "/img/kiji/0a50da-m.jpg?v=d1547c",
+    "caption": "八丈町保健福祉センター",
+    "credit": "",
+    "file": "own/hoken-fukushi-1.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-04-25",
+   "end": null,
+   "text": "末吉「しただみ文庫」のお話会の日程が変更になった",
+   "url": "https://x.com/253nico8jo/status/2043890567093071889"
+  },
+  {
+   "date": "2026-04-25",
+   "end": null,
+   "text": "4月の八丈学講座「鳥の声を聞いてみよう！」を開催予定",
+   "url": "https://x.com/8jo_vc/status/2044587849471906159"
+  },
+  {
+   "date": "2026-04-28",
+   "end": "2026-08-31",
+   "text": "八丈島歴史民俗資料館が令和8年度企画展示「八丈島の歳時記-春夏編-」を開催",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-260428/"
+  },
+  {
+   "date": "2026-04-29",
+   "end": null,
+   "text": "八丈富士ハイキングの開催案内",
+   "url": "https://x.com/8jo_vc/status/2044654887653556333"
+  },
+  {
+   "date": "2026-04-30",
+   "end": null,
+   "text": "雑貨屋ラミ＆うみがめ屋の体験教室の予約状況",
+   "url": "https://x.com/rami8jo/status/2049698677837746238"
+  },
+  {
+   "date": "2026-05-01",
+   "end": null,
+   "text": "第70代ミス八丈島の再募集を公式アカウントが案内",
+   "url": "https://x.com/hachijomachi/status/2050168354145698254"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "black midi",
+  "title": "bmbmbm (Dos Monos Remix)",
+  "text": "原曲のいびつな反復を、Dos Monosが日本語のラップでさらに乱していく。black midiの「bmbmbm」を元にしたこのリミックスは、別のジャンルへ整然と移植する仕事ではない。声が飛び込むたびに拍の置き場が変わり、聞き慣れたはずのフレーズまで不穏になる。遠くのバンドとの距離を縮めるより、互いの奇妙さを遠慮なく増幅する共作です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/57/48/44/5748446e-c173-ce75-9cc0-cec31b24d48d/191402012255.png/300x300bb.jpg",
+   "album": "bmbmbm (Dos Monos Remix) - Single",
+   "url": "https://music.apple.com/jp/album/bmbmbm-dos-monos-remix/1492148378?i=1492148385&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-04-23",
+   "url": "/2026/04/23/77899c/",
+   "headlines": [
+    "三原中、長崎で異文化に触れる"
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "url": "/2026/04/22/8e0db4/",
+   "headlines": [
+    "日テレ、台風後の八丈観光を放送"
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "url": "/2026/04/21/22492f/",
+   "headlines": [
+    "2月の観光客4474人、台風後初の前年超え"
+   ]
+  },
+  {
+   "date": "2026-04-20",
+   "url": "/2026/04/20/f5857c/",
+   "headlines": [
+    "橘丸3日ぶり入港、物流の回復へ"
+   ]
+  },
+  {
+   "date": "2026-04-19",
+   "url": "/2026/04/19/47c633/",
+   "headlines": [
+    "定期船2日連続欠航、牛乳など品薄"
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "url": "/2026/04/18/a2b821/",
+   "headlines": [
+    "船の島民割引、7月から35％に"
+   ]
+  },
+  {
+   "date": "2026-04-17",
+   "url": "/2026/04/17/3c59b1/",
+   "headlines": [
+    "定期船欠航、スーパーのチラシ休止"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-04-01",
+  "people": 6457,
+  "people_diff": -165,
+  "households": 3990,
+  "households_diff": -68,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf",
+  "ido": {
+   "in": 55,
+   "birth": 0,
+   "out": 210,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年4月24日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "18",
+   "lo": "13",
+   "rn": "雨 16.2mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年4月24日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "21",
+   "lo": "16",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
+ },
+ "chrome": "87bd7d89c949"
+}

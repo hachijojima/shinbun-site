@@ -1,0 +1,405 @@
+{
+ "date": "2026-04-21",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:39:54+09:00",
+ "prev": "/2026/04/20/",
+ "next": "/2026/04/22/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-04-21T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり 時々 雨",
+    "main": "くもり 時々 雨",
+    "hachijo": "くもり 時々 雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 15,
+    "max": 23
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "5:05",
+  "sunset": "18:14",
+  "moon": 3.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "6:21",
+     123
+    ],
+    [
+     "21:01",
+     105
+    ]
+   ],
+   "low": [
+    [
+     "0:54",
+     72
+    ],
+    [
+     "13:37",
+     -11
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "2月の観光客4474人、台風後初の前年超え",
+   "body": [
+    "八丈島を2月に訪れた観光客は町の推計で4474人となり、前年同月を3.1％上回った。町の広報4月号によると、昨年10月の台風以降で前年同月を超えたのは初めてだ。",
+    "10月は1698人で前年同月比74.8％減、11月は2501人で63.6％減だった。12月は17.7％減、1月は9.9％減まで縮小した。2月の来島者全体は8276人。そのうち空路は7011人、海路は1265人だった。",
+    "来島者数には住民の往来なども含まれるため、観光客推計とは異なる。3月から始まった都の旅行割引が観光に与えた効果は、今回の2月分の統計にはまだ反映されていない。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
+    },
+    {
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "22492f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/22492f.jpg?v=629985",
+    "og": "/img/kiji/22492f-og.jpg?v=629985",
+    "s": "/img/kiji/22492f-s.jpg?v=629985",
+    "m": "/img/kiji/22492f-m.jpg?v=629985",
+    "caption": "八丈島空港(資料写真)。制限区域側から撮影",
+    "credit": "",
+    "file": "commons/Hachijojima_airport2.jpg"
+   }
+  },
+  {
+   "headline": "水道本復旧、設計費2億4000万円",
+   "body": [
+    "台風で被災した水道施設を本格的に復旧するため、八丈町は今年度の設計費に2億4000万円を計上した。広報4月号に掲載した町長の施政方針で示した。",
+    "昨年10月の台風では、水源と浄水場を結ぶ導水管などが各地で被害を受けた。応急復旧と仮設の設備による給水を続けながら、町は国や都と連携して本復旧の準備を進める。",
+    "今回計上されたのは本復旧工事に向けた設計費で、すべての工事費を示したものではない。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "0fcb40",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0fcb40.jpg?v=948365",
+    "og": "/img/kiji/0fcb40-og.jpg?v=948365",
+    "s": "/img/kiji/0fcb40-s.jpg?v=948365",
+    "m": "/img/kiji/0fcb40-m.jpg?v=948365",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-6.jpg"
+   }
+  },
+  {
+   "headline": "富士中3年生、修学旅行へ出発",
+   "body": [
+    "八丈町立富士中学校の3年生が19日、修学旅行に出発した。同校が19日朝、天候に恵まれて予定どおり島を出られたと発信した。初日は横浜方面で活動する日程だった。",
+    "島では17、18日と定期船が欠航するなど、台風4号による海の荒れが続いていた。富士中は昨秋の台風で体育館が被災し、他校施設を借りながら新学年を迎えている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町立富士中学校「（３年）修学旅行出発」",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/nba9fb5300d2f"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年3月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
+    },
+    {
+     "label": "八丈町立富士中学校 学校だより3月号",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/n98cfc4a711a3"
+    },
+    {
+     "label": "八丈町立富士中学校 学校だより2月号",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/n502659630a5c"
+    },
+    {
+     "label": "八丈町立富士中学校 学校だより1月号",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/n4e8a6b2268dd"
+    },
+    {
+     "label": "八丈町立富士中学校 学校だより12月号",
+     "url": "https://fuji-jhs.8jo.ed.jp/n/n44c7a99e5bf9"
+    },
+    {
+     "label": "八丈町立三原中学校 三原中だより第11号",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/n66d09f064615"
+    },
+    {
+     "label": "都立八丈高校 X",
+     "url": "https://x.com/tokyo8jouhs/status/2040953469058871315"
+    },
+    {
+     "label": "都立八丈高校定時制 ニュース「始業式」",
+     "url": "https://www.metro.ed.jp/hachijo-he/news/2026/04/newsentry_126.html"
+    },
+    {
+     "label": "八丈島観光協会 X投稿",
+     "url": "https://x.com/go_hachijo_jp/status/2045277593403040031"
+    },
+    {
+     "label": "伊豆諸島開発 X投稿",
+     "url": "https://x.com/izu_shibaura/status/2045243458135482862"
+    },
+    {
+     "label": "海風おねえさん(スーパーあさぬま) X投稿",
+     "url": "https://x.com/umikaze8jo/status/2045287436402799023"
+    },
+    {
+     "label": "つぐ爺 X投稿",
+     "url": "https://x.com/tsuguye/status/2045266906303881635"
+    },
+    {
+     "label": "島人1級自動車整備士 X投稿",
+     "url": "https://x.com/shimazin1105/status/2045284283624087854"
+    },
+    {
+     "label": "肉と惣菜のNorthsea X投稿",
+     "url": "https://x.com/northsea598031/status/2044956759245344782"
+    },
+    {
+     "label": "Hair Salon saiの斉田 X投稿",
+     "url": "https://x.com/mainitimisosiru/status/2044936444540797321"
+    },
+    {
+     "label": "ウェザーニュース X投稿",
+     "url": "https://x.com/wni_jp/status/2045398835497984422"
+    },
+    {
+     "label": "tenki.jp(日本気象協会) X投稿",
+     "url": "https://x.com/tenkijp/status/2045359030215102753"
+    },
+    {
+     "label": "東海汽船「島しょ在住者割引 割引率改定について(2026.7.1~)」",
+     "url": "https://www.tokaikisen.co.jp/news/769035/"
+    },
+    {
+     "label": "東海汽船「旅客運賃及び貨物運賃の改定について」",
+     "url": "https://www.tokaikisen.co.jp/news/522262/"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "1dc936",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1dc936.jpg?v=288866",
+    "og": "/img/kiji/1dc936-og.jpg?v=288866",
+    "s": "/img/kiji/1dc936-s.jpg?v=288866",
+    "m": "/img/kiji/1dc936-m.jpg?v=288866",
+    "caption": "八丈町立富士中学校",
+    "credit": "",
+    "file": "own/fuji-chu-1.jpg"
+   }
+  },
+  {
+   "headline": "後期高齢者医療、子育て支援金分を新設",
+   "body": [
+    "2026年度の後期高齢者医療保険料には、新たに子ども・子育て支援金の負担分が加わる。八丈町が広報4月号で今年度の保険料の内訳を知らせた。",
+    "医療分の均等割額は年5万3300円、支援金分は1300円で、合わせて5万4600円。これに所得に応じた負担分が加わる。所得割率は医療分9.88％、支援金分0.26％。合計の年間上限は87万1000円となる。",
+    "所得の低い世帯には均等割などの軽減制度があり、所得申告が必要な場合もある。問い合わせは町住民課医療年金係（04996-2-1123）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=22"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "d6d19a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d6d19a.jpg?v=4b017d",
+    "og": "/img/kiji/d6d19a-og.jpg?v=4b017d",
+    "s": "/img/kiji/d6d19a-s.jpg?v=4b017d",
+    "m": "/img/kiji/d6d19a-m.jpg?v=4b017d",
+    "caption": "八丈町役場の中",
+    "credit": "",
+    "file": "own/yakuba-naka-1.jpg"
+   }
+  },
+  {
+   "headline": "樫立、防災無線が聞きづらいと要望",
+   "body": [
+    "昨秋の台風後、防災行政無線の屋外スピーカーと自宅の受信機の音が重なって聞き取りづらいとの要望が樫立自治会から出された。2月11日の対話集会での町の回答が、広報4月号に掲載された。",
+    "町によると、災害後は緊急情報を伝えるため屋外スピーカーの音量を昨年12月末まで引き上げていた。音量は元に戻したという。放送が途切れる原因については、回答時点で特定できていなかった。2月24～27日に総務省関東総合通信局が電波測定を行う予定としていた。",
+    "町は読み上げ方にも注意を払うとした。災害時に受け手が情報を正しく聞き取れるかどうかは、復旧後の防災体制の課題の一つだ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=18"
+    },
+    {
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "77f253",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/77f253.jpg?v=17df34",
+    "og": "/img/kiji/77f253-og.jpg?v=17df34",
+    "s": "/img/kiji/77f253-s.jpg?v=17df34",
+    "m": "/img/kiji/77f253-m.jpg?v=17df34",
+    "caption": "防災行政無線の屋外スピーカー",
+    "credit": "",
+    "file": "commons/bousai-musen-1.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-04-25",
+   "end": null,
+   "text": "末吉「しただみ文庫」のお話会の日程が変更になった",
+   "url": "https://x.com/253nico8jo/status/2043890567093071889"
+  },
+  {
+   "date": "2026-04-25",
+   "end": null,
+   "text": "4月の八丈学講座「鳥の声を聞いてみよう！」を開催予定",
+   "url": "https://x.com/8jo_vc/status/2044587849471906159"
+  },
+  {
+   "date": "2026-04-28",
+   "end": "2026-08-31",
+   "text": "八丈島歴史民俗資料館が令和8年度企画展示「八丈島の歳時記-春夏編-」を開催",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-260428/"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "吉田拓郎",
+  "title": "人生を語らず",
+  "text": "題名だけを見れば、人生を説明することへの拒否にも思えます。しかし歌が始まると、人が簡単には話しきれない年月の重さが次々と現れる。拓郎の声は滑らかにまとめるより、言葉を前へ投げる。語りたくないときほど、言葉は強くなることがある。反抗の歌でありながら、自分にも問いを向けるところがいい。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/5e/bf/9b/5ebf9b27-79a6-06ed-3924-2cf5a5356daf/FLCF-3702.jpg/300x300bb.jpg",
+   "album": "みんな大好き",
+   "url": "https://music.apple.com/jp/album/%E4%BA%BA%E7%94%9F%E3%82%92%E8%AA%9E%E3%82%89%E3%81%9A/815540992?i=815541018&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-04-20",
+   "url": "/2026/04/20/f5857c/",
+   "headlines": [
+    "橘丸3日ぶり入港、物流の回復へ"
+   ]
+  },
+  {
+   "date": "2026-04-19",
+   "url": "/2026/04/19/47c633/",
+   "headlines": [
+    "定期船2日連続欠航、牛乳など品薄"
+   ]
+  },
+  {
+   "date": "2026-04-18",
+   "url": "/2026/04/18/a2b821/",
+   "headlines": [
+    "船の島民割引、7月から35％に"
+   ]
+  },
+  {
+   "date": "2026-04-17",
+   "url": "/2026/04/17/3c59b1/",
+   "headlines": [
+    "定期船欠航、スーパーのチラシ休止"
+   ]
+  },
+  {
+   "date": "2026-04-16",
+   "url": "/2026/04/16/100174/",
+   "headlines": [
+    "橘丸は条件付き、南の海上に台風4号"
+   ]
+  },
+  {
+   "date": "2026-04-15",
+   "url": "/2026/04/15/f00207/",
+   "headlines": [
+    "にっぽん丸、八重根に最後の寄港"
+   ]
+  },
+  {
+   "date": "2026-04-14",
+   "url": "/2026/04/14/1b5095/",
+   "headlines": [
+    "にっぽん丸送別式、きょう8時10分"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-04-01",
+  "people": 6457,
+  "people_diff": -165,
+  "households": 3990,
+  "households_diff": -68,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf",
+  "ido": {
+   "in": 55,
+   "birth": 0,
+   "out": 210,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年4月21日(水)",
+   "pic": "",
+   "hi": "19",
+   "lo": "10",
+   "rn": "雨 0.3mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年4月21日(火)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "23",
+   "lo": "15",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
+ },
+ "chrome": "87bd7d89c949"
+}

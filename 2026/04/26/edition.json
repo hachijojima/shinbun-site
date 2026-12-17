@@ -1,0 +1,358 @@
+{
+ "date": "2026-04-26",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:40:00+09:00",
+ "prev": "/2026/04/25/",
+ "next": "/2026/04/27/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-04-26T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり 時々 雨",
+    "main": "くもり 時々 雨",
+    "hachijo": "くもり 時々 雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 15,
+    "max": 20
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "4:59",
+  "sunset": "18:18",
+  "moon": 8.9,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "2:18",
+     100
+    ],
+    [
+     "13:17",
+     86
+    ]
+   ],
+   "low": [
+    [
+     "8:30",
+     68
+    ],
+    [
+     "19:41",
+     38
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "定期船、3日ぶりに八重根へ入港",
+   "body": [
+    "東京からの定期船は26日朝、八重根港に入港した。24、25日の2日間、東京からの船が島に着かず、26日は3日ぶりの入港となった。八丈島観光協会が同日朝の運航情報で知らせた。",
+    "大型連休の前半にかけ、旅行者だけでなく食料品などを運ぶ航路でもある定期船の運航が重要になる。海の状態によって発着港が変更されるため、東京へ向かう人は当日の出港案内を確認する必要がある。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島観光協会 4月26日運航状況",
+     "url": "https://x.com/Go_Hachijo_JP/status/2048179891812925557"
+    },
+    {
+     "label": "同4月25日運航状況",
+     "url": "https://x.com/Go_Hachijo_JP/status/2047813910674452817"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "c5e884",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c5e884.jpg?v=4216dc",
+    "og": "/img/kiji/c5e884-og.jpg?v=4216dc",
+    "s": "/img/kiji/c5e884-s.jpg?v=4216dc",
+    "m": "/img/kiji/c5e884-m.jpg?v=4216dc",
+    "caption": "【資料写真】八重根港の岸壁に着いた東海汽船の橘丸と八丈富士(今回入港した船とは限らない)",
+    "credit": "",
+    "file": "ac/34194383.jpg"
+   }
+  },
+  {
+   "headline": "町営バス優待、65～69歳にも",
+   "body": [
+    "八丈町は島内に住む65～69歳の人向けに、町営バスで利用できる老人優待乗車券を発行している。対象者のうち65歳になる人は誕生月の初日から申し込める。1日生まれの場合は前月初日から受け付ける。",
+    "広報4月号の案内では利用期間は9月30日まで。費用、必要書類は都のシルバーパスと同様としており、所得条件などに応じて確認が必要だ。",
+    "町の乗車券が利用できるのは町内の路線バス。都内の地下鉄などにも乗れる70歳以上のシルバーパスとは異なる。申し込みは福祉健康課高齢福祉係（04996-2-5570）または各出張所。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=16"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Bus_in_Hachijo_Airport.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "7b4987",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7b4987.jpg?v=1f08eb",
+    "og": "/img/kiji/7b4987-og.jpg?v=1f08eb",
+    "s": "/img/kiji/7b4987-s.jpg?v=1f08eb",
+    "m": "/img/kiji/7b4987-m.jpg?v=1f08eb",
+    "caption": "八丈島空港前を走る八丈町営バス",
+    "credit": "",
+    "file": "commons/Hachijo_Town_Bus_in_Hachijo_Airport.jpg"
+   }
+  },
+  {
+   "headline": "八丈病院、助産師や看護師を募集",
+   "body": [
+    "町立八丈病院は、助産師1人、診療放射線技師1人、看護師若干名を正職員として募集している。広報4月号によると採用時期は随時で、会計年度任用職員として調理員と看護助手も募集対象となっている。",
+    "正職員は職種に応じた資格などが必要。提出先は町総務課庶務係で、選考方法や書類は町の職員募集案内で確認できる。問い合わせは04996-2-1121。",
+    "町は今年度の施政方針でも、医療人材の確保と災害時の医療体制の強化を掲げている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "a202d2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a202d2.jpg?v=6aa5a7",
+    "og": "/img/kiji/a202d2-og.jpg?v=6aa5a7",
+    "s": "/img/kiji/a202d2-s.jpg?v=6aa5a7",
+    "m": "/img/kiji/a202d2-m.jpg?v=6aa5a7",
+    "caption": "町立八丈病院の庁舎",
+    "credit": "",
+    "file": "own/byoin-2.jpg"
+   }
+  },
+  {
+   "headline": "26日夜の八丈航路、さるびあ丸を配船予定",
+   "body": [
+    "東海汽船が1月に公表した客船配船予定表によると、26日夜に東京を出る八丈島航路には、通常の橘丸ではなく「さるびあ丸」が入る予定だ。27日朝の八丈島発の便も同船を予定している。",
+    "配船表では26日朝の八丈島発までは橘丸で、27日夜の竹芝発から再び橘丸となる。船の整備や海上の状況などで変更する場合があるとしており、実際の運航は直前の案内で確かめる必要がある。"
+   ],
+   "sources": [
+    {
+     "label": "東海汽船「客船配船予定表 2026年3～4月」",
+     "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/01/202501-202606.pdf#page=2"
+    },
+    {
+     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "url": "https://commons.wikimedia.org/wiki/File:Salviamaru_at_Takeshiba_Pier.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "0707d8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0707d8.jpg?v=8c5016",
+    "og": "/img/kiji/0707d8-og.jpg?v=8c5016",
+    "s": "/img/kiji/0707d8-s.jpg?v=8c5016",
+    "m": "/img/kiji/0707d8-m.jpg?v=8c5016",
+    "caption": "【資料写真】竹芝桟橋に停泊するさるびあ丸(今回の運航のものとは限らない)",
+    "credit": "",
+    "file": "commons/Salviamaru_at_Takeshiba_Pier.jpg"
+   }
+  },
+  {
+   "headline": "体験型観光の充実に650万円",
+   "body": [
+    "八丈町は2026年度、島の体験型観光を充実させる事業に650万円を計上した。観光客が宿泊や食事に加えて、島内の体験にもお金を使う機会を増やす考えだ。",
+    "町長の施政方針では、東京都と連携した旅行クーポン事業による誘客のほか、被災した観光施設の整備、公式観光アプリやSNSによる情報発信にも取り組むとしている。",
+    "昨年10月の台風後、旅行者が大きく減ったことを受け、観光需要の回復と島内の消費の拡大を目指す。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "d73f20",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d73f20.jpg?v=0a7d4e",
+    "og": "/img/kiji/d73f20-og.jpg?v=0a7d4e",
+    "s": "/img/kiji/d73f20-s.jpg?v=0a7d4e",
+    "m": "/img/kiji/d73f20-m.jpg?v=0a7d4e",
+    "caption": "八丈島観光協会の建物",
+    "credit": "",
+    "file": "own/kanko-kyokai-1.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-04-28",
+   "end": "2026-08-31",
+   "text": "八丈島歴史民俗資料館が令和8年度企画展示「八丈島の歳時記-春夏編-」を開催",
+   "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-260428/"
+  },
+  {
+   "date": "2026-04-29",
+   "end": null,
+   "text": "八丈富士ハイキングの開催案内",
+   "url": "https://x.com/8jo_vc/status/2044654887653556333"
+  },
+  {
+   "date": "2026-04-30",
+   "end": null,
+   "text": "雑貨屋ラミ＆うみがめ屋の体験教室の予約状況",
+   "url": "https://x.com/rami8jo/status/2049698677837746238"
+  },
+  {
+   "date": "2026-05-01",
+   "end": null,
+   "text": "第70代ミス八丈島の再募集を公式アカウントが案内",
+   "url": "https://x.com/hachijomachi/status/2050168354145698254"
+  },
+  {
+   "date": "2026-05-02",
+   "end": "2026-05-06",
+   "text": "八丈ビジターセンターがGW期間の特別ガイドウォークを開催",
+   "url": "https://x.com/8jo_vc/status/2050074333083799877"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭 （5月3日～5日）",
+   "url": "https://www.hachijo.gr.jp/events"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "大島公園動物園がゴールデンウイーク期間中のイベントを案内",
+   "url": "https://x.com/ogasawarashicho/status/2049730582385508407"
+  },
+  {
+   "date": "2026-05-03",
+   "end": "2026-05-05",
+   "text": "第20回八丈祭（5月3日〜5日）の情報を協会HPに掲載",
+   "url": "https://x.com/8jobunka/status/2050505755443495266"
+  }
+ ],
+ "column": null,
+ "kyoku": {
+  "artist": "XG",
+  "title": "GRL GVNG",
+  "text": "低く重いビートの上へ複数の声が飛び込み、グループ全体の輪郭を作る。誰か一人の力強い宣言ではなく、違う声色が続くことで一つの強さになる。音数を抑える場面ほど、ラップの子音や声の置く位置が目立つ。世界へ向けた自己紹介としても、精密なヒップホップの演奏としても聴けます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/2a/df/2e/2adf2e56-a30a-d7a8-6a3a-d72e3c47e8e7/ANTCD-A0000010570.jpg/300x300bb.jpg",
+   "album": "GRL GVNG - Single",
+   "url": "https://music.apple.com/jp/album/grl-gvng/1692289010?i=1692289011&uo=4"
+  }
+ },
+ "ichimen_week": [
+  {
+   "date": "2026-04-25",
+   "url": "/2026/04/25/76e48d/",
+   "headlines": [
+    "定期船、24・25日と島へ着かず"
+   ]
+  },
+  {
+   "date": "2026-04-24",
+   "url": "/2026/04/24/ad9409/",
+   "headlines": [
+    "登龍道路、198日ぶり通行再開"
+   ]
+  },
+  {
+   "date": "2026-04-23",
+   "url": "/2026/04/23/77899c/",
+   "headlines": [
+    "三原中、長崎で異文化に触れる"
+   ]
+  },
+  {
+   "date": "2026-04-22",
+   "url": "/2026/04/22/8e0db4/",
+   "headlines": [
+    "日テレ、台風後の八丈観光を放送"
+   ]
+  },
+  {
+   "date": "2026-04-21",
+   "url": "/2026/04/21/22492f/",
+   "headlines": [
+    "2月の観光客4474人、台風後初の前年超え"
+   ]
+  },
+  {
+   "date": "2026-04-20",
+   "url": "/2026/04/20/f5857c/",
+   "headlines": [
+    "橘丸3日ぶり入港、物流の回復へ"
+   ]
+  },
+  {
+   "date": "2026-04-19",
+   "url": "/2026/04/19/47c633/",
+   "headlines": [
+    "定期船2日連続欠航、牛乳など品薄"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-04-01",
+  "people": 6457,
+  "people_diff": -165,
+  "households": 3990,
+  "households_diff": -68,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf",
+  "ido": {
+   "in": 55,
+   "birth": 0,
+   "out": 210,
+   "death": 10
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年4月26日(月)",
+   "pic": "",
+   "hi": "19",
+   "lo": "11",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年4月26日(日)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span><i class=c>|</i><span class=\"ic s\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "20",
+   "lo": "15",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
+ },
+ "chrome": "87bd7d89c949"
+}

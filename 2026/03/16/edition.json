@@ -1,0 +1,372 @@
+{
+ "date": "2026-03-16",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:39:18+09:00",
+ "prev": "/2026/03/15/",
+ "next": "/2026/03/17/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-03-16T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "くもり",
+    "main": "くもり",
+    "hachijo": "くもり",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 7,
+    "max": 16
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "5:52",
+  "sunset": "17:49",
+  "moon": 27.0,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "4:32",
+     107
+    ],
+    [
+     "15:22",
+     103
+    ]
+   ],
+   "low": [
+    [
+     "10:06",
+     61
+    ],
+    [
+     "22:03",
+     10
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "都医師会長ら来島、被災地視察",
+   "body": [
+    "東京都医師会の尾崎治夫会長らが15日、昨年10月の台風22号、23号からの復興状況を視察するため八丈島を訪れ、山下奉也町長と顔を合わせた。台風では町立八丈病院の天窓や屋根が壊れた。町は次の災害時に備え、診療を続けるための病院の業務継続計画を作り直す方針だ。",
+    "視察には都医師会の役員や金沢医科大の秋富慎司教授、島しょ部選出の三宅正彦都議、早坂よしひろ都議らが加わった。早坂都議が15日夕に町長との写真を添えて報告し、八丈町社会福祉協議会も同日夜、医師会の来島を伝えた。",
+    "同病院では屋外のフェンスも壊れた。今月2日の町議会で、菊池裕介病院事務長補佐は、診療に影響するような被害はその時点ではなく、年度末までに修繕を終えることを目指して工事を進めていると説明した。",
+    "山下町長は同日、新年度の施政方針で、病院の業務継続計画の再構築と併せて、緊急時の救急医療体制の整備、デジタル技術を使った島外の医療機関との連携強化を掲げた。"
+   ],
+   "sources": [
+    {
+     "label": "早坂よしひろ都議「復興状況の確認に、八丈島へ。」3月15日",
+     "url": "https://hayasakay.blog112.fc2.com/blog-entry-4540.html"
+    },
+    {
+     "label": "八丈町社会福祉協議会「東京都医師会の視察」",
+     "url": "https://x.com/8jo_Syakyo/status/2033170810027028840"
+    },
+    {
+     "label": "八丈町議会3月2日本会議「台風第22号・第23号災害の現状報告」町立八丈病院、発言記録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21114623/R8_3T1G_0302.pdf#page=28"
+    },
+    {
+     "label": "八丈町「令和8年度施政方針」病院事業",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
+    },
+    {
+     "label": "八丈町「耳鼻咽喉科の臨時診療」",
+     "url": "https://x.com/HachijoTown/status/2033102149194772897"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年3月号22ページ「八丈病院からのお知らせ」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=22"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "26d54a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/26d54a.jpg?v=6aa5a7",
+    "og": "/img/kiji/26d54a-og.jpg?v=6aa5a7",
+    "s": "/img/kiji/26d54a-s.jpg?v=6aa5a7",
+    "m": "/img/kiji/26d54a-m.jpg?v=6aa5a7",
+    "caption": "町立八丈病院の建物",
+    "credit": "",
+    "file": "own/byoin-2.jpg"
+   }
+  },
+  {
+   "headline": "三小・五差路の電線地中化2.1億",
+   "body": [
+    "東京都八丈支庁が発注した「電線共同溝設置工事（7八―3）三小・五差路（2工区）」が13日に開札され、都の開札結果を収録する入札情報サイトによると、浅沼組が2億1120万円（税込み）で落札した。",
+    "電線共同溝は電力や通信のケーブルを道路の地下に収めるための設備。開札結果によると、この工事は6社が参加した。同日開札した大賀郷の道路改修工事（八―大賀郷の17）も浅沼組が8690万円（税込み）で落札した。2件合わせて2億9810万円となる。",
+    "今回の開札は工事の落札者を決めるもので、電線の地中化が完了したことを意味しない。"
+   ],
+   "sources": [
+    {
+     "label": "東京都開札結果",
+     "url": "https://bid.const-ai.com/tokyo/?id=12370&p=project"
+    },
+    {
+     "label": "日本工業経済新聞社「電線共同溝設置工事（7八―3）三小・五差路（2工区）」3月13日",
+     "url": "https://www.nikoukei.co.jp/bid_result/detail/013556771"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "8d58e0",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8d58e0.jpg?v=858ef4",
+    "og": "/img/kiji/8d58e0-og.jpg?v=858ef4",
+    "s": "/img/kiji/8d58e0-s.jpg?v=858ef4",
+    "m": "/img/kiji/8d58e0-m.jpg?v=858ef4",
+    "caption": "三根小学校のグラウンド越しに見る電柱と電線",
+    "credit": "",
+    "file": "own/mitsune-sho-7.jpg"
+   }
+  },
+  {
+   "headline": "あすなろ開設5カ月、今も倒木処理",
+   "body": [
+    "昨年10月の台風で被災した住民を支援する八丈島ささえあいセンター「あすなろ」が15日、開設から5カ月を迎えた。都内の社会福祉協議会からの応援派遣は2月に終わったが、島では今も庭や家の周りの片付けが続く。15日はボランティア7人が倒木を処理した。",
+    "八丈町社会福祉協議会は昨年10月15日、災害ボランティアセンターの役割を持つ「あすなろ」を開き、翌日から島民を中心に活動の担い手を募った。",
+    "開設直後は水の運搬が難しい住民への支援に当たり、19日からボランティアが高齢者宅などへ水を届けた。",
+    "その後は壊れた家や庭木の片付け、引っ越しの手伝いに加え、2次避難所や各地区の商店、公共施設で住民が集まって話せるサロンを開いてきた。",
+    "東京都社会福祉協議会によると、島に職員を派遣してボランティアの調整などを手伝う計画は当初、10月22日から11月末まで、原則水曜から日曜の5日間を1組として6組の予定だった。実際には年をまたぎ、2月15日までに計15組、延べ47人が運営を支えた。",
+    "都が東京ボランティア・市民活動センターと設けた「東京都災害ボランティアセンター」は2月28日で閉じた。島の「あすなろ」では3月5日にも4人が参加し、倒木の処理と調査に当たった。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町社会福祉協議会「あすなろ・倒木処理」",
+     "url": "https://x.com/8jo_Syakyo/status/2033170810027028840"
+    },
+    {
+     "label": "東京都社会福祉協議会「令和7年台風22号・23号に対する東京都社会福祉協議会における支援活動」3月1日現在、1～3ページ",
+     "url": "https://www.tcsw.tvac.or.jp/saigai/documents/shien20260305.pdf"
+    },
+    {
+     "label": "八丈町社会福祉協議会「あすなろ・倒木処理と調査」",
+     "url": "https://x.com/8jo_Syakyo/status/2029539567259533716"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "8eafc4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8eafc4.jpg?v=d1547c",
+    "og": "/img/kiji/8eafc4-og.jpg?v=d1547c",
+    "s": "/img/kiji/8eafc4-s.jpg?v=d1547c",
+    "m": "/img/kiji/8eafc4-m.jpg?v=d1547c",
+    "caption": "八丈町保健福祉センター",
+    "credit": "",
+    "file": "own/hoken-fukushi-1.jpg"
+   }
+  },
+  {
+   "headline": "裏見ヶ滝温泉と尾越の給湯休止",
+   "body": [
+    "八丈町は15日、配管の故障のため中之郷の「裏見ヶ滝温泉」と「尾越温泉スタンド」を臨時休業にした。同日夕の防災行政無線で知らせた。再開日は未定。",
+    "2施設の所在地はいずれも中之郷1246。裏見ヶ滝温泉は水着を着けて入る無料の混浴温泉だ。湯をくめる町の無料スタンドは尾越のほかにもう1カ所、樫立1812の3に向里温泉スタンドがある。",
+    "同じ中之郷にある「やすらぎの湯」は、町がこの日休業を知らせた2施設には含まれていない。3月の町の広報では、やすらぎの湯は祝日を除く木曜日が定休となっている。",
+    "町は今月2日の町議会で、昨秋の台風後、温泉関係の施設は大半が復旧したと説明した。足湯きらめきでは壊れた屋根を撤去し、約2年かけて改めて設置する計画だ。町は今回の配管の故障と台風との関連には触れていない。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「温泉施設の臨時休業」",
+     "url": "https://x.com/HachijoTown/status/2033100542776607045"
+    },
+    {
+     "label": "八丈町温泉スタンド設置条例第2、3条",
+     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000272.html"
+    },
+    {
+     "label": "東京都「東京 島じまん食材使用店 2018」裏見ヶ滝温泉",
+     "url": "https://assets.tokyogrown.jp/library/img/tokyoshimajiman_2018.pdf#page=151"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年3月号24ページ「温泉の定休日」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=24"
+    },
+    {
+     "label": "八丈町「末吉温泉みはらしの湯の臨時休業」",
+     "url": "https://x.com/HachijoTown/status/2024647690521292839"
+    },
+    {
+     "label": "八丈町「末吉温泉みはらしの湯の営業再開」",
+     "url": "https://x.com/HachijoTown/status/2024774777886437512"
+    },
+    {
+     "label": "八丈町議会3月2日本会議「台風第22号・第23号災害の現状報告」福祉健康課、発言記録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21114623/R8_3T1G_0302.pdf#page=23"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "24f357",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/24f357.jpg?v=73b0d6",
+    "og": "/img/kiji/24f357-og.jpg?v=73b0d6",
+    "s": "/img/kiji/24f357-s.jpg?v=73b0d6",
+    "m": "/img/kiji/24f357-m.jpg?v=73b0d6",
+    "caption": "裏見ヶ滝温泉の入口の看板",
+    "credit": "",
+    "file": "own/uramigataki-onsen-2.jpg"
+   }
+  },
+  {
+   "headline": "八高定時制、2次募集30人",
+   "body": [
+    "都立八丈高校の定時制普通科は新年度の1年生を対象に、30人の第二次募集を行う。東京都教育委員会が公表した募集人員による。入学願書の受け付けは23日午後3～7時、学力検査などは26日、合格発表は27日の予定だ。",
+    "八高定時制は原則4年で卒業する課程。授業時間は午後5時半から9時10分までで、45分の授業を1日4時間行い、間に給食の時間を設ける。通学にはバイクや自動車も利用できる。",
+    "学校は町の広報3月号で、入学までに島内に居住することが確実な人も受検資格に含むと案内している。過去に高校に在籍していた人は、修得単位数によって2年生以上への編入学が可能な場合もある。問い合わせは八高定時制（04996・2・1181、平日午後2～8時）。"
+   ],
+   "sources": [
+    {
+     "label": "東京都教育委員会「令和8年度都立高等学校定時制課程第二次募集実施校」",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260305_09_01#page=1"
+    },
+    {
+     "label": "東京都教育委員会「入学者選抜入学手続状況」3月16日",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/information/press/2026/03/2026031601"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年3月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=7"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "5ad24e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5ad24e.jpg?v=3ebb69",
+    "og": "/img/kiji/5ad24e-og.jpg?v=3ebb69",
+    "s": "/img/kiji/5ad24e-s.jpg?v=3ebb69",
+    "m": "/img/kiji/5ad24e-m.jpg?v=3ebb69",
+    "caption": "東京都立八丈高等学校の校舎",
+    "credit": "",
+    "file": "own/hachijo-koko-1.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-03-20",
+   "end": "2026-04-05",
+   "text": "第60回八丈島フリージアまつり （3月20日～4月5日）",
+   "url": "https://www.freesiafesta.com/"
+  },
+  {
+   "date": "2026-03-20",
+   "end": null,
+   "text": "陸上自衛隊第１師団 第１音楽隊演奏会",
+   "url": "https://www.hachijo.gr.jp/blogs/japan_ground_self-defense_force_1st-division_1st-band_concert/"
+  }
+ ],
+ "column": null,
+ "kyoku": null,
+ "ichimen_week": [
+  {
+   "date": "2026-03-15",
+   "url": "/2026/03/15/6c07a0/",
+   "headlines": [
+    "橘丸3夜欠航、売り場に影響"
+   ]
+  },
+  {
+   "date": "2026-03-14",
+   "url": "/2026/03/14/0456c2/",
+   "headlines": [
+    "荒天、八重根と藍ヶ江立入禁止"
+   ]
+  },
+  {
+   "date": "2026-03-13",
+   "url": "/2026/03/13/e98fa8/",
+   "headlines": [
+    "給食センター築33年、更新が課題"
+   ]
+  },
+  {
+   "date": "2026-03-12",
+   "url": "/2026/03/12/18e438/",
+   "headlines": [
+    "親子の離島留学、4月受け入れ"
+   ]
+  },
+  {
+   "date": "2026-03-11",
+   "url": "/2026/03/11/a40b76/",
+   "headlines": [
+    "八丈の農地復旧、国補助上積みへ"
+   ]
+  },
+  {
+   "date": "2026-03-10",
+   "url": "/2026/03/10/e121b8/",
+   "headlines": [
+    "八丈病院、産婦人科16～19日休診"
+   ]
+  },
+  {
+   "date": "2026-03-09",
+   "url": "/2026/03/09/1b6fed/",
+   "headlines": [
+    "中之郷の処分場、大型車通れず"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-03-01",
+  "people": 6622,
+  "people_diff": -17,
+  "households": 4058,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf",
+  "ido": {
+   "in": 8,
+   "birth": 4,
+   "out": 20,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年3月16日(火)",
+   "pic": "",
+   "hi": "13",
+   "lo": "6",
+   "rn": "雨 0.0mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年3月16日(月)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M13 37h23a8.5 8.5 0 0 0 1.4-16.9A12 12 0 0 0 14.6 19 9 9 0 0 0 13 37z\" fill=\"#a9b2ba\"/></svg></span>",
+   "hi": "16",
+   "lo": "7",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=3"
+ },
+ "chrome": "87bd7d89c949"
+}

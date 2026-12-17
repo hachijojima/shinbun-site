@@ -1,0 +1,396 @@
+{
+ "date": "2026-03-13",
+ "edition": "朝刊",
+ "published": "05:30",
+ "proof": false,
+ "built": "2026-12-17T14:39:14+09:00",
+ "prev": "/2026/03/12/",
+ "next": "/2026/03/14/",
+ "alerts": [],
+ "weather": {
+  "issued": "2026-03-13T05:00",
+  "area": "伊豆諸島南部",
+  "days": [
+   {
+    "label": "きょう",
+    "weather": "雨",
+    "main": "雨",
+    "hachijo": "雨",
+    "wind": "",
+    "wave": "",
+    "wind_full": "",
+    "wave_full": "",
+    "pops": [],
+    "min": 8,
+    "max": 10
+   }
+  ]
+ },
+ "koyomi": {
+  "sunrise": "5:55",
+  "sunset": "17:47",
+  "moon": 24.0,
+  "tide": {
+   "place": "八丈島(神湊)",
+   "high": [
+    [
+     "5:34",
+     93
+    ]
+   ],
+   "low": [
+    [
+     "19:43",
+     34
+    ]
+   ]
+  }
+ },
+ "unko": null,
+ "sora": null,
+ "articles": [
+  {
+   "headline": "給食センター築33年、更新が課題",
+   "body": [
+    "島の小中学校に給食を届ける八丈町給食センターの運営審議会が12日開かれ、食材の値上がりと、築33年の建物や設備の老朽化が取り上げられた。会長の山本忠志町議会議長が明らかにした。町は今年度、受水槽の交換と屋根の改修設計だけで計1289万3000円を当初予算に計上した。",
+    "給食センターでの完全給食は1966年に始まった。今の建物は1993年に完成した。2009年から調理と配送を外部に委託している。都教育庁八丈出張所のまとめでは、22年度の給食は1日604食。保護者が負担した給食費は小学校低学年で月平均4050円、中学生で5538円だった。山本議長によると、現在は都の補助を受けて町が無償化している。",
+    "町の給食事業費を当初予算で比較すると、24年度の1億5783万8000円から25年度は1億6859万8000円へ、1076万円増えた。うち調理・配送などの委託料が約665万円増えた一方、食材を賄う食糧費は約82万円少ない4003万5000円だった。",
+    "山本議長は24年12月の審議会でも、設備の部品交換や雨漏りの修理が相次ぐとして、建て替えを求めた。山下奉也町長は今月2日の施政方針で、衛生管理の基準も厳しくなり、センターへの対応を急ぐ必要があると説明した。校舎や体育館にも不具合を抱え、町は小中学校の配置と施設の複合化を検討する。",
+    "2月10日にはセンターの近くで火災があり、周辺道路の通行制限で調理員が出勤できず、食材の搬入も止まった。島内の全校で給食が中止となり、三根小は午後0時10分、大賀郷小は同25分に下校を早めた。"
+   ],
+   "sources": [
+    {
+     "label": "山本忠志町議会議長「八丈町給食運営審議会にて」3月12日",
+     "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/03/12/%e5%85%ab%e4%b8%88%e7%94%ba%e7%b5%a6%e9%a3%9f%e9%81%8b%e5%96%b6%e5%af%a9%e8%ad%b0%e4%bc%9a%e3%81%ab%e3%81%a6/"
+    },
+    {
+     "label": "同「八丈町防災の日に防災食を」2024年12月9日",
+     "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2024/12/09/"
+    },
+    {
+     "label": "東京都教育庁八丈出張所「令和5年度 管内概要」学校給食",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/administration/hatijyou/files/guide/overview_2023.pdf#page=17"
+    },
+    {
+     "label": "八丈町「令和6年度一般会計予算」給食事業費",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24100955/ipp01-1.pdf#page=115"
+    },
+    {
+     "label": "八丈町「令和7年度一般会計予算」給食事業費",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf#page=137"
+    },
+    {
+     "label": "八丈町「令和8年度施政方針」学校施設",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/r7-houshin/"
+    },
+    {
+     "label": "町立大賀郷小学校「本日の給食中止および下校時刻変更のお知らせ」2月10日",
+     "url": "https://okago-es.8jo.ed.jp/n/n840b2808b7c7"
+    },
+    {
+     "label": "町立三根小学校「本日の給食中止および下校時刻変更のお知らせ」2月10日",
+     "url": "https://mitsune-es.8jo.ed.jp/n/nbd5d09857522"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "e98fa8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e98fa8.jpg?v=c6a479",
+    "og": "/img/kiji/e98fa8-og.jpg?v=c6a479",
+    "s": "/img/kiji/e98fa8-s.jpg?v=c6a479",
+    "m": "/img/kiji/e98fa8-m.jpg?v=c6a479",
+    "caption": "給食室の煙突のある校舎の屋根",
+    "credit": "",
+    "file": "ac/34764696.jpg"
+   }
+  },
+  {
+   "headline": "被災家屋の再調査、きょう締切",
+   "body": [
+    "昨年の台風22号、23号で建物の被害を八丈町に届け出て、罹災（りさい）証明書か被災証明書を受け取った人が、町に家屋の再調査を依頼できるのは13日までだ。住まいの被害認定は生活再建支援金の額のほか、国、都、町のどの制度を使えるかにも関わる。",
+    "町が最初の家屋調査の依頼を締め切ったのは2月13日。それから1カ月となる今回の期限は、証明書がすでに出た家屋についてのものだ。支援金の申請期限とは異なる。",
+    "罹災証明書には住家が全壊、半壊などのどの区分に当たるかが記される。内閣府の手引きでは、風害などで住民が判定に納得できない場合、市町村は依頼を受けて内容を精査する。改めて調べる必要がある点を調査し、理由を添えて判定結果を伝える。",
+    "例えば、家族2人以上が住んでいた家を補修し、各制度の要件を満たす場合、半壊なら都が120万円、町が80万円を支給する。中規模半壊なら国の制度から50万円が出る一方、都は70万円に下がる。町の80万円は変わらず、合計はいずれも200万円だ。",
+    "同じ補修でも大規模半壊では計250万円、全壊では計300万円となる。単身世帯ならそれぞれの4分の3だ。",
+    "住まいとは別に、居住用でない建物や工作物が被災した事実を証明するのが被災証明書。町は台風で被害を受けた家屋の解体、撤去をすでに終えた人にも連絡を求めている。問い合わせは町税務課（04996・2・1122）。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年3月号10ページ「台風22号・23号により罹災（被災）証明を発行された方へ」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=10"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年2月号14ページ「台風22号・23号により建物に被害を受けた方へ」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=14"
+    },
+    {
+     "label": "内閣府「災害に係る住家被害認定業務 実施体制の手引き」2025年5月、再調査依頼の受付・再調査の実施",
+     "url": "https://www.bousai.go.jp/taisaku/pdf/r705saigai_tebiki_full.pdf"
+    },
+    {
+     "label": "総務省東京行政評価事務所「被災者の皆様への生活支援窓口案内」第2版（2025年12月23日）1ページ",
+     "url": "https://web.archive.org/web/20260219023014/https://hachijo.info/info/wp-content/uploads/2025/11/guidebook3_1.pdf#page=3"
+    },
+    {
+     "label": "総務省東京行政評価事務所「被災者の皆様への生活支援窓口案内」第2版（2025年12月23日）5ページ",
+     "url": "https://web.archive.org/web/20260219023014/https://hachijo.info/info/wp-content/uploads/2025/11/guidebook3_1.pdf#page=7"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "31f4ff",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/31f4ff.jpg?v=9d4027",
+    "og": "/img/kiji/31f4ff-og.jpg?v=9d4027",
+    "s": "/img/kiji/31f4ff-s.jpg?v=9d4027",
+    "m": "/img/kiji/31f4ff-m.jpg?v=9d4027",
+    "caption": "【資料写真】台風被害の調査の様子",
+    "credit": "",
+    "file": "commons/tecforce-202510-C001.jpg"
+   }
+  },
+  {
+   "headline": "あさぬま、荒天で特売広告見送り",
+   "body": [
+    "スーパーあさぬまは12日、荒天で商品の入荷が見込めないため、週末の特売チラシと「八丈DAY」のチラシを取りやめると発表した。島の野菜や苗が並ぶ14日の「島市」は、生産者から要望があり、天候を見ながら開く予定だ。13日朝に八丈島に着く予定だった東海汽船の橘丸は欠航した。",
+    "あさぬまは2月の最終週にも、定期船と空の第1便が欠航し、安定して商品が入らないとして週末の特売チラシを休んだ。この時は土曜日の分だけ別にチラシを出し、入荷が当日にずれ込む品があるため、売り場に並ぶまでに時間がかかると断った。",
+    "低気圧が近づき、東京都は12日夕、汐間道路を通行止めにしていると発表した。解除の見通しは立っていない。全日空も13日の八丈島発着便について、強風で条件付きの運航になる可能性があるとしている。",
+    "気象庁によると、12日の八丈島では午後5時から深夜までに12ミリの雨が降った。八丈町は14日にかけて風雨が強まり、波も高くなると見込み、屋外の物が飛ばされないよう備え、海岸に近づかないよう呼びかけている。"
+   ],
+   "sources": [
+    {
+     "label": "スーパーあさぬま「週末チラシ八丈DAYチラシ中止」3月12日",
+     "url": "https://ameblo.jp/super-asanuma/entry-12959466266.html"
+    },
+    {
+     "label": "同「週末チラシお休みします」",
+     "url": "https://ameblo.jp/super-asanuma/entry-12957964578.html"
+    },
+    {
+     "label": "同「2月28日土曜市チラシ」",
+     "url": "https://ameblo.jp/super-asanuma/entry-12958076711.html"
+    },
+    {
+     "label": "八丈島観光協会「交通機関運航情報」",
+     "url": "https://x.com/Go_Hachijo_JP/status/2031989278520328459"
+    },
+    {
+     "label": "東京都「八丈島・汐間道路通行止め」",
+     "url": "https://x.com/ogasawarashicho/status/2032003660218073393"
+    },
+    {
+     "label": "ANA運航の見通し",
+     "url": "https://x.com/ANA_flight_info/status/2032013727164514811"
+    },
+    {
+     "label": "八丈町「低気圧の影響」",
+     "url": "https://x.com/HachijoTown/status/2031988579350741234"
+    },
+    {
+     "label": "気象庁「八丈島 3月12日 1時間ごとの値」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=12&view="
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "c5527f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c5527f.jpg?v=7ce77c",
+    "og": "/img/kiji/c5527f-og.jpg?v=7ce77c",
+    "s": "/img/kiji/c5527f-s.jpg?v=7ce77c",
+    "m": "/img/kiji/c5527f-m.jpg?v=7ce77c",
+    "caption": "スーパーあさぬまの外観",
+    "credit": "",
+    "file": "own/asanuma-1.jpg"
+   }
+  },
+  {
+   "headline": "ナズマドでザトウクジラ水中撮影",
+   "body": [
+    "八丈島のダイビングスポット、ナズマドで12日午後、ザトウクジラがダイバーの目の前で大きく向きを変え、尾びれを振って泳ぎ去った。三根の八丈島アルケロンダイビングクラブが動画を公開した。同店が今季、海中でザトウクジラに出合ったのは初めてという。",
+    "同店によると、昼前に岸近くを通ったとの情報があり、午後の最初の潜水では遠くからクジラの鳴き声を聞いた。",
+    "海面で潮を吹く姿を確認し、再び潜った。",
+    "水中で黒い体と白い胸びれを持つクジラを撮影した。",
+    "クジラは根の上で反転した。ダイバーは追わず、海中で待ったが、再び姿を見せることはなかった。動画にはクジラの声も入っているが、目の前の1頭が発したものかどうかは分からないという。"
+   ],
+   "sources": [
+    {
+     "label": "八丈島アルケロンダイビングクラブ「鯨春！今季初！水中ザトウクジラ達成！」3月12日",
+     "url": "https://archelon-8jo.com/?p=3165"
+    },
+    {
+     "label": "同クラブの水中映像",
+     "url": "https://x.com/Archelon8jo/status/2032107274588864592"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "fdb53f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/fdb53f.jpg?v=451417",
+    "og": "/img/kiji/fdb53f-og.jpg?v=451417",
+    "s": "/img/kiji/fdb53f-s.jpg?v=451417",
+    "m": "/img/kiji/fdb53f-m.jpg?v=451417",
+    "caption": "【資料写真】八丈島の海岸沖で潮を吹くクジラ(今回の個体ではない)",
+    "credit": "",
+    "file": "ac/26037884.jpg"
+   }
+  },
+  {
+   "headline": "三原中「三月場所」、土俵で実践",
+   "body": [
+    "相撲甚句と太鼓の音が流れる校庭で、八丈町立三原中学校の生徒が相撲を取った。名付けて「三原中三月場所」。2月に日本相撲連盟の講師から所作を習い、大関安青錦の訪問も受けた生徒たちが、今度は自分たちの四股名で土俵に上がった。",
+    "同校が12日に公開した授業記録によると、初めはぎこちなかった生徒たちも、対戦を重ねるうちに立ち合いを変えたり、踏ん張ったりするようになった。生徒たちは自分で考えた四股名で出場した。",
+    "保健体育で相撲を習ったのは2月6日。相撲の歴史を学び、勝負の前の「塵手水（ちりちょうず）」を見よう見まねでやってみた。その日の実技は腰を落とした蹲踞（そんきょ）の姿勢からの押し相撲までだった。",
+    "2月18日には安青錦が学校を訪れ、生徒と交流した。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町立三原中学校「三原中三月場所」3月12日",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/n4a65343d727f"
+    },
+    {
+     "label": "町立三原中学校「ハッケヨイ！」2月8日",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/ne65f2702e286"
+    },
+    {
+     "label": "同「青」2月18日",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/nf4e617349deb"
+    },
+    {
+     "label": "同「雪中ラグビー」1月22日",
+     "url": "https://mihara-jhs.8jo.ed.jp/n/n88f3bb6e6085"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "1ebe6f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1ebe6f.jpg?v=aa1368",
+    "og": "/img/kiji/1ebe6f-og.jpg?v=aa1368",
+    "s": "/img/kiji/1ebe6f-s.jpg?v=aa1368",
+    "m": "/img/kiji/1ebe6f-m.jpg?v=aa1368",
+    "caption": "八丈町立三原中学校の校庭の土俵",
+    "credit": "",
+    "file": "own/mihara-chu-5.jpg"
+   }
+  }
+ ],
+ "agenda": [
+  {
+   "date": "2026-03-20",
+   "end": "2026-04-05",
+   "text": "第60回八丈島フリージアまつり （3月20日～4月5日）",
+   "url": "https://www.freesiafesta.com/"
+  },
+  {
+   "date": "2026-03-20",
+   "end": null,
+   "text": "陸上自衛隊第１師団 第１音楽隊演奏会",
+   "url": "https://www.hachijo.gr.jp/blogs/japan_ground_self-defense_force_1st-division_1st-band_concert/"
+  }
+ ],
+ "column": null,
+ "kyoku": null,
+ "ichimen_week": [
+  {
+   "date": "2026-03-12",
+   "url": "/2026/03/12/18e438/",
+   "headlines": [
+    "親子の離島留学、4月受け入れ"
+   ]
+  },
+  {
+   "date": "2026-03-11",
+   "url": "/2026/03/11/a40b76/",
+   "headlines": [
+    "八丈の農地復旧、国補助上積みへ"
+   ]
+  },
+  {
+   "date": "2026-03-10",
+   "url": "/2026/03/10/e121b8/",
+   "headlines": [
+    "八丈病院、産婦人科16～19日休診"
+   ]
+  },
+  {
+   "date": "2026-03-09",
+   "url": "/2026/03/09/1b6fed/",
+   "headlines": [
+    "中之郷の処分場、大型車通れず"
+   ]
+  },
+  {
+   "date": "2026-03-08",
+   "url": "/2026/03/08/ac888e/",
+   "headlines": [
+    "南原球場、再開はごみ撤去後"
+   ]
+  },
+  {
+   "date": "2026-03-07",
+   "url": "/2026/03/07/554229/",
+   "headlines": [
+    "春トビ初漁、神湊で1隻約350尾"
+   ]
+  },
+  {
+   "date": "2026-03-06",
+   "url": "/2026/03/06/497741/",
+   "headlines": [
+    "被災者の心の相談、件数に実態映らず"
+   ]
+  }
+ ],
+ "population": {
+  "as_of": "2026-03-01",
+  "people": 6622,
+  "people_diff": -17,
+  "households": 4058,
+  "households_diff": -5,
+  "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf",
+  "ido": {
+   "in": 8,
+   "birth": 4,
+   "out": 20,
+   "death": 8
+  }
+ },
+ "giin": [],
+ "hyakunen": {
+  "then": {
+   "ago": "100年前",
+   "dt": "1926年3月13日(土)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "17",
+   "lo": "10",
+   "rn": "雨 1.1mm"
+  },
+  "now": {
+   "ago": "きょう",
+   "dt": "2026年3月13日(金)",
+   "pic": "<span class=\"ic\"><svg viewBox=\"0 0 48 48\"><path d=\"M24 7C13.5 7 6 14.5 5 24c2.2-2 4.6-2 6.4 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.9-2 4.4-2 6.3 0 1.8-2 4.2-2 6.4 0C42 14.5 34.5 7 24 7z\" fill=\"#2f7fd8\"/><path d=\"M24 24v14a3.5 3.5 0 0 1-7 0\" fill=\"none\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/><path d=\"M24 4v3\" stroke=\"#2f7fd8\" stroke-width=\"3\" stroke-linecap=\"round\"/></svg></span>",
+   "hi": "10",
+   "lo": "8",
+   "rn": ""
+  },
+  "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=3"
+ },
+ "chrome": "87bd7d89c949"
+}
