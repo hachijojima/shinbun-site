@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-20T05:10:10+09:00",
+ "built": "2026-12-20T06:59:09+09:00",
  "prev": "/2026/12/19/",
  "next": null,
  "alerts": [
@@ -197,7 +197,17 @@
    "sources": [],
    "figure": null,
    "label": "くらし",
-   "audience": "両方"
+   "audience": "両方",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/35aa86.jpg?v=8343ea",
+    "og": "/img/kiji/35aa86-og.jpg?v=8343ea",
+    "s": "/img/kiji/35aa86-s.jpg?v=8343ea",
+    "m": "/img/kiji/35aa86-m.jpg?v=8343ea",
+    "caption": "八丈島新聞",
+    "credit": "",
+    "file": "own/shinbun-mitsukaru-2026.jpg"
+   }
   },
   {
    "headline": "今朝の船欠航、波は5メートルへ",
@@ -231,7 +241,7 @@
      "url": "https://www.tokaikisen.co.jp/boarding/cancellation-procedure/"
     },
     {
-     "label": "写真:Ishuty、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Ishuty、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
@@ -378,7 +388,7 @@
      "url": "https://x.com/HAT_info_8jo/status/1731515469696540771"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
     }
    ],
