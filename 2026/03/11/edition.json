@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:12+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/10/",
  "next": "/2026/03/12/",
  "alerts": [],
@@ -80,7 +80,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21114623/R8_3T1G_0302.pdf#page=52"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -212,7 +212,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf#page=6"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
     }
    ],
@@ -262,7 +262,7 @@
      "url": "https://okago-es.8jo.ed.jp/n/nbccda223fbc4"
     },
     {
-     "label": "写真:KQuhen、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:KQuhen、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Sokodo_Kaiten_Tunnel_01.jpg"
     }
    ],
@@ -284,7 +284,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ORIGINAL LOVE",
+  "title": "朝日のあたる道",
+  "text": "「朝日のあたる道」でORIGINAL LOVEは、夜から朝へ移る街の光を、軽やかなリズムと声で歌います。まだ人の少ない道を歩くとき、昨日のことが少し遠く感じられる。新しい一日が始まったからといって、何もかも変わるわけではありません。それでも光の色が変わるだけで、歩く気持ちが違ってくる。そのささやかな希望が曲の中にあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/42/36/1e/42361e67-7b50-8545-760c-3ab21eb8bab6/13UABIM33982.rgb.jpg/300x300bb.jpg",
+   "album": "Singles",
+   "url": "https://music.apple.com/jp/album/%E6%9C%9D%E6%97%A5%E3%81%AE%E3%81%82%E3%81%9F%E3%82%8B%E9%81%93/724607591?i=724607777&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-10",

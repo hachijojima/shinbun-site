@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:13+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/23/",
  "next": "/2026/01/25/",
  "alerts": [],
@@ -81,7 +81,7 @@
      "url": "https://hachijo.info/info/wp-content/uploads/2025/12/2.%E5%85%AB%E4%B8%88%E7%94%BA%E7%81%BD%E5%AE%B3%E5%BB%83%E6%A3%84%E7%89%A9%E5%87%A6%E7%90%86%E5%AE%9F%E8%A1%8C%E8%A8%88%E7%94%BB%EF%BC%88%E7%AC%AC1%E7%89%88%EF%BC%89.pdf"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -214,7 +214,7 @@
      "url": "https://www.ktr.mlit.go.jp/ktr_content/content/000929994.pdf"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -268,7 +268,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "yonige",
+  "title": "笑おう",
+  "text": "笑顔を強制する応援歌にはならない。軽いメロディーの奥に、思うように笑えない人の声が少し残る。誰かに明るくしてほしいと思うほど、その言葉を重く感じる日もある。演奏は無理に答えを出さず、次の拍へ進んでいく。元気でいられない時間だって、この歌の外へ追い出されません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/13/87/fa/1387fad0-4cfd-044c-a765-38b72758be0d/190295691677.jpg/300x300bb.jpg",
+   "album": "笑おう - Single",
+   "url": "https://music.apple.com/jp/album/%E7%AC%91%E3%81%8A%E3%81%86/1348707326?i=1348707327&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-23",

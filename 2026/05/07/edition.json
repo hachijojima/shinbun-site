@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T09:26:07+09:00",
+ "built": "2026-12-21T08:51:05+09:00",
  "prev": "/2026/05/06/",
  "next": "/2026/05/08/",
  "alerts": [],
@@ -444,6 +444,13 @@
    "headlines": [
     "衛星Wi-Fi、おじゃれと末吉に常設"
    ]
+  },
+  {
+   "date": "2026-04-30",
+   "url": "/2026/04/30/5460a0/",
+   "headlines": [
+    "橘丸、八丈寄港を取りやめ"
+   ]
   }
  ],
  "population": {
@@ -460,22 +467,7 @@
    "death": 7
   }
  },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-05-03T23:06:34+09:00",
-   "url": "https://x.com/aomi_asa/status/2050940079615754427",
-   "what": "カフェの営業日",
-   "kind": "話題",
-   "duty": false,
-   "when": "4日前",
-   "day": "2026-05-03",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 カフェの営業日</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:15+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/13/",
  "next": "/2026/03/15/",
  "alerts": [],
@@ -313,7 +313,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Cornelius",
+  "title": "Fit Song",
+  "text": "コーネリアスの2006年作『Sensuous』で、表題曲に続く二曲目が「Fit Song」です。短い打音や旋律が、積み木のように隣り合っていきます。音を置く位置は精密なのに、聴いていると機械の冷たさより遊び心が先に立つ。ほんの少し間を空けただけで、同じ音が違う表情を見せます。音楽を埋め尽くすのではなく、何も鳴らない場所まで設計した楽しさがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/22/82/c0/mzi.bojtkcqx.jpg/300x300bb.jpg",
+   "album": "Sensuous",
+   "url": "https://music.apple.com/jp/album/fit-song/261065987?i=261066065&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-13",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:20+09:00",
+ "built": "2026-12-21T08:51:20+09:00",
  "prev": "/2026/10/16/",
  "next": "/2026/10/18/",
  "alerts": [],
@@ -196,78 +196,7 @@
    "death": 10
   }
  },
- "giin": [
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-16T11:48:20+09:00",
-   "url": "https://x.com/ito_man1223/status/2110925783225213091",
-   "what": "樫立の挨拶回り",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-16",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 樫立の挨拶回り</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-10-16T18:42:30+09:00",
-   "url": "https://x.com/norikoba1014/status/2111030013378343343",
-   "what": "夕日の写真",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-16",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 夕日の写真</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-10-16T10:26:28+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2110905182129447184",
-   "what": "議会はチームプレー",
-   "kind": "意見",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-16",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">意見 議会はチームプレー</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-16T09:27:08+09:00",
-   "url": "https://x.com/aomi_asa/status/2110890251195645985",
-   "what": "お金をかけない選挙",
-   "kind": "意見",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-16",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">意見 お金をかけない選挙</span>"
-  },
-  {
-   "name": "佐々木丈",
-   "slug": "sasaki-takeshi",
-   "at": "2026-10-16T03:28:59+09:00",
-   "url": "https://x.com/greenblue8jo/status/2110800116684873743",
-   "what": "菌ちゃん農法の紹介",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-10-16",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 菌ちゃん農法の紹介</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

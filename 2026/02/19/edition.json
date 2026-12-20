@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:47+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/18/",
  "next": "/2026/02/20/",
  "alerts": [],
@@ -83,7 +83,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf#page=2"
     },
     {
-     "label": "写真:Kakidai、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kakidai、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Assembly_Building.jpg"
     }
    ],
@@ -154,7 +154,7 @@
      "url": "https://x.com/hachijomachi/status/2024037717928300872"
     },
     {
-     "label": "写真:hirohiro akabane、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:hirohiro akabane、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijōjima_as_viewed_from_Noboryu_peak.jpg"
     }
    ],
@@ -252,7 +252,11 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Oum Kalthoum",
+  "title": "El Atlal",
+  "text": "ひとつの一節を、簡単には次へ渡さない声があります。声が旋律を伸ばし、戻し、少し違う形でもう一度歌う。長い時間をかけるのは、演奏のあいだに起きる変化を受け取るためです。録音を切り出して聴いても美しいが、歌い手と演奏者が同じ場で呼吸する大きさは、全体を通してこそ見えてきます。"
+ },
  "ichimen_week": [
   {
    "date": "2026-02-18",

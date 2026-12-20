@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:13+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/11/",
  "next": "/2026/03/13/",
  "alerts": [],
@@ -240,7 +240,7 @@
      "url": "https://takeshiba-marine-gateway.com/tmf2026"
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:TOKYO_PORTCITY_TAKESHIBA.jpg"
     }
    ],
@@ -262,7 +262,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "さとうもか",
+  "title": "Woolly",
+  "text": "ふんわりした声を支える音が案外くっきりしている。甘いだけなら流れていってしまう旋律が、小さなリズムの引っかかりによって耳に留まる。『Woolly』という名のアルバムにも収められた同名曲。毛糸のように柔らかな響きの中で、何を言い切らずにいるのか。柔らかい声の奥にある、かすかな陰りまで聴きたくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/8f/47/e2/8f47e23f-7c07-a4d4-0b7a-0e567c1afc5c/21UM1IM08940.rgb.jpg/300x300bb.jpg",
+   "album": "WOOLLY",
+   "url": "https://music.apple.com/jp/album/woolly/1586069631?i=1586069635&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-11",

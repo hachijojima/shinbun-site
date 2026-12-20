@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:21+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/28/",
  "next": "/2026/01/30/",
  "alerts": [],
@@ -95,7 +95,7 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/01/2026012304"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -178,7 +178,7 @@
      "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/01/202501-202606.pdf#page=3"
     },
     {
-     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Salvia_Maru_220604c.jpg"
     }
    ],
@@ -261,7 +261,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Helsinki Lambda Club",
+  "title": "Happy Blue Monday",
+  "text": "「Happy Blue Monday」という題名には、憂鬱な月曜日を少し面白がる余裕があります。Helsinki Lambda Clubのギターは軽やかで、声は深刻ぶることなく、気分の揺れをそのまま連れていく。休日が終わったからといって、一日が全部暗くなる必要はないのでしょう。なんとなくうまくいかない朝でも、くだらない冗談や見慣れた道の景色に救われることがある。明るさと気だるさが、同じ曲で仲良くしています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/03/a8/90/03a89039-5b08-7c13-ae85-3d0e40649567/4514306017298.jpg/300x300bb.jpg",
+   "album": "Eleven Plus Two / Twelve Plus One",
+   "url": "https://music.apple.com/jp/album/happy-blue-monday/1528507461?i=1528507474&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-28",

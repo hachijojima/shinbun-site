@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:19+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/16/",
  "next": "/2026/03/18/",
  "alerts": [],
@@ -275,7 +275,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "The Raincoats",
+  "title": "Fairytale in the Supermarket",
+  "text": "スーパーの棚には商品がきちんと並んでいるのに、The Raincoatsの演奏は整列してくれません。ぎこちないギターと揺れる声が、買い物の平穏さの下にある奇妙な気分を引っかき出す。上手なバンドの真似をするより、自分たちが鳴らしたい形で鳴らす。その不器用さは失敗の記録ではありません。生活の決まり事を少しずらすための、まっすぐな工夫です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/df/04/09/mzi.dnqicgwz.jpg/300x300bb.jpg",
+   "album": "The Raincoats",
+   "url": "https://music.apple.com/jp/album/fairytale-in-the-supermarket/371773193?i=371773232&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-16",

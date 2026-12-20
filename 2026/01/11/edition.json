@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:57+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/10/",
  "next": "/2026/01/12/",
  "alerts": [],
@@ -75,7 +75,7 @@
      "url": "https://www.kouwan.metro.tokyo.lg.jp/documents/d/kouwan/r6ritoukoukuurojigyouhyouka"
     },
     {
-     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2F%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89ANA%E6%A9%9F%E3%82%92%E6%9C%9B%E3%82%80.jpg"
     }
    ],
@@ -264,7 +264,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Nelson Cavaquinho",
+  "title": "Juízo Final",
+  "text": "最後の審判という大きな言葉を、Nelson Cavaquinhoは少し枯れた声で歌います。サンバは祭りの音楽として語られがちですが、その中には人生の終わりを見つめる歌もあります。年を重ねた声は、若い声には出せない音を持っている。明日が来るかどうかわからなくても、今日の一曲を歌う。その強さがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e2/32/7d/e2327d15-d7c1-ba78-f8ae-ffc16337c116/18UMGIM62025.rgb.jpg/300x300bb.jpg",
+   "album": "Nelson Cavaquinho",
+   "url": "https://music.apple.com/jp/album/ju%C3%ADzo-final/1439820367?i=1439820368&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-10",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:23+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/30/",
  "next": "/2026/02/01/",
  "alerts": [],
@@ -86,7 +86,7 @@
      "url": "https://mihara-jhs.8jo.ed.jp/n/n71dea7f0b3e3"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
     }
    ],
@@ -127,7 +127,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26171018/hachijo2024-2.pdf"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -218,7 +218,7 @@
      "url": "https://x.com/hachijomachi/status/2016801597888823624"
     },
     {
-     "label": "写真:Krzysztof Ziarnek, Kenraiz、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Krzysztof Ziarnek, Kenraiz、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Rumohra_adiantiformis_kz01.jpg"
     }
    ],
@@ -302,7 +302,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "小沢健二",
+  "title": "強い気持ち・強い愛",
+  "text": "「強い」という言葉を二度重ねれば、何かが確かになるだろうか。大きな題名を掲げながら、街の細部を丁寧に見ているのが小沢健二の歌です。1990年代の東京を通り過ぎた声が、今も妙に現在形で聞こえる。恋も友情も、元気よく言い切れたら楽なのに、実際には迷いながら歩く。言葉の勢いと、その奥に隠れたためらいが一緒に進んでいくところが好きです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/02/fb/fa/02fbfa34-4fac-cc67-96ff-cec70bf0e53f/00602567289609.rgb.jpg/300x300bb.jpg",
+   "album": "刹那",
+   "url": "https://music.apple.com/jp/album/%E5%BC%B7%E3%81%84%E6%B0%97%E6%8C%81%E3%81%A1-%E5%BC%B7%E3%81%84%E6%84%9B/1440909911?i=1440909934&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-30",

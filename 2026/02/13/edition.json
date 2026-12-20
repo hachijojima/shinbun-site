@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:40+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/12/",
  "next": "/2026/02/14/",
  "alerts": [],
@@ -294,7 +294,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Nils Frahm",
+  "title": "Says",
+  "text": "たった数個の音を繰り返しながら、ニルス・フラームは時間をじわじわ引き伸ばします。鍵盤の響きが重なるにつれ、最初は小さかった波が部屋いっぱいに広がっていく。劇的な旋律が登場するわけではないのに、最後にはかなり遠くへ来た気がする。人を動かすのは大きな事件だけではありません。ほとんど変わらない音を、変わり続ける耳で聴く体験です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9f/40/da/9f40da77-e818-f6f8-b252-d02a2ed7c89f/4050486115855_cover.jpg/300x300bb.jpg",
+   "album": "Spaces (Special Edition)",
+   "url": "https://music.apple.com/us/album/says/1453571326?i=1453571333&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-12",

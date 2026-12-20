@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:22+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/29/",
  "next": "/2026/01/31/",
  "alerts": [],
@@ -191,7 +191,7 @@
      "url": "https://www.jamstec.go.jp/aplinfo/kowatch/?p=15439"
     },
     {
-     "label": "写真:NASA Goddard Space Flight Center、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:NASA Goddard Space Flight Center、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Western_Boundary_Currents_-_The_Kuroshio_Current.jpg"
     }
    ],
@@ -236,7 +236,7 @@
      "url": "https://www.furusato-web.jp/event-info/p256093/"
     },
     {
-     "label": "写真:MaedaAkihiko、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:MaedaAkihiko、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo-Kotsu-Kaikan.jpg"
     }
    ],
@@ -258,7 +258,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "BOØWY",
+  "title": "B・BLUE",
+  "text": "1986年のBOØWY『BEAT EMOTION』は「B・BLUE」で幕を開ける。氷室京介が書いた言葉を布袋寅泰のギターが切り出すと、バンドは少しもためらわず街の速度へ入っていく。洗練という言葉だけでは、この鋭さは言い当てられない。松井常松のベースと高橋まことのドラムが足場を固めるからこそ、声は思い切り前に飛び出せます。四人の役割がはっきり聞こえる一曲に、当時のバンドがたどり着いた形があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/21/f6/1d/21f61db6-fc45-83c1-9641-acf0b949deca/00600406470331.rgb.jpg/300x300bb.jpg",
+   "album": "THE BEST \"STORY\"",
+   "url": "https://music.apple.com/jp/album/b-blue/1440803343?i=1440804397&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-29",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T15:10:34+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/02/01/",
  "next": "/2026/02/03/",
  "alerts": [],
@@ -265,7 +265,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Baaba Maal",
+  "title": "Souka Nayo (I Will Follow You)",
+  "text": "ついていく、という言葉は簡単でも、その先がどこなのかはわかりません。Baaba Maalの歌声は高くよく伸び、伴奏の細かなリズムの上で呼びかけを続けます。セネガルの音楽を一つの風景に描くより、誰かと一緒に行こうとする人の声に耳を向けたい。旅が始まる瞬間の心細さも、そこにあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/6a/c9/ad/mzi.esevlbay.jpg/300x300bb.jpg",
+   "album": "Nomad Soul",
+   "url": "https://music.apple.com/jp/album/souka-nayo-i-will-follow-you/420370747?i=420370755&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-01",

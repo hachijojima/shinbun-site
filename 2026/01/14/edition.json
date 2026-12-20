@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:02+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/13/",
  "next": "/2026/01/15/",
  "alerts": [],
@@ -264,7 +264,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "The Books",
+  "title": "The Lemon of Pink",
+  "text": "声の断片と弦の音が、ばらばらの場所から集まってきます。The Books「The Lemon of Pink」は、誰かが話した言葉や日々の録音が、新しい曲の材料になることを聞かせます。録音は出来事をそのまま保存するだけではありません。切ったりつないだりすることで、あったはずのない時間まで作ってしまうのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/98/33/a3/9833a310-d7a8-c351-7cb9-58dbbf4d59be/mzi.fhiuqzsw.jpg/300x300bb.jpg",
+   "album": "The Lemon of Pink (Remastered)",
+   "url": "https://music.apple.com/jp/album/the-lemon-of-pink-i/410702942?i=410702948&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-13",

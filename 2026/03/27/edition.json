@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:31+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/26/",
  "next": "/2026/03/28/",
  "alerts": [],
@@ -209,7 +209,7 @@
      "url": "https://forest-hachijo.com/drove-around-hachijo-on-032626/"
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
     }
    ],
@@ -250,7 +250,7 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000176638.html"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -297,7 +297,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "畠山美由紀",
+  "title": "輝く月が照らす夜",
+  "text": "夜の景色を描きながら、声の温かさで近い距離を作ります。明るい場所で言えなかった言葉が、暗くなってから届くこともある。彼女の深みのある歌唱は、静かな曲でも感情を平らにしません。月の光は誰にでも降り注ぐけれど、同じ夜を同じ気持ちで過ごす人はいない。畠山美由紀の声は、誰かの夜へ踏み込みすぎず、そっと隣に留まります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music4/v4/0e/12/a2/0e12a2ca-5f09-a4c3-dbae-53202a9fa643/00094631310355.jpg/300x300bb.jpg",
+   "album": "Diving into your mind",
+   "url": "https://music.apple.com/jp/album/%E8%BC%9D%E3%81%8F%E6%9C%88%E3%81%8C%E7%85%A7%E3%82%89%E3%81%99%E5%A4%9C/715551954?i=715552155&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-26",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:17+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/25/",
  "next": "/2026/01/27/",
  "alerts": [],
@@ -108,7 +108,7 @@
      "url": "https://x.com/ogasawarashicho/status/2015333865477271779"
     },
     {
-     "label": "写真:miyuki、CC BY-SA 2.1 jp(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:miyuki、CC BY-SA 2.1 jp",
      "url": "https://commons.wikimedia.org/wiki/File:Hachij%C5%8Djima_Airport_01.jpg"
     }
    ],
@@ -255,7 +255,7 @@
      "url": "https://x.com/hachijomachi/status/2009078161137631649"
     },
     {
-     "label": "写真:八丈町のプレスリリース(PR TIMES)",
+     "label": "写真:八丈町のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000176638.html"
     }
    ],
@@ -277,7 +277,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "BOØWY",
+  "title": "ONLY YOU",
+  "text": "1986年の『BEAT EMOTION』では、「B・BLUE」に続いて「ONLY YOU」が流れます。氷室京介の歌は、誰か一人を呼ぶ単純な言葉を、感傷の中に沈めずに響かせる。布袋寅泰のギターが引き締まった線を引き、松井常松と高橋まことのリズムがその声を前へ押す。大きな愛の宣言でありながら、四人の音は少しも足を止めない。ひとりを選ぶという決心が、静かに立ち尽くす姿ではなく、走る姿として残ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/7d/f3/49/7df3495b-7e37-50a7-1db0-181167fb83ab/00600406387561.rgb.jpg/300x300bb.jpg",
+   "album": "BEAT EMOTION",
+   "url": "https://music.apple.com/jp/album/only-you/1440789777?i=1440789784&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-25",

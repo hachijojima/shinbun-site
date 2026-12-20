@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:28+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/23/",
  "next": "/2026/03/25/",
  "alerts": [],
@@ -200,7 +200,7 @@
      "url": "https://www8.cao.go.jp/koutu/keihatsu/undou/r08_haru/youkou.html"
     },
     {
-     "label": "写真:Tyuvc、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Tyuvc、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Bicycle_rental_in_Kawagoe.jpg"
     }
    ],
@@ -285,7 +285,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "米津玄師",
+  "title": "死神",
+  "text": "古典落語の「死神」が、米津玄師の手にかかると、肩を揺らしたくなる軽妙な歌になります。笑っているうちに、笑えない場所へ連れていかれる。曲のリズムも声の扱いも、題材を怖がるより面白がる方向へ進みます。昔から語り継がれる話が、新しい音楽になるときの身軽さ。怖さと可笑しさの距離が絶妙です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/8f/5e/7b8f5e3b-17f0-4b0c-8c80-c4491a5991a7/4547366515183.jpg/300x300bb.jpg",
+   "album": "Pale Blue - Single",
+   "url": "https://music.apple.com/jp/album/%E6%AD%BB%E7%A5%9E/1568993234?i=1568993239&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-23",

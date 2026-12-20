@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:33+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/28/",
  "next": "/2026/03/30/",
  "alerts": [],
@@ -163,7 +163,7 @@
      "url": "https://www.ifarc.metro.tokyo.lg.jp/hachijo/news/2026/03/27/index.html"
     },
     {
-     "label": "写真:Land topography and viewer by 国土地理院 (Geospatial Information Authority of Japan),、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Land topography and viewer by 国土地理院 (Geospatial Information Authority of Japan),、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Izu_Islands_and_Zenisu_Ridge_500m_mesh_bathymetry.png"
     }
    ],
@@ -208,7 +208,7 @@
      "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2021/06/29/"
     },
     {
-     "label": "写真:Wilfredo Rodríguez (Wilfredor)、CC0(Wikimedia Commons)",
+     "label": "写真:Wilfredo Rodríguez (Wilfredor)、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Blueberries_ripening_on_the_bush_on_the_%C3%8Ele_d%27Orl%C3%A9ans.jpg"
     }
    ],
@@ -244,7 +244,7 @@
      "url": "https://forest-hachijo.com/9th-anniversary-that-i-have-lived-in-hachijo/"
     },
     {
-     "label": "写真:Laitche、Public domain(Wikimedia Commons)",
+     "label": "写真:Laitche、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Tree_Sparrow_August_2007_Osaka_Japan.jpg"
     }
    ],
@@ -303,7 +303,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Buscabulla",
+  "title": "Vámono",
+  "text": "出かけよう、と呼びかける声が軽やかです。プエルトリコのBuscabulla「Vámono」には、柔らかいシンセサイザーの響きと、ダンスのリズムが混ざっています。遠くへ逃げたい歌なのか、ここから一歩だけ動きたい歌なのか。大きな旅の物語を用意しなくても、音楽は日常の速度を少しだけ変えてくれます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/18/1c/88/181c8885-ceb6-c01d-a8d3-35642bc53cad/dj.mydwxiuv.png/300x300bb.jpg",
+   "album": "Vámono - Single",
+   "url": "https://music.apple.com/jp/album/v%C3%A1mono/1479223414?i=1479223416&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-28",

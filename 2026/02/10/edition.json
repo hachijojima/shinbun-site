@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:36+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/09/",
  "next": "/2026/02/11/",
  "alerts": [],
@@ -289,7 +289,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "John Coltrane",
+  "title": "A Love Supreme, Pt. 1: Acknowledgement",
+  "text": "ジョン・コルトレーンの『A Love Supreme』第一部では、短い音形が幾度も戻ってきて、やがて声にもなる。技巧の速さを追うより、四人の演奏がひとつの祈りへ近づいていく過程を聴きたい。反復が意味を深める瞬間があります。最初の短い音形が声に変わるとき、音楽は演奏者同士の合図から、聴く人への呼びかけへと広がっていきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/e5/24/aa/e524aacd-467b-66f3-8931-0fcd6750a4b9/08UMGIM07914.rgb.jpg/300x300bb.jpg",
+   "album": "A Love Supreme",
+   "url": "https://music.apple.com/us/album/a-love-supreme-pt-1-acknowledgement/1440713018?i=1440713020&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-09",

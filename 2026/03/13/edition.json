@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:14+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/12/",
  "next": "/2026/03/14/",
  "alerts": [],
@@ -139,7 +139,7 @@
      "url": "https://web.archive.org/web/20260219023014/https://hachijo.info/info/wp-content/uploads/2025/11/guidebook3_1.pdf#page=7"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -306,7 +306,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Milton Nascimento",
+  "title": "Ponta de Areia",
+  "text": "廃止された鉄道の記憶が、歌の中でゆっくり遠ざかっていきます。Milton Nascimento「Ponta de Areia」は、移動することと、移動できなくなることを同じ旋律に重ねます。大きな声で別れを告げなくても、なくなった線路の先に人の暮らしが見える。静かな歌ほど、長い時間を運ぶことがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/d3/e7/81/d3e78149-07b7-bf0a-a34e-35f0ada3769a/00724383043156.jpg/300x300bb.jpg",
+   "album": "Minas",
+   "url": "https://music.apple.com/jp/album/ponta-de-areia/713639608?i=713639614&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-12",

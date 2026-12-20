@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:00+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/11/",
  "next": "/2026/01/13/",
  "alerts": [],
@@ -100,7 +100,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Yaene_fishing_port_in_Hachijojima_02.jpg"
     }
    ],
@@ -185,7 +185,7 @@
      "url": "https://kusayaya.com/blog-260109"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -230,7 +230,7 @@
      "url": "https://www.tnm.jp/modules/r_free_page/index.php?id=121&lang=ja"
     },
     {
-     "label": "写真:Kestrel、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kestrel、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_National_Museum_P1250128.jpg"
     }
    ],
@@ -306,7 +306,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "カネコアヤノ",
+  "title": "気分",
+  "text": "歌声が少し揺れるたび、言葉の意味も違って聞こえます。カネコアヤノの歌は、気持ちをきれいに整理して相手へ渡そうとはしません。好きだと思う日とそうでもない日があり、そのどちらも自分の声で歌ってしまう。ギターとドラムが前へ進んでも、心が同じ速さでついていくとは限らない。機嫌というものの手に負えなさを、飾らずに歌にできる人です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/25/44/22/25442233-7507-6d74-a0f6-25412651d39f/4525853374697.jpg/300x300bb.jpg",
+   "album": "タオルケットは穏やかな",
+   "url": "https://music.apple.com/jp/album/%E6%B0%97%E5%88%86/1652591467?i=1652591473&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-11",

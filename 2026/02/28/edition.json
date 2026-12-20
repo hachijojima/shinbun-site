@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:58+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/02/27/",
  "next": "/2026/03/01/",
  "alerts": [],
@@ -92,7 +92,7 @@
      "url": "https://www.kankyo.metro.tokyo.lg.jp/documents/d/kankyo/offshore_wind-public_engagements-all-r7-1st-01#page=8"
     },
     {
-     "label": "写真:Kakidai、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kakidai、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Assembly_Building.jpg"
     }
    ],
@@ -138,7 +138,7 @@
      "url": "https://www.hachijo.gr.jp/specials/shiitake_mushroom/"
     },
     {
-     "label": "写真:frankenstoen from Portland, Oregon、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:frankenstoen from Portland, Oregon、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Shiitakegrowing.jpg"
     }
    ],
@@ -278,7 +278,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "U-zhaan",
+  "title": "七曜日",
+  "text": "「七曜日」でU-zhaanのタブラが刻む細かい拍は、一週間の曜日を順番に数えるだけのリズムではない。一つの手で鳴らしているように思えた音が、次の瞬間には別の音色へ分かれる。楽器の来歴を説明するだけなら、この曲を聴く必要はない。慣れたはずの拍の中に、予想のつかない細部が現れる。その小さな驚きを繰り返し手渡す演奏です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/89/14/10891470-9051-ff38-a4b2-62ce3e38f55b/4540399320267_cover.jpg/300x300bb.jpg",
+   "album": "たのしみ",
+   "url": "https://music.apple.com/jp/album/%E4%B8%83%E6%9B%9C%E6%97%A5/1560876223?i=1560876226&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-27",

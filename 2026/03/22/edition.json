@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:26+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/21/",
  "next": "/2026/03/23/",
  "alerts": [],
@@ -76,7 +76,7 @@
      "url": "https://note.com/gay_snake6853/n/n8f5402d1d0d1"
     },
     {
-     "label": "写真:Totti、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Totti、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Pentaceros_japonicus_Uozu.jpg"
     }
    ],
@@ -257,7 +257,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "藤原さくら",
+  "title": "Soup",
+  "text": "スープという題名から、温かな家庭の風景を想像するかもしれません。けれど、そのまま安心させてはくれません。彼女の低く柔らかな声は、恋の会話を大きな事件にせず、すぐそばで起きている出来事のように運ぶ。メロディーには親しみがあるが、歌い方は過剰な甘さを避けている。暮らしの歌を暮らしの場面で聴くとき、派手なドラマより先に残るのは、こんなふうに息をつける声なのだろう。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/3a/00/b8/3a00b822-59d1-cc08-92e0-b44305eb0496/VEATP-33502.jpg/300x300bb.jpg",
+   "album": "Soup - EP",
+   "url": "https://music.apple.com/jp/album/soup/1114675535?i=1114675537&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-21",

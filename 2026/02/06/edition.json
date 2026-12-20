@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:30+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/05/",
  "next": "/2026/02/07/",
  "alerts": [],
@@ -162,7 +162,7 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000153872.html"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -270,7 +270,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Herbie Hancock",
+  "title": "Actual Proof",
+  "text": "ドラムとベースと鍵盤が、それぞれ別の拍を指しているように聞こえます。拍を数えようとすると迷子になるのに、身体は自然に揺れ始める。高度な技術を聴かせるだけでなく、その技術を踊れる音へ変えてしまう。奏者同士が小さな変化で返事を交わす。その会話を聴いているのが楽しくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music1/v4/23/86/ec/2386ecc2-07a8-a190-fc0f-67539fb4bee1/dj.kfbtszgl.jpg/300x300bb.jpg",
+   "album": "Thrust",
+   "url": "https://music.apple.com/us/album/actual-proof/186421713?i=186422296&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-05",
@@ -297,7 +306,7 @@
    "date": "2026-02-02",
    "url": "/2026/02/02/349972/",
    "headlines": [
-    "秋の観光客、町が6405人下方訂正"
+    "昨秋の観光客数、町が6405人下方訂正"
    ]
   },
   {

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:52+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/02/22/",
  "next": "/2026/02/24/",
  "alerts": [],
@@ -96,7 +96,7 @@
      "url": "https://www.tvac.or.jp/news/51109"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -291,7 +291,11 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Solange",
+  "title": "Don't Touch My Hair",
+  "text": "髪に触れないで、と歌う声は強く叫びません。Solangeの「Don't Touch My Hair」では、柔らかなコーラスが幾重にも重なり、その中心からはっきりした拒絶が聞こえてきます。親切や好奇心という名前をつけても、他人の身体へ勝手に手を伸ばしていい理由にはならない。美しい響きは怒りを弱めるためではなく、その言葉が届く場所を広げているようです。"
+ },
  "ichimen_week": [
   {
    "date": "2026-02-22",

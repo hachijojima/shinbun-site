@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:46+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/17/",
  "next": "/2026/02/19/",
  "alerts": [],
@@ -161,7 +161,7 @@
      "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/02/17/%e8%ad%b0%e4%ba%8b%e9%80%b2%e8%a1%8c%e3%81%ae1%e6%97%a5%e3%81%a7%e3%81%97%e3%81%9f/"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
     }
    ],
@@ -207,7 +207,7 @@
      "url": "https://zousen-shiryoukan.jasnaoe.or.jp/wp/wp-content/uploads/item/funenokagaku/funenokagaku-vol31-06.pdf"
     },
     {
-     "label": "写真:Almandine、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Almandine、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Sutoretia-maru.jpg"
     }
    ],
@@ -264,7 +264,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "UA",
+  "title": "太陽手に月は心の両手に",
+  "text": "太陽と月という大きなものを、こんなに身体の近くへ引き寄せられるのか。UAの声は言葉を滑らかに飾るだけでなく、母音を伸ばしたところに独特の重みを残します。リズムはしなやかで、歌はその上をまっすぐ進まない。世界の大きさを語るより、一人の声がどこまで広がっていくのかを聴いてみたくなります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/94/55/c9/mzi.ffnsukzd.tif/300x300bb.jpg",
+   "album": "PETIT - EP",
+   "url": "https://music.apple.com/jp/album/%E5%A4%AA%E9%99%BD%E6%89%8B%E3%81%AB%E6%9C%88%E3%81%AF%E5%BF%83%E3%81%AE%E4%B8%A1%E6%89%8B%E3%81%AB/111150614?i=111149265&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-17",

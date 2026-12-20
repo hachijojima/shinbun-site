@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:30+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/25/",
  "next": "/2026/03/27/",
  "alerts": [],
@@ -154,7 +154,7 @@
      "url": "https://x.com/ogasawarashicho/status/2032978941137338868"
     },
     {
-     "label": "写真:Tky_910_A3、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Tky_910_A3、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A9%98%E4%B8%B8.jpg"
     }
    ],
@@ -200,7 +200,7 @@
      "url": "https://www.gikai.metro.tokyo.lg.jp/schedule/archive/2026-1.html"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -340,7 +340,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Wire",
+  "title": "Outdoor Miner",
+  "text": "パンクは短く速いだけの音楽だったのでしょうか。Wireの「Outdoor Miner」では、削ぎ落とした演奏の中に、思いがけないほど澄んだ旋律があります。余計な音を増やさないから、声の小さな変化まで聞こえてくる。勢いで押し切らず、短い時間の中に何を残すかを丁寧に選んでいるようです。終わった瞬間にもう一度聴きたくなる、小さな作りの巧みさがあります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/5a/b6/d4/5ab6d40c-542f-125e-3209-71687bf1868a/cover.jpg/300x300bb.jpg",
+   "album": "Outdoor Miner - Single",
+   "url": "https://music.apple.com/jp/album/outdoor-miner/1359194195?i=1359194304&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-25",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:24+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/20/",
  "next": "/2026/03/22/",
  "alerts": [],
@@ -296,7 +296,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Björk",
+  "title": "Unravel",
+  "text": "ビョークは、離れているあいだに恋人との結び目がほどけていく、と歌います。糸を巻き直すように小さな旋律が巡り、声はあえて大きな悲劇を演じない。二人の関係が壊れる瞬間より、会えない日々のあいだに少しずつ変わっていく形を見つめているのです。強い感情を細く続く音の響きへ置くことで、手元の糸が指から滑り落ちる感触まで伝わります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7f/bd/d0/7fbdd0e0-c588-ef4b-a6dd-4dca21f8b41f/081227607364.jpg/300x300bb.jpg",
+   "album": "Homogenic",
+   "url": "https://music.apple.com/us/album/unravel/20833577?i=20833587&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-20",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:34+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/29/",
  "next": "/2026/03/31/",
  "alerts": [],
@@ -79,7 +79,7 @@
      "url": "https://x.com/hachisho8/status/2037346391358632051"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
     }
    ],
@@ -315,7 +315,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Erykah Badu",
+  "title": "On & On",
+  "text": "シンプルなリズムがぐるぐると巡る中で、声が少しずつ違う角度から言葉を投げかけます。生きることへの問いが続いても、曲は難しい顔をしません。肩の力を抜いた歌声と確かな拍が、考えすぎた頭を身体へ引き戻す。答えを急ぐより、問いを抱えたまま今日も暮らしていくこと。その知恵が、心地よいグルーヴになっています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1c/be/a6/1cbea6f2-67f0-224a-3d4f-53e041088c78/07UMGIM09528.rgb.jpg/300x300bb.jpg",
+   "album": "Baduizm (Special Edition)",
+   "url": "https://music.apple.com/us/album/on-on-jazz-mix/1452803889?i=1452804112&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-29",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:47+09:00",
+ "built": "2026-12-21T08:50:55+09:00",
  "prev": "/2026/01/01/",
  "next": "/2026/01/03/",
  "alerts": [],
@@ -132,7 +132,7 @@
      "url": "https://smbiz.asahi.com/article/16145860"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -256,7 +256,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "相対性理論",
+  "title": "夏の黄金比",
+  "text": "母音の並びが少し滑稽で、言葉は数式の真似をしても結局どこにも収まらない。相対性理論の「夏の黄金比」では、やくしまるえつこの平熱の声が、奇妙な歌詞をいちいち奇妙がらずに通り過ぎる。演奏が整っているほど、言葉のずれがはっきり見える。夏の意味を一つに決めるのではなく、意味が決まる直前の面白さだけが続きます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/7a/d7/dd/dj.anjbvvbu.jpg/300x300bb.jpg",
+   "album": "シフォン主義 - EP",
+   "url": "https://music.apple.com/jp/album/%E5%A4%8F%E3%81%AE%E9%BB%84%E9%87%91%E6%AF%94/480158616?i=480158622&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-01",

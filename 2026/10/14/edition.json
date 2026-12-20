@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:20+09:00",
+ "built": "2026-12-21T08:51:20+09:00",
  "prev": "/2026/10/13/",
  "next": "/2026/10/15/",
  "alerts": [],
@@ -155,78 +155,7 @@
    "death": 10
   }
  },
- "giin": [
-  {
-   "name": "伊藤奨",
-   "slug": "ito-sho",
-   "at": "2026-10-13T23:50:12+09:00",
-   "url": "https://x.com/ito_man1223/status/2110020282639618090",
-   "what": "町議選への立候補",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 町議選への立候補</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-10-13T19:50:19+09:00",
-   "url": "https://x.com/aomi_asa/status/2109959914617737407",
-   "what": "町議選の立候補",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 町議選の立候補</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-10-13T18:01:15+09:00",
-   "url": "https://x.com/norikoba1014/status/2109932466568065426",
-   "what": "選挙告示・街頭演説",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 選挙告示・街頭演説</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-10-13T17:41:24+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2109927473127493991",
-   "what": "街頭演説の予告",
-   "kind": "活動",
-   "duty": true,
-   "when": "きのう",
-   "day": "2026-10-13",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 街頭演説の予告</span>"
-  },
-  {
-   "name": "岩崎由美",
-   "slug": "iwasaki-yumi",
-   "at": "2026-09-09T06:11:11+09:00",
-   "url": "https://x.com/yumi_iwasaki/status/2097432583844036981",
-   "what": "焼酎推進条例の可決",
-   "kind": "活動",
-   "duty": true,
-   "when": "9月9日",
-   "day": "2026-09-09",
-   "pt": 2,
-   "medal": "",
-   "hs": "<span class=\"hs ten2\">活動 焼酎推進条例の可決</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

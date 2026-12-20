@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:48+09:00",
+ "built": "2026-12-21T08:50:55+09:00",
  "prev": "/2026/01/02/",
  "next": "/2026/01/04/",
  "alerts": [],
@@ -224,7 +224,7 @@
      "url": "https://x.com/HAT_info_8jo/status/2005886664997298686"
     },
     {
-     "label": "写真:leighklotz、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:leighklotz、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E7%B5%B5%E3%81%AA%E3%81%97%E5%A4%A7%E6%BC%81%E6%97%97_(19419427664).jpg"
     }
    ],
@@ -271,7 +271,7 @@
      "url": "https://www.tokosharen.org/"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -293,7 +293,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Chronixx",
+  "title": "Skankin' Sweet",
+  "text": "身体を少し揺らすだけで、景色の見え方が変わる日があります。Chronixxの「Skankin' Sweet」には、レゲエのリズムが暮らしのそばにあることを思い出させる明るさがある。声は前へ出ても演奏は急がず、拍の間には十分な余裕が残っています。遠い島の飾りとして音を借りるのではなく、そこで毎日聴かれてきたリズムの息遣いを感じたい。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music127/v4/33/89/60/3389607f-57ff-090c-795b-4e9899735cbd/859753647860_cover.jpg/300x300bb.jpg",
+   "album": "CHRONOLOGY",
+   "url": "https://music.apple.com/jp/album/skankin-sweet/1247377044?i=1247377186&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-02",

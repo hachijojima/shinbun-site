@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:10+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/08/",
  "next": "/2026/03/10/",
  "alerts": [],
@@ -92,7 +92,7 @@
      "url": "https://www.soumu.metro.tokyo.lg.jp/documents/d/soumu/c-doboku20260216"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -246,7 +246,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf#page=31"
     },
     {
-     "label": "写真:支線亭賀毛女、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:支線亭賀毛女、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Salvia-Maru_3rd.jpg"
     }
    ],
@@ -317,7 +317,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "くるり",
+  "title": "赤い電車",
+  "text": "京急がくるりにテーマソングを依頼したのは2005年のこと。鉄道好きの岸田繁にとって「赤い電車」は、広告の注文である以前に、好きなものへ正面から手を伸ばせる仕事だった。走行する列車を思わせる反復の上に、彼らしい少しとぼけた節回しが乗る。後に駅の接近メロディーにもなった。電車を待つ時間の中へ、本当にこの音楽が入り込んでしまったのが愉快です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music71/v4/7e/86/fc/7e86fc1d-a6be-bfd0-1383-7fd73e8ac5b3/VEATP-33710.jpg/300x300bb.jpg",
+   "album": "くるりの20回転",
+   "url": "https://music.apple.com/jp/album/%E8%B5%A4%E3%81%84%E9%9B%BB%E8%BB%8A/1148465504?i=1148465521&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-08",

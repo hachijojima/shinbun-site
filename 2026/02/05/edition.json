@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:29+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/04/",
  "next": "/2026/02/06/",
  "alerts": [],
@@ -124,7 +124,7 @@
      "url": "https://www.jfa.maff.go.jp/j/yugyo/y_kuromaguro/attach/attach/pdf/kisei_all-82.pdf"
     },
     {
-     "label": "写真:aes256、CC BY 2.1 jp(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:aes256、CC BY 2.1 jp",
      "url": "https://commons.wikimedia.org/wiki/File:Pacific_bluefin_tuna.jpg"
     }
    ],
@@ -272,7 +272,11 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ザ・ブルー・コメッツ",
+  "title": "ブルー・シャトウ",
+  "text": "森の奥に隠れた城を思わせる題名と、洗練されたバンドの響きが魅力です。旋律は親しみやすいのに、どこか現実から少し離れた空気がある。若者の流行だったグループサウンズが、歌謡曲の幅広い聴き手と出会う場所でもありました。曖昧な青い影ほど、長く記憶に残るのかもしれません。"
+ },
  "ichimen_week": [
   {
    "date": "2026-02-04",
@@ -292,7 +296,7 @@
    "date": "2026-02-02",
    "url": "/2026/02/02/349972/",
    "headlines": [
-    "秋の観光客、町が6405人下方訂正"
+    "昨秋の観光客数、町が6405人下方訂正"
    ]
   },
   {

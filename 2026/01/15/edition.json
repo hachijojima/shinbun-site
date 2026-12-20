@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:03+09:00",
+ "built": "2026-12-21T08:50:57+09:00",
  "prev": "/2026/01/14/",
  "next": "/2026/01/16/",
  "alerts": [],
@@ -179,7 +179,7 @@
      "url": "https://web.archive.org/web/20260114042923id_/https://hachijo.info/info/#post-29347"
     },
     {
-     "label": "写真:Burkhard Mücke、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Burkhard Mücke、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Meyers_Zitrone_(Citrus_%C3%97_meyeri)_1.jpg"
     }
    ],
@@ -217,7 +217,7 @@
      "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/02/24e73aa292764ce686a79527c931b47b.pdf"
     },
     {
-     "label": "写真:Tky_910_A3、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Tky_910_A3、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A9%98%E4%B8%B8.jpg"
     }
    ],
@@ -259,7 +259,7 @@
      "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2601.pdf"
     },
     {
-     "label": "写真:U.S. Fish and Wildlife Service、Public domain(Wikimedia Commons)",
+     "label": "写真:U.S. Fish and Wildlife Service、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_(Phoebastria_nigripes)_in_flight.jpg"
     }
    ],
@@ -288,7 +288,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "高橋幸宏",
+  "title": "音楽殺人",
+  "text": "「音楽殺人」という物騒な言葉を、高橋幸宏は洒落たニューウェーブのビートに乗せてしまいます。ドラムの正確な切れ味と、どこか乾いた歌声が、深刻さを少しだけ笑いへ転じる。音楽に心を奪われるというありふれた言い回しも、ここまで徹底すると別の冗談に聞こえます。電子楽器の新しさに夢中になっていた時代の空気と、本人の軽い毒気が同時に伝わる。格好よさに少し不謹慎な笑みが混ざっています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/27/36/08/27360808-631f-e22d-e4c2-71a150c4e997/05099969671654.jpg/300x300bb.jpg",
+   "album": "A Night in The Next Life -Perfect Premium Discs-",
+   "url": "https://music.apple.com/jp/album/%E9%9F%B3%E6%A5%BD%E6%AE%BA%E4%BA%BA-murdered-by-the-music/720565598?i=720566386&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-14",

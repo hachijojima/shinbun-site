@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:32+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/06/",
  "next": "/2026/02/08/",
  "alerts": [],
@@ -256,7 +256,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "KIRINJI",
+  "title": "薄明",
+  "text": "「薄明」でKIRINJIは、朝とも夜とも決めきれない時間の色を、細やかな和音と声で描きます。光が増えたからといって、気持ちも同じ速さで明るくなるとは限らない。少し離れた場所にいる誰かを思いながら、街の輪郭が変わっていくのを見ているようです。洒落た音の組み合わせが、日常の曖昧な感情を丁寧にすくい取ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3b/11/d3/3b11d352-d002-3d47-cb6e-2f9fa1a1f7b5/21UM1IM33611.rgb.jpg/300x300bb.jpg",
+   "album": "crepuscular",
+   "url": "https://music.apple.com/jp/album/%E8%96%84%E6%98%8E-feat-maika-loubt%C3%A9/1592688588?i=1592688592&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-06",
@@ -290,7 +299,7 @@
    "date": "2026-02-02",
    "url": "/2026/02/02/349972/",
    "headlines": [
-    "秋の観光客、町が6405人下方訂正"
+    "昨秋の観光客数、町が6405人下方訂正"
    ]
   },
   {

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:05+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/05/",
  "next": "/2026/03/07/",
  "alerts": [],
@@ -233,7 +233,7 @@
      "url": "https://www.hachijo.gr.jp/whale/wp-content/uploads/cef292b9cb81f0f11448d7d77f41d959.pdf"
     },
     {
-     "label": "写真:八丈町のプレスリリース(PR TIMES)",
+     "label": "写真:八丈町のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000176638.html"
     }
    ],
@@ -298,7 +298,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ゲルニカ",
+  "title": "復興の唄",
+  "text": "古い行進曲のような響きの中に、どこか作り物めいた不穏さを残します。戸川純の歌声は凛としているのに、言葉も旋律もそのまま素直に受け取れない。復興という勇ましい言葉が、誰のために使われるのか考えたくなる。過去の様式を借りることは、過去を礼賛することと同じではない。懐かしさの表面に触れた指先へ、鋭い批評がそっと刺さります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5a/8a/c6/5a8ac6c6-78d1-c012-e637-1185bea570e1/4560427432519.jpg/300x300bb.jpg",
+   "album": "改造への躍動~特別拡大版~",
+   "url": "https://music.apple.com/jp/album/%E5%BE%A9%E8%88%88%E3%81%AE%E5%94%84-2016-remaster/1530598649?i=1530598844&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-05",

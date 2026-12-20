@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:07+09:00",
+ "built": "2026-12-21T08:50:57+09:00",
  "prev": "/2026/01/17/",
  "next": "/2026/01/19/",
  "alerts": [],
@@ -305,7 +305,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Ado",
+  "title": "うっせぇわ",
+  "text": "声は、反抗の言葉を同じ調子で怒鳴り続けない。皮肉めいた低い声が現れたかと思うと、次の瞬間には鋭い高音が飛び出す。社会への不満を説明する文章として読むだけでは、この歌の演劇性を取り逃がす。誰かに言わされているような決まり文句を、声の変化で次々壊していきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/cb/82/41/cb8241a3-5324-bbaa-8da2-33c5b29b1c7d/20UMGIM76771.rgb.jpg/300x300bb.jpg",
+   "album": "うっせぇわ - Single",
+   "url": "https://music.apple.com/jp/album/%E3%81%86%E3%81%A3%E3%81%9B%E3%81%87%E3%82%8F/1535123741?i=1535123742&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-17",

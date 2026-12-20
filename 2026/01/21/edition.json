@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:10+09:00",
+ "built": "2026-12-21T08:50:57+09:00",
  "prev": "/2026/01/20/",
  "next": "/2026/01/22/",
  "alerts": [],
@@ -83,7 +83,7 @@
      "url": "https://kusayaya.com/kusaya/production-of-kusaya"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -250,7 +250,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Yusef Lateef",
+  "title": "The Plum Blossom",
+  "text": "「東洋的」という便利な言葉を、音の広がりが静かに突き抜けていきます。音の少ない部分にこそ、ひとつの旋律がどこへ向かうか分からない緊張がある。異なる文化の楽器や節回しを取り込んでも、それを珍しい飾りにするのではない。自分の音楽の語彙が広がるとき、知らない言葉をどう発音するかを考えています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/f3/bf/c7/f3bfc750-3a5c-c73d-d47d-cb7f7e41e5d6/22CRGIM35345.rgb.jpg/300x300bb.jpg",
+   "album": "Eastern Sounds (Remastered 2023)",
+   "url": "https://music.apple.com/us/album/the-plum-blossom-remastered-2023/1725397456?i=1725397759&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-20",

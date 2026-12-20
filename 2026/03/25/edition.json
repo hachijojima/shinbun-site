@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:29+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/24/",
  "next": "/2026/03/26/",
  "alerts": [],
@@ -278,7 +278,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "漢 a.k.a. GAMI",
+  "title": "紫煙",
+  "text": "煙の気配を想像するより先に、漢の言葉の具体的な重さが届きます。低い声の説得力は、立派な主張を述べるときだけでなく、細かな状況を言い切る瞬間にも現れる。音楽が自分の立っている街や生活から切り離せないこと。ラップが作る現実感を、声の質量で伝えています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/v4/a6/a7/8a/a6a78a23-5ece-a62a-5002-21bf62a2ce1c/LIBCD-002-classic.jpg/300x300bb.jpg",
+   "album": "導 〜みちしるべ〜",
+   "url": "https://music.apple.com/jp/album/%E7%B4%AB%E7%85%99-feat-maki-the-magic/526316084?i=526316182&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-24",

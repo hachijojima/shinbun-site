@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:20+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/17/",
  "next": "/2026/03/19/",
  "alerts": [],
@@ -169,7 +169,7 @@
      "url": "https://www.town.hachijo.tokyo.jp/img/guidebook3_2.pdf#page=5"
     },
     {
-     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース(PR TIMES)",
+     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000047.000122205.html"
     }
    ],
@@ -215,7 +215,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf"
     },
     {
-     "label": "写真:Wistula、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Wistula、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Water_pipe_repair,_Ursynow.jpg"
     }
    ],
@@ -288,7 +288,11 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "鎮座DOPENESS",
+  "title": "チクタク",
+  "text": "時計の音を真似するだけの曲ではない。ラップが拍の上を跳ねたり、少し立ち止まったりするたび、同じテンポの感じ方が変わる。時間を測る規則があるからこそ、それをずらす面白さが生まれる。軽く聞こえる声の動きにも、拍のどこへ音節を置くかという細かな工夫があります。"
+ },
  "ichimen_week": [
   {
    "date": "2026-03-17",

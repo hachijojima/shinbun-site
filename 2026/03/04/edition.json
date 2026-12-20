@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:03+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/03/03/",
  "next": "/2026/03/05/",
  "alerts": [],
@@ -80,7 +80,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf"
     },
     {
-     "label": "写真:防衛省統合幕僚監部(2025年10月の公表資料から。切り抜いて使用)",
+     "label": "写真:防衛省統合幕僚監部",
      "url": "https://www.mod.go.jp/js/pdf/2025/p20251015_01.pdf"
     }
    ],
@@ -175,7 +175,7 @@
      "url": "https://x.com/ANA_flight_info/status/2028753494719770695"
     },
     {
-     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:江戸村のとくぞう、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Salvia_Maru_220604c.jpg"
     }
    ],
@@ -217,7 +217,7 @@
      "url": "https://prtimes.jp/a/?c=167371&f=d167371-1-e59c09a274ddb0452a6090534c7ef7cd.pdf&r=1"
     },
     {
-     "label": "写真:あだん堂のプレスリリース(PR TIMES)",
+     "label": "写真:あだん堂のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000167371.html"
     }
    ],
@@ -282,7 +282,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "坂本龍一",
+  "title": "Tibetan Dance",
+  "text": "硬い電子音と弾むリズムが、思いがけないほど自然に並んでいます。異国の名前をそのまま音の説明にしてはいけません。面白いのは、シンセサイザーの音色が入り替わるたび、同じ拍の取り方が違って聞こえてくるところ。機械で作られた音が、身体に新しい動き方を覚えさせる。80年代の実験精神が軽やかに踊っています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7b/82/f4/7b82f452-cd13-4276-cab5-f93874134fa7/RZCM-59041.jpg/300x300bb.jpg",
+   "album": "playing the piano usa 2010 / korea 2011 - ustream viewers selection -",
+   "url": "https://music.apple.com/jp/album/tibetan-dance/1066209828?i=1066209836&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-03",

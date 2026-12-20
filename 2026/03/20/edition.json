@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:23+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/19/",
  "next": "/2026/03/21/",
  "alerts": [],
@@ -226,7 +226,7 @@
      "url": "https://kusayaya.com/blog-260223"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -299,7 +299,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "eastern youth",
+  "title": "沸点36℃",
+  "text": "体温に近い数字を掲げた曲の内側で、溜め込んだ熱が噴き出します。吉野寿の声はきれいに滑らず、ギターの硬い刻みと擦れ合う。激しい曲にしたいから声を張るのではない。言葉を声に出すだけで、演奏がこれほどの圧力を必要とする。題名の数字をうまい比喩へ変換するより、あの擦れた声の一本の線を聴いていたい。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/3f/2d/02/3f2d022a-367c-f887-4d5a-5dabb4460993/4988021822244.png/300x300bb.jpg",
+   "album": "沸点36℃",
+   "url": "https://music.apple.com/jp/album/%E6%B2%B8%E7%82%B936/266709468?i=266709499&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-19",

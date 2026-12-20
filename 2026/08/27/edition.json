@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T09:26:32+09:00",
+ "built": "2026-12-21T08:51:15+09:00",
  "prev": "/2026/08/26/",
  "next": "/2026/08/28/",
  "alerts": [],
@@ -151,50 +151,7 @@
    "death": 8
   }
  },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-08-23T17:55:35+09:00",
-   "url": "https://x.com/aomi_asa/status/2091449261968003443",
-   "what": "末吉地域の防災訓練",
-   "kind": "地域",
-   "duty": true,
-   "when": "4日前",
-   "day": "2026-08-23",
-   "pt": 2,
-   "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">地域 末吉地域の防災訓練</span>"
-  },
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-08-23T08:56:33+09:00",
-   "url": "https://x.com/norikoba1014/status/2091313608013803839",
-   "what": "スタッフへの労い",
-   "kind": "話題",
-   "duty": false,
-   "when": "4日前",
-   "day": "2026-08-23",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 スタッフへの労い</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-05-08T21:52:38+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2052733415297048663",
-   "what": "国柄と国益の政策",
-   "kind": "意見",
-   "duty": false,
-   "when": "5月8日",
-   "day": "2026-05-08",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">意見 国柄と国益の政策</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

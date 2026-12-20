@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:44+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/15/",
  "next": "/2026/02/17/",
  "alerts": [],
@@ -171,7 +171,7 @@
      "url": "https://camp-fire.jp/projects/909029/view"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -275,7 +275,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "indigo la End",
+  "title": "瞳のアドリブ",
+  "text": "相手の目に映る気持ちを確かめたいのに、言葉がうまく追いつかない感覚を思わせます。歌声は柔らかく、バンドの演奏には細かな陰影がある。恋愛の場面で人は、用意していた台詞と違うことを口にしてしまう。そんな即興の瞬間に本音が現れるのかもしれません。旋律の切なさが、言い直せない時間を残します。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b2/4a/07/b24a07a1-f4df-2873-3d32-c7cf86c1b7ae/5054197649813.jpg/300x300bb.jpg",
+   "album": "瞳のアドリブ - Single",
+   "url": "https://music.apple.com/jp/album/%E7%9E%B3%E3%81%AE%E3%82%A2%E3%83%89%E3%83%AA%E3%83%96/1681532085?i=1681532806&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-15",

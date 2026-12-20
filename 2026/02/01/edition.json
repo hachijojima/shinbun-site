@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:24+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/31/",
  "next": "/2026/02/02/",
  "alerts": [],
@@ -84,7 +84,7 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=1&day=&view="
     },
     {
-     "label": "写真:日本気象学会『天気』1959年5月号「地方だより 八丈島測候所」から(切り抜いて使用)",
+     "label": "写真:日本気象学会『天気』1959年5月号「地方だより 八丈島測候所」から",
      "url": "https://www.metsoc.jp/tenki/pdf/1959/1959_05_c3.pdf"
     }
    ],
@@ -179,7 +179,7 @@
      "url": "https://www.courts.go.jp/assets/hanrei/hanrei-pdf-94453.pdf#page=6"
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Stone_facade_of_the_Supreme_Court_of_Japan_building_in_Chiyoda,_Tokyo.jpg"
     }
    ],
@@ -220,7 +220,7 @@
      "url": "https://kusayaya.com/blog-260119"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_for_sale_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -287,7 +287,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "andymori",
+  "title": "everything is my guitar",
+  "text": "andymoriの2009年のファーストアルバムで、「everything is my guitar」は二曲目に置かれました。小山田壮平の声は、言葉を言い切る前に次の景色へ走り出す。ギターもドラムも、それに遅れまいと勢いを増します。若いバンドの速さを懐かしむだけでは、この歌から何かを取り逃がす。何かを失う前の強さではなく、失ってもまだ走りたい人の音に聞こえるのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d7/d4/66/d7d46625-18ec-ef50-c972-f91cfa9a75ab/4580159021126.png/300x300bb.jpg",
+   "album": "andymori",
+   "url": "https://music.apple.com/jp/album/everything-is-my-guitar/302515876?i=302515878&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-31",

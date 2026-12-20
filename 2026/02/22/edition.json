@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:52+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/21/",
  "next": "/2026/02/23/",
  "alerts": [],
@@ -77,7 +77,7 @@
      "url": "https://for-good.net/project/1003123"
     },
     {
-     "label": "写真:881t、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:881t、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Iy_tokushimaru.jpg"
     }
    ],
@@ -115,7 +115,7 @@
      "url": "https://camp-fire.jp/projects/909029/view"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -272,7 +272,7 @@
      "url": "https://www.kyodo.co.jp/culture/2025-09-04_3959434/"
     },
     {
-     "label": "写真:あだん堂のプレスリリース(PR TIMES)",
+     "label": "写真:あだん堂のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000167371.html"
     }
    ],
@@ -301,7 +301,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Arooj Aftab",
+  "title": "Baghon Main",
+  "text": "声を大きく張り上げなくても、演奏全体の空気を変えられることを示す。言葉を置く位置がほんの少し変わるだけで、楽器の響きも違った距離から聞こえてくる。異国情緒を紹介するための曲ではない。抑えた歌唱と静かな伴奏のあいだで、何を言わずに残すかという選択が続いています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/58/7e/d4587ea0-d45e-a037-b5c4-ba18474ce283/22UMGIM04811.rgb.jpg/300x300bb.jpg",
+   "album": "Vulture Prince (Deluxe Edition)",
+   "url": "https://music.apple.com/us/album/baghon-main-feat-darian-donovan-thomas/1613561221?i=1613561414&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-21",

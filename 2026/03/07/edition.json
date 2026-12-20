@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:06+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/06/",
  "next": "/2026/03/08/",
  "alerts": [],
@@ -126,7 +126,7 @@
      "url": "https://www.tcvb.or.jp/jp/news/chiiki_r7typhoo_press.pdf"
     },
     {
-     "label": "写真:Asanagi、CC0(Wikimedia Commons)",
+     "label": "写真:Asanagi、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg"
     }
    ],
@@ -264,7 +264,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "赤い鳥",
+  "title": "翼をください",
+  "text": "「翼をください」を、学校で歌った記憶のある人も多いでしょう。けれど赤い鳥の声で聴くと、よく知った歌が、まだ誰にも踏み荒らされていない願いのように響きます。翼が欲しいという言葉は、遠くへ逃げたい気持ちにも、もっと自由に生きたい気持ちにもつながる。清らかなコーラスだけでなく、その願いの切実さが胸に残るのです。みんなで歌える曲だからこそ、一人ひとりには違う景色が見えているのでしょう。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/25/2c/d5/252cd52e-f1ea-f3e3-4cc2-83370b9f21da/jacket_MHCL01571B00Z_550.jpg/300x300bb.jpg",
+   "album": "GOLDEN☆BEST / 赤い鳥 翼をください〜竹田の子守唄",
+   "url": "https://music.apple.com/jp/album/%E7%BF%BC%E3%82%92%E3%81%8F%E3%81%A0%E3%81%95%E3%81%84/1536725870?i=1536725872&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-06",

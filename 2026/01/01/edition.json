@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:46+09:00",
+ "built": "2026-12-21T08:50:55+09:00",
  "prev": null,
  "next": "/2026/01/02/",
  "alerts": [],
@@ -121,7 +121,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114351/hachijo2501.pdf#page=28"
     },
     {
-     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2F%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89ANA%E6%A9%9F%E3%82%92%E6%9C%9B%E3%82%80.jpg"
     }
    ],
@@ -284,7 +284,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "The Chemical Brothers",
+  "title": "Star Guitar",
+  "text": "ギターという名が付いているのに、ここで主役になるのは長く続く電子音の反復です。The Chemical Brothersは、同じフレーズを何度も鳴らしながら、別の音を少しずつ出し入れして景色を変える。何周目で変化に気づいたのか、自分でも分からなくなる。巨大な音量で驚かせるだけでなく、小さな違いを耳に探させるダンス・ミュージックです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/52/02/8e/52028ed3-f0d8-e341-3126-dcfaf25a8bd1/00724381189559.rgb.jpg/300x300bb.jpg",
+   "album": "Come With Us",
+   "url": "https://music.apple.com/us/album/star-guitar/721206816?i=721206868&uo=4"
+  }
+ },
  "ichimen_week": [],
  "population": {
   "as_of": "2025-12-01",

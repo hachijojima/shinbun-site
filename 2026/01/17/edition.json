@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:05+09:00",
+ "built": "2026-12-21T08:50:57+09:00",
  "prev": "/2026/01/16/",
  "next": "/2026/01/18/",
  "alerts": [],
@@ -278,7 +278,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "相対性理論",
+  "title": "スマトラ警備隊",
+  "text": "地名と軍隊の名前を並べた妙な言葉が、無機質なほど軽い声で歌われます。ギターの短い反復と、感情を強く込めない歌唱が、現実と空想の境界をあやふやにする。意味を説明しようとすると、すぐ別の言葉が現れる。かわいい顔のまま、世界の見え方だけを少し狂わせます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Features/7a/d7/dd/dj.anjbvvbu.jpg/300x300bb.jpg",
+   "album": "シフォン主義 - EP",
+   "url": "https://music.apple.com/jp/album/%E3%82%B9%E3%83%9E%E3%83%88%E3%83%A9%E8%AD%A6%E5%82%99%E9%9A%8A/480158616?i=480158619&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-16",

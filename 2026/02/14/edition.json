@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:42+09:00",
+ "built": "2026-12-21T08:51:00+09:00",
  "prev": "/2026/02/13/",
  "next": "/2026/02/15/",
  "alerts": [],
@@ -285,7 +285,7 @@
      "url": "https://izu-syotou.jp/images/notice/yaene0304.pdf#page=1"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Yaene_Port,_Hachijo_Island_01.jpg"
     }
    ],
@@ -314,7 +314,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Asa",
+  "title": "Fire on the Mountain",
+  "text": "山が燃えているという知らせを聞いても、誰もがすぐに動くとは限りません。穏やかなギターの音色に対して、歌声の目線は鋭い。聴いているうちに、見過ごされてきた問題が近づいてきます。明るく聞こえる伴奏の上で、言葉の重さがゆっくり増していく。声を張り上げずに危険を知らせることもできる。その落ち着きが、かえって遠くまで届きます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/85/9e/2a/859e2a4d-694b-6ecd-ba0f-ee74ea1d4c9f/cover.jpg/300x300bb.jpg",
+   "album": "ASA (Asha) [Deluxe Edition]",
+   "url": "https://music.apple.com/jp/album/fire-on-the-mountain/1444729965?i=1444729981&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-13",

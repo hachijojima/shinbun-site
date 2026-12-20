@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:49+09:00",
+ "built": "2026-12-21T08:50:55+09:00",
  "prev": "/2026/01/03/",
  "next": "/2026/01/05/",
  "alerts": [],
@@ -70,7 +70,7 @@
      "url": "https://www.mlit.go.jp/report/press/content/001967838.pdf"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -259,7 +259,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "THE MODS",
+  "title": "激しい雨が",
+  "text": "硬いリズムの上を森山達也の声が鋭く進む。雨を感情の比喩として説明する前に、ドラムが作る重さとギターの切れ目へ耳を向けたい。音が激しくなっても、歌の中心にある寂しさは消えない。強く演奏することが、弱いところを隠すためだけではないと分かるロックです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/9f/c9/8c/9fc98c85-8919-2426-f686-de3cef942cb3/jacket_ESCB01657B00Z_550.jpg/300x300bb.jpg",
+   "album": "HANDS UP",
+   "url": "https://music.apple.com/jp/album/%E6%BF%80%E3%81%97%E3%81%84%E9%9B%A8%E3%81%8C/1536205391?i=1536205397&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-03",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:51+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/04/",
  "next": "/2026/01/06/",
  "alerts": [],
@@ -92,7 +92,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf#page=20"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -138,7 +138,7 @@
      "url": "https://for-good.net/project/1002911"
     },
     {
-     "label": "写真:Kuldeepburjbhalaike、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kuldeepburjbhalaike、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Five_Lemons_on_lemon_tree,_Burj_Bhalaike.jpg"
     }
    ],
@@ -297,7 +297,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "安藤裕子",
+  "title": "のうぜんかつら",
+  "text": "安藤裕子の声は、言葉をはっきり区切るところと、息の中へ溶かすところが独特です。庭先の花を見て誰かを思う、という小さな場面が、歌が進むにつれて手の届かないほど大きくなる。思い出に美しい名前を付けても、失った人は戻らない。だからこそ、具体的な花の形や色に気持ちを預けるのでしょう。大げさな演出がなくても、胸の奥へゆっくり届きます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/c9/03/1c/mzi.buhsbkcg.jpg/300x300bb.jpg",
+   "album": "Merry Andrew",
+   "url": "https://music.apple.com/jp/album/%E3%81%AE%E3%81%86%E3%81%9C%E3%82%93%E3%81%8B%E3%81%A4%E3%82%89-%E3%83%AA%E3%83%97%E3%83%A9%E3%82%A4%E3%82%BA/133899546?i=133904074&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-04",

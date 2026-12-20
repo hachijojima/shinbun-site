@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:55+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/07/",
  "next": "/2026/01/09/",
  "alerts": [],
@@ -218,7 +218,7 @@
      "url": "https://x.com/hachijomachi/status/2004336894495412510"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -247,7 +247,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "SPECIAL OTHERS",
+  "title": "AIMS",
+  "text": "言葉がなくても会話は続けられると教える演奏です。ギターがひとつのフレーズを投げ、別の楽器が少し違う角度から返してくる。全員で同じ方向へ走るだけではない、寄り道の楽しさがある。難しく考える前に、楽器たちが互いに呼吸を合わせる様子が聞こえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/0d/ff/5d/mzi.glfuykkw.jpg/300x300bb.jpg",
+   "album": "Good morning",
+   "url": "https://music.apple.com/jp/album/aims/204959537?i=204959541&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-07",

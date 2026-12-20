@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:59+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/02/28/",
  "next": "/2026/03/02/",
  "alerts": [],
@@ -136,7 +136,7 @@
      "url": "https://www.hataraku.metro.tokyo.lg.jp/koyoetc/koyoetc/Q%EF%BC%86A.pdf"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
     }
    ],
@@ -181,7 +181,7 @@
      "url": "https://for-good.net/project/1002845/activity/detail/11898"
     },
     {
-     "label": "写真:Sakurai Midori、CC BY-SA 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Sakurai Midori、CC BY-SA 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Lentinula_edodes_shiitake.JPG"
     }
    ],
@@ -254,7 +254,7 @@
      "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/02/28/"
     },
     {
-     "label": "写真:Huntsmanleader、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Huntsmanleader、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kendo_Men_Strike.jpg"
     }
    ],
@@ -283,7 +283,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "君島大空",
+  "title": "散瞳",
+  "text": "輪郭をすぐには見せない声と楽器が、ゆっくり同じ場所を探し始めます。ギターが鋭く光るかと思えば、声はふっと後ろへ退き、次の一節で別の距離から聞こえてくる。視界が光を取り込むときの変化を題名から説明するより、実際に音の焦点が移り続けるのを追いかけるほうが面白い。歌をひとつの感情へ固定することを避け、演奏がそのつど新しい居場所を作っていきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/af/7b/bb/af7bbb88-b1af-f139-36d5-78b46c7d8281/APLSDIGI-2_jkt.jpg/300x300bb.jpg",
+   "album": "散瞳 / 花曇 - Single",
+   "url": "https://music.apple.com/jp/album/%E6%95%A3%E7%9E%B3/1469350556?i=1469350559&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-28",

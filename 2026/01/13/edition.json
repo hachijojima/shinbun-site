@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:01+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/12/",
  "next": "/2026/01/14/",
  "alerts": [],
@@ -80,7 +80,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
     },
     {
-     "label": "写真:防衛省統合幕僚監部(2025年10月の公表資料から。切り抜いて使用)",
+     "label": "写真:防衛省統合幕僚監部",
      "url": "https://www.mod.go.jp/js/pdf/2025/p20251015_01.pdf"
     }
    ],
@@ -153,7 +153,7 @@
      "url": "https://www.japan-csa.org/blog/archives/12001"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -269,7 +269,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ピチカート・ファイヴ",
+  "title": "マジック・カーペット・ライド",
+  "text": "空飛ぶ絨毯に乗ってどこかへ行く、と歌えば簡単です。小西康陽が手がけたピチカート・ファイヴの音楽には、その旅を作るレコードや楽器の歴史まで一緒に入っています。よく知っている音の断片が、隣に置かれた別の音を新しく見せる。ポップスは何もないところから生まれるばかりではない。好きなものを集める手つきも、ひとつの創造です。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/73/3f/0a/733f0a33-e245-bed1-6bea-d398baba6c5e/COKM-42552.jpg/300x300bb.jpg",
+   "album": "THE BAND OF 20TH CENTURY: Nippon Columbia Years 1991-2001",
+   "url": "https://music.apple.com/jp/album/%E3%83%9E%E3%82%B8%E3%83%83%E3%82%AF-%E3%82%AB%E3%83%BC%E3%83%9A%E3%83%83%E3%83%88-%E3%83%A9%E3%82%A4%E3%83%89/1484037087?i=1484037092&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-12",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T09:26:10+09:00",
+ "built": "2026-12-21T08:51:06+09:00",
  "prev": "/2026/05/21/",
  "next": "/2026/05/23/",
  "alerts": [],
@@ -428,36 +428,7 @@
    "death": 7
   }
  },
- "giin": [
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-05-12T22:13:48+09:00",
-   "url": "https://x.com/aomi_asa/status/2054188293626245357",
-   "what": "病院の調理員募集",
-   "kind": "話題",
-   "duty": false,
-   "when": "5月12日",
-   "day": "2026-05-12",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 病院の調理員募集</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-05-08T21:52:38+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2052733415297048663",
-   "what": "国柄と国益の政策",
-   "kind": "意見",
-   "duty": false,
-   "when": "5月8日",
-   "day": "2026-05-08",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">意見 国柄と国益の政策</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

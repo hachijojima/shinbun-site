@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:03+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/04/",
  "next": "/2026/03/06/",
  "alerts": [],
@@ -135,7 +135,7 @@
      "url": "https://www.tcvb.or.jp/jp/news/chiiki_r7typhoo_press.pdf"
     },
     {
-     "label": "写真:KQuhen、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:KQuhen、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
     }
    ],
@@ -290,7 +290,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Tigran Hamasyan",
+  "title": "Vardavar",
+  "text": "アルメニアの祭りの名前を、ティグラン・ハマシアンはピアノの上へ運びます。ピアノの旋律には歌のような親しみがありながら、リズムはひとつの型にじっと収まらない。民俗の記憶と現代のジャズを、別々の材料として並べるのではなく、同じ指先で鳴らしている。複雑な拍を数える前に、その中を軽やかに走る喜びが耳へ届きます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/1d/ff/0e/1dff0e58-6904-0654-f577-8bfebd06cdd7/00602527872841.rgb.jpg/300x300bb.jpg",
+   "album": "EP, No. 1 - EP",
+   "url": "https://music.apple.com/us/album/vardavar/1444311391?i=1444311551&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-04",

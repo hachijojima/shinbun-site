@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:16+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/24/",
  "next": "/2026/01/26/",
  "alerts": [],
@@ -136,7 +136,7 @@
      "url": "https://www.jahachijo.jp/news/r7/month-02/r7_33_sangyosai.html"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Cultivation_of_Phoenix_Roebelenii_in_Hachijo_Island_01.jpg"
     }
    ],
@@ -287,7 +287,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ストレイテナー",
+  "title": "Melodic Storm",
+  "text": "速さは、ドラムだけで生まれているわけではない。ギターが短く切り込み、歌声がその上へ長い線を引くと、ばらばらの動きが一つの推進力に変わる。激しい曲なのに旋律が失われず、聴き終えたあとにはまず歌の形が残る。「嵐」という題名を勢いの比喩で済ませない、演奏の組み合わせの妙があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music6/v4/1e/85/d4/1e85d4e2-e609-74a8-1f0f-826327616c08/00094635346152.jpg/300x300bb.jpg",
+   "album": "Melodic Storm - Single",
+   "url": "https://music.apple.com/jp/album/melodic-storm/720481699?i=720481800&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-24",

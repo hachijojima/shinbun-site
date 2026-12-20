@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:38+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/10/",
  "next": "/2026/02/12/",
  "alerts": [],
@@ -240,7 +240,7 @@
      "url": "https://www.metro.ed.jp/hachijo-h/activities/club_2/index.html"
     },
     {
-     "label": "写真:急戦穴熊、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:急戦穴熊、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_high_school.JPG"
     }
    ],
@@ -269,7 +269,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ザ・ピーナッツ",
+  "title": "ウナ・セラ・ディ東京",
+  "text": "1964年に宮川泰が作った旋律を、ザ・ピーナッツの声が二重に照らします。二人の声が寸分違わず重なるところにも、どこか一人きりの夜の冷たさがある。華やかな都市を歌謡曲の舞台にした時代、東京は憧れと寂しさを同時に運ぶ言葉だった。歌い分けるのではなく、二人の響きがひとつになったとき、むしろ寂しさが濃く聞こえる。その不思議が残ります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/20/9e/74/209e74e8-e3cc-84b7-c68b-56013cb45bc3/KICX-1008.jpg/300x300bb.jpg",
+   "album": "~昭和歌謡で聴く~「東京」の歌",
+   "url": "https://music.apple.com/jp/album/%E3%82%A6%E3%83%8A-%E3%82%BB%E3%83%A9-%E3%83%87%E3%82%A3%E6%9D%B1%E4%BA%AC/1182861501?i=1182861504&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-10",

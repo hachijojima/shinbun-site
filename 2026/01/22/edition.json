@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:11+09:00",
+ "built": "2026-12-21T08:50:57+09:00",
  "prev": "/2026/01/21/",
  "next": "/2026/01/23/",
  "alerts": [],
@@ -78,7 +78,7 @@
      "url": "https://newsdigest.jp/news/f0dfd944-842a-422f-aaf6-b1250f3f6e1c"
     },
     {
-     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
     }
    ],
@@ -258,7 +258,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Stevie Wonder",
+  "title": "Higher Ground",
+  "text": "クラヴィネットは、まるで弦を指で弾くような鋭さで跳ね続けます。スティーヴィー・ワンダーの声はその勢いに負けず、昨日より高い場所へ向かおうとする。再生や前進を歌っているのに、足元のリズムは大地へ深く根を張る。遠くへ行く人ほど、自分の立つ場所を確かめる必要がある。身体を動かしながら考えたくなるファンクです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ff/c2/5f/ffc25f04-cb3b-b56e-dd28-8b77ae63e613/00602537070824.rgb.jpg/300x300bb.jpg",
+   "album": "Innervisions",
+   "url": "https://music.apple.com/us/album/higher-ground/1440806790?i=1440807404&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-21",

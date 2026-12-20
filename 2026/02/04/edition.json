@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:28+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/03/",
  "next": "/2026/02/05/",
  "alerts": [],
@@ -91,7 +91,7 @@
      "url": "https://www.hachijo.gr.jp/whale/ecological/"
     },
     {
-     "label": "写真:八丈町のプレスリリース(PR TIMES)",
+     "label": "写真:八丈町のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000176638.html"
     }
    ],
@@ -201,7 +201,7 @@
      "url": "https://hachijo.info/info/wp-content/uploads/2025/06/azumahikigaeru.pdf#page=1"
     },
     {
-     "label": "写真:Alpsdake、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Alpsdake、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Bufo_japonicus_formosus_s15.jpg"
     }
    ],
@@ -260,7 +260,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "The Knife",
+  "title": "Heartbeats",
+  "text": "同じ拍が刻まれていても、心の方は少しも落ち着きません。The Knifeの「Heartbeats」では、硬いシンセサイザーの音に、切実な歌声が飛び込んできます。冷たい表面に見える電子音が、声の震えをかえって生々しくする。後にアコースティックなカバーでも知られましたが、原曲は歌の温かさだけを聴かせるわけではありません。胸の奥で不規則に鳴る鼓動まで、鋭いビートが運んできます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/e3/f8/8f/e3f88f2f-65dc-1937-b015-36ab8e70b90a/5060236630148_1.jpg/300x300bb.jpg",
+   "album": "Heartbeats (Remixes) - EP",
+   "url": "https://music.apple.com/jp/album/heartbeats-rex-the-dog-remix/1505366546?i=1505366552&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-03",
@@ -273,7 +282,7 @@
    "date": "2026-02-02",
    "url": "/2026/02/02/349972/",
    "headlines": [
-    "秋の観光客、町が6405人下方訂正"
+    "昨秋の観光客数、町が6405人下方訂正"
    ]
   },
   {

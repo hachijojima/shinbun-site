@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:21+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/18/",
  "next": "/2026/03/20/",
  "alerts": [],
@@ -88,7 +88,7 @@
      "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/03/18/%e5%ae%9a%e4%be%8b%e4%bc%9a%e3%81%ab%e3%81%a6r8%e4%ba%88%e7%ae%97%e6%a1%88%e6%88%90%e7%ab%8b/"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
     }
    ],
@@ -297,7 +297,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Nusrat Fateh Ali Khan",
+  "title": "Allah Hoo Allah Hoo",
+  "text": "一人の歌手の長い声だけで成り立つ曲ではない。主唱が短い言葉を繰り返すと、周囲の声が応え、手拍子と楽器がその運動を強めていく。祈りを異国の珍しい音として眺めるのではなく、同じ言葉が何度も返されるうちに、場全体の熱が変わることを聴きたい。主唱と応答する声が、どちらか一方の伴奏にならない。共同で続ける歌唱の技術を、信仰の説明だけで終わらせたくありません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/7c/34/26/7c3426e7-ac56-7c79-11b5-e0628d659653/0884108002995_cover.jpg/300x300bb.jpg",
+   "album": "Love and Devotion",
+   "url": "https://music.apple.com/jp/album/allah-hoo-allah-hoo/1653513320?i=1653513554&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-18",

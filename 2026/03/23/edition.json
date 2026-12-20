@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:27+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/22/",
  "next": "/2026/03/24/",
  "alerts": [],
@@ -88,7 +88,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf#page=6"
     },
     {
-     "label": "写真:NASA Johnson Space Center、Public domain(Wikimedia Commons)",
+     "label": "写真:NASA Johnson Space Center、Public domain",
      "url": "https://commons.wikimedia.org/wiki/File:Category_4_Typhoon_Halong_is_pictured_south_of_Japan_(iss073e1044643).jpg"
     }
    ],
@@ -137,7 +137,7 @@
      "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
     },
     {
-     "label": "写真:Project Kei、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Project Kei、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Japanese_septic_tank_installed.jpg"
     }
    ],
@@ -279,7 +279,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "THE BLUE HEARTS",
+  "title": "情熱の薔薇",
+  "text": "まっすぐなギターの向こうに、簡単には答えられない問いが残ります。THE BLUE HEARTSの「情熱の薔薇」は、勢いよく走る演奏の中で、何を信じてよいのかと立ち止まる。見えているものだけがすべてなのか。確かだと言えるものは何なのか。難しい議論へ置き換えなくても、口ずさめる旋律がその問いを運んでくれる。歌い終えても、考えることだけは続いていきます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music5/v4/15/8b/fd/158bfdb5-591a-a07a-be22-6736823ff1df/TheBlueHeartsSingles-1990-1993-W.jpg/300x300bb.jpg",
+   "album": "Singles 1990-1993",
+   "url": "https://music.apple.com/jp/album/%E6%83%85%E7%86%B1%E3%81%AE%E8%96%94%E8%96%87/949459673?i=949459675&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-22",

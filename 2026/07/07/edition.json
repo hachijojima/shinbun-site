@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T09:26:21+09:00",
+ "built": "2026-12-21T08:51:10+09:00",
  "prev": "/2026/07/06/",
  "next": "/2026/07/08/",
  "alerts": [],
@@ -145,50 +145,7 @@
    "death": 7
   }
  },
- "giin": [
-  {
-   "name": "山下則子",
-   "slug": "yamashita-noriko",
-   "at": "2026-07-06T10:56:33+09:00",
-   "url": "https://x.com/norikoba1014/status/2073949187285340673",
-   "what": "福引きの商品券",
-   "kind": "話題",
-   "duty": false,
-   "when": "きのう",
-   "day": "2026-07-06",
-   "pt": 1,
-   "medal": "🥇",
-   "hs": "<span class=\"hs\">話題 福引きの商品券</span>"
-  },
-  {
-   "name": "浅沼碧海",
-   "slug": "asanuma-aomi",
-   "at": "2026-07-03T06:58:25+09:00",
-   "url": "https://x.com/aomi_asa/status/2072802095833747764",
-   "what": "カフェの再営業",
-   "kind": "話題",
-   "duty": false,
-   "when": "4日前",
-   "day": "2026-07-03",
-   "pt": 1,
-   "medal": "🥈",
-   "hs": "<span class=\"hs\">話題 カフェの再営業</span>"
-  },
-  {
-   "name": "伊勢崎唯",
-   "slug": "isezaki-yui",
-   "at": "2026-05-08T21:52:38+09:00",
-   "url": "https://x.com/YuiIsezaki8jo/status/2052733415297048663",
-   "what": "国柄と国益の政策",
-   "kind": "意見",
-   "duty": false,
-   "when": "5月8日",
-   "day": "2026-05-08",
-   "pt": 1,
-   "medal": "🥉",
-   "hs": "<span class=\"hs\">意見 国柄と国益の政策</span>"
-  }
- ],
+ "giin": [],
  "hyakunen": {
   "then": {
    "ago": "100年前",

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:16+09:00",
+ "built": "2026-12-21T08:51:03+09:00",
  "prev": "/2026/03/14/",
  "next": "/2026/03/16/",
  "alerts": [],
@@ -116,7 +116,7 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/hourly_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=14&view="
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
     }
    ],
@@ -319,7 +319,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "桑田佳祐",
+  "title": "明日晴れるかな",
+  "text": "ドラマ『プロポーズ大作戦』の主題歌として知られる。桑田の少し擦れた声は、希望を語るときにも、今日までの後悔を消してしまわない。ピアノの響きと広い旋律が、もう戻れない時間を包む。天気の予報ではなく、失敗した自分が明日も生きていくための、小さな問いかけとして聞こえます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music49/v4/61/c2/53/61c253e3-f57d-006a-a8a6-a2a2710ec0ed/VEATP-33298.jpg/300x300bb.jpg",
+   "album": "I LOVE YOU -now & forever-",
+   "url": "https://music.apple.com/jp/album/%E6%98%8E%E6%97%A5%E6%99%B4%E3%82%8C%E3%82%8B%E3%81%8B%E3%81%AA/1083793678?i=1083793970&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-14",

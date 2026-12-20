@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:52+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/05/",
  "next": "/2026/01/07/",
  "alerts": [],
@@ -215,7 +215,7 @@
      "url": "https://datazoo.jp/w/%E5%85%AB%E4%B8%88%E5%B3%B6/71716986"
     },
     {
-     "label": "写真:KQuhen、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:KQuhen、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
     }
    ],
@@ -281,7 +281,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "aiko",
+  "title": "二人",
+  "text": "aikoの『二人』には、気持ちを綺麗に整理しないまま歌う面白さがある。近づきたいのに言い方が分からない、そのもどかしさを独特の旋律に乗せる。歌が少し跳ねるたび、心の動きもまっすぐではないことが分かる。気の利いた結論より、歌っている途中で気持ちが変わる瞬間が面白い。旋律の細かな起伏が、その落ち着かなさを隠しません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/7c/57/8b/7c578b83-8912-4fba-a92d-6b4550eedf63/PCCA_02655.jpg/300x300bb.jpg",
+   "album": "二人 - EP",
+   "url": "https://music.apple.com/jp/album/%E4%BA%8C%E4%BA%BA/1499610168?i=1499610169&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-05",

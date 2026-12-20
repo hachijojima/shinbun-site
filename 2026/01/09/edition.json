@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:55+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/08/",
  "next": "/2026/01/10/",
  "alerts": [],
@@ -118,7 +118,7 @@
      "url": "https://camp-fire.jp/projects/909029/view"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -249,7 +249,7 @@
      "url": "https://x.com/hachijomachi/status/2001833227510829061"
     },
     {
-     "label": "写真:八丈町のプレスリリース(PR TIMES)",
+     "label": "写真:八丈町のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000176638.html"
     }
    ],
@@ -278,7 +278,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "ぷにぷに電機",
+  "title": "霹靂",
+  "text": "突然の出来事を叫ぶかわりに、細かく揺れるビートの上へ声を置きます。リズムは滑らかなのに、ところどころ音の角が引っかかり、耳がいつまでも同じ場所へ収まらない。雷のイメージを無理に音の説明に変えるより、この小さな引っかかりを追いたい。強い言葉を軽い音で運ぶ、そのねじれに魅力があります。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/7d/bf/e0/7dbfe0c6-dcb1-d6fb-1e5f-f06c131d445c/859759974700_cover.png/300x300bb.jpg",
+   "album": "霹靂 - Single",
+   "url": "https://music.apple.com/jp/album/%E9%9C%B9%E9%9D%82/1698147409?i=1698147422&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-08",

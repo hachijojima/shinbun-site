@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:39+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/11/",
  "next": "/2026/02/13/",
  "alerts": [],
@@ -205,7 +205,7 @@
      "url": "https://xn--1lq5j97j8g612b77a623bnz0fqtb.jp/event_gouyuukai/%e4%bb%a4%e5%92%8c%e5%85%83%e5%b9%b4%e3%80%81%e5%8f%b0%e9%a2%a8%e5%8d%81%e4%ba%94%e5%8f%b7%e3%81%ae%e8%a2%ab%e5%ae%b3%e3%81%b8%e3%81%ae%e5%8b%9f%e9%87%91%e6%b4%bb%e5%8b%95/"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -275,7 +275,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Air",
+  "title": "La femme d'argent",
+  "text": "声が聞こえないのに、一人の人物が歩いているような気がします。うねるベースと柔らかな鍵盤の反復が、映画のワンシーンみたいな長い時間を作る。説明しない余白があるから、聴く側の景色も入り込める。演奏者の顔が見えない場所でも、鍵盤の音色が人の仕草を思わせる。洗練は人間味を消すことではありません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/d1/f9/26/d1f926e7-e996-7166-3744-0710a82177ac/017046664455.jpg/300x300bb.jpg",
+   "album": "Moon Safari",
+   "url": "https://music.apple.com/us/album/la-femme-dargent/693063670?i=693063876&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-11",

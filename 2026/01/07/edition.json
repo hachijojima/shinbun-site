@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:37:54+09:00",
+ "built": "2026-12-21T08:50:56+09:00",
  "prev": "/2026/01/06/",
  "next": "/2026/01/08/",
  "alerts": [],
@@ -126,7 +126,7 @@
      "url": "https://prtimes.jp/main/html/rd/p/000000002.000153872.html"
     },
     {
-     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース(PR TIMES)",
+     "label": "写真:東京メトロポリタンテレビジョン株式会社のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000047.000122205.html"
     }
    ],
@@ -172,7 +172,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
     },
     {
-     "label": "写真:portioid、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:portioid、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Technomyrmex_brunneus_123370476.jpg"
     }
    ],
@@ -267,7 +267,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "サニーデイ・サービス",
+  "title": "若者たち",
+  "text": "青春を大きな光で照らすより、その場にいた人だけが覚えている小さな気配を拾い上げます。曽我部恵一の声は身近で、バンドの音には生活から離れすぎない温度がある。若さはいつも輝いているわけではなく、どうでもいい時間の方が長い。それでも何年かたつと、その何でもなさが妙に鮮明になるのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/38/71/a838716d-66b8-73db-a55f-0f731bcbcec0/15210500.jpg/300x300bb.jpg",
+   "album": "若者たち (2025 Remastering)",
+   "url": "https://music.apple.com/jp/album/%E8%8B%A5%E8%80%85%E3%81%9F%E3%81%A1/1845948309?i=1845948355&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-06",

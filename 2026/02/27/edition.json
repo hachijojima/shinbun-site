@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:58+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/02/26/",
  "next": "/2026/02/28/",
  "alerts": [],
@@ -116,7 +116,7 @@
      "url": "https://archelon-8jo.com/?p=2985"
     },
     {
-     "label": "写真:Senkaku Islands、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Senkaku Islands、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:2F%E5%B1%95%E6%9C%9B%E3%83%87%E3%83%83%E3%82%AD%E3%81%8B%E3%82%89ANA%E6%A9%9F%E3%82%92%E6%9C%9B%E3%82%80.jpg"
     }
    ],
@@ -267,7 +267,7 @@
      "url": "https://www.nnn.ed.jp/news/1cxowy0cezr6/"
     },
     {
-     "label": "写真:Nesnad、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Nesnad、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Kusaya_lunch_set_-_hachijojima_-_2018_5_5.jpg"
     }
    ],
@@ -289,7 +289,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "爆風スランプ",
+  "title": "Runner",
+  "text": "ただ速く走ることを褒める歌ではありません。遠ざかっていく相手を追いかけるような旋律に、別れと応援が同時に入っている。激しいバンドの音と、よく伸びる声が、立ち止まれない人の感情を一つにまとめる。体育祭の定番として聞き慣れていても、曲の中心には個人への呼びかけがある。その切実さを改めて感じます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/06/45/6f/06456f34-d8b5-443f-9e5a-8f02dea7f7e6/jacket_MHCL01573B00Z_550.jpg/300x300bb.jpg",
+   "album": "GOLDEN☆BEST/爆風スランプ ALL SINGLES",
+   "url": "https://music.apple.com/jp/album/runner/1536726755?i=1536726918&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-26",

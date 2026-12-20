@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:11+09:00",
+ "built": "2026-12-21T08:51:02+09:00",
  "prev": "/2026/03/09/",
  "next": "/2026/03/11/",
  "alerts": [],
@@ -262,7 +262,7 @@
      "url": "https://www.metro.ed.jp/hachijo-h/activities/2025/06/4_1.html"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -284,7 +284,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "TOMOO",
+  "title": "オセロ",
+  "text": "ひっくり返れば、白が黒になり、黒が白になる。けれど盤面の端に追い込まれても、次の一手まで勝敗は決まりません。TOMOOがピアノを弾きながら歌う「オセロ」は、そんな揺れを明るいリズムに乗せています。強い気持ちと弱い気持ちが同じ胸の中にあることを、無理に整理しない。軽快な足取りの下で、何度でも形勢が変わる心のゲームが続いています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/88/6b/29/886b29d6-e57d-7729-2a06-6aaf53bea3d5/PCSP_04245_A.jpg/300x300bb.jpg",
+   "album": "オセロ - Single",
+   "url": "https://music.apple.com/jp/album/%E3%82%AA%E3%82%BB%E3%83%AD/1634778663?i=1634778664&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-09",

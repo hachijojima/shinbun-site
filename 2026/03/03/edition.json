@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:02+09:00",
+ "built": "2026-12-21T08:51:01+09:00",
  "prev": "/2026/03/02/",
  "next": "/2026/03/04/",
  "alerts": [],
@@ -81,7 +81,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114400/hachijo2504.pdf#page=8"
     },
     {
-     "label": "写真:さかおり、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:さかおり、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijo_Town_Office.jpg"
     }
    ],
@@ -256,7 +256,7 @@
      "url": "https://hachijo.info/info/?p=29627"
     },
     {
-     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース(PR TIMES)",
+     "label": "写真:NPO法人八丈島観光レクリエーション研究会のプレスリリース",
      "url": "https://prtimes.jp/main/html/rd/p/000000001.000187831.html"
     }
    ],
@@ -285,7 +285,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "MONO",
+  "title": "Halcyon (Beautiful Days)",
+  "text": "「Halcyon (Beautiful Days)」でMONOは、過ぎ去った穏やかな日々を思うような旋律を、ゆっくりしたギターの重なりで描きます。長い時間をかけて音が大きくなっても、初めにあった静けさは消えません。楽しかった記憶ほど、あとから少し痛く感じられることがあります。その明るさと喪失が、言葉のない演奏の中でひとつになっています。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music111/v4/9e/e2/15/9ee21537-386c-100d-8f54-c5694bba2fde/walking_cloud2.png/300x300bb.jpg",
+   "album": "Walking Cloud And Deep Red Sky, Flag Fluttered And The Sun Shined",
+   "url": "https://music.apple.com/jp/album/halcyon-beautiful-days/1230081863?i=1230081902&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-02",

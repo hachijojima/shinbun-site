@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:27+09:00",
+ "built": "2026-12-21T08:50:59+09:00",
  "prev": "/2026/02/02/",
  "next": "/2026/02/04/",
  "alerts": [],
@@ -160,7 +160,7 @@
      "url": "https://www.tokyoapp.metro.tokyo.lg.jp/news/260202370.html"
     },
     {
-     "label": "写真:Asanagi、CC0(Wikimedia Commons)",
+     "label": "写真:Asanagi、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tokyo_Metropolitan_Government_Building_2022-03-02.jpg"
     }
    ],
@@ -280,13 +280,22 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Gang of Four",
+  "title": "Damaged Goods",
+  "text": "硬いギターの刻みが、ベースとドラムの隙間へ鋭く割り込みます。Gang of Fourのポストパンクは、恋愛さえ商品を売る言葉と無縁ではないと突きつけた。怒鳴るだけの政治的な歌ではなく、身体が動いてしまうほどダンスに近い。恋の話のはずが、いつの間にか売り買いの語彙に囲まれている。明快なリズムが、その気まずさをいっそう際立たせます。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/de/5d/41/de5d41cf-eed8-3819-86dc-9f0a136efabe/191401156462.png/300x300bb.jpg",
+   "album": "Entertainment!",
+   "url": "https://music.apple.com/us/album/damaged-goods/1589225331?i=1589225338&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-02-02",
    "url": "/2026/02/02/349972/",
    "headlines": [
-    "秋の観光客、町が6405人下方訂正"
+    "昨秋の観光客数、町が6405人下方訂正"
    ]
   },
   {

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:38:19+09:00",
+ "built": "2026-12-21T08:50:58+09:00",
  "prev": "/2026/01/27/",
  "next": "/2026/01/29/",
  "alerts": [],
@@ -194,7 +194,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf#page=34"
     },
     {
-     "label": "写真:Daibo Taku、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Daibo Taku、CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Sueyoshi,_Hachijo,_Tokyo_100-1622,_Japan_-_panoramio_(9).jpg"
     }
    ],
@@ -257,7 +257,16 @@
  ],
  "agenda": [],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "J Balvin",
+  "title": "Mi Gente",
+  "text": "「僕の人々」と呼ぶ声が、低音の反復に乗って広がります。スペイン語の歌が世界で鳴ることを、いちいち特別な出来事として説明しません。ビートの細かな切り替わりに耳を向けると、誰もが同じように踊っているわけではないこともわかる。集まることと、同じになることは違うのです。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/43/23/44/43234493-859a-53f6-e31c-805370dc33d7/18UMGIM19841.rgb.jpg/300x300bb.jpg",
+   "album": "Vibras",
+   "url": "https://music.apple.com/us/album/mi-gente/1368816332?i=1368816792&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-01-27",

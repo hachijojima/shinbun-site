@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:32+09:00",
+ "built": "2026-12-21T08:51:04+09:00",
  "prev": "/2026/03/27/",
  "next": "/2026/03/29/",
  "alerts": [],
@@ -85,7 +85,7 @@
      "url": "https://www.ajg.or.jp/20260227/24353/"
     },
     {
-     "label": "写真:hirohiro akabane、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:hirohiro akabane、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijōjima_as_viewed_from_Noboryu_peak.jpg"
     }
    ],
@@ -295,7 +295,16 @@
   }
  ],
  "column": null,
- "kyoku": null,
+ "kyoku": {
+  "artist": "Cymbals",
+  "title": "Do You Believe in Magic?",
+  "text": "魔法を信じるか、と尋ねながらCymbalsはずいぶん軽やかな音を鳴らします。土岐麻子の声は涼しげで、ギターもリズムも次の場面へ急ぐように進む。明るく聞こえる歌の中で、何かに別れを告げる気配まで浮かんでくるのが面白い。笑顔のまま扉を閉めることもできます。その動作に後悔がなかったかどうかは、扉の向こう側の人にしか分かりません。",
+  "art": {
+   "img": "https://is1-ssl.mzstatic.com/image/thumb/Music/2b/23/40/mzi.vrevjmjn.jpg/300x300bb.jpg",
+   "album": "requests!",
+   "url": "https://music.apple.com/jp/album/do-you-believe-in-magic/336133333?i=336133558&uo=4"
+  }
+ },
  "ichimen_week": [
   {
    "date": "2026-03-27",
