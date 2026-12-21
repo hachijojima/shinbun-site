@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T09:14:50+09:00",
+ "built": "2026-12-22T08:08:18+09:00",
  "prev": "/2026/12/19/",
  "next": "/2026/12/21/",
  "alerts": [
@@ -177,7 +177,12 @@
    }
   ]
  },
- "sora": null,
+ "sora": {
+  "status": "条件付きの可能性",
+  "reason": "強風",
+  "url": "https://x.com/ana_flight_info/status/2134207105246912669",
+  "at": "2026-12-19T17:40:00+09:00"
+ },
  "articles": [
   {
    "id": "35aa86",
@@ -529,16 +534,16 @@
   {
    "name": "佐々木丈",
    "slug": "sasaki-takeshi",
-   "at": "2026-12-17T15:19:35+09:00",
-   "url": "https://note.com/sasaki8joe/n/n9d5da02e7f7c",
-   "what": "議会だよりの原稿",
-   "kind": "活動",
-   "duty": true,
-   "when": "3日前",
-   "day": "2026-12-17",
-   "pt": 2,
+   "at": "2026-12-18T09:32:37+09:00",
+   "url": "https://x.com/greenblue8jo/status/2133722064368578776",
+   "what": "独立自尊と国民クイズ",
+   "kind": "意見",
+   "duty": false,
+   "when": "2日前",
+   "day": "2026-12-18",
+   "pt": 1,
    "medal": "🥇",
-   "hs": "<span class=\"hs ten2\">活動 議会だよりの原稿</span>"
+   "hs": "<span class=\"hs\">意見 独立自尊と国民クイズ</span>"
   },
   {
    "name": "伊藤奨",
