@@ -455,7 +455,7 @@ a.hl:hover{text-decoration:underline;text-decoration-thickness:1px;text-underlin
 .tatami>.note{max-width:46em}
 /* 図:事業者の地図(地図と、右の地区の並び) */
 .hgrid{display:flex;flex-direction:column;gap:var(--sp-s)}
-@media (min-width:1000px){.hgrid{display:grid;grid-template-columns:var(--cols-ichi);gap:0 var(--gut);align-items:start}}
+@media (min-width:1000px){.hgrid{display:grid;grid-template-columns:var(--cols-ichi);gap:0 var(--gut);align-items:start}.hgrid:not(:has(.hside)){display:block}}
 .hmw{position:relative}
 #hmap,.chizu{height:clamp(320px,calc(100svh - 240px),460px);border:var(--line)}   /* .chizu は書いた特集の地図(同じ部品) */
 .hsel{position:absolute;top:8px;right:8px;z-index:1000;display:flex;flex-direction:column;align-items:flex-end;gap:2px}
