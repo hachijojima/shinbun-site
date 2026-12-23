@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:08+09:00",
+ "built": "2026-12-23T11:30:24+09:00",
  "prev": "/2026/06/09/",
  "next": "/2026/06/11/",
  "alerts": [],
@@ -165,7 +165,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "坂上停電、町の放送は予定12分前",
@@ -299,7 +299,7 @@
     "og": "/img/kiji/9c391d-og.jpg?v=9c0dad",
     "s": "/img/kiji/9c391d-s.jpg?v=9c0dad",
     "m": "/img/kiji/9c391d-m.jpg?v=9c0dad",
-    "caption": "台風の被害を受けた八丈町の道路(2025年11月)",
+    "caption": "台風の被害を受けた八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-D002.jpg"
    },

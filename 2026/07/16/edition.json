@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:11+09:00",
+ "built": "2026-12-23T11:30:25+09:00",
  "prev": "/2026/07/15/",
  "next": "/2026/07/17/",
  "alerts": [],
@@ -189,7 +189,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "ムロアジ減る 都評価も低位",
@@ -230,7 +230,6 @@
      "url": "https://www.ifarc.metro.tokyo.lg.jp/archive/resources/content/14770/20140905-174806.pdf"
     }
    ],
-   "figure": null,
    "sources": [
     {
      "label": "ダイビングスズミ",
@@ -257,6 +256,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
     }
    ],
+   "figure": null,
    "label": "産業",
    "audience": "両方",
    "thread_id": "t20260716-57",
@@ -343,6 +343,10 @@
     {
      "label": "7M4HXTさんのX投稿",
      "url": "https://x.com/7M4HXT_10mFM/status/2077152096881885609"
+    },
+    {
+     "label": "写真:hirohiro akabane、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "url": "https://commons.wikimedia.org/wiki/File:Hachijōjima_as_viewed_from_Noboryu_peak.jpg"
     }
    ],
    "label": "文化",
@@ -351,13 +355,13 @@
    "id": "486cd4",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/486cd4.jpg?v=e8864c",
-    "og": "/img/kiji/486cd4-og.jpg?v=e8864c",
-    "s": "/img/kiji/486cd4-s.jpg?v=e8864c",
-    "m": "/img/kiji/486cd4-m.jpg?v=e8864c",
-    "caption": "八丈島 日本",
+    "src": "/img/kiji/486cd4.jpg?v=3bee43",
+    "og": "/img/kiji/486cd4-og.jpg?v=3bee43",
+    "s": "/img/kiji/486cd4-s.jpg?v=3bee43",
+    "m": "/img/kiji/486cd4-m.jpg?v=3bee43",
+    "caption": "登龍峠から望む八丈島の北部(2007年、資料写真)",
     "credit": "",
-    "file": "ac/3237884.jpg"
+    "file": "commons/Hachij_jima_as_viewed_from_Noboryu_peak.jpg"
    },
    "edited": "2026-12-15T09:22:03+09:00"
   },

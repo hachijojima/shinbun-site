@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:13+09:00",
+ "built": "2026-12-23T11:30:26+09:00",
  "prev": "/2026/07/30/",
  "next": "/2026/08/01/",
  "alerts": [],
@@ -167,7 +167,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "都水道局、熊本支援に八丈の経験",
@@ -222,7 +222,7 @@
     "og": "/img/kiji/c8b702-og.jpg?v=5ecab1",
     "s": "/img/kiji/c8b702-s.jpg?v=5ecab1",
     "m": "/img/kiji/c8b702-m.jpg?v=5ecab1",
-    "caption": "台風で崩れた八丈町の道路の斜面(2025年11月)",
+    "caption": "台風で崩れた八丈町の道路の斜面(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-D001.jpg"
    },

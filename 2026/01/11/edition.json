@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:50:56+09:00",
+ "built": "2026-12-23T11:30:20+09:00",
  "prev": "/2026/01/10/",
  "next": "/2026/01/12/",
  "alerts": [],
@@ -150,6 +150,10 @@
     {
      "label": "八丈町「広報はちじょう」2026年1月号",
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0（Wikimedia Commons。切り抜いて使用）",
+     "url": "https://commons.wikimedia.org/wiki/File:Fuji_Junior_High_School_Hachijo-Town.jpg"
     }
    ],
    "figure": null,
@@ -158,13 +162,13 @@
    "id": "5743d3",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/5743d3.jpg?v=55c6b5",
-    "og": "/img/kiji/5743d3-og.jpg?v=55c6b5",
-    "s": "/img/kiji/5743d3-s.jpg?v=55c6b5",
-    "m": "/img/kiji/5743d3-m.jpg?v=55c6b5",
-    "caption": "八丈町立富士中学校の体育館の跡",
+    "src": "/img/kiji/5743d3.jpg?v=87346f",
+    "og": "/img/kiji/5743d3-og.jpg?v=87346f",
+    "s": "/img/kiji/5743d3-s.jpg?v=87346f",
+    "m": "/img/kiji/5743d3-m.jpg?v=87346f",
+    "caption": "八丈町立富士中学校(2017年、解体前の資料写真)",
     "credit": "",
-    "file": "own/fuji-chu-9.jpg"
+    "file": "commons/Fuji_Junior_High_School_Hachijo-Town.jpg"
    }
   },
   {
@@ -359,5 +363,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=1"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

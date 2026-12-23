@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:12+09:00",
+ "built": "2026-12-23T11:30:26+09:00",
  "prev": "/2026/07/27/",
  "next": "/2026/07/29/",
  "alerts": [],
@@ -177,7 +177,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "大賀郷A優勝、八丈勢3連覇",
@@ -189,10 +189,6 @@
     "広報はちじょうによると、2024年の大会は都内の都立芝商業高校で開かれ、八丈島FCが決勝でFC三宅に前半1対3から逆転して5対3で勝った。6年ぶりに島しょ地域で開かれた昨年の八丈島大会では、八丈島から出た3チームのうち八丈島SC Aが優勝し、大賀郷FCが4位、八丈島SC Bが7位だった。",
     "大会の後にはFC東京のコーチによるサッカークリニックがあり、町は26日午後、公式Xでクリニックが始まったと伝えた。各島の子どもたちは27日に八丈島を離れた。"
    ],
-   "figure": {
-    "type": "place",
-    "name": "大賀郷園地"
-   },
    "sources": [
     {
      "label": "八丈町",
@@ -219,6 +215,10 @@
      "url": "https://commons.wikimedia.org/wiki/File:2018-10-18_Futsal_(Boys_Final)_at_2018_Summer_Youth_Olympics_by_Sandro_Halank%E2%80%93332.jpg"
     }
    ],
+   "figure": {
+    "type": "place",
+    "name": "大賀郷園地"
+   },
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260713-48",
@@ -286,7 +286,7 @@
     "og": "/img/kiji/d67509-og.jpg?v=62b9a2",
     "s": "/img/kiji/d67509-s.jpg?v=62b9a2",
     "m": "/img/kiji/d67509-m.jpg?v=62b9a2",
-    "caption": "倒木が道をふさいだ八丈町の道路(2025年11月)",
+    "caption": "倒木が道をふさいだ八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-D003.jpg"
    },

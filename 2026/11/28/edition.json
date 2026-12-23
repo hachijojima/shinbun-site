@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:24+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/11/27/",
  "next": "/2026/11/29/",
  "alerts": [
@@ -425,7 +425,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "富士中にエクアドル公使",
@@ -465,10 +465,6 @@
     {
      "label": "八丈町「広報はちじょう」2025年12月号 教育委員会だより",
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
-    },
-    {
-     "label": "写真:Syced、CC0",
-     "url": "https://commons.wikimedia.org/wiki/File:Embassy_of_Ecuador,_Tokyo.jpg"
     },
     {
      "label": "写真:Kaldari、CC0",
@@ -555,7 +551,6 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261128-409",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "d165a4",
    "photo": {
     "type": "img",
@@ -566,7 +561,8 @@
     "caption": "八重根港から見る夕焼け空(横)",
     "credit": "",
     "file": "ac/31251764.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "八丈高定時制、1500mで都2位",
@@ -631,7 +627,6 @@
    "label": "教育",
    "audience": "島民",
    "thread_id": "t20261128-413",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "916bbb",
    "photo": {
     "type": "img",
@@ -642,7 +637,8 @@
     "caption": "駒沢オリンピック公園総合運動場陸上競技場",
     "credit": "",
     "file": "commons/Komazawa_Stadium1.JPG"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "八重根防波堤の鋼枠、1億円",
@@ -730,7 +726,6 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261128-412",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "0e31af",
    "photo": {
     "type": "img",
@@ -741,7 +736,8 @@
     "caption": "八丈島・八重根港ターミナル",
     "credit": "",
     "file": "ac/4939567.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "東京発の島民片道、2等6500円",
@@ -812,7 +808,6 @@
    "audience": "島民",
    "thread_id": "t20261128-410",
    "followup": true,
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "e8b601",
    "photo": {
     "type": "img",
@@ -823,7 +818,8 @@
     "caption": "橘丸 八丈島 八重根港",
     "credit": "",
     "file": "ac/34194382.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   }
  ]
 }

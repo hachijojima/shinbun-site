@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:25+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/12/01/",
  "next": "/2026/12/03/",
  "alerts": [],
@@ -366,7 +366,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "1962年、米軍400m鉄塔案撤回",
@@ -716,10 +716,6 @@
     {
      "label": "ガルポ！",
      "url": "https://www.galpo.info/news/10448"
-    },
-    {
-     "label": "写真:CNEcija12345、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Cranberries_Acoustic_Guitar_Female_singer_songwriter_buskerCNE_02.jpg"
     },
     {
      "label": "写真:株式会社レコチョクのプレスリリース",

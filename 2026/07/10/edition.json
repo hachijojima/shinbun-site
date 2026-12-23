@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:11+09:00",
+ "built": "2026-12-23T11:30:25+09:00",
  "prev": "/2026/07/09/",
  "next": "/2026/07/11/",
  "alerts": [],
@@ -156,7 +156,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "明日葉コーラ、今月下旬に復活へ",
@@ -226,7 +226,7 @@
     "og": "/img/kiji/0df6f8-og.jpg?v=b0c858",
     "s": "/img/kiji/0df6f8-s.jpg?v=b0c858",
     "m": "/img/kiji/0df6f8-m.jpg?v=b0c858",
-    "caption": "ドローンで被害を調べるTEC-FORCE(八丈町、2025年11月)",
+    "caption": "ドローンで被害を調べるTEC-FORCE(八丈町、2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-G003.jpg"
    }

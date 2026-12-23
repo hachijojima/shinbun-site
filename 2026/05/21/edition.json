@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:06+09:00",
+ "built": "2026-12-23T11:30:23+09:00",
  "prev": "/2026/05/20/",
  "next": "/2026/05/22/",
  "alerts": [],
@@ -173,7 +173,7 @@
     "og": "/img/kiji/a2b11c-og.jpg?v=338b3f",
     "s": "/img/kiji/a2b11c-s.jpg?v=338b3f",
     "m": "/img/kiji/a2b11c-m.jpg?v=338b3f",
-    "caption": "八重根港(八丈町)。資料写真で、通行止め当時の様子ではない",
+    "caption": "八重根港(八丈町、資料写真)",
     "credit": "",
     "file": "commons/Yaene_Port__Hachijo_Island_01.jpg"
    }
@@ -439,5 +439,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

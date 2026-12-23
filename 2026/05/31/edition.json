@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:07+09:00",
+ "built": "2026-12-23T11:30:24+09:00",
  "prev": "/2026/05/30/",
  "next": "/2026/06/01/",
  "alerts": [],
@@ -193,7 +193,7 @@
     "og": "/img/kiji/f1b582-og.jpg?v=1f205e",
     "s": "/img/kiji/f1b582-s.jpg?v=1f205e",
     "m": "/img/kiji/f1b582-m.jpg?v=1f205e",
-    "caption": "ナミダフグ(Chelonodontops patoca)。バングラデシュ・チッタゴン大学海洋科学研究所博物館の標本写真(JIBON撮影、CC BY-SA 4.0)。八丈島の個体ではない",
+    "caption": "記事のナミダフグ(Torquigener hypselogeneion)とは別種のフグ(Chelonodontops patoca)。バングラデシュ・チッタゴン大学海洋科学研究所博物館の標本写真(JIBON撮影、CC BY-SA 4.0)。八丈島の個体ではない",
     "credit": "",
     "file": "commons/Chelonodontops_patoca_-_Milkspotted_puffer_____________________01.jpg"
    },
@@ -428,5 +428,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

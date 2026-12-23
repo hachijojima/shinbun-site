@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:23+09:00",
+ "built": "2026-12-23T11:30:27+09:00",
  "prev": "/2026/11/10/",
  "next": "/2026/11/12/",
  "alerts": [
@@ -374,7 +374,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "ムロアジ漁早く終了、水揚げ減",
@@ -394,7 +394,6 @@
    "audience": "島民",
    "thread_id": "t20261111-61",
    "id": "d8fbed",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/d8fbed.jpg?v=a13202",
@@ -404,16 +403,11 @@
     "caption": "ムロアジの群れ",
     "credit": "",
     "file": "ac/32276103.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
-   "label": "町政",
-   "audience": "島民",
-   "thread_id": "t20261111-63",
-   "id": "f433cb",
-   "edited": "2026-12-15T10:41:06+09:00",
    "headline": "町議会、議長に金川氏選出",
-   "sode": "議長選で初の所信表明も",
    "body": [
     "八丈町議会は10月27日の第二回臨時会で、議長に金川孝幸氏、副議長に山下則子氏を選出した。10月18日の町議選を経て新たな議会が発足し、常任委員や議会運営委員なども選任した。",
     "伊藤しょう町議が2日に公開した活動報告によると、今回の議長選では前期からの議会改革の流れを受け、初めて候補者による所信表明と質疑を実施した。立候補した2人がそれぞれ演説し、議員の質問に答えた。伊藤町議は、各候補に「どのような議会を目指すのか」と尋ねたという。副議長選では所信表明は行われなかった。",
@@ -448,6 +442,10 @@
      "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261018/"
     }
    ],
+   "label": "町政",
+   "audience": "島民",
+   "thread_id": "t20261111-63",
+   "id": "f433cb",
    "photo": {
     "type": "img",
     "src": "/img/kiji/f433cb.jpg?v=d4ca53",
@@ -457,7 +455,9 @@
     "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
     "file": "own/yakuba-5.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00",
+   "sode": "議長選で初の所信表明も"
   },
   {
    "headline": "災害復旧へ基金1600万円",
@@ -490,7 +490,7 @@
     "og": "/img/kiji/993ba8-og.jpg?v=e6896a",
     "s": "/img/kiji/993ba8-s.jpg?v=e6896a",
     "m": "/img/kiji/993ba8-m.jpg?v=e6896a",
-    "caption": "台風で崩れた八丈町の道路(2025年11月)",
+    "caption": "台風で崩れた八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-A004.jpg"
    }
@@ -565,7 +565,7 @@
     "og": "/img/kiji/ea8ad6-og.jpg?v=c0931f",
     "s": "/img/kiji/ea8ad6-s.jpg?v=c0931f",
     "m": "/img/kiji/ea8ad6-m.jpg?v=c0931f",
-    "caption": "三根小学校の校庭と八丈富士",
+    "caption": "八丈町立三根小学校",
     "credit": "",
     "file": "own/mitsune-sho-16.jpg"
    },

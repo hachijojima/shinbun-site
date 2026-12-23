@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:26+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/12/08/",
  "next": "/2026/12/10/",
  "alerts": [
@@ -223,7 +223,6 @@
    "audience": "両方",
    "thread_id": "t20261206-677",
    "followup": true,
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "8d7bc2",
    "photo": {
     "type": "img",
@@ -234,7 +233,8 @@
     "caption": "東京都立八丈高等学校",
     "credit": "",
     "file": "own/hachijo-koko-1.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "ムロ漁、2021年に操業1隻へ",
@@ -283,16 +283,11 @@
     {
      "label": "写真:Julien Bidet、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Decapterus_macarellus_Maldives.JPG"
-    },
-    {
-     "label": "写真:Wie146、CC BY-SA 3.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Decapt_macar_121019-29161_tdp.JPG"
     }
    ],
    "label": "産業",
    "audience": "島民",
    "thread_id": "t20261209-773",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "f09ecd",
    "photo": {
     "type": "img",
@@ -303,7 +298,8 @@
     "caption": "ムロアジ(クサヤモロ)の群れ",
     "credit": "",
     "file": "commons/Decapterus_macarellus_Maldives.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "大賀郷小の通学路に停止線",
@@ -326,7 +322,6 @@
    "label": "くらし",
    "audience": "島民",
    "thread_id": "t20261209-770",
-   "edited": "2026-12-09T08:57:20+09:00",
    "id": "e26db7",
    "photo": {
     "type": "img",
@@ -337,7 +332,8 @@
     "caption": "八丈町立大賀郷小学校",
     "credit": "",
     "file": "own/okago-sho-3.jpg"
-   }
+   },
+   "edited": "2026-12-09T08:57:20+09:00"
   },
   {
    "headline": "冬の写真コンテストに3賞新設",
@@ -362,16 +358,11 @@
     {
      "label": "公募ガイド・koubo.jp「八丈島フォトコンテスト2026」",
      "url": "https://koubo.jp/contest/335449"
-    },
-    {
-     "label": "写真:Ishuty、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
    "label": "文化",
    "audience": "両方",
    "thread_id": "t20261209-771",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "886f47",
    "photo": {
     "type": "img",
@@ -382,7 +373,8 @@
     "caption": "羽田空港を離着陸する飛行機",
     "credit": "",
     "file": "ac/26438638.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "方言かるた大会、21日まで申込",
@@ -622,5 +614,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

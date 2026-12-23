@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:06+09:00",
+ "built": "2026-12-23T11:30:23+09:00",
  "prev": "/2026/05/19/",
  "next": "/2026/05/21/",
  "alerts": [],
@@ -126,7 +126,7 @@
     "og": "/img/kiji/e79e6b-og.jpg?v=532180",
     "s": "/img/kiji/e79e6b-s.jpg?v=532180",
     "m": "/img/kiji/e79e6b-m.jpg?v=532180",
-    "caption": "アズマヒキガエル(長野県大滝村で撮影された個体。八丈島のものではない)",
+    "caption": "アズマヒキガエル(長野県王滝村で撮影された個体。八丈島のものではない)",
     "credit": "",
     "file": "commons/Bufo_japonicus_formosus_s15.jpg"
    }
@@ -445,5 +445,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

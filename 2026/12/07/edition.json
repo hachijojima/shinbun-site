@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:26+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/12/06/",
  "next": "/2026/12/08/",
  "alerts": [
@@ -363,7 +363,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "高齢者演芸大会、7年ぶり開催",
@@ -523,7 +523,7 @@
     "og": "/img/kiji/e41294-og.jpg?v=1f1691",
     "s": "/img/kiji/e41294-s.jpg?v=1f1691",
     "m": "/img/kiji/e41294-m.jpg?v=1f1691",
-    "caption": "台風の被害を受けた八丈町の道路(2025年11月)",
+    "caption": "台風の被害を受けた八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-G002.jpg"
    }
@@ -627,16 +627,11 @@
     {
      "label": "日本共産党東京都議会議員団 原田あきら都議の代表質問",
      "url": "https://www.jcptogidan.gr.jp/report/10871/"
-    },
-    {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
     }
    ],
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261207-707",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "8f0104",
    "photo": {
     "type": "img",
@@ -647,7 +642,8 @@
     "caption": "八丈島空港",
     "credit": "",
     "file": "ac/28065031.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   }
  ]
 }

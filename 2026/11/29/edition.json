@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:24+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/11/28/",
  "next": "/2026/11/30/",
  "alerts": [
@@ -421,7 +421,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "1975年台風、国会で「風の被害」",
@@ -512,7 +512,7 @@
     "og": "/img/kiji/bbd84c-og.jpg?v=5ecab1",
     "s": "/img/kiji/bbd84c-s.jpg?v=5ecab1",
     "m": "/img/kiji/bbd84c-m.jpg?v=5ecab1",
-    "caption": "台風で崩れた八丈町の道路の斜面(2025年11月)",
+    "caption": "台風で崩れた八丈町の道路の斜面(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-D001.jpg"
    },

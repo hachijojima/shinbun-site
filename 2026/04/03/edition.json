@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:39+09:00",
+ "built": "2026-12-23T11:30:21+09:00",
  "prev": "/2026/04/02/",
  "next": "/2026/04/04/",
  "alerts": [],
@@ -123,7 +123,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23122710/hachijo2303.pdf"
     },
     {
-     "label": "写真:Anh D. Nguyen, Zoltán Korsós、CC BY 3.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Anh D. Nguyen, Zoltán Korsós、CC BY 3.0",
      "url": "https://commons.wikimedia.org/wiki/File:Chamberlinius_hualienensis_Okinawa-jima_Island.jpg"
     }
    ],
@@ -212,7 +212,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=2"
     },
     {
-     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
     }
    ],
@@ -259,7 +259,7 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
     },
     {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影(2025年11月、八丈町。切り抜いて使用)",
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
      "url": "https://www.tecforce.jp/202510/index.html"
     }
    ],
@@ -376,5 +376,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

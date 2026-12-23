@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:25+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/12/03/",
  "next": "/2026/12/05/",
  "alerts": [
@@ -368,7 +368,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "八丈の人口、大島より55人多く",
@@ -403,7 +403,6 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261204-598",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "635ff0",
    "photo": {
     "type": "img",
@@ -414,7 +413,8 @@
     "caption": "八丈島の街並み",
     "credit": "",
     "file": "ac/887877.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "足湯きらめき、再建へ地盤調査",
@@ -636,7 +636,7 @@
     "og": "/img/kiji/7595f6-og.jpg?v=62b9a2",
     "s": "/img/kiji/7595f6-s.jpg?v=62b9a2",
     "m": "/img/kiji/7595f6-m.jpg?v=62b9a2",
-    "caption": "倒木が道をふさいだ八丈町の道路(2025年11月)",
+    "caption": "倒木が道をふさいだ八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-D003.jpg"
    },

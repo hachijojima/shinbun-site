@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:50:58+09:00",
+ "built": "2026-12-23T11:30:21+09:00",
  "prev": "/2026/01/28/",
  "next": "/2026/01/30/",
  "alerts": [],
@@ -109,7 +109,7 @@
     "og": "/img/kiji/a7241e-og.jpg?v=62b9a2",
     "s": "/img/kiji/a7241e-s.jpg?v=62b9a2",
     "m": "/img/kiji/a7241e-m.jpg?v=62b9a2",
-    "caption": "【資料写真】2025年11月、倒木が道をふさいだ八丈町の道路(国土交通省TEC-FORCE撮影)",
+    "caption": "【資料写真】2025年10月、倒木が道をふさいだ八丈町の道路(国土交通省TEC-FORCE撮影)",
     "credit": "",
     "file": "commons/tecforce-202510-D003.jpg"
    }
@@ -356,5 +356,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=1"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

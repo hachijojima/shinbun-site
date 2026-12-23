@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:25+09:00",
+ "built": "2026-12-23T11:30:28+09:00",
  "prev": "/2026/11/29/",
  "next": "/2026/12/01/",
  "alerts": [],
@@ -377,7 +377,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "中井貴惠さんの朗読に202人",
@@ -628,7 +628,7 @@
     "og": "/img/kiji/18cfa4-og.jpg?v=9d4027",
     "s": "/img/kiji/18cfa4-s.jpg?v=9d4027",
     "m": "/img/kiji/18cfa4-m.jpg?v=9d4027",
-    "caption": "台風で倒れた木を調べるTEC-FORCE(八丈町、2025年11月)",
+    "caption": "台風で倒れた木を調べるTEC-FORCE(八丈町、2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-C001.jpg"
    },
@@ -776,10 +776,6 @@
     {
      "label": "八丈島観光協会",
      "url": "https://x.com/Go_Hachijo_JP/status/2126945396555743493"
-    },
-    {
-     "label": "写真:Ishuty、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_(2014).jpg"
     }
    ],
    "label": "くらし",

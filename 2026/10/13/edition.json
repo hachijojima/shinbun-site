@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:20+09:00",
+ "built": "2026-12-23T11:30:27+09:00",
  "prev": "/2026/10/12/",
  "next": "/2026/10/14/",
  "alerts": [],
@@ -170,7 +170,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "GOCOO、24時間太鼓で来島へ",
@@ -335,7 +335,7 @@
     "og": "/img/kiji/a630fb-og.jpg?v=46c439",
     "s": "/img/kiji/a630fb-s.jpg?v=46c439",
     "m": "/img/kiji/a630fb-m.jpg?v=46c439",
-    "caption": "台風の被害を受けた八丈町の道路(2025年11月)",
+    "caption": "台風の被害を受けた八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-E002.jpg"
    }

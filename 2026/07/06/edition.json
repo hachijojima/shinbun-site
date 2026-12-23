@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:10+09:00",
+ "built": "2026-12-23T11:30:25+09:00",
  "prev": "/2026/07/05/",
  "next": "/2026/07/07/",
  "alerts": [],
@@ -165,7 +165,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "橘丸、レーダー不具合で引き返し",
@@ -220,7 +220,6 @@
      "url": "https://x.com/Go_Hachijo_JP/status/2073326869441896745"
     }
    ],
-   "figure": null,
    "sources": [
     {
      "label": "スーパーあさぬま",
@@ -255,6 +254,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
     }
    ],
+   "figure": null,
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260706-25",
@@ -382,10 +382,6 @@
     {
      "label": "食べログ「宵酔処 らいす」店舗情報",
      "url": "https://tabelog.com/tokyo/A1331/A133101/13230749/"
-    },
-    {
-     "label": "写真:Christian \"VisualBeo\" Horvat、CC BY-SA 3.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Beer_wuerzburger_hofbraue_v.jpg"
     },
     {
      "label": "写真:Daibo Taku、CC BY 3.0",

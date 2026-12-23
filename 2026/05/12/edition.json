@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:05+09:00",
+ "built": "2026-12-23T11:30:23+09:00",
  "prev": "/2026/05/11/",
  "next": "/2026/05/13/",
  "alerts": [],
@@ -297,7 +297,7 @@
     "og": "/img/kiji/0321c1-og.jpg?v=24a782",
     "s": "/img/kiji/0321c1-s.jpg?v=24a782",
     "m": "/img/kiji/0321c1-m.jpg?v=24a782",
-    "caption": "台風で倒れた木を調べる職員(八丈町、2025年11月)",
+    "caption": "台風で倒れた木を調べる職員(八丈町、2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-H001.jpg"
    },
@@ -420,5 +420,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

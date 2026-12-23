@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:50:58+09:00",
+ "built": "2026-12-23T11:30:21+09:00",
  "prev": "/2026/01/23/",
  "next": "/2026/01/25/",
  "alerts": [],
@@ -228,7 +228,7 @@
     "og": "/img/kiji/f233bc-og.jpg?v=b0c858",
     "s": "/img/kiji/f233bc-s.jpg?v=b0c858",
     "m": "/img/kiji/f233bc-m.jpg?v=b0c858",
-    "caption": "【資料写真】台風22・23号後の八丈島で被害を調べる国交省の緊急災害対策派遣隊(2025年10月撮影)。崖沿いで被害を調べる隊員ら",
+    "caption": "【資料写真】台風22・23号後の八丈島で被害を調べる国交省の緊急災害対策派遣隊(2025年10月撮影)。道路からドローンを飛ばして被害を調べる隊員ら",
     "credit": "",
     "file": "commons/tecforce-202510-G003.jpg"
    }
@@ -363,5 +363,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=1"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

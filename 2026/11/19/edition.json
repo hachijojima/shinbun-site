@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:23+09:00",
+ "built": "2026-12-23T11:30:27+09:00",
  "prev": "/2026/11/18/",
  "next": "/2026/11/20/",
  "alerts": [
@@ -414,7 +414,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "4人の島旅行記「八丈人」刊行",
@@ -583,7 +583,7 @@
     "og": "/img/kiji/ffbb48-og.jpg?v=a13202",
     "s": "/img/kiji/ffbb48-s.jpg?v=a13202",
     "m": "/img/kiji/ffbb48-m.jpg?v=a13202",
-    "caption": "むろあじ アジ 魚 群れ 水族館 群衆",
+    "caption": "水族館で泳ぐムロアジの群れ",
     "credit": "",
     "file": "ac/32276103.jpg"
    }

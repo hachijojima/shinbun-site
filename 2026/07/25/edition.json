@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:12+09:00",
+ "built": "2026-12-23T11:30:26+09:00",
  "prev": "/2026/07/24/",
  "next": "/2026/07/26/",
  "alerts": [],
@@ -195,7 +195,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "八丈島3チームの予選相手決まる",
@@ -399,7 +399,7 @@
     "og": "/img/kiji/37cb3d-og.jpg?v=249c4b",
     "s": "/img/kiji/37cb3d-s.jpg?v=249c4b",
     "m": "/img/kiji/37cb3d-m.jpg?v=249c4b",
-    "caption": "台風で倒れた木(八丈町、2025年11月)",
+    "caption": "台風で倒れた木(八丈町、2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-H002.jpg"
    },

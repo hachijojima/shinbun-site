@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:07+09:00",
+ "built": "2026-12-23T11:30:24+09:00",
  "prev": "/2026/05/28/",
  "next": "/2026/05/30/",
  "alerts": [],
@@ -171,7 +171,7 @@
     "og": "/img/kiji/26fb45-og.jpg?v=1f1691",
     "s": "/img/kiji/26fb45-s.jpg?v=1f1691",
     "m": "/img/kiji/26fb45-m.jpg?v=1f1691",
-    "caption": "台風の被害を受けた八丈町の道路(2025年11月)",
+    "caption": "台風の被害を受けた八丈町の道路(2025年10月)",
     "credit": "",
     "file": "commons/tecforce-202510-G002.jpg"
    }
@@ -304,7 +304,7 @@
     "og": "/img/kiji/4e8c17-og.jpg?v=acecd8",
     "s": "/img/kiji/4e8c17-s.jpg?v=acecd8",
     "m": "/img/kiji/4e8c17-m.jpg?v=acecd8",
-    "caption": "古い団地",
+    "caption": "古い団地(参考写真)",
     "credit": "",
     "file": "ac/23944776.jpg"
    },
@@ -491,5 +491,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }
