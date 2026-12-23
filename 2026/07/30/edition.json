@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:13+09:00",
+ "built": "2026-12-23T11:15:29+09:00",
  "prev": "/2026/07/29/",
  "next": "/2026/07/31/",
  "alerts": [],
@@ -171,7 +171,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "いまみれん、メジャーデビューへ",
@@ -241,7 +241,7 @@
      "url": "https://laws.e-gov.go.jp/law/325AC1000000100"
     },
     {
-     "label": "八丈島新聞 7月27日付「町議12人の任期、10月24日まで」",
+     "label": "八丈島新聞 7月27日付「町議選、定数12で2度目の改選」",
      "url": "https://shinbun.hachijojima.jp/2026/07/27/29074b/"
     }
    ],

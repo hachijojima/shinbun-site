@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:54+09:00",
+ "built": "2026-12-23T11:15:25+09:00",
  "prev": "/2026/04/20/",
  "next": "/2026/04/22/",
  "alerts": [],
@@ -70,7 +70,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima_airport2.jpg"
     }
    ],
@@ -121,7 +121,7 @@
    "headline": "富士中3年生、修学旅行へ出発",
    "body": [
     "八丈町立富士中学校の3年生が19日、修学旅行に出発した。同校が19日朝、天候に恵まれて予定どおり島を出られたと発信した。初日は横浜方面で活動する日程だった。",
-    "島では17、18日と定期船が欠航するなど、台風4号による海の荒れが続いていた。富士中は昨秋の台風で体育館が被災し、他校施設を借りながら新学年を迎えている。"
+    "島では低気圧や台風4号の影響で海が荒れ、17、18日と定期船が欠航していた。富士中は昨秋の台風で体育館が被災し、他校施設を借りながら新学年を迎えている。"
    ],
    "sources": [
     {
@@ -265,7 +265,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=18"
     },
     {
-     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
     }
    ],
@@ -401,5 +401,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

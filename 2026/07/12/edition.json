@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:11+09:00",
+ "built": "2026-12-23T11:15:28+09:00",
  "prev": "/2026/07/11/",
  "next": "/2026/07/13/",
  "alerts": [],
@@ -189,7 +189,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "末吉の移動販売車、16日始動",
@@ -222,10 +222,6 @@
      "url": "https://x.com/tomijiro8jo/status/2014231193810812937"
     }
    ],
-   "figure": {
-    "type": "place",
-    "name": "末吉"
-   },
    "sources": [
     {
      "label": "伊勢崎富次朗商店",
@@ -248,6 +244,10 @@
      "url": "https://ritokei.com/article/hottopics/36429"
     }
    ],
+   "figure": {
+    "type": "place",
+    "name": "末吉"
+   },
    "label": "くらし",
    "audience": "島民",
    "thread_id": "t20260712-43",
@@ -320,7 +320,7 @@
      "url": "https://www.env.go.jp/press/110648.html"
     },
     {
-     "label": "八丈島新聞 2026年7月3日「あしたば工場、今年は加工断念」",
+     "label": "八丈島新聞 2026年7月3日「明日葉工場、見学は映像で」",
      "url": "https://shinbun.hachijojima.jp/2026/07/03/23b821/"
     }
    ],

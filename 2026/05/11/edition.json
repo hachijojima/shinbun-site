@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:05+09:00",
+ "built": "2026-12-23T11:15:26+09:00",
  "prev": "/2026/05/10/",
  "next": "/2026/05/12/",
  "alerts": [],
@@ -181,7 +181,7 @@
      "url": "https://yowakai.sakura.ne.jp/posts/news_archive.html"
     },
     {
-     "label": "八丈島新聞 2026年5月5日「第二八丈老人ホーム、両館とも面会再開は未定」",
+     "label": "八丈島新聞 2026年5月5日「特養、両館の面会再開は未定」",
      "url": "https://shinbun.hachijojima.jp/2026/05/05/c90cb1/"
     }
    ],
@@ -405,5 +405,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=5"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

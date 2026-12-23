@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:23+09:00",
+ "built": "2026-12-23T11:15:33+09:00",
  "prev": "/2026/11/13/",
  "next": "/2026/11/15/",
  "alerts": [
@@ -392,7 +392,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "三原小6年、末吉住民と郷土給食",
@@ -468,7 +468,7 @@
    ],
    "sources": [
     {
-     "label": "奥山商店",
+     "label": "奥清商店",
      "url": "https://x.com/okusei_8jo/status/2121055718321340450"
     },
     {
@@ -482,10 +482,6 @@
     {
      "label": "八丈町",
      "url": "https://x.com/i/web/status/1984173259575980201"
-    },
-    {
-     "label": "奥清商店",
-     "url": "https://x.com/okusei_8jo/status/2116706408226017387"
     },
     {
      "label": "CAMPFIRE「西野ファーム・八丈島アマーロの再出発」",
