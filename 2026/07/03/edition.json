@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:10+09:00",
+ "built": "2026-12-23T11:39:02+09:00",
  "prev": "/2026/07/02/",
  "next": "/2026/07/04/",
  "alerts": [],
@@ -171,7 +171,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "地熱発電、4年ぶり噴気試験へ",
@@ -232,10 +232,6 @@
     }
    ],
    "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2072121496777195883"
-    },
     {
      "label": "八丈町 住民説明会開催案内",
      "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260626-04/"
