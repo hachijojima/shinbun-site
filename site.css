@@ -99,6 +99,7 @@ img{max-width:100%}
 }
 .sf{margin-top:var(--sh);border-top:var(--line);padding-top:var(--sh);color:var(--ink-3)}
 .sf p{font-size:var(--fs-m);line-height:var(--lh-b)}
+.sf a:hover{text-decoration:none}   /* 社名から発行所の hachijojima.jp へ。下線は出さない */
 .sf .kotowari{white-space:nowrap;font-size:clamp(9px,calc((100vw - 32px) / 33),13px)}   /* 段の外の例外(kata.py の REIGAI):足元の断り書きは1行に収める */
 
 /* ==== 4. ページの組み ==== */
