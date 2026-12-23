@@ -171,7 +171,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "宵酔処らいす 31日で閉店",
@@ -203,7 +203,6 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025121706"
     }
    ],
-   "figure": null,
    "sources": [
     {
      "label": "宵酔処 らいす",
@@ -238,11 +237,11 @@
      "url": "https://commons.wikimedia.org/wiki/File:Mitsune,_Hachijo,_Tokyo_100-1511,_Japan_-_panoramio_(13).jpg"
     }
    ],
+   "figure": null,
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260811-43",
    "id": "a5c8cd",
-   "edited": "2026-11-26T16:04:26+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/a5c8cd.jpg?v=4f96d5",
@@ -252,7 +251,8 @@
     "caption": "八丈島・三根の街並み",
     "credit": "",
     "file": "commons/Mitsune__Hachijo__Tokyo_100-1511__Japan_-_panoramio__13_.jpg"
-   }
+   },
+   "edited": "2026-11-26T16:04:26+09:00"
   },
   {
    "headline": "しまぽ通貨、8万セット完売",

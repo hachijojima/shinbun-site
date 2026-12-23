@@ -277,7 +277,6 @@
    "label": "教育",
    "audience": "両方",
    "id": "884acb",
-   "edited": "2026-12-18T06:06:14+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/884acb.jpg?v=3ebb69",
@@ -287,7 +286,8 @@
     "caption": "東京都立八丈高等学校",
     "credit": "",
     "file": "own/hachijo-koko-1.jpg"
-   }
+   },
+   "edited": "2026-12-18T06:06:14+09:00"
   },
   {
    "headline": "共産、島外通院宿泊費の助成求める",
@@ -367,7 +367,6 @@
    ],
    "label": "くらし",
    "audience": "島民",
-   "edited": "2026-12-18T06:09:44+09:00",
    "id": "af515d",
    "photo": {
     "type": "img",
@@ -378,7 +377,8 @@
     "caption": "島嶼会館(港区海岸)",
     "credit": "",
     "file": "commons/Tosho_Kaikan_Building_2014.JPG"
-   }
+   },
+   "edited": "2026-12-18T06:09:44+09:00"
   },
   {
    "headline": "町議が空き家座談会、1月15日",
@@ -774,5 +774,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

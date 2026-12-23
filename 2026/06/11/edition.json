@@ -165,7 +165,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=6"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "6月上旬の雨、平年の2.2倍",
@@ -176,10 +176,6 @@
     "今年の6月は、上旬から雨が多い。気象庁の日別の平年値を1日から10日まで本紙が足し合わせると117.1ミリになるが、今年はその2倍余りが降った。八丈島の6月1か月の平年値は390.3ミリで、10日間でその3分の2近くに達した。3日に36ミリ、7日に47.5ミリが降り、8日から10日までも30ミリ以上の日が3日続いた。",
     "本紙が9日に報じたとおり、登龍道路は2021年7月、22年7月、24年10月にも土砂崩れで止まり、いずれも長くて1週間ほどで解除されている。閉じている間、三根と末吉の間を車で行き来するには、循環線の反対側の大賀郷・樫立・中之郷を回ることになる。"
    ],
-   "figure": {
-    "type": "place",
-    "name": "登龍道路"
-   },
    "sources": [
     {
      "label": "八丈島観光協会",
@@ -210,6 +206,10 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
     }
    ],
+   "figure": {
+    "type": "place",
+    "name": "登龍道路"
+   },
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260608-22",

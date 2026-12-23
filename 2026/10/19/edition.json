@@ -202,7 +202,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "町議12人当選、投票率66.5%",
@@ -212,18 +212,17 @@
     "落選したのは山下たくみ（128票）、沖山けんご（112票）、前崎たかし（110票）の3人。",
     "投票総数は3,688票で、有効票は3,650票、無効票は38票。選挙当日の有権者数は5,543人だった。投票区別の投票率は、三根66.52%、大賀郷60.74%、樫立79.23%、中之郷72.63%、末吉82.38%。前回より上がったのは樫立と末吉で、中之郷は7.19ポイント下がった。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
      "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261018/"
     }
    ],
+   "figure": null,
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261003-15",
    "followup": true,
-   "edited": "2026-11-15T16:56:34+09:00",
    "id": "540c1f",
    "photo": {
     "type": "img",
@@ -234,7 +233,8 @@
     "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
     "file": "own/yakuba-10.jpg"
-   }
+   },
+   "edited": "2026-11-15T16:56:34+09:00"
   },
   {
    "headline": "八高生のジャム、31日から大丸で",

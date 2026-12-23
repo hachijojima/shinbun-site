@@ -386,7 +386,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "優婆夷例祭、2年ぶり全日程",
@@ -459,7 +459,6 @@
    "audience": "両方",
    "thread_id": "t20261113-83",
    "id": "dc8742",
-   "edited": "2026-11-13T11:31:36+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/dc8742.jpg?v=2b3774",
@@ -469,7 +468,8 @@
     "caption": "ツルソバ",
     "credit": "",
     "file": "ac/4164047.jpg"
-   }
+   },
+   "edited": "2026-11-13T11:31:36+09:00"
   },
   {
    "headline": "おさかな朝市、年内最後は12/5",
@@ -522,7 +522,6 @@
    "audience": "島民",
    "thread_id": "t20261113-82",
    "id": "93230b",
-   "edited": "2026-11-13T08:40:41+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/93230b.jpg?v=639778",
@@ -532,7 +531,8 @@
     "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
     "file": "own/yakuba-10.jpg"
-   }
+   },
+   "edited": "2026-11-13T08:40:41+09:00"
   },
   {
    "headline": "被災企業支援、12月の相談日も",

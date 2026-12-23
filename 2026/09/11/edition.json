@@ -189,7 +189,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "東海汽船の安全、町長ら国へ要望",
@@ -198,13 +198,13 @@
     "町によると、要望では安全管理体制の抜本的な再構築と、島民生活や離島航路への影響を最小限にとどめる対応を求めた。町長は定期航路を「島民の生活を支える重要な社会基盤」と位置づけ、安全確保を最優先に関係機関と連携するとしている。",
     "町と町議会は8月3日に東京都へ要望書を提出し、20日には他の島嶼町村とともに東海汽船社長にも面会している。今回の国への要望は、その後も続く一連の対応の一つとなる。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
      "url": "https://x.com/hachijomachi/status/2097905794796954010"
     }
    ],
+   "figure": null,
    "label": "町政",
    "audience": "両方",
    "thread_id": "t20260911-40",

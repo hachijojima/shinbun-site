@@ -165,7 +165,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "災害廃棄物の島外処理、計画の2%",
@@ -212,12 +212,6 @@
      "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
     }
    ],
-   "figure": {
-    "type": "period",
-    "start": "2026-01-28",
-    "end": "2026-12-31",
-    "label": "島外処理の計画期間"
-   },
    "sources": [
     {
      "label": "八丈町",
@@ -256,6 +250,12 @@
      "url": "https://commons.wikimedia.org/wiki/File:Urami_Falls_after_the_typhoons_2026.jpg"
     }
    ],
+   "figure": {
+    "type": "period",
+    "start": "2026-01-28",
+    "end": "2026-12-31",
+    "label": "島外処理の計画期間"
+   },
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20260708-33",

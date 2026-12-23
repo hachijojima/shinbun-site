@@ -409,7 +409,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "台風復旧、峯元電気に感謝状",
@@ -618,7 +618,6 @@
    "audience": "両方",
    "thread_id": "t20261125-332",
    "id": "d31b39",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/d31b39.jpg?v=d12ed0",
@@ -628,7 +627,8 @@
     "caption": "八丈島空港から見る八丈富士",
     "credit": "",
     "file": "ac/35109177.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   }
  ]
 }

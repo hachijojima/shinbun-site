@@ -397,7 +397,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "八高併合科、35人枠に応募3人",
@@ -473,7 +473,6 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261123-306",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "df41de",
    "photo": {
     "type": "img",
@@ -484,7 +483,8 @@
     "caption": "八丈島空港",
     "credit": "",
     "file": "ac/26619779.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "議会改革2年、基本条例持ち越し",

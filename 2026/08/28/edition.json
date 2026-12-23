@@ -177,7 +177,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "農業研修生3人募集 来春入所",
@@ -224,12 +224,6 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114400/hachijo2504.pdf"
     }
    ],
-   "figure": {
-    "type": "period",
-    "start": "2026-09-01",
-    "end": "2026-10-30",
-    "label": "研修生の募集期間"
-   },
    "sources": [
     {
      "label": "八丈町",
@@ -264,6 +258,12 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23122726/hachijo2310.pdf"
     }
    ],
+   "figure": {
+    "type": "period",
+    "start": "2026-09-01",
+    "end": "2026-10-30",
+    "label": "研修生の募集期間"
+   },
    "label": "産業",
    "audience": "島民",
    "thread_id": "t20260828-104",

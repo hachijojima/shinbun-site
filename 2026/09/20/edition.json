@@ -187,7 +187,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "台風25号、明るいうちに避難を",
@@ -196,7 +196,6 @@
     "町は、家の周りの飛散物を片付け、防災無線戸別受信機の電池や雨戸を確認し、水を汲み置きするなど、早めの備えを求めている。停電に備えた懐中電灯や携帯ラジオの用意、浸水のおそれがある場所での家財の移動も案内している。",
     "東京都は八丈島へ情報連絡要員を派遣し、現地の情報収集を進めている。町は、暗くなってからや風雨が強まってからの移動を避け、安全を確保できるうちに判断するよう求めている。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -207,6 +206,7 @@
      "url": "https://x.com/tokyo_bousai/status/2101202372806549522"
     }
    ],
+   "figure": null,
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260917-60",

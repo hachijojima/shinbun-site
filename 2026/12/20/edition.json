@@ -185,7 +185,6 @@
  },
  "articles": [
   {
-   "id": "35aa86",
    "headline": "八丈島新聞、見つかる",
    "body": [
     "八丈島新聞の存在が19日、Xで話題になった。本紙が発表した八丈島の今年の漢字「再」を、伊豆諸島の情報を発信する鈴木マイラさんが紹介したことがきっかけ。八丈島の情報を発信する「海風情報局」は本紙を初めて知ったとし、発行元について尋ねた。鈴木さんも本紙を初めて知ったという。発行元の情報が見つからず、実在を疑う声まで上がった。",
@@ -204,7 +203,7 @@
    "figure": null,
    "label": "くらし",
    "audience": "両方",
-   "edited": "2026-12-21T09:14:50+09:00",
+   "id": "35aa86",
    "photo": {
     "type": "img",
     "src": "/img/kiji/35aa86.jpg?v=8343ea",
@@ -214,7 +213,8 @@
     "caption": "八丈島新聞",
     "credit": "",
     "file": "own/shinbun-mitsukaru-2026.jpg"
-   }
+   },
+   "edited": "2026-12-21T09:14:50+09:00"
   },
   {
    "headline": "夜の滑走路見学、応募100人超",
@@ -621,5 +621,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

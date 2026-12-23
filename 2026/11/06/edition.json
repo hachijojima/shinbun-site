@@ -402,7 +402,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "例祭の大抽選会、米100キロも",
@@ -429,7 +429,6 @@
    "audience": "両方",
    "thread_id": "t20261026-3",
    "followup": true,
-   "edited": "2026-12-15T10:41:05+09:00",
    "id": "44d450",
    "photo": {
     "type": "img",
@@ -440,7 +439,8 @@
     "caption": "八丈島・優婆夷宝明神社の社殿",
     "credit": "",
     "file": "ac/24824871.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "いまみれん、誕生日に新曲配信",
@@ -477,7 +477,6 @@
    "audience": "両方",
    "thread_id": "t20261106-44",
    "id": "0ef1ab",
-   "edited": "2026-12-15T10:41:05+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/0ef1ab.jpg?v=c5b585",
@@ -487,7 +486,8 @@
     "caption": "八丈島の海辺のベンチ",
     "credit": "",
     "file": "ac/28434223.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "あしたば加工工場、再開時期未定",

@@ -171,7 +171,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "支庁100年、仕事探る展示開始",
@@ -222,7 +222,6 @@
    "label": "文化",
    "audience": "両方",
    "thread_id": "t20260807-28",
-   "edited": "2026-12-15T09:22:03+09:00",
    "id": "82c395",
    "photo": {
     "type": "img",
@@ -233,7 +232,8 @@
     "caption": "東京都八丈支庁の庁舎(八丈町、資料写真)",
     "credit": "",
     "file": "commons/Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
-   }
+   },
+   "edited": "2026-12-15T09:22:03+09:00"
   },
   {
    "headline": "汐間道路再開、登龍は不通続く",
@@ -341,7 +341,6 @@
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20260807-30",
-   "edited": "2026-12-01T20:44:30+09:00",
    "id": "0ccd0a",
    "photo": {
     "type": "img",
@@ -352,7 +351,8 @@
     "caption": "八丈町役場の中",
     "credit": "",
     "file": "own/yakuba-naka-1.jpg"
-   }
+   },
+   "edited": "2026-12-01T20:44:30+09:00"
   },
   {
    "headline": "少年海洋道中、6泊7日に短縮",

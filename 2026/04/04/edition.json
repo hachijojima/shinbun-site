@@ -208,7 +208,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/14195036/hachijo2024.pdf"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -437,5 +437,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

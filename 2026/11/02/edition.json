@@ -319,7 +319,7 @@
    "hs": "<span class=\"hs\">意見 雨水貯留の補助</span>"
   }
  ],
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "hyakunen": {
   "then": {
    "ago": "100年前",
@@ -464,7 +464,6 @@
    "audience": "両方",
    "thread_id": "t20261102-25",
    "id": "d0f060",
-   "edited": "2026-12-15T10:41:05+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/d0f060.jpg?v=ca97b8",
@@ -474,7 +473,8 @@
     "caption": "バスの運賃箱とPASMOの読み取り機(資料写真)",
     "credit": "",
     "file": "commons/Kanachu_pasmo_suica.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "TOKYO周穫祭に八丈島出展",

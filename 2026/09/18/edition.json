@@ -172,7 +172,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "台風25号、八丈島方面へ北上",
@@ -182,7 +182,6 @@
     "気象庁によると、八丈島の17日の降水量は7.5ミリ、最高気温は26.7度、最低気温は23.4度だった。1951年以降、台風の中心が八丈島から100キロ以内に来たのは56回。前回は2025年の台風第23号で、10月13日に約46キロ、970ヘクトパスカルだった。",
     "広報はちじょう2026年8月号によると、台風22号・23号の義援金は約1億5,900万円集まった。罹災証明の段階別の配分と、全町民1人1万円の分配を行う。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -197,6 +196,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/31161410/hachijo2608.pdf"
     }
    ],
+   "figure": null,
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260917-60",

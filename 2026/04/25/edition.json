@@ -77,7 +77,7 @@
      "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?block_no=47678&day=&month=4&prec_no=44&view=a2&year=2026"
     },
     {
-     "label": "写真:Syced、CC0(Wikimedia Commons)",
+     "label": "写真:Syced、CC0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
     }
    ],
@@ -136,7 +136,7 @@
      "url": "https://okago-jhs.8jo.ed.jp/n/nce528ac2d8d4?magazine_key=m84e8c8ea1cc3"
     },
     {
-     "label": "写真:Sarah Stierch、CC BY 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Sarah Stierch、CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
     }
    ],
@@ -350,5 +350,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

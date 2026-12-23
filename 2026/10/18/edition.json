@@ -216,7 +216,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "町議選、きょう投開票",
@@ -226,7 +226,6 @@
     "広報はちじょう2026年3月号によると、任期満了に伴う選挙で、選挙すべき人数は12人。",
     "町は選挙管理委員会からのお願いとして、投稿への注意を呼びかけた。町によると、SNSなどへの投稿は、内容や目的しだいで、特定の候補者に票を求める「選挙運動」にあたることがある。選挙運動にあたる写真や画像も、投開票日のきょうは新しく投稿したり更新したりしないよう求めている。問い合わせは八丈町選挙管理委員会事務局（04996-2-1121）。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -237,6 +236,7 @@
      "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
     }
    ],
+   "figure": null,
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20261003-15",

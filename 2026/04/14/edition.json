@@ -143,7 +143,7 @@
      "url": "https://weathernews.jp/news/202604/130086/"
     },
     {
-     "label": "写真:Steven Byles from Yokohama, Japan、CC BY-SA 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Steven Byles from Yokohama, Japan、CC BY-SA 2.0",
      "url": "https://commons.wikimedia.org/wiki/File:Nippon_Maru_(51624820333).jpg"
     }
    ],
@@ -477,5 +477,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

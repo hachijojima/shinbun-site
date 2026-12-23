@@ -212,7 +212,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=10"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "ネパール中学生が八高生と交流",
@@ -222,7 +222,6 @@
     "一行は町役場も訪れ、山下町長とネパールや八丈島について懇談した。19日と20日は島内観光や島の中高生との交流が組まれており、20日には大賀郷中学校の授業や八丈ビジターセンター、歴史民俗資料館も訪れる予定。",
     "2026年は日本とネパールの外交関係樹立70周年。国同士の節目を、島の中学生・高校生が同世代と直接会い、地域文化を交換する機会にした。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -237,6 +236,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:Madal_nepal_krish.jpg"
     }
    ],
+   "figure": null,
    "label": "教育",
    "audience": "島民",
    "thread_id": "t20261020-71",

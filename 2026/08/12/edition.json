@@ -165,7 +165,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "納涼花火大会、雨の合間に開催",
@@ -241,7 +241,6 @@
    "audience": "両方",
    "thread_id": "t20260805-21",
    "followup": true,
-   "edited": "2026-12-02T21:50:22+09:00",
    "id": "5e00a7",
    "photo": {
     "type": "img",
@@ -252,7 +251,8 @@
     "caption": "八丈太鼓",
     "credit": "",
     "file": "own/hachijo-taiko-1.jpg"
-   }
+   },
+   "edited": "2026-12-02T21:50:22+09:00"
   },
   {
    "headline": "八丈高女子バレー、13日まで延泊",

@@ -391,7 +391,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "海外5社、ビジネスジェットで来島",
@@ -415,7 +415,6 @@
    "audience": "両方",
    "thread_id": "t20261107-49",
    "id": "bfb2ca",
-   "edited": "2026-12-15T10:41:05+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/bfb2ca.jpg?v=bfcb06",
@@ -425,7 +424,8 @@
     "caption": "八丈島 八丈島空港",
     "credit": "",
     "file": "ac/27920122.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "半月遅れのキンモクセイ満開",
@@ -493,7 +493,6 @@
    "audience": "両方",
    "thread_id": "t20261107-48",
    "id": "9d59cc",
-   "edited": "2026-12-02T12:43:42+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/9d59cc.jpg?v=7af798",
@@ -503,7 +502,8 @@
     "caption": "東京都八丈支庁の庁舎(八丈町大賀郷)",
     "credit": "",
     "file": "commons/Tokyo_metropolitan_government_Hachijo_Island_Branch_Office.jpg"
-   }
+   },
+   "edited": "2026-12-02T12:43:42+09:00"
   },
   {
    "headline": "三根会、3年ぶり島で集い",

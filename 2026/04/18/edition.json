@@ -105,7 +105,7 @@
      "url": "https://travel.watch.impress.co.jp/docs/news/2094960.html"
     },
     {
-     "label": "写真:Tky_910_A3、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Tky_910_A3、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A9%98%E4%B8%B8.jpg"
     }
    ],
@@ -484,5 +484,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

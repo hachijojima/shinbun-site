@@ -191,7 +191,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=7"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "町議会臨時会、2契約を原案可決",
@@ -225,7 +225,6 @@
      "url": "https://tokyogrown.jp/node/1830837"
     }
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -248,6 +247,7 @@
      "url": "https://tokyogrown.jp/node/1830837"
     }
    ],
+   "figure": null,
    "label": "町政",
    "audience": "島民",
    "thread_id": "t20260703-11",

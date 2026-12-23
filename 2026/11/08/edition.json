@@ -391,7 +391,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "ゆーゆー牧場、牛の蹄削りを見学",
@@ -555,7 +555,6 @@
    "audience": "島民",
    "thread_id": "t20261108-50",
    "id": "2e37ea",
-   "edited": "2026-11-08T08:43:15+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
@@ -565,7 +564,8 @@
     "caption": "八丈島 猫",
     "credit": "",
     "file": "ac/34535176.jpg"
-   }
+   },
+   "edited": "2026-11-08T08:43:15+09:00"
   },
   {
    "headline": "三根小1年生も方言かるた",

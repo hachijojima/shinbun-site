@@ -370,7 +370,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "福祉バザー、売上は送迎・給食へ",
@@ -536,7 +536,6 @@
    "audience": "島民",
    "thread_id": "t20261115-145",
    "id": "78475d",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/78475d.jpg?v=91fb1b",
@@ -546,7 +545,8 @@
     "caption": "八丈島の港",
     "credit": "",
     "file": "ac/34512705.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "三根小の楽団、3年生に入部案内",

@@ -265,7 +265,6 @@
    "figure": null,
    "label": "くらし",
    "audience": "両方",
-   "edited": "2026-12-15T10:41:06+09:00",
    "id": "e2dba2",
    "photo": {
     "type": "img",
@@ -276,7 +275,8 @@
     "caption": "東海汽船の橘丸",
     "credit": "",
     "file": "commons/a051f9-1.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "24時間太鼓、消音で夜越え閉幕",
@@ -728,5 +728,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

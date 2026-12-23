@@ -385,7 +385,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "24時間太鼓、創設者が直接指導",
@@ -405,7 +405,6 @@
    "audience": "両方",
    "thread_id": "t20261126-347",
    "id": "79a5e0",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/79a5e0.jpg?v=c9a62f",
@@ -415,7 +414,8 @@
     "caption": "八丈太鼓",
     "credit": "",
     "file": "own/hachijo-taiko-2.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "デマンドタクシー、夜は600円から",
@@ -447,7 +447,6 @@
    "audience": "両方",
    "thread_id": "t20261126-344",
    "id": "eab8f3",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/eab8f3.jpg?v=daf3d0",
@@ -457,7 +456,8 @@
     "caption": "八丈町営バス",
     "credit": "",
     "file": "own/bus-5.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "八丈方言大会、12月13日",

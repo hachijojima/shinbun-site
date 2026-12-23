@@ -381,7 +381,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "火災警報器、条例適合率13%",
@@ -432,7 +432,6 @@
    "audience": "島民",
    "thread_id": "t20261109-53",
    "id": "c74b34",
-   "edited": "2026-12-15T10:41:06+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/c74b34.jpg?v=3c99d9",
@@ -442,7 +441,8 @@
     "caption": "天井に取り付けられた住宅用の煙感知器(資料写真)",
     "credit": "",
     "file": "commons/Smoke_detector__1_.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:06+09:00"
   },
   {
    "headline": "大賀郷の一棟貸し宿で結婚式",
@@ -520,7 +520,6 @@
    "thread_id": "t20261026-3",
    "followup": true,
    "id": "367fcd",
-   "edited": "2026-12-15T10:41:05+09:00",
    "photo": {
     "type": "img",
     "src": "/img/kiji/367fcd.jpg?v=9895c2",
@@ -530,7 +529,8 @@
     "caption": "八丈島「優婆夷宝明神社」本殿",
     "credit": "",
     "file": "ac/5027041.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "三根会、島料理で3年ぶりの集い",
@@ -550,7 +550,6 @@
    "audience": "島民",
    "thread_id": "t20261107-45",
    "followup": true,
-   "edited": "2026-12-15T10:41:05+09:00",
    "id": "3a4a7c",
    "photo": {
     "type": "img",
@@ -561,7 +560,8 @@
     "caption": "八丈町立三根小学校",
     "credit": "",
     "file": "own/mitsune-sho-13.jpg"
-   }
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "船の就航予測、表示基準を改定",

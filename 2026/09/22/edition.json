@@ -201,7 +201,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=9"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "台風25号、八丈島の近くを通過",
@@ -210,7 +210,6 @@
     "八丈町には暴風警報と波浪警報が出され、町は急ぎでない外出を控えるよう呼びかけた。避難が必要な人には、風雨がさらに強まる前に行動するよう求めた。",
     "東京都は八丈町へ情報連絡要員を派遣し、避難所にも応援職員を送った。島では20日から航空・船便の欠航や施設休業、避難所の開設が相次いでおり、21日は台風本体の最接近で生活への影響がさらに広がる局面となった。"
    ],
-   "figure": null,
    "sources": [
     {
      "label": "日本気象協会",
@@ -225,6 +224,7 @@
      "url": "https://x.com/tokyo_bousai/status/2102011251605872861"
     }
    ],
+   "figure": null,
    "label": "くらし",
    "audience": "両方",
    "thread_id": "t20260917-60",

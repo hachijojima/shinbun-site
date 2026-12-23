@@ -177,7 +177,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=8"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "東海汽船の聴聞開催、処分は未定",
@@ -210,7 +210,6 @@
      "url": "https://www.mlit.go.jp/report/press/kaiji06_hh_000343.html"
     }
    ],
-   "figure": null,
    "sources": [
     {
      "label": "八丈町",
@@ -245,6 +244,7 @@
      "url": "https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E6%B5%B7%E6%B1%BD%E8%88%B9%E6%A9%98%E4%B8%B8.jpg"
     }
    ],
+   "figure": null,
    "label": "町政",
    "audience": "両方",
    "thread_id": "t20260802-6",

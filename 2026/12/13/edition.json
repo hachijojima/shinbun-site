@@ -223,7 +223,6 @@
    },
    "label": "教育",
    "audience": "島民",
-   "edited": "2026-12-13T06:41:48+09:00",
    "id": "437c81",
    "photo": {
     "type": "img",
@@ -234,7 +233,8 @@
     "caption": "米陸軍地図局が1945年に作った八丈島の5万分の1地図(資料)",
     "credit": "",
     "file": "commons/Map_by_the_US_Army_Map_Service_-_Hachijo-jima_-_central_honshu_-_txu-pclmaps-ocl.jpg"
-   }
+   },
+   "edited": "2026-12-13T06:41:48+09:00"
   },
   {
    "headline": "「島の光」満席、観客賞中間3位",
@@ -676,5 +676,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=12"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }

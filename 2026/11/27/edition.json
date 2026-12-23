@@ -394,7 +394,7 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=11"
  },
- "chrome": "87bd7d89c949",
+ "chrome": "e18b3c4fe9ee",
  "articles": [
   {
    "headline": "フリージアまつり、来春60年",
@@ -434,12 +434,6 @@
      "url": "https://www.town.hachijo.tokyo.jp/articles/hachijojimakankoutaishi/"
     }
    ],
-   "figure": {
-    "type": "period",
-    "start": "2027-03-20",
-    "end": "2027-04-05",
-    "label": "第61回八丈島フリージアまつり"
-   },
    "sources": [
     {
      "label": "八丈島観光協会",
@@ -470,6 +464,12 @@
      "url": "https://tms-media.jp/posts/78614/"
     }
    ],
+   "figure": {
+    "type": "period",
+    "start": "2027-03-20",
+    "end": "2027-04-05",
+    "label": "第61回八丈島フリージアまつり"
+   },
    "label": "文化",
    "audience": "両方",
    "thread_id": "t20261127-378",

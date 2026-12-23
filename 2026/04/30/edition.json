@@ -73,7 +73,7 @@
      "url": "https://x.com/umikaze8jo/status/2049756978554208521"
     },
     {
-     "label": "写真:聖石大戦ぶぅぶぅ、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:聖石大戦ぶぅぶぅ、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Tachibana_maru_coming_alongside_the_pier_in_Mikurajima_port.jpg"
     }
    ],
@@ -348,5 +348,5 @@
   },
   "src": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=1926&month=4"
  },
- "chrome": "87bd7d89c949"
+ "chrome": "e18b3c4fe9ee"
 }
