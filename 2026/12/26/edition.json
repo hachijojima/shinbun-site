@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-26T05:10:20+09:00",
+ "built": "2026-12-26T08:08:27+09:00",
  "prev": "/2026/12/25/",
  "next": null,
  "alerts": [
@@ -237,7 +237,7 @@
      "url": "https://www.jcp-tokyo.net/2026/1225/126438"
     },
     {
-     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:ブルーノ・プラス、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Hachijojima.airport_terminal.jpg"
     }
    ],
@@ -297,7 +297,7 @@
      "url": "https://x.com/spmarketbiz/status/2136297023179804897"
     },
     {
-     "label": "写真:Kentagon、CC BY-SA 4.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Kentagon、CC BY-SA 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:HachijyoCity_SokodoHarbor_SalviaMaru.JPG"
     }
    ],
@@ -363,7 +363,7 @@
      "url": "https://www.tokaikisen.co.jp/wordpress/wp-content/uploads/2026/08/d0cb91738f737fd5ca3757451963dce2.pdf"
     },
     {
-     "label": "写真:Guilhem Vellut from Annecy, France、CC BY 2.0(Wikimedia Commons。切り抜いて使用)",
+     "label": "写真:Guilhem Vellut from Annecy, France、CC BY 2.0",
      "url": "https://commons.wikimedia.org/wiki/File%3AHydrofoil_Ferry_from_Izu_Islands_%2811641145275%29.jpg"
     }
    ],
