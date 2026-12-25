@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:29+09:00",
+ "built": "2026-12-25T13:58:21+09:00",
  "prev": "/2026/09/26/",
  "next": "/2026/09/28/",
  "alerts": [],
@@ -247,6 +247,47 @@
    }
   },
   {
+   "headline": "三原小6年、無人の八丈小島へ",
+   "body": [
+    "八丈町立三原小学校の6年生が25日、総合的な学習の時間に八丈小島へ渡り、現地調査をした。小島で暮らした人から、当時の生活と全員離島までの経緯を聞いた。",
+    "八丈小島では過疎化が進み、水道や医療、子どもの教育など生活条件の問題を背景に、住民が1966年3月、全員離島を求める請願書を八丈町議会へ提出した。町勢要覧によると、1969年1月から離島が始まり、同年6月には24世帯91人が島を離れて無人島となった。",
+    "児童は資料だけでなく、実際の島に立ち、そこで暮らした人の記憶から歴史を聞いた。学校は今回の学びを、今後の八丈町のまちづくり学習へ生かすとしている。"
+   ],
+   "sources": [
+    {
+     "label": "三原小",
+     "url": "https://mihara-es.8jo.ed.jp/n/ne135d15bda8b"
+    },
+    {
+     "label": "広報はちじょう 2019年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133640/hachijo1902.pdf"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/h-gaiyoh/"
+    },
+    {
+     "label": "八丈町「町勢要覧2024」",
+     "url": "https://www.town.hachijo.tokyo.jp/toukei-siryou/pdf/hachijo2024.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260927-92",
+   "id": "9ed1ab",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/9ed1ab.jpg?v=cc1405",
+    "og": "/img/kiji/9ed1ab-og.jpg?v=cc1405",
+    "s": "/img/kiji/9ed1ab-s.jpg?v=cc1405",
+    "m": "/img/kiji/9ed1ab-m.jpg?v=cc1405",
+    "caption": "八丈島から望む八丈小島の絶景",
+    "credit": "",
+    "file": "ac/34740565.jpg"
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
    "headline": "タコスカップ、27日ファイナル",
    "body": [
     "八丈町は27日8時30分から、汐間海岸で第43回タコスカップ（サーフィン大会）のファイナルを開く。町によると、天候不良で開催が心配されていたが、開催が決まったという。",
@@ -314,47 +355,6 @@
     "caption": "HACHIJO ISLAND jersey cafe",
     "credit": "",
     "file": "own/jersey-cafe-1.jpg"
-   },
-   "edited": "2026-12-15T10:41:05+09:00"
-  },
-  {
-   "headline": "三原小6年、無人の八丈小島へ",
-   "body": [
-    "八丈町立三原小学校の6年生が25日、総合的な学習の時間に八丈小島へ渡り、現地調査をした。小島で暮らした人から、当時の生活と全員離島までの経緯を聞いた。",
-    "八丈小島では過疎化が進み、水道や医療、子どもの教育など生活条件の問題を背景に、住民が1966年3月、全員離島を求める請願書を八丈町議会へ提出した。町勢要覧によると、1969年1月から離島が始まり、同年6月には24世帯91人が島を離れて無人島となった。",
-    "児童は資料だけでなく、実際の島に立ち、そこで暮らした人の記憶から歴史を聞いた。学校は今回の学びを、今後の八丈町のまちづくり学習へ生かすとしている。"
-   ],
-   "sources": [
-    {
-     "label": "三原小",
-     "url": "https://mihara-es.8jo.ed.jp/n/ne135d15bda8b"
-    },
-    {
-     "label": "広報はちじょう 2019年2月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133640/hachijo1902.pdf"
-    },
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/chousei/hachijojima-g/h-gaiyoh/"
-    },
-    {
-     "label": "八丈町「町勢要覧2024」",
-     "url": "https://www.town.hachijo.tokyo.jp/toukei-siryou/pdf/hachijo2024.pdf"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20260927-92",
-   "id": "9ed1ab",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/9ed1ab.jpg?v=cc1405",
-    "og": "/img/kiji/9ed1ab-og.jpg?v=cc1405",
-    "s": "/img/kiji/9ed1ab-s.jpg?v=cc1405",
-    "m": "/img/kiji/9ed1ab-m.jpg?v=cc1405",
-    "caption": "八丈島から望む八丈小島の絶景",
-    "credit": "",
-    "file": "ac/34740565.jpg"
    },
    "edited": "2026-12-15T10:41:05+09:00"
   },

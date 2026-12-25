@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:41+09:00",
+ "built": "2026-12-25T13:58:16+09:00",
  "prev": "/2026/06/25/",
  "next": "/2026/06/27/",
  "alerts": [],
@@ -231,42 +231,6 @@
    }
   },
   {
-   "headline": "寄付82万円で親子の会に発電機",
-   "body": [
-    "ゲストハウス「Guest house sasaosou」は25日、昨年12月に開いたチャリティーイベントの寄付金82万円を使い、島の親子の集まり「八丈島ひよこクラブ」に遊具やプレイマット、発電機などを贈ったとXで報告した。子どもが安心して楽しく過ごせる環境づくりと、防災対策に役立ててほしいとしている。",
-    "ひよこクラブは、母親と幼い子どもが一緒に参加する集まりだ。八丈町消防本部は2025年2月6日、ひよこクラブの母親と子どもが消防署を訪れ、救急車や消防車、資器材を見学したとXで紹介している。",
-    "贈った品に発電機が入ったことには、島の事情がある。2025年10月9日の朝には、台風22号の影響で島のほぼ全域の電気が止まった。町の防災行政無線「防災八丈」は7時11分、「島内全域で停電が発生しています」と放送した。"
-   ],
-   "sources": [
-    {
-     "label": "Guest house sasaosou",
-     "url": "https://x.com/sasaosou/status/2070077461300461975"
-    },
-    {
-     "label": "八丈町公式X",
-     "url": "https://x.com/HachijoTown"
-    },
-    {
-     "label": "写真:National Institute of Standards and Technology、Public domain",
-     "url": "https://commons.wikimedia.org/wiki/File:Gasoline-powered_portable_generators_(5884715763).jpg"
-    }
-   ],
-   "label": "くらし",
-   "audience": "島民",
-   "thread_id": "t20260626-80",
-   "id": "66fc39",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/66fc39.jpg?v=8d84e8",
-    "og": "/img/kiji/66fc39-og.jpg?v=8d84e8",
-    "s": "/img/kiji/66fc39-s.jpg?v=8d84e8",
-    "m": "/img/kiji/66fc39-m.jpg?v=8d84e8",
-    "caption": "ガソリン式の携帯発電機(資料写真。贈られた機種ではない)",
-    "credit": "",
-    "file": "commons/Gasoline-powered_portable_generators__5884715763_.jpg"
-   }
-  },
-  {
    "headline": "大賀郷中1年がロベや玉石垣学ぶ",
    "body": [
     "八丈町立大賀郷中学校の1年生が、7月の校外学習に向けて、島の産業や暮らしを班ごとに調べる事前学習を始めた。テーマは「八丈島の産業とロベ」「八丈島の伝統文化」「八丈島の歴史」「玉石垣と住まいの工夫」の4つ。学校が24日、公式サイトで伝えた。",
@@ -300,6 +264,42 @@
     "caption": "八丈島の玉石垣。流人が築いたと伝わる石垣(2007年3月撮影、資料写真)",
     "credit": "",
     "file": "commons/Hachijojima_tamaishigaki_2007-03-20.jpg"
+   }
+  },
+  {
+   "headline": "寄付82万円で親子の会に発電機",
+   "body": [
+    "ゲストハウス「Guest house sasaosou」は25日、昨年12月に開いたチャリティーイベントの寄付金82万円を使い、島の親子の集まり「八丈島ひよこクラブ」に遊具やプレイマット、発電機などを贈ったとXで報告した。子どもが安心して楽しく過ごせる環境づくりと、防災対策に役立ててほしいとしている。",
+    "ひよこクラブは、母親と幼い子どもが一緒に参加する集まりだ。八丈町消防本部は2025年2月6日、ひよこクラブの母親と子どもが消防署を訪れ、救急車や消防車、資器材を見学したとXで紹介している。",
+    "贈った品に発電機が入ったことには、島の事情がある。2025年10月9日の朝には、台風22号の影響で島のほぼ全域の電気が止まった。町の防災行政無線「防災八丈」は7時11分、「島内全域で停電が発生しています」と放送した。"
+   ],
+   "sources": [
+    {
+     "label": "Guest house sasaosou",
+     "url": "https://x.com/sasaosou/status/2070077461300461975"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/HachijoTown"
+    },
+    {
+     "label": "写真:National Institute of Standards and Technology、Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Gasoline-powered_portable_generators_(5884715763).jpg"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260626-80",
+   "id": "66fc39",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/66fc39.jpg?v=8d84e8",
+    "og": "/img/kiji/66fc39-og.jpg?v=8d84e8",
+    "s": "/img/kiji/66fc39-s.jpg?v=8d84e8",
+    "m": "/img/kiji/66fc39-m.jpg?v=8d84e8",
+    "caption": "ガソリン式の携帯発電機(資料写真。贈られた機種ではない)",
+    "credit": "",
+    "file": "commons/Gasoline-powered_portable_generators__5884715763_.jpg"
    }
   }
  ],
@@ -396,16 +396,16 @@
   },
   {
    "date": "2026-06-20",
-   "url": "/2026/06/20/85bd5a/",
+   "url": "/2026/06/20/d8196b/",
    "headlines": [
-    "「島の光」完全版、27日に上映"
+    "みはらしの湯、きょう営業再開"
    ]
   },
   {
    "date": "2026-06-19",
-   "url": "/2026/06/19/843acc/",
+   "url": "/2026/06/19/0ffa93/",
    "headlines": [
-    "空の便、欠航9往復は3日に集中"
+    "末吉の町営温泉、2施設とも休業"
    ]
   }
  ],

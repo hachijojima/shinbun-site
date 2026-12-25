@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:28+09:00",
+ "built": "2026-12-25T13:58:20+09:00",
  "prev": "/2026/08/31/",
  "next": "/2026/09/02/",
  "alerts": [],
@@ -203,6 +203,43 @@
    "edited": "2026-12-10T22:01:33+09:00"
   },
   {
+   "headline": "資料館の再開までの歩み、企画展",
+   "body": [
+    "八丈島歴史民俗資料館で1日、企画展示「～リニューアルオープン1周年記念～ 再生へのあゆみ展」が始まる。11月30日まで。2025年10月の再開までの道のりと、近年見つかった歴史資料を紹介する。",
+    "資料館の建物は1939年、東京府八丈支庁庁舎として建てられ、1975年に歴史民俗資料館として開館した。本館は1999年、新館は2021年に国登録有形文化財となった。老朽化と耐震性の問題から2018年に閉鎖し、建物の改修と展示の再整備を経て2025年10月1日に再開した。",
+    "今回の展示は、半世紀にわたる資料館そのものの歴史を振り返る企画でもある。会場は館内の企画展示コーナー。常設展示とあわせて観覧できる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2094261393843278220"
+    },
+    {
+     "label": "八丈島歴史民俗資料館",
+     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan/"
+    },
+    {
+     "label": "八丈町「八丈島歴史民俗資料館の歴史」",
+     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan-rekishi/"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20260901-3",
+   "id": "1ffde9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1ffde9.jpg?v=680e4c",
+    "og": "/img/kiji/1ffde9-og.jpg?v=680e4c",
+    "s": "/img/kiji/1ffde9-s.jpg?v=680e4c",
+    "m": "/img/kiji/1ffde9-m.jpg?v=680e4c",
+    "caption": "八丈島歴史民俗資料館",
+    "credit": "",
+    "file": "own/rekimin-1.jpg"
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
    "headline": "夢伝26日、選手ら募集",
    "body": [
     "八丈島夢伝大会が26日に開かれる。第22回となる今年も、マラソン解説などで知られる増田明美さんが参加する。八丈町は選手とボランティアを募集している。",
@@ -242,43 +279,6 @@
     "credit": "",
     "file": "ac/35232348.jpg"
    }
-  },
-  {
-   "headline": "資料館の再開までの歩み、企画展",
-   "body": [
-    "八丈島歴史民俗資料館で1日、企画展示「～リニューアルオープン1周年記念～ 再生へのあゆみ展」が始まる。11月30日まで。2025年10月の再開までの道のりと、近年見つかった歴史資料を紹介する。",
-    "資料館の建物は1939年、東京府八丈支庁庁舎として建てられ、1975年に歴史民俗資料館として開館した。本館は1999年、新館は2021年に国登録有形文化財となった。老朽化と耐震性の問題から2018年に閉鎖し、建物の改修と展示の再整備を経て2025年10月1日に再開した。",
-    "今回の展示は、半世紀にわたる資料館そのものの歴史を振り返る企画でもある。会場は館内の企画展示コーナー。常設展示とあわせて観覧できる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2094261393843278220"
-    },
-    {
-     "label": "八丈島歴史民俗資料館",
-     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan/"
-    },
-    {
-     "label": "八丈町「八丈島歴史民俗資料館の歴史」",
-     "url": "https://www.town.hachijo.tokyo.jp/kanko-bunka/bunka-rekishi/minzokushiryoukan-rekishi/"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20260901-3",
-   "id": "1ffde9",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/1ffde9.jpg?v=680e4c",
-    "og": "/img/kiji/1ffde9-og.jpg?v=680e4c",
-    "s": "/img/kiji/1ffde9-s.jpg?v=680e4c",
-    "m": "/img/kiji/1ffde9-m.jpg?v=680e4c",
-    "caption": "八丈島歴史民俗資料館",
-    "credit": "",
-    "file": "own/rekimin-1.jpg"
-   },
-   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "乙千代ヶ浜、海水プール撤収",

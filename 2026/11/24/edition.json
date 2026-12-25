@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:33+09:00",
+ "built": "2026-12-25T13:58:25+09:00",
  "prev": "/2026/11/23/",
  "next": "/2026/11/25/",
  "alerts": [
@@ -504,6 +504,43 @@
    "edited": "2026-12-15T10:41:06+09:00"
   },
   {
+   "headline": "樫立でお神輿、夜は大演芸会",
+   "body": [
+    "樫立地区で23日、三島神社の例祭に合わせて神輿が巡行し、夜には大演芸会が開かれた。",
+    "蕎麦店「八丈島 樫立 千両」によると、神輿は朝に三島神社を出て地区内を回り、同店への到着は巡行の終盤。店では神輿を迎える菓子やみかん、酒を準備した。優婆夷宝明神社の年間行事予定にも、11月23日は樫立三島神社と招魂社の例祭日として載る。",
+    "夜の大演芸会は樫立公民館で18時に開演。富次朗商店はYouTubeでライブ配信し、アーカイブは残さないと案内した。舞台俳優で岡山戦国武将隊の「宇喜多秀家公」を演じる出演者も、坂上地区の樫立大演芸会を紹介していた。",
+    "神社の祭礼、地域を回る神輿、夜の住民芸能が一日に続く樫立の年中行事。次の三島神社行事は12月19日の御幣切が予定されている。"
+   ],
+   "sources": [
+    {
+     "label": "千両",
+     "url": "https://x.com/senryo_8jo/status/2124791642238632223"
+    },
+    {
+     "label": "優婆夷宝明神社",
+     "url": "https://ubai-houmei.tokyo/"
+    },
+    {
+     "label": "写真:Daibo Taku、CC BY 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio_(1).jpg"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261124-310",
+   "id": "3b198b",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3b198b.jpg?v=7a5adc",
+    "og": "/img/kiji/3b198b-og.jpg?v=7a5adc",
+    "s": "/img/kiji/3b198b-s.jpg?v=7a5adc",
+    "m": "/img/kiji/3b198b-m.jpg?v=7a5adc",
+    "caption": "樫立",
+    "credit": "",
+    "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio_1_.jpg"
+   }
+  },
+  {
    "headline": "大賀郷小、12月1日にレモン教室",
    "body": [
     "大賀郷小学校は12月1日、創立150周年を記念して、5・6年生を対象にレモン教室を開く。講師はポッカサッポロフード&ビバレッジ株式会社の社員が務める。",
@@ -577,43 +614,6 @@
     "file": "ac/4086583.jpg"
    },
    "edited": "2026-12-15T10:41:06+09:00"
-  },
-  {
-   "headline": "樫立でお神輿、夜は大演芸会",
-   "body": [
-    "樫立地区で23日、三島神社の例祭に合わせて神輿が巡行し、夜には大演芸会が開かれた。",
-    "蕎麦店「八丈島 樫立 千両」によると、神輿は朝に三島神社を出て地区内を回り、同店への到着は巡行の終盤。店では神輿を迎える菓子やみかん、酒を準備した。優婆夷宝明神社の年間行事予定にも、11月23日は樫立三島神社と招魂社の例祭日として載る。",
-    "夜の大演芸会は樫立公民館で18時に開演。富次朗商店はYouTubeでライブ配信し、アーカイブは残さないと案内した。舞台俳優で岡山戦国武将隊の「宇喜多秀家公」を演じる出演者も、坂上地区の樫立大演芸会を紹介していた。",
-    "神社の祭礼、地域を回る神輿、夜の住民芸能が一日に続く樫立の年中行事。次の三島神社行事は12月19日の御幣切が予定されている。"
-   ],
-   "sources": [
-    {
-     "label": "千両",
-     "url": "https://x.com/senryo_8jo/status/2124791642238632223"
-    },
-    {
-     "label": "優婆夷宝明神社",
-     "url": "https://ubai-houmei.tokyo/"
-    },
-    {
-     "label": "写真:Daibo Taku、CC BY 3.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Kashitate,_Hachijo,_Tokyo_100-1621,_Japan_-_panoramio_(1).jpg"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261124-310",
-   "id": "3b198b",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/3b198b.jpg?v=7a5adc",
-    "og": "/img/kiji/3b198b-og.jpg?v=7a5adc",
-    "s": "/img/kiji/3b198b-s.jpg?v=7a5adc",
-    "m": "/img/kiji/3b198b-m.jpg?v=7a5adc",
-    "caption": "樫立",
-    "credit": "",
-    "file": "commons/Kashitate_Hachijo_Tokyo_100-1621_Japan_-_panoramio_1_.jpg"
-   }
   }
  ]
 }
