@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:31+09:00",
+ "built": "2026-12-25T13:40:21+09:00",
  "prev": "/2026/04/04/",
  "next": "/2026/04/06/",
  "alerts": [],
@@ -298,6 +298,37 @@
    }
   },
   {
+   "headline": "アメリカシロヒトリ、島で一斉防除",
+   "body": [
+    "八丈町は4月からアメリカシロヒトリの一斉防除試験を進めるとして、3月に引き換えたベイト剤の設置を呼びかけている。広報4月号で、配布時に示した設置要領を改めて確認するよう求めた。",
+    "町は一斉に取り組むことで防除の効果が高まるとしている。設置に関する問い合わせは町住民課環境係（04996-2-1123）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=20"
+    },
+    {
+     "label": "写真:Judy Gallagher、CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fall_Webworm_-_Hyphantria_cunea,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "8d02b7",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8d02b7.jpg?v=b24b22",
+    "og": "/img/kiji/8d02b7-og.jpg?v=b24b22",
+    "s": "/img/kiji/8d02b7-s.jpg?v=b24b22",
+    "m": "/img/kiji/8d02b7-m.jpg?v=b24b22",
+    "caption": "【資料写真】アメリカシロヒトリの幼虫(Hyphantria cunea、米国バージニア州での撮影。八丈島のものではない)",
+    "credit": "",
+    "file": "commons/Fall_Webworm_-_Hyphantria_cunea__Julie_Metz_Wetlands__Woodbridge__Virginia.jpg"
+   }
+  },
+  {
    "headline": "植物公園の季節調査、小学生も参加可",
    "body": [
     "八丈ビジターセンターは、毎月第2日曜に植物公園で開いてきた季節調査会の進め方を今年度から変える。最初の会は12日。小学生も参加できるようにし、身近な自然の季節による変化を記録する。",
@@ -349,37 +380,6 @@
     "credit": "",
     "file": "ac/5026921.jpg"
    }
-  },
-  {
-   "headline": "アメリカシロヒトリ、島で一斉防除",
-   "body": [
-    "八丈町は4月からアメリカシロヒトリの一斉防除試験を進めるとして、3月に引き換えたベイト剤の設置を呼びかけている。広報4月号で、配布時に示した設置要領を改めて確認するよう求めた。",
-    "町は一斉に取り組むことで防除の効果が高まるとしている。設置に関する問い合わせは町住民課環境係（04996-2-1123）へ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=20"
-    },
-    {
-     "label": "写真:Judy Gallagher、CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Fall_Webworm_-_Hyphantria_cunea,_Julie_Metz_Wetlands,_Woodbridge,_Virginia.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "8d02b7",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/8d02b7.jpg?v=b24b22",
-    "og": "/img/kiji/8d02b7-og.jpg?v=b24b22",
-    "s": "/img/kiji/8d02b7-s.jpg?v=b24b22",
-    "m": "/img/kiji/8d02b7-m.jpg?v=b24b22",
-    "caption": "【資料写真】アメリカシロヒトリの幼虫(Hyphantria cunea、米国バージニア州での撮影。八丈島のものではない)",
-    "credit": "",
-    "file": "commons/Fall_Webworm_-_Hyphantria_cunea__Julie_Metz_Wetlands__Woodbridge__Virginia.jpg"
-   }
   }
  ],
  "agenda": [
@@ -425,9 +425,9 @@
   },
   {
    "date": "2026-04-01",
-   "url": "/2026/04/01/7ebc4d/",
+   "url": "/2026/04/01/fa90ed/",
    "headlines": [
-    "船2日連続欠航、空も条件付き"
+    "水道全額補助、10月請求分まで"
    ]
   },
   {

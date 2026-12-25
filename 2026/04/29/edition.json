@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:34+09:00",
+ "built": "2026-12-25T13:40:22+09:00",
  "prev": "/2026/04/28/",
  "next": "/2026/04/30/",
  "alerts": [],
@@ -145,6 +145,37 @@
    }
   },
   {
+   "headline": "葛西臨海公園で島酒と八丈島の催し",
+   "body": [
+    "東京島酒と八丈島ふれあい祭りが29日から5月10日まで、江戸川区の葛西臨海公園日本庭園横広場で開かれる予定だ。実行側の案内によると、東京都の島しょ部で造られる焼酎の認知度を高め、八丈島の魅力を伝えるための企画だ。",
+    "昨秋の台風で落ち込んだ島への旅行需要を呼び戻す取り組みが続くなか、大型連休を利用して都内で島の産品や文化を知ってもらう機会となる。"
+   ],
+   "sources": [
+    {
+     "label": "東京島酒と八丈島ふれあい祭り 公式告知",
+     "url": "https://shimazake-hatijohureai.themedia.jp/posts/58773385/"
+    },
+    {
+     "label": "写真:荻野目さん、CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kasai_Rinkai_Park_20090815.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "032e46",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/032e46.jpg?v=a89835",
+    "og": "/img/kiji/032e46-og.jpg?v=a89835",
+    "s": "/img/kiji/032e46-s.jpg?v=a89835",
+    "m": "/img/kiji/032e46-m.jpg?v=a89835",
+    "caption": "【資料写真】葛西臨海公園の芝生と大観覧車(2009年撮影)",
+    "credit": "",
+    "file": "commons/Kasai_Rinkai_Park_20090815.jpg"
+   }
+  },
+  {
    "headline": "八丈島アマーロ、第2弾29日発売",
    "body": [
     "三根の西野ファームが企画した薬草酒「八丈島アマーロ」の2026年版が29日から販売される。明日葉や島産レモン、バニラ、在来のハーブなどを使い、今回は坂下酒造の焼酎「N-33」をベースにした。",
@@ -174,37 +205,6 @@
     "caption": "アシタバの葉",
     "credit": "",
     "file": "ac/35294928.jpg"
-   }
-  },
-  {
-   "headline": "葛西臨海公園で島酒と八丈島の催し",
-   "body": [
-    "東京島酒と八丈島ふれあい祭りが29日から5月10日まで、江戸川区の葛西臨海公園日本庭園横広場で開かれる予定だ。実行側の案内によると、東京都の島しょ部で造られる焼酎の認知度を高め、八丈島の魅力を伝えるための企画だ。",
-    "昨秋の台風で落ち込んだ島への旅行需要を呼び戻す取り組みが続くなか、大型連休を利用して都内で島の産品や文化を知ってもらう機会となる。"
-   ],
-   "sources": [
-    {
-     "label": "東京島酒と八丈島ふれあい祭り 公式告知",
-     "url": "https://shimazake-hatijohureai.themedia.jp/posts/58773385/"
-    },
-    {
-     "label": "写真:荻野目さん、CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Kasai_Rinkai_Park_20090815.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "産業",
-   "audience": "両方",
-   "id": "032e46",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/032e46.jpg?v=a89835",
-    "og": "/img/kiji/032e46-og.jpg?v=a89835",
-    "s": "/img/kiji/032e46-s.jpg?v=a89835",
-    "m": "/img/kiji/032e46-m.jpg?v=a89835",
-    "caption": "【資料写真】葛西臨海公園の芝生と大観覧車(2009年撮影)",
-    "credit": "",
-    "file": "commons/Kasai_Rinkai_Park_20090815.jpg"
    }
   }
  ],

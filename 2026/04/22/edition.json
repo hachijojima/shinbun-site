@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:33+09:00",
+ "built": "2026-12-25T13:40:22+09:00",
  "prev": "/2026/04/21/",
  "next": "/2026/04/23/",
  "alerts": [],
@@ -125,33 +125,6 @@
    }
   },
   {
-   "headline": "乳幼児の育児相談、22日午前に",
-   "body": [
-    "八丈町は22日9時から11時まで、保健福祉センターで乳幼児のいる家庭向けの「すくすく相談」を予定している。予約制で、子どもの身体測定もできる。",
-    "保健師や助産師、管理栄養士、歯科衛生士が子育てに関する相談に応じる。母子健康手帳を持参する。予約と問い合わせは町福祉健康課保健係（04996-2-5570）へ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=26"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "f23ea1",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/f23ea1.jpg?v=877950",
-    "og": "/img/kiji/f23ea1-og.jpg?v=877950",
-    "s": "/img/kiji/f23ea1-s.jpg?v=877950",
-    "m": "/img/kiji/f23ea1-m.jpg?v=877950",
-    "caption": "八丈町保健福祉センター",
-    "credit": "",
-    "file": "own/hoken-fukushi-2.jpg"
-   }
-  },
-  {
    "headline": "日テレ、台風後の八丈観光を放送",
    "body": [
     "日本テレビの報道番組「news every.」は21日、昨秋の台風から復興を目指す八丈島の観光を取り上げた。同局は番組の映像を日テレNEWSの公式YouTubeでも公開した。",
@@ -181,6 +154,33 @@
     "caption": "八丈ビューホテル",
     "credit": "",
     "file": "own/view-hotel-1.jpg"
+   }
+  },
+  {
+   "headline": "乳幼児の育児相談、22日午前に",
+   "body": [
+    "八丈町は22日9時から11時まで、保健福祉センターで乳幼児のいる家庭向けの「すくすく相談」を予定している。予約制で、子どもの身体測定もできる。",
+    "保健師や助産師、管理栄養士、歯科衛生士が子育てに関する相談に応じる。母子健康手帳を持参する。予約と問い合わせは町福祉健康課保健係（04996-2-5570）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=26"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "f23ea1",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/f23ea1.jpg?v=877950",
+    "og": "/img/kiji/f23ea1-og.jpg?v=877950",
+    "s": "/img/kiji/f23ea1-s.jpg?v=877950",
+    "m": "/img/kiji/f23ea1-m.jpg?v=877950",
+    "caption": "八丈町保健福祉センター",
+    "credit": "",
+    "file": "own/hoken-fukushi-2.jpg"
    }
   },
   {

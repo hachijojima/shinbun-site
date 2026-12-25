@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:22+09:00",
+ "built": "2026-12-25T13:40:17+09:00",
  "prev": "/2026/01/03/",
  "next": "/2026/01/05/",
  "alerts": [],
@@ -53,38 +53,6 @@
  "unko": null,
  "sora": null,
  "articles": [
-  {
-   "headline": "明日葉工場、残った乾燥機の作動確認",
-   "body": [
-    "昨秋の台風で大きな被害を受けた八丈島のあしたば加工工場（山田幸也社長）で、被災後に動くかどうか分からなかった乾燥機が作動することが確認された。ABEMA TIMESが3日、11月に取材した工場のその後を報じた。工場側は2026年に新しい工場の再建を目指すという。",
-    "同媒体によると、11月の取材時には工場の修繕に2億円近くかかる見込みだった。乾燥機は被害を免れた設備だったが、稼働できるかどうか確かめられていなかった。再取材で作動が確認されたことが明らかになった。",
-    "明日葉は生鮮品だけでなく、乾燥させて加工品としても島外に出荷される。農地の復旧に加え、収穫した明日葉を加工する設備を再び整えることが、台風後の産業再建の課題となっている。"
-   ],
-   "sources": [
-    {
-     "label": "ABEMA TIMES（2026年1月3日）「台風で深刻被害の八丈島あしたば加工工場、続報」",
-     "url": "https://times.abema.tv/articles/-/10217600"
-    },
-    {
-     "label": "ABEMA TIMES",
-     "url": "https://times.abema.tv/articles/-/10210181?page=4"
-    }
-   ],
-   "figure": null,
-   "label": "産業",
-   "audience": "島民",
-   "id": "8dd7ce",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/8dd7ce.jpg?v=09f9e1",
-    "og": "/img/kiji/8dd7ce-og.jpg?v=09f9e1",
-    "s": "/img/kiji/8dd7ce-s.jpg?v=09f9e1",
-    "m": "/img/kiji/8dd7ce-m.jpg?v=09f9e1",
-    "caption": "畑の明日葉の葉",
-    "credit": "",
-    "file": "ac/4086596.jpg"
-   }
-  },
   {
    "headline": "被災町道、復旧へ現地調査",
    "body": [
@@ -161,6 +129,38 @@
     "caption": "八丈町中之郷出張所付近",
     "credit": "",
     "file": "own/nakanogo-shucchojo-1.jpg"
+   }
+  },
+  {
+   "headline": "明日葉工場、残った乾燥機の作動確認",
+   "body": [
+    "昨秋の台風で大きな被害を受けた八丈島のあしたば加工工場（山田幸也社長）で、被災後に動くかどうか分からなかった乾燥機が作動することが確認された。ABEMA TIMESが3日、11月に取材した工場のその後を報じた。工場側は2026年に新しい工場の再建を目指すという。",
+    "同媒体によると、11月の取材時には工場の修繕に2億円近くかかる見込みだった。乾燥機は被害を免れた設備だったが、稼働できるかどうか確かめられていなかった。再取材で作動が確認されたことが明らかになった。",
+    "明日葉は生鮮品だけでなく、乾燥させて加工品としても島外に出荷される。農地の復旧に加え、収穫した明日葉を加工する設備を再び整えることが、台風後の産業再建の課題となっている。"
+   ],
+   "sources": [
+    {
+     "label": "ABEMA TIMES（2026年1月3日）「台風で深刻被害の八丈島あしたば加工工場、続報」",
+     "url": "https://times.abema.tv/articles/-/10217600"
+    },
+    {
+     "label": "ABEMA TIMES",
+     "url": "https://times.abema.tv/articles/-/10210181?page=4"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "8dd7ce",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8dd7ce.jpg?v=09f9e1",
+    "og": "/img/kiji/8dd7ce-og.jpg?v=09f9e1",
+    "s": "/img/kiji/8dd7ce-s.jpg?v=09f9e1",
+    "m": "/img/kiji/8dd7ce-m.jpg?v=09f9e1",
+    "caption": "畑の明日葉の葉",
+    "credit": "",
+    "file": "ac/4086596.jpg"
    }
   },
   {

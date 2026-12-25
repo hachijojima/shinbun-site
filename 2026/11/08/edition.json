@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:59+09:00",
+ "built": "2026-12-25T13:40:32+09:00",
  "prev": "/2026/11/07/",
  "next": "/2026/11/09/",
  "alerts": [
@@ -238,9 +238,9 @@
  "ichimen_week": [
   {
    "date": "2026-11-07",
-   "url": "/2026/11/07/bfb2ca/",
+   "url": "/2026/11/07/9d59cc/",
    "headlines": [
-    "海外5社、ビジネスジェットで来島"
+    "残したい風景、支庁が島民投票"
    ]
   },
   {
@@ -266,9 +266,9 @@
   },
   {
    "date": "2026-11-03",
-   "url": "/2026/11/03/7ee3f6/",
+   "url": "/2026/11/03/9092bc/",
    "headlines": [
-    "発酵中フェス、1090人来場"
+    "藍ヶ江漁港、今年13回目の閉鎖"
    ]
   },
   {
@@ -394,43 +394,6 @@
  "chrome": "e18b3c4fe9ee",
  "articles": [
   {
-   "headline": "猫の共生条例、15日にセミナー",
-   "body": [
-    "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
-    "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
-    "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
-   ],
-   "sources": [
-    {
-     "label": "島猫ニャンとかする会",
-     "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
-    },
-    {
-     "label": "八丈町議会",
-     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-    },
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
-    }
-   ],
-   "label": "くらし",
-   "audience": "島民",
-   "thread_id": "t20261108-50",
-   "id": "2e37ea",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
-    "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
-    "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
-    "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
-    "caption": "八丈島 猫",
-    "credit": "",
-    "file": "ac/34535176.jpg"
-   },
-   "edited": "2026-11-08T08:43:15+09:00"
-  },
-  {
    "headline": "優婆夷例祭、綱引きと演芸会",
    "body": [
     "大賀郷の優婆夷宝明神社の例祭は8日、綱引き大会、演芸会、抽選会がある。例祭のXアカウントの案内によると、抽選券の配布と綱引き大会が16時に始まり、演芸会は17時から。抽選会の景品は、始まる直前まで寄付を受け付けている。",
@@ -471,6 +434,43 @@
     "file": "ac/31961188.jpg"
    },
    "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
+   "headline": "猫の共生条例、15日にセミナー",
+   "body": [
+    "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
+    "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
+    "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
+   ],
+   "sources": [
+    {
+     "label": "島猫ニャンとかする会",
+     "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
+    },
+    {
+     "label": "八丈町議会",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20261108-50",
+   "id": "2e37ea",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
+    "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
+    "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
+    "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
+    "caption": "八丈島 猫",
+    "credit": "",
+    "file": "ac/34535176.jpg"
+   },
+   "edited": "2026-11-08T08:43:15+09:00"
   },
   {
    "headline": "中井貴惠さん、29日に朗読公演",

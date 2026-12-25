@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:30+09:00",
+ "built": "2026-12-25T13:40:20+09:00",
  "prev": "/2026/03/26/",
  "next": "/2026/03/28/",
  "alerts": [],
@@ -49,6 +49,68 @@
  "unko": null,
  "sora": null,
  "articles": [
+  {
+   "headline": "空路全便欠航、定期船も2日連続",
+   "body": [
+    "低気圧の影響で八丈島は26日、東北東の最大瞬間風速毎秒30.2メートルを観測した。羽田と八丈島を結ぶ全日空の3往復6便が強風のため全て欠航した。東海汽船の大型客船「橘丸」も26日夜の東京・竹芝発が欠航となり、島への定期船が2日続けて途絶える。",
+    "気象庁によると、26日の降水量は74.5ミリ。前日と合わせて102ミリだった。",
+    "八丈島観光協会によると、羽田発の第1便は、いったん島に向かって飛び立った。強風で引き返す可能性がある中、到着予定を午前8時45分ごろに繰り下げたが、欠航となった。第2、第3便も強風で運航を取りやめた。",
+    "島のアルケロンダイビングクラブでは、この日訪れるはずだった島外からの客が東京で足止めされた。海もうねりが風裏の八重根にまで入り、神湊は港の中でも風が強く、潜れなかったという。",
+    "全日空は26日夕、27日も強風で条件付きの運航となる可能性があると発表した。"
+   ],
+   "sources": [
+    {
+     "label": "気象庁「八丈島 3月の日ごとの値」25、26日",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=&view="
+    },
+    {
+     "label": "八丈島観光協会X・第1便の飛行状況",
+     "url": "https://x.com/Go_Hachijo_JP/status/2036945040887734741"
+    },
+    {
+     "label": "八丈島観光協会X・第1便、定期船欠航",
+     "url": "https://x.com/Go_Hachijo_JP/status/2036960626418082208"
+    },
+    {
+     "label": "八丈島観光協会X・第2、3便欠航",
+     "url": "https://x.com/Go_Hachijo_JP/status/2036982572832714788"
+    },
+    {
+     "label": "八丈島観光協会X・26日夜の竹芝発も欠航",
+     "url": "https://x.com/Go_Hachijo_JP/status/2037072868304204234"
+    },
+    {
+     "label": "全日空運航の見通し情報X",
+     "url": "https://x.com/ANA_flight_info/status/2037084641883283661"
+    },
+    {
+     "label": "アルケロンダイビングクラブ「低気圧接近でまたも大時化の木曜日」",
+     "url": "https://archelon-8jo.com/?p=3321"
+    },
+    {
+     "label": "「2026年3月26日、暴風雨の東京都八丈島の様子」",
+     "url": "https://forest-hachijo.com/drove-around-hachijo-on-032626/"
+    },
+    {
+     "label": "写真:Syced、CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "70a8de",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/70a8de.jpg?v=146dfc",
+    "og": "/img/kiji/70a8de-og.jpg?v=146dfc",
+    "s": "/img/kiji/70a8de-s.jpg?v=146dfc",
+    "m": "/img/kiji/70a8de-m.jpg?v=146dfc",
+    "caption": "竹芝桟橋に停泊する東海汽船「橘丸」(資料写真。当日の運航船とは限らない)",
+    "credit": "",
+    "file": "commons/Tachibana_Maru_at_Takeshiba_Pier.jpg"
+   }
+  },
   {
    "headline": "防災対策課新設、元自衛官を係長に",
    "body": [
@@ -129,68 +191,6 @@
     "caption": "八丈町役場の庁舎(斜めから)",
     "credit": "",
     "file": "own/yakuba-3.jpg"
-   }
-  },
-  {
-   "headline": "空路全便欠航、定期船も2日連続",
-   "body": [
-    "低気圧の影響で八丈島は26日、東北東の最大瞬間風速毎秒30.2メートルを観測した。羽田と八丈島を結ぶ全日空の3往復6便が強風のため全て欠航した。東海汽船の大型客船「橘丸」も26日夜の東京・竹芝発が欠航となり、島への定期船が2日続けて途絶える。",
-    "気象庁によると、26日の降水量は74.5ミリ。前日と合わせて102ミリだった。",
-    "八丈島観光協会によると、羽田発の第1便は、いったん島に向かって飛び立った。強風で引き返す可能性がある中、到着予定を午前8時45分ごろに繰り下げたが、欠航となった。第2、第3便も強風で運航を取りやめた。",
-    "島のアルケロンダイビングクラブでは、この日訪れるはずだった島外からの客が東京で足止めされた。海もうねりが風裏の八重根にまで入り、神湊は港の中でも風が強く、潜れなかったという。",
-    "全日空は26日夕、27日も強風で条件付きの運航となる可能性があると発表した。"
-   ],
-   "sources": [
-    {
-     "label": "気象庁「八丈島 3月の日ごとの値」25、26日",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=3&day=&view="
-    },
-    {
-     "label": "八丈島観光協会X・第1便の飛行状況",
-     "url": "https://x.com/Go_Hachijo_JP/status/2036945040887734741"
-    },
-    {
-     "label": "八丈島観光協会X・第1便、定期船欠航",
-     "url": "https://x.com/Go_Hachijo_JP/status/2036960626418082208"
-    },
-    {
-     "label": "八丈島観光協会X・第2、3便欠航",
-     "url": "https://x.com/Go_Hachijo_JP/status/2036982572832714788"
-    },
-    {
-     "label": "八丈島観光協会X・26日夜の竹芝発も欠航",
-     "url": "https://x.com/Go_Hachijo_JP/status/2037072868304204234"
-    },
-    {
-     "label": "全日空運航の見通し情報X",
-     "url": "https://x.com/ANA_flight_info/status/2037084641883283661"
-    },
-    {
-     "label": "アルケロンダイビングクラブ「低気圧接近でまたも大時化の木曜日」",
-     "url": "https://archelon-8jo.com/?p=3321"
-    },
-    {
-     "label": "「2026年3月26日、暴風雨の東京都八丈島の様子」",
-     "url": "https://forest-hachijo.com/drove-around-hachijo-on-032626/"
-    },
-    {
-     "label": "写真:Syced、CC0",
-     "url": "https://commons.wikimedia.org/wiki/File:Tachibana_Maru_at_Takeshiba_Pier.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "70a8de",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/70a8de.jpg?v=146dfc",
-    "og": "/img/kiji/70a8de-og.jpg?v=146dfc",
-    "s": "/img/kiji/70a8de-s.jpg?v=146dfc",
-    "m": "/img/kiji/70a8de-m.jpg?v=146dfc",
-    "caption": "竹芝桟橋に停泊する東海汽船「橘丸」(資料写真。当日の運航船とは限らない)",
-    "credit": "",
-    "file": "commons/Tachibana_Maru_at_Takeshiba_Pier.jpg"
    }
   },
   {

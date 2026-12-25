@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:24+09:00",
+ "built": "2026-12-25T13:40:17+09:00",
  "prev": "/2026/01/14/",
  "next": "/2026/01/16/",
  "alerts": [],
@@ -187,6 +187,48 @@
    }
   },
   {
+   "headline": "八丈小島、クロアシアホウドリ繁殖か",
+   "body": [
+    "八丈ビジターセンターは14日、八丈小島でクロアシアホウドリが今季も順調に繁殖しているようだとXで伝えた。小島を望む八丈島側の大越アロエ園周辺で24日、海上を飛ぶ姿を探す観察会を開く。",
+    "八丈町の町勢要覧によると、八丈小島の烏打で約30羽の群れが確認されたのは2013年4月だった。2016～17年の繁殖期には、卵からかえった3羽のうち2羽が巣立った。世界で最も北にある繁殖地となり、2023～24年のシーズンには115羽の巣立ちを確認した。",
+    "それに先立ち、町は2001年度から7年かけて八丈小島で野生化したヤギ1137頭を捕獲し、根絶した。ヤギに食べられていた草木が再び茂り、海鳥の繁殖に適した環境が整ったことを、町はこの鳥がすみついた要因の一つに挙げている。",
+    "小島で調査を続ける伊豆諸島自然史研究会は、2023年から山階鳥類研究所の協力を得て、ひなに足環を着けている。無事に巣立てたか、その後どこを移動し、繁殖地に戻ってくるかを追うためだ。",
+    "観察会は中学生以上が対象で定員10人。大越アロエ園駐車場に午後1時半に集合し、午後3時に解散する。参加費は50円。申し込み、問い合わせは八丈ビジターセンター（04996・2・4811）。"
+   ],
+   "sources": [
+    {
+     "label": "八丈ビジターセンターX「クロアシアホウドリを観察しよう」",
+     "url": "https://x.com/8jo_vc/status/2011329820714807602"
+    },
+    {
+     "label": "八丈町「町勢要覧 はちじょう2024」八丈小島が最北限の繁殖地に",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26171018/hachijo2024-2.pdf"
+    },
+    {
+     "label": "八丈ビジターセンター「こっこめ通信」2026年1月号・八丈学講座",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2601.pdf"
+    },
+    {
+     "label": "写真:U.S. Fish and Wildlife Service、Public domain",
+     "url": "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_(Phoebastria_nigripes)_in_flight.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "ecef15",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/ecef15.jpg?v=8afe94",
+    "og": "/img/kiji/ecef15-og.jpg?v=8afe94",
+    "s": "/img/kiji/ecef15-s.jpg?v=8afe94",
+    "m": "/img/kiji/ecef15-m.jpg?v=8afe94",
+    "caption": "【資料写真】海上を飛ぶクロアシアホウドリ(米国魚類野生生物局の写真。八丈島で撮影したものではない)",
+    "credit": "",
+    "file": "commons/Black-footed_albatross__Phoebastria_nigripes__in_flight.jpg"
+   }
+  },
+  {
    "headline": "台風越え八丈フルーツレモン旬に",
    "body": [
     "黄色からオレンジ色に熟し、皮ごと食べられる八丈フルーツレモンが旬を迎えた。八丈町が14日、台風を越えて育った実を紹介した。昨秋には、壊れた栽培施設を直すため、まだ青い実を摘んで別の名前で出荷する動きもあった。",
@@ -234,48 +276,6 @@
     "caption": "【資料写真】かごに盛ったレモン(ドイツ人写真家がカリフォルニアで撮影。八丈フルーツレモンではない)",
     "credit": "",
     "file": "commons/Meyers_Zitrone__Citrus___meyeri__1.jpg"
-   }
-  },
-  {
-   "headline": "八丈小島、クロアシアホウドリ繁殖か",
-   "body": [
-    "八丈ビジターセンターは14日、八丈小島でクロアシアホウドリが今季も順調に繁殖しているようだとXで伝えた。小島を望む八丈島側の大越アロエ園周辺で24日、海上を飛ぶ姿を探す観察会を開く。",
-    "八丈町の町勢要覧によると、八丈小島の烏打で約30羽の群れが確認されたのは2013年4月だった。2016～17年の繁殖期には、卵からかえった3羽のうち2羽が巣立った。世界で最も北にある繁殖地となり、2023～24年のシーズンには115羽の巣立ちを確認した。",
-    "それに先立ち、町は2001年度から7年かけて八丈小島で野生化したヤギ1137頭を捕獲し、根絶した。ヤギに食べられていた草木が再び茂り、海鳥の繁殖に適した環境が整ったことを、町はこの鳥がすみついた要因の一つに挙げている。",
-    "小島で調査を続ける伊豆諸島自然史研究会は、2023年から山階鳥類研究所の協力を得て、ひなに足環を着けている。無事に巣立てたか、その後どこを移動し、繁殖地に戻ってくるかを追うためだ。",
-    "観察会は中学生以上が対象で定員10人。大越アロエ園駐車場に午後1時半に集合し、午後3時に解散する。参加費は50円。申し込み、問い合わせは八丈ビジターセンター（04996・2・4811）。"
-   ],
-   "sources": [
-    {
-     "label": "八丈ビジターセンターX「クロアシアホウドリを観察しよう」",
-     "url": "https://x.com/8jo_vc/status/2011329820714807602"
-    },
-    {
-     "label": "八丈町「町勢要覧 はちじょう2024」八丈小島が最北限の繁殖地に",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/26171018/hachijo2024-2.pdf"
-    },
-    {
-     "label": "八丈ビジターセンター「こっこめ通信」2026年1月号・八丈学講座",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2601.pdf"
-    },
-    {
-     "label": "写真:U.S. Fish and Wildlife Service、Public domain",
-     "url": "https://commons.wikimedia.org/wiki/File:Black-footed_albatross_(Phoebastria_nigripes)_in_flight.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "ecef15",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/ecef15.jpg?v=8afe94",
-    "og": "/img/kiji/ecef15-og.jpg?v=8afe94",
-    "s": "/img/kiji/ecef15-s.jpg?v=8afe94",
-    "m": "/img/kiji/ecef15-m.jpg?v=8afe94",
-    "caption": "【資料写真】海上を飛ぶクロアシアホウドリ(米国魚類野生生物局の写真。八丈島で撮影したものではない)",
-    "credit": "",
-    "file": "commons/Black-footed_albatross__Phoebastria_nigripes__in_flight.jpg"
    }
   }
  ],
@@ -343,9 +343,9 @@
   },
   {
    "date": "2026-01-08",
-   "url": "/2026/01/08/92468a/",
+   "url": "/2026/01/08/77e977/",
    "headlines": [
-    "富士中体育館、町が解体方針"
+    "家財3分の1被害で国保税減免も"
    ]
   }
  ],

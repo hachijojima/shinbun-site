@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:51+09:00",
+ "built": "2026-12-25T13:40:29+09:00",
  "prev": "/2026/09/04/",
  "next": "/2026/09/06/",
  "alerts": [],
@@ -128,9 +128,9 @@
   },
   {
    "date": "2026-08-30",
-   "url": "/2026/08/30/a32e00/",
+   "url": "/2026/08/30/7e8e28/",
    "headlines": [
-    "ヤケンヶ浜、朝の赤旗9日連続"
+    "危険物試験、今年は三宅島"
    ]
   },
   {
@@ -218,42 +218,6 @@
    "edited": "2026-12-15T10:41:05+09:00"
   },
   {
-   "headline": "東京島旅DAY 室町で2日間",
-   "body": [
-    "東京都と東京観光財団は5、6日、日本橋室町のCOREDO室町テラスで「東京島旅DAY～八丈島・青ヶ島まだまだ復幸中～」を開く。昨年10月の台風で被災した両島の復興支援と、東京の島しょ地域への誘客を兼ねた催し。",
-    "5日は八丈島出身のMIZ、6日は天野花がミニライブに出演する。ミス八丈島による島の自然・歴史・文化を題材にしたクイズ、11島の特産品販売、島焼酎の試飲・販売、島の食材を使ったキッチンカー、伝統文化のワークショップも予定している。",
-    "八丈島乳業は、会場でジャージーヨーグルトドリンクとジャージーコーヒーを提供すると案内した。開催時間は両日とも10時30分から18時まで。会場は三越前駅、新日本橋駅から直結する。"
-   ],
-   "sources": [
-    {
-     "label": "東京都",
-     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/08/2026081907"
-    },
-    {
-     "label": "八丈島乳業",
-     "url": "https://x.com/milk8jo/status/2095814601866932605"
-    },
-    {
-     "label": "写真:Wpcpey、CC BY 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20260905-20",
-   "id": "5dbdd4",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/5dbdd4.jpg?v=5e606a",
-    "og": "/img/kiji/5dbdd4-og.jpg?v=5e606a",
-    "s": "/img/kiji/5dbdd4-s.jpg?v=5e606a",
-    "m": "/img/kiji/5dbdd4-m.jpg?v=5e606a",
-    "caption": "COREDO室町テラスの入る日本橋室町三井タワー",
-    "credit": "",
-    "file": "commons/Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
-   }
-  },
-  {
    "headline": "八高祭、3校で分教室カフェ",
    "body": [
     "都立八丈高等学校の八高祭（文化祭）が6日、同校で開かれる。一般公開は9時から15時までで、生徒による発表と展示がある。",
@@ -293,40 +257,39 @@
    "edited": "2026-12-15T10:41:05+09:00"
   },
   {
-   "headline": "八丈高が浜松町でフォーラム",
+   "headline": "東京島旅DAY 室町で2日間",
    "body": [
-    "都立八丈高等学校は、第2回島留学生フォーラムを10月10日に東京・浜松町の島嶼会館2階会議室で開く。申込の締切は10月1日。同校が案内した。",
-    "申込は、同校が案内したQRコードから受け付ける。令和8年度版の学校パンフレットには、13時30分受付と載っている。問い合わせは同校（04996-2-1181）へ。",
-    "島留学生フォーラムは、島外からの受験希望者向けに開かれている。令和8年度の第1回は5月16日に同じ島嶼会館で開かれ、報告書が公開されている。",
-    "令和7年度の第2回は10月11日に予定していたが、台風被害のため中止した。同校は当時、次回の日程は決まり次第知らせると発表した。"
+    "東京都と東京観光財団は5、6日、日本橋室町のCOREDO室町テラスで「東京島旅DAY～八丈島・青ヶ島まだまだ復幸中～」を開く。昨年10月の台風で被災した両島の復興支援と、東京の島しょ地域への誘客を兼ねた催し。",
+    "5日は八丈島出身のMIZ、6日は天野花がミニライブに出演する。ミス八丈島による島の自然・歴史・文化を題材にしたクイズ、11島の特産品販売、島焼酎の試飲・販売、島の食材を使ったキッチンカー、伝統文化のワークショップも予定している。",
+    "八丈島乳業は、会場でジャージーヨーグルトドリンクとジャージーコーヒーを提供すると案内した。開催時間は両日とも10時30分から18時まで。会場は三越前駅、新日本橋駅から直結する。"
    ],
    "sources": [
     {
-     "label": "八丈高校",
-     "url": "https://x.com/tokyo8jouhs/status/2095725526946382242"
+     "label": "東京都",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/08/2026081907"
     },
     {
-     "label": "八丈高校「令和8年度版学校パンフレット」",
-     "url": "https://www.toritsuko.metro.tokyo.lg.jp/wp/wp-content/uploads/2025/10/令和8年度版学校パンフレット八丈定）.pdf"
+     "label": "八丈島乳業",
+     "url": "https://x.com/milk8jo/status/2095814601866932605"
     },
     {
-     "label": "写真:妖精書士、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Tosho_Kaikan_Building,2014.JPG"
+     "label": "写真:Wpcpey、CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
     }
    ],
-   "label": "教育",
+   "label": "産業",
    "audience": "両方",
-   "thread_id": "t20260905-23",
-   "id": "63d550",
+   "thread_id": "t20260905-20",
+   "id": "5dbdd4",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/63d550.jpg?v=8a0d6f",
-    "og": "/img/kiji/63d550-og.jpg?v=8a0d6f",
-    "s": "/img/kiji/63d550-s.jpg?v=8a0d6f",
-    "m": "/img/kiji/63d550-m.jpg?v=8a0d6f",
-    "caption": "島嶼会館(港区海岸)",
+    "src": "/img/kiji/5dbdd4.jpg?v=5e606a",
+    "og": "/img/kiji/5dbdd4-og.jpg?v=5e606a",
+    "s": "/img/kiji/5dbdd4-s.jpg?v=5e606a",
+    "m": "/img/kiji/5dbdd4-m.jpg?v=5e606a",
+    "caption": "COREDO室町テラスの入る日本橋室町三井タワー",
     "credit": "",
-    "file": "commons/Tosho_Kaikan_Building_2014.JPG"
+    "file": "commons/Nihonbashimuromachi_Mitsui_Tower_View_201912.jpg"
    }
   },
   {
@@ -369,6 +332,43 @@
     "file": "ac/22013176.jpg"
    },
    "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
+   "headline": "八丈高が浜松町でフォーラム",
+   "body": [
+    "都立八丈高等学校は、第2回島留学生フォーラムを10月10日に東京・浜松町の島嶼会館2階会議室で開く。申込の締切は10月1日。同校が案内した。",
+    "申込は、同校が案内したQRコードから受け付ける。令和8年度版の学校パンフレットには、13時30分受付と載っている。問い合わせは同校（04996-2-1181）へ。",
+    "島留学生フォーラムは、島外からの受験希望者向けに開かれている。令和8年度の第1回は5月16日に同じ島嶼会館で開かれ、報告書が公開されている。",
+    "令和7年度の第2回は10月11日に予定していたが、台風被害のため中止した。同校は当時、次回の日程は決まり次第知らせると発表した。"
+   ],
+   "sources": [
+    {
+     "label": "八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2095725526946382242"
+    },
+    {
+     "label": "八丈高校「令和8年度版学校パンフレット」",
+     "url": "https://www.toritsuko.metro.tokyo.lg.jp/wp/wp-content/uploads/2025/10/令和8年度版学校パンフレット八丈定）.pdf"
+    },
+    {
+     "label": "写真:妖精書士、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tosho_Kaikan_Building,2014.JPG"
+    }
+   ],
+   "label": "教育",
+   "audience": "両方",
+   "thread_id": "t20260905-23",
+   "id": "63d550",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/63d550.jpg?v=8a0d6f",
+    "og": "/img/kiji/63d550-og.jpg?v=8a0d6f",
+    "s": "/img/kiji/63d550-s.jpg?v=8a0d6f",
+    "m": "/img/kiji/63d550-m.jpg?v=8a0d6f",
+    "caption": "島嶼会館(港区海岸)",
+    "credit": "",
+    "file": "commons/Tosho_Kaikan_Building_2014.JPG"
+   }
   }
  ]
 }
