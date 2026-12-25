@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-15T10:43:22+09:00",
+ "built": "2026-12-25T11:18:59+09:00",
  "prev": "/2026/11/07/",
  "next": "/2026/11/09/",
  "alerts": [
@@ -245,9 +245,9 @@
   },
   {
    "date": "2026-11-06",
-   "url": "/2026/11/06/44d450/",
+   "url": "/2026/11/06/ad8076/",
    "headlines": [
-    "例祭の大抽選会、米100キロも"
+    "東海汽船、島民割引きっぷ発売"
    ]
   },
   {
@@ -259,9 +259,9 @@
   },
   {
    "date": "2026-11-04",
-   "url": "/2026/11/04/455826/",
+   "url": "/2026/11/04/abb6c8/",
    "headlines": [
-    "八高野球部の映画、12月新宿で"
+    "東海汽船、台風で取消手数料免除"
    ]
   },
   {
@@ -273,9 +273,9 @@
   },
   {
    "date": "2026-11-02",
-   "url": "/2026/11/02/16c349/",
+   "url": "/2026/11/02/3e2e22/",
    "headlines": [
-    "三原大運動会、今年は終日開催"
+    "地域振興補助、上限100万円"
    ]
   },
   {
@@ -394,6 +394,126 @@
  "chrome": "e18b3c4fe9ee",
  "articles": [
   {
+   "headline": "猫の共生条例、15日にセミナー",
+   "body": [
+    "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
+    "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
+    "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
+   ],
+   "sources": [
+    {
+     "label": "島猫ニャンとかする会",
+     "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
+    },
+    {
+     "label": "八丈町議会",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    },
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20261108-50",
+   "id": "2e37ea",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
+    "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
+    "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
+    "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
+    "caption": "八丈島 猫",
+    "credit": "",
+    "file": "ac/34535176.jpg"
+   },
+   "edited": "2026-11-08T08:43:15+09:00"
+  },
+  {
+   "headline": "優婆夷例祭、綱引きと演芸会",
+   "body": [
+    "大賀郷の優婆夷宝明神社の例祭は8日、綱引き大会、演芸会、抽選会がある。例祭のXアカウントの案内によると、抽選券の配布と綱引き大会が16時に始まり、演芸会は17時から。抽選会の景品は、始まる直前まで寄付を受け付けている。",
+    "抽選券は16時から17時までに配る。同じ日に境内には夜店も並ぶ。飲食店の「Ryuの店」は8日を臨時休業にして出店すると告知しており、くさやde餃子と麦雑炊を出す予定だという。内閣府の離島観光の紹介ページによると、例祭の演芸のステージでは例年、八丈太鼓や踊りが披露される。",
+    "前日の7日は神輿が島内を巡った。例祭のXによると、担ぎ手のほか子どもたちと保護者も加わった。優婆夷宝明神社は八丈島・八丈小島・青ヶ島の総鎮守で、例祭は13日の式典で締めくくる。"
+   ],
+   "sources": [
+    {
+     "label": "優婆夷宝明神社",
+     "url": "https://x.com/go_sha1113/status/2119054285283713306"
+    },
+    {
+     "label": "優婆夷宝明神社例祭のX",
+     "url": "https://x.com/go_sha1113/status/2118146277955272791"
+    },
+    {
+     "label": "Ryuの店のX",
+     "url": "https://x.com/ryu_8318_molly/status/2118485189022363934"
+    },
+    {
+     "label": "内閣府 離島観光の紹介ページ",
+     "url": "https://www8.cao.go.jp/ocean/kokkyouritou/ritou_kankou/event/event_8.html"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261026-3",
+   "followup": true,
+   "id": "4aec5d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/4aec5d.jpg?v=8842e2",
+    "og": "/img/kiji/4aec5d-og.jpg?v=8842e2",
+    "s": "/img/kiji/4aec5d-s.jpg?v=8842e2",
+    "m": "/img/kiji/4aec5d-m.jpg?v=8842e2",
+    "caption": "八丈島 優婆夷宝明神社",
+    "credit": "",
+    "file": "ac/31961188.jpg"
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
+   "headline": "中井貴惠さん、29日に朗読公演",
+   "body": [
+    "俳優・中井貴惠さんと「大人と子供のための読みきかせの会」が29日13時から、八丈町多目的ホール「おじゃれ」で公演する。大型絵本、生演奏、朗読を組み合わせて絵本の世界を届ける。入場無料で事前申込は不要。",
+    "同会は中井さんを代表に1998年に発足し、幼稚園や小学校などで約27年間、約1,700回の公演を重ねてきた。訪問公演は2026年3月で一区切りとなったが、ホールなどでの公演活動は続いている。",
+    "八丈島公演は、八丈島あそびと文化のNPOあびの実の第108回公演。対象は未就学児から高校生と保護者で、定員400人。開場は12時30分。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
+    },
+    {
+     "label": "八丈島文化協会",
+     "url": "https://x.com/8jobunka/status/2117544042221437156"
+    },
+    {
+     "label": "中井貴惠オフィシャルサイト",
+     "url": "https://nakaikie.com/information.html"
+    },
+    {
+     "label": "八丈島あそびと文化のNPOあびの実",
+     "url": "https://abinomi.sakura.ne.jp/kansyo.html"
+    }
+   ],
+   "label": "文化",
+   "audience": "両方",
+   "thread_id": "t20261108-51",
+   "id": "065618",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/065618.jpg?v=3359c6",
+    "og": "/img/kiji/065618-og.jpg?v=3359c6",
+    "s": "/img/kiji/065618-s.jpg?v=3359c6",
+    "m": "/img/kiji/065618-m.jpg?v=3359c6",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-7.jpg"
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
+  },
+  {
    "headline": "ゆーゆー牧場、牛の蹄削りを見学",
    "body": [
     "島に一つだけ残る酪農事業者の八丈島乳業は、28日の土曜日と29日の日曜日に、三根にあるゆーゆー牧場で「削蹄」の見学と餌やり体験を行う。削蹄は、ジャージー牛の伸びた蹄を削って形を整える作業。同社が7日にXで告知した。予約は要らない。車で来る人には、できるだけ乗り合わせるよう求めている。告知に実施の時間帯は書かれていない。",
@@ -446,126 +566,6 @@
     "file": "own/yuyu-bokujo-2.jpg"
    },
    "edited": "2026-12-15T10:41:05+09:00"
-  },
-  {
-   "headline": "中井貴惠さん、29日に朗読公演",
-   "body": [
-    "俳優・中井貴惠さんと「大人と子供のための読みきかせの会」が29日13時から、八丈町多目的ホール「おじゃれ」で公演する。大型絵本、生演奏、朗読を組み合わせて絵本の世界を届ける。入場無料で事前申込は不要。",
-    "同会は中井さんを代表に1998年に発足し、幼稚園や小学校などで約27年間、約1,700回の公演を重ねてきた。訪問公演は2026年3月で一区切りとなったが、ホールなどでの公演活動は続いている。",
-    "八丈島公演は、八丈島あそびと文化のNPOあびの実の第108回公演。対象は未就学児から高校生と保護者で、定員400人。開場は12時30分。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20261101-3/"
-    },
-    {
-     "label": "八丈島文化協会",
-     "url": "https://x.com/8jobunka/status/2117544042221437156"
-    },
-    {
-     "label": "中井貴惠オフィシャルサイト",
-     "url": "https://nakaikie.com/information.html"
-    },
-    {
-     "label": "八丈島あそびと文化のNPOあびの実",
-     "url": "https://abinomi.sakura.ne.jp/kansyo.html"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261108-51",
-   "id": "065618",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/065618.jpg?v=3359c6",
-    "og": "/img/kiji/065618-og.jpg?v=3359c6",
-    "s": "/img/kiji/065618-s.jpg?v=3359c6",
-    "m": "/img/kiji/065618-m.jpg?v=3359c6",
-    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-    "credit": "",
-    "file": "own/yakuba-7.jpg"
-   },
-   "edited": "2026-12-15T10:41:05+09:00"
-  },
-  {
-   "headline": "優婆夷例祭、綱引きと演芸会",
-   "body": [
-    "大賀郷の優婆夷宝明神社の例祭は8日、綱引き大会、演芸会、抽選会がある。例祭のXアカウントの案内によると、抽選券の配布と綱引き大会が16時に始まり、演芸会は17時から。抽選会の景品は、始まる直前まで寄付を受け付けている。",
-    "抽選券は16時から17時までに配る。同じ日に境内には夜店も並ぶ。飲食店の「Ryuの店」は8日を臨時休業にして出店すると告知しており、くさやde餃子と麦雑炊を出す予定だという。内閣府の離島観光の紹介ページによると、例祭の演芸のステージでは例年、八丈太鼓や踊りが披露される。",
-    "前日の7日は神輿が島内を巡った。例祭のXによると、担ぎ手のほか子どもたちと保護者も加わった。優婆夷宝明神社は八丈島・八丈小島・青ヶ島の総鎮守で、例祭は13日の式典で締めくくる。"
-   ],
-   "sources": [
-    {
-     "label": "優婆夷宝明神社",
-     "url": "https://x.com/go_sha1113/status/2119054285283713306"
-    },
-    {
-     "label": "優婆夷宝明神社例祭のX",
-     "url": "https://x.com/go_sha1113/status/2118146277955272791"
-    },
-    {
-     "label": "Ryuの店のX",
-     "url": "https://x.com/ryu_8318_molly/status/2118485189022363934"
-    },
-    {
-     "label": "内閣府 離島観光の紹介ページ",
-     "url": "https://www8.cao.go.jp/ocean/kokkyouritou/ritou_kankou/event/event_8.html"
-    }
-   ],
-   "label": "文化",
-   "audience": "両方",
-   "thread_id": "t20261026-3",
-   "followup": true,
-   "id": "4aec5d",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/4aec5d.jpg?v=8842e2",
-    "og": "/img/kiji/4aec5d-og.jpg?v=8842e2",
-    "s": "/img/kiji/4aec5d-s.jpg?v=8842e2",
-    "m": "/img/kiji/4aec5d-m.jpg?v=8842e2",
-    "caption": "八丈島 優婆夷宝明神社",
-    "credit": "",
-    "file": "ac/31961188.jpg"
-   },
-   "edited": "2026-12-15T10:41:05+09:00"
-  },
-  {
-   "headline": "猫の共生条例、15日にセミナー",
-   "body": [
-    "島猫ニャンとかする会は15日、八丈町役場内の商工会研修室で、人と猫の共生やペット防災を考える「ニャンサミット2026」を開く。9月7日に町議会で可決された「八丈町人と猫との共生に関する条例」について、町職員から説明を聞く。",
-    "町では以前から、野良猫を捕獲して避妊・去勢手術を行い、耳カットをして元の場所へ戻すTNR活動への補助制度を実施している。条例制定を受け、飼い猫・野良猫を含めた人と猫の共生を地域でどう進めるかが次の課題になる。",
-    "セミナーでは災害時のペット対策も扱う。開催は13時30分から15時まで。協力はペット災害危機管理士会。"
-   ],
-   "sources": [
-    {
-     "label": "島猫ニャンとかする会",
-     "url": "https://x.com/8jo_shimaneko/status/2118884312254935229"
-    },
-    {
-     "label": "八丈町議会",
-     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-    },
-    {
-     "label": "八丈町",
-     "url": "https://www.town.hachijo.tokyo.jp/kurashi/seikatsukankyo/ikimono/r8nk-hojokin/"
-    }
-   ],
-   "label": "くらし",
-   "audience": "島民",
-   "thread_id": "t20261108-50",
-   "id": "2e37ea",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/2e37ea.jpg?v=9dadfb",
-    "og": "/img/kiji/2e37ea-og.jpg?v=9dadfb",
-    "s": "/img/kiji/2e37ea-s.jpg?v=9dadfb",
-    "m": "/img/kiji/2e37ea-m.jpg?v=9dadfb",
-    "caption": "八丈島 猫",
-    "credit": "",
-    "file": "ac/34535176.jpg"
-   },
-   "edited": "2026-11-08T08:43:15+09:00"
   },
   {
    "headline": "三根小1年生も方言かるた",

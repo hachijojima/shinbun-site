@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:11+09:00",
+ "built": "2026-12-25T11:18:43+09:00",
  "prev": "/2026/07/12/",
  "next": "/2026/07/14/",
  "alerts": [],
@@ -277,263 +277,6 @@
    }
   },
   {
-   "headline": "愛らんどリーグ、今年も八丈島で",
-   "body": [
-    "伊豆諸島・小笠原諸島の子どもたちがフットサル大会と島じまん発表会で交流する「愛らんどリーグ」が、昨年に続いて八丈島で開かれる。八丈町が10日、公式Xで2日間の大会がまもなく始まると告知した。昨年は6年ぶりの八丈島開催だった。八丈島のチームは2024年と25年に続けて優勝している。",
-    "大会は伊豆諸島・小笠原諸島地域力創造対策協議会が主催する、島しょの小学生のフットサル大会。町の広報によると、2024年が28回目で、島しょの9町村11島から10チーム約150人が参加した。",
-    "広報はちじょう2025年9月号によると、昨年は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれを会場に開かれ、12チーム約130人の小学生が参加した。このうち約40人が八丈島の子どもだった。26日夜にはおじゃれで島じまん発表会があり、各島の子どもが自分の島の良いところや観光地、伝統文化を紹介した。試合と発表会は限定公開で動画配信し、島外の家族も画面越しに応援できるようにした。総合優勝は八丈島SC Aだった。山下奉也町長は同じ号の活動日記に、各島から来た子どもや保護者に島での対応を喜ばれたと書いている。",
-    "前々回の八丈島開催は2019年。2023年は江東区のMIFA Football Park 豊洲や調布市の味の素スタジアムなど都内の会場で、24年は港区の都立芝商業高校で開かれた。",
-    "八丈島が続けて会場になるのは初めてではない。町の広報によると、2005年と06年は大賀郷園地、07年は南原スポーツ公園で開かれた。その後も2010年や13年、17年、19年に八丈島で開かれており、17年は117人、19年は100人が参加した。"
-   ],
-   "added": [
-    {
-     "fact": "2025年大会は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれで開かれ、6年ぶりの島しょ開催だった。12チーム約130人の小学生が参加し、うち約40人が八丈島の子どもだった。総合優勝は八丈島SC A。発表会と試合は限定公開で配信された",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
-    },
-    {
-     "fact": "2024年大会は7月26〜27日に都立芝商業高校で開かれた28回目の大会で、9町村11島から10チーム約150人が参加し、八丈島チームが優勝した",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
-    },
-    {
-     "fact": "2023年大会は江東区のMIFA Football Park 豊洲と調布市の味の素スタジアムでフットサル大会、港区のアジュール竹芝で島じまん発表会を開いた",
-     "url": "https://boost-inc.jp/islands/"
-    },
-    {
-     "fact": "利島村長は2025年大会について、前年は芝商業高校が会場で、2025年は久しぶりの島での開催だったと記した",
-     "url": "http://toshimashito.jp/blog-entry-479.html"
-    },
-    {
-     "fact": "2005年大会は大賀郷園地で開かれた",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
-    },
-    {
-     "fact": "2007年大会は南原スポーツ公園で開かれた",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150613/hachijo0710.pdf"
-    },
-    {
-     "fact": "2017年大会は八丈島では4年ぶりの開催で、117人が参加した",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23134934/hachijo1709.pdf"
-    },
-    {
-     "fact": "2019年大会は8月3〜4日に八丈島で開かれ、100人が参加した",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133624/hachijo1909.pdf"
-    }
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2075505308248707517"
-    },
-    {
-     "label": "広報はちじょう2025年9月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
-    },
-    {
-     "label": "広報はちじょう2025年6月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
-    },
-    {
-     "label": "広報はちじょう2024年9月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
-    },
-    {
-     "label": "株式会社ブースト",
-     "url": "https://boost-inc.jp/islands/"
-    },
-    {
-     "label": "利島村長 村山将人の非公式活動報告",
-     "url": "http://toshimashito.jp/blog-entry-479.html"
-    },
-    {
-     "label": "広報はちじょう2005年9月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
-    },
-    {
-     "label": "広報はちじょう2006年7月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151248/hachijo0607.pdf"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20260713-48",
-   "id": "0c8e57",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/0c8e57.jpg?v=d93eb3",
-    "og": "/img/kiji/0c8e57-og.jpg?v=d93eb3",
-    "s": "/img/kiji/0c8e57-s.jpg?v=d93eb3",
-    "m": "/img/kiji/0c8e57-m.jpg?v=d93eb3",
-    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-    "credit": "",
-    "file": "own/yakuba-11.jpg"
-   },
-   "edited": "2026-12-15T09:22:03+09:00"
-  },
-  {
-   "headline": "離島甲子園、町の負担金400万円",
-   "body": [
-    "8月に島根県隠岐の島町で開かれる国土交通大臣杯第17回全国離島交流中学生野球大会（離島甲子園）に向けて、八丈町は2026年度当初予算で教育費に大会負担金350万円、総務費にも50万円を計上した。前年度当初の296万円より54万円多く、2022年度の222万円と比べると約1.6倍になる。",
-    "大会は、全国の離島の中学生が野球の試合を通じて交流するもので、八丈島のチームは第1回から出場している。開催地の隠岐の島町は、ふるさと納税で2月20日から5月20日まで大会への寄付を募った。その募集ページによると、8月17日に開会式を開き、18日に1回戦と2回戦、19日に準々決勝と準決勝、交流試合を行う。20日には決勝と閉会式のほか、野球教室とさよならパーティーを予定している。会場は隠岐の島町運動公園グラウンド、隠岐高校グラウンド、五箇町民運動場、都万町民運動場の4か所。寄付金は大会運営、球場の整備、交流行事、試合の映像配信などに使う。",
-    "町の2026年度当初予算書では、教育費の350万円のほかに、大会用の備品購入費として58万8千円、総務費にも大会負担金として50万円を計上している。教育費の大会負担金は、2023年度と2024年度が273万円、2025年度が296万円で、年々増えてきた。",
-    "島内では練習が続いている。練習に関わる人がXに投稿したところでは、12日にも島の中学生が練習した。",
-    "前回の第16回大会は2025年8月に沖縄県宮古島市で開かれた。広報はちじょう2025年10月号の町長活動日記によると、八丈町からは11人が出場した。1回戦で久米島に0対18で敗れたが、交流戦では対馬に2対0で勝った。隠岐の島町で大会が開かれるのは2016年に続く開催で、この年も島の中学生選抜チームが出場した。"
-   ],
-   "added": [
-    {
-     "fact": "八丈町は2026年度当初予算で、教育費に全国離島交流中学生野球大会の負担金350万円と大会用の備品購入費58万8千円、総務費に大会負担金50万円を計上した",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
-    },
-    {
-     "fact": "教育費の大会負担金は、当初予算で2022年度222万円、2023年度273万円、2024年度273万円、2025年度296万円だった",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf"
-    },
-    {
-     "fact": "第17回大会は隠岐の島町で、8月17日の開会式から20日の決勝・閉会式までの日程で、4会場を使う。町はふるさと納税で2月20日から5月20日まで寄付を募った",
-     "url": "https://www.furusato-tax.jp/city/usage/32528/36"
-    },
-    {
-     "fact": "2025年の第16回大会（宮古島）には八丈町から11人が出場し、1回戦で久米島に0対18で敗れ、交流戦で対馬に2対0で勝った",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
-    }
-   ],
-   "sources": [
-    {
-     "label": "島内からの投稿 2件"
-    },
-    {
-     "label": "八丈町 2026年度当初予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
-    },
-    {
-     "label": "八丈町 2025年度当初予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf"
-    },
-    {
-     "label": "八丈町 2024年度当初予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24100955/ipp01-1.pdf"
-    },
-    {
-     "label": "八丈町 2023年度当初予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24113417/ipp01-2.pdf"
-    },
-    {
-     "label": "八丈町 2022年度当初予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24135643/ipp01-3.pdf"
-    },
-    {
-     "label": "隠岐の島町 ふるさと納税「離島甲子園応援プロジェクト」",
-     "url": "https://www.furusato-tax.jp/city/usage/32528/36"
-    },
-    {
-     "label": "広報はちじょう2025年10月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20260713-49",
-   "id": "7056d2",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/7056d2.jpg?v=268a04",
-    "og": "/img/kiji/7056d2-og.jpg?v=268a04",
-    "s": "/img/kiji/7056d2-s.jpg?v=268a04",
-    "m": "/img/kiji/7056d2-m.jpg?v=268a04",
-    "caption": "新緑のグラウンド",
-    "credit": "",
-    "file": "ac/24106517.jpg"
-   },
-   "edited": "2026-12-15T09:22:03+09:00"
-  },
-  {
-   "headline": "明日葉うどん、飛鳥Ⅱの夕食に",
-   "body": [
-    "2025年10月の台風22号で工場が全壊した大賀郷のあしたば加工工場は12日、合同会社百寶堂と共同で開発した「明日葉早茹でうどん」が郵船クルーズの客船「飛鳥Ⅱ」で出されていると、同社のXで明らかにした。同社が紹介した乗船客のブログによると、6月22〜25日に横浜発着で伊豆諸島沖を巡った「海の上の東京クルーズ」で、最後の夕食の和食コースに「八丈島産の明日葉うどん」が出た。",
-    "同社のXによると、うどんは「復興記念」の八丈島ご当地うどんとして開発した。船には百寶堂が納めている。2分ゆでてからつゆを入れ、さらに2分ゆでて仕上げる早ゆでの麺で、赤穂の塩を使う。島内でも販売している。百寶堂は大賀郷の事業者で、自社の漁船「宝丸」が釣った鮮魚やくさや、島唐辛子など島の産品を島外へ直送している。あしたば加工工場は6月29日、明日葉うどん・そばと、百寶堂と組んだ島唐辛子うどん・そばの新発売を告知していた。",
-    "名鉄観光が販売したツアーの案内によると、この航海は寄港地がなく、鳥島・そうふ岩、青ヶ島と伊豆諸島を船上から巡る4日間の行程だった。乗船客のブログでは、八丈島周辺を巡った3日目の夕食に、八丈島産カンパチの島寿司、明日葉とキスの天ぷら、尾長鯛とうみかぜ椎茸の清まし汁などが並び、明日葉うどんはコースの途中で少量出す「凌ぎ」として出た。船内のカフェでは明日葉と椎茸の限定アイスも出たという。郵船クルーズが今年6〜7月に組んだ飛鳥Ⅱの航海のうち、伊豆諸島を巡るのはこの1航海だけだった。",
-    "工場は被災から9カ月たっても再開のめどが立っていない。同社は今年の明日葉の加工を断念し、三根の仮拠点「結ノ葉」で販売を続けている。11日に出した支援者向けの報告では、壊れた建屋の解体開始は来年になる見込みで、工事に半年かかるため、来年3月からの収穫期にも間に合わないとした。収穫した明日葉の乾燥を本土の工場に頼むか、島内の空き物件に工場の機能を設けるかの選択を迫られているという。"
-   ],
-   "added": [
-    {
-     "fact": "同社のXによると、明日葉早茹でうどんは「復興記念」の八丈島ご当地うどんとして百寶堂と共同開発し、船には百寶堂が供給している。2分ゆでてからつゆを入れてさらに2分ゆでる麺で、赤穂の塩を使い、島内でも販売している",
-     "url": "https://x.com/ashitabaya8jo/status/2076035626126942294"
-    },
-    {
-     "fact": "乗船客のブログによると、飛鳥Ⅱ「海の上の東京クルーズ」の3日目は八丈島周辺を巡り、最後の夕食の和食コースで「凌ぎ」として八丈島産の明日葉うどんが出た。同じコースには八丈島産カンパチの島寿司、明日葉とキスの天ぷら、尾長鯛とうみかぜ椎茸の清まし汁なども並び、船内のカフェでは明日葉と椎茸の限定アイスが出た",
-     "url": "https://ameblo.jp/sushitosuika/entry-12971559367.html"
-    },
-    {
-     "fact": "「海の上の東京クルーズ」は2026年6月22日横浜発、25日横浜着の4日間で、寄港地はなく、鳥島・そうふ岩と青ヶ島・伊豆諸島を船上から巡る行程だった",
-     "url": "https://www.mwt.co.jp/cruise/tour/asuka2/asuka2_00334.shtml"
-    },
-    {
-     "fact": "飛鳥Ⅱの2026年6〜7月発の12航海のうち、伊豆諸島を巡るのは6月22日発の「海の上の東京クルーズ」だけだった",
-     "url": "https://www.cruise-mag.com/news/53686/"
-    },
-    {
-     "fact": "百寶堂は大賀郷の事業者で、漁船「宝丸」の鮮魚やくさや、島唐辛子など島の産品を直送している",
-     "url": "https://byakuhoudoutakaram.wixsite.com/takaramaru"
-    },
-    {
-     "fact": "あしたば加工工場は6月29日、明日葉うどん・そばと、百寶堂の島唐辛子うどん・そばの新発売を告知した",
-     "url": "https://x.com/ashitabaya8jo/status/2071498384188273047"
-    }
-   ],
-   "sources": [
-    {
-     "label": "あしたば加工工場",
-     "url": "https://x.com/ashitabaya8jo/status/2076035626126942294"
-    },
-    {
-     "label": "あしたば加工工場のX",
-     "url": "https://x.com/ashitabaya8jo/status/2071498384188273047"
-    },
-    {
-     "label": "乗船客のブログ「☆Thanks Blog☆」飛鳥Ⅱ「海の上の東京クルーズ」乗船記⑤",
-     "url": "https://ameblo.jp/sushitosuika/entry-12971559367.html"
-    },
-    {
-     "label": "名鉄観光 飛鳥Ⅱ 海の上の東京クルーズ4日間 ツアー案内",
-     "url": "https://www.mwt.co.jp/cruise/tour/asuka2/asuka2_00334.shtml"
-    },
-    {
-     "label": "CRUISE Traveller Online 飛鳥Ⅱ 2026年3〜7月のクルーズ発表",
-     "url": "https://www.cruise-mag.com/news/53686/"
-    },
-    {
-     "label": "百寶堂 宝丸",
-     "url": "https://byakuhoudoutakaram.wixsite.com/takaramaru"
-    },
-    {
-     "label": "あしたば加工工場 クラウドファンディング活動報告",
-     "url": "https://for-good.net/project/1002849/activity/detail/15971"
-    },
-    {
-     "label": "八丈島新聞 既報",
-     "url": "https://shinbun.hachijojima.jp/2026/07/03/23b821/"
-    },
-    {
-     "label": "写真:NEO-NEED、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:YOKOHAMA_HAMMERHEAD_-_Asuka_II_(cropped).jpg"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20260703-13",
-   "followup": true,
-   "id": "dc2878",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/dc2878.jpg?v=cded61",
-    "og": "/img/kiji/dc2878-og.jpg?v=cded61",
-    "s": "/img/kiji/dc2878-s.jpg?v=cded61",
-    "m": "/img/kiji/dc2878-m.jpg?v=cded61",
-    "caption": "横浜港に停泊するクルーズ客船「飛鳥II」(資料写真)",
-    "credit": "",
-    "file": "commons/YOKOHAMA_HAMMERHEAD_-_Asuka_II__cropped_.jpg"
-   }
-  },
-  {
    "headline": "八重根港など高波で立入禁止",
    "body": [
     "東京都は9日、波が高く危険だとして八丈島の八重根港と中之郷（藍ヶ江）漁港を車両通行止めにし、歩行者の立ち入りも禁じた。10日には樫立の乙千代ヶ浜も同じ理由で通行止めとなり、立ち入りが禁じられたと八丈島観光協会が伝えた。3カ所とも島の南西側の海岸にある。晴れて風の弱い日が続いているが、遠く離れた台風9号のうねりが打ち寄せている。",
@@ -625,6 +368,263 @@
     "credit": "",
     "file": "commons/Yaene_Port__Hachijo_Island_01.jpg"
    }
+  },
+  {
+   "headline": "明日葉うどん、飛鳥Ⅱの夕食に",
+   "body": [
+    "2025年10月の台風22号で工場が全壊した大賀郷のあしたば加工工場は12日、合同会社百寶堂と共同で開発した「明日葉早茹でうどん」が郵船クルーズの客船「飛鳥Ⅱ」で出されていると、同社のXで明らかにした。同社が紹介した乗船客のブログによると、6月22〜25日に横浜発着で伊豆諸島沖を巡った「海の上の東京クルーズ」で、最後の夕食の和食コースに「八丈島産の明日葉うどん」が出た。",
+    "同社のXによると、うどんは「復興記念」の八丈島ご当地うどんとして開発した。船には百寶堂が納めている。2分ゆでてからつゆを入れ、さらに2分ゆでて仕上げる早ゆでの麺で、赤穂の塩を使う。島内でも販売している。百寶堂は大賀郷の事業者で、自社の漁船「宝丸」が釣った鮮魚やくさや、島唐辛子など島の産品を島外へ直送している。あしたば加工工場は6月29日、明日葉うどん・そばと、百寶堂と組んだ島唐辛子うどん・そばの新発売を告知していた。",
+    "名鉄観光が販売したツアーの案内によると、この航海は寄港地がなく、鳥島・そうふ岩、青ヶ島と伊豆諸島を船上から巡る4日間の行程だった。乗船客のブログでは、八丈島周辺を巡った3日目の夕食に、八丈島産カンパチの島寿司、明日葉とキスの天ぷら、尾長鯛とうみかぜ椎茸の清まし汁などが並び、明日葉うどんはコースの途中で少量出す「凌ぎ」として出た。船内のカフェでは明日葉と椎茸の限定アイスも出たという。郵船クルーズが今年6〜7月に組んだ飛鳥Ⅱの航海のうち、伊豆諸島を巡るのはこの1航海だけだった。",
+    "工場は被災から9カ月たっても再開のめどが立っていない。同社は今年の明日葉の加工を断念し、三根の仮拠点「結ノ葉」で販売を続けている。11日に出した支援者向けの報告では、壊れた建屋の解体開始は来年になる見込みで、工事に半年かかるため、来年3月からの収穫期にも間に合わないとした。収穫した明日葉の乾燥を本土の工場に頼むか、島内の空き物件に工場の機能を設けるかの選択を迫られているという。"
+   ],
+   "added": [
+    {
+     "fact": "同社のXによると、明日葉早茹でうどんは「復興記念」の八丈島ご当地うどんとして百寶堂と共同開発し、船には百寶堂が供給している。2分ゆでてからつゆを入れてさらに2分ゆでる麺で、赤穂の塩を使い、島内でも販売している",
+     "url": "https://x.com/ashitabaya8jo/status/2076035626126942294"
+    },
+    {
+     "fact": "乗船客のブログによると、飛鳥Ⅱ「海の上の東京クルーズ」の3日目は八丈島周辺を巡り、最後の夕食の和食コースで「凌ぎ」として八丈島産の明日葉うどんが出た。同じコースには八丈島産カンパチの島寿司、明日葉とキスの天ぷら、尾長鯛とうみかぜ椎茸の清まし汁なども並び、船内のカフェでは明日葉と椎茸の限定アイスが出た",
+     "url": "https://ameblo.jp/sushitosuika/entry-12971559367.html"
+    },
+    {
+     "fact": "「海の上の東京クルーズ」は2026年6月22日横浜発、25日横浜着の4日間で、寄港地はなく、鳥島・そうふ岩と青ヶ島・伊豆諸島を船上から巡る行程だった",
+     "url": "https://www.mwt.co.jp/cruise/tour/asuka2/asuka2_00334.shtml"
+    },
+    {
+     "fact": "飛鳥Ⅱの2026年6〜7月発の12航海のうち、伊豆諸島を巡るのは6月22日発の「海の上の東京クルーズ」だけだった",
+     "url": "https://www.cruise-mag.com/news/53686/"
+    },
+    {
+     "fact": "百寶堂は大賀郷の事業者で、漁船「宝丸」の鮮魚やくさや、島唐辛子など島の産品を直送している",
+     "url": "https://byakuhoudoutakaram.wixsite.com/takaramaru"
+    },
+    {
+     "fact": "あしたば加工工場は6月29日、明日葉うどん・そばと、百寶堂の島唐辛子うどん・そばの新発売を告知した",
+     "url": "https://x.com/ashitabaya8jo/status/2071498384188273047"
+    }
+   ],
+   "sources": [
+    {
+     "label": "あしたば加工工場",
+     "url": "https://x.com/ashitabaya8jo/status/2076035626126942294"
+    },
+    {
+     "label": "あしたば加工工場のX",
+     "url": "https://x.com/ashitabaya8jo/status/2071498384188273047"
+    },
+    {
+     "label": "乗船客のブログ「☆Thanks Blog☆」飛鳥Ⅱ「海の上の東京クルーズ」乗船記⑤",
+     "url": "https://ameblo.jp/sushitosuika/entry-12971559367.html"
+    },
+    {
+     "label": "名鉄観光 飛鳥Ⅱ 海の上の東京クルーズ4日間 ツアー案内",
+     "url": "https://www.mwt.co.jp/cruise/tour/asuka2/asuka2_00334.shtml"
+    },
+    {
+     "label": "CRUISE Traveller Online 飛鳥Ⅱ 2026年3〜7月のクルーズ発表",
+     "url": "https://www.cruise-mag.com/news/53686/"
+    },
+    {
+     "label": "百寶堂 宝丸",
+     "url": "https://byakuhoudoutakaram.wixsite.com/takaramaru"
+    },
+    {
+     "label": "あしたば加工工場 クラウドファンディング活動報告",
+     "url": "https://for-good.net/project/1002849/activity/detail/15971"
+    },
+    {
+     "label": "八丈島新聞 既報",
+     "url": "https://shinbun.hachijojima.jp/2026/07/03/23b821/"
+    },
+    {
+     "label": "写真:NEO-NEED、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:YOKOHAMA_HAMMERHEAD_-_Asuka_II_(cropped).jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20260703-13",
+   "followup": true,
+   "id": "dc2878",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/dc2878.jpg?v=cded61",
+    "og": "/img/kiji/dc2878-og.jpg?v=cded61",
+    "s": "/img/kiji/dc2878-s.jpg?v=cded61",
+    "m": "/img/kiji/dc2878-m.jpg?v=cded61",
+    "caption": "横浜港に停泊するクルーズ客船「飛鳥II」(資料写真)",
+    "credit": "",
+    "file": "commons/YOKOHAMA_HAMMERHEAD_-_Asuka_II__cropped_.jpg"
+   }
+  },
+  {
+   "headline": "離島甲子園、町の負担金400万円",
+   "body": [
+    "8月に島根県隠岐の島町で開かれる国土交通大臣杯第17回全国離島交流中学生野球大会（離島甲子園）に向けて、八丈町は2026年度当初予算で教育費に大会負担金350万円、総務費にも50万円を計上した。前年度当初の296万円より54万円多く、2022年度の222万円と比べると約1.6倍になる。",
+    "大会は、全国の離島の中学生が野球の試合を通じて交流するもので、八丈島のチームは第1回から出場している。開催地の隠岐の島町は、ふるさと納税で2月20日から5月20日まで大会への寄付を募った。その募集ページによると、8月17日に開会式を開き、18日に1回戦と2回戦、19日に準々決勝と準決勝、交流試合を行う。20日には決勝と閉会式のほか、野球教室とさよならパーティーを予定している。会場は隠岐の島町運動公園グラウンド、隠岐高校グラウンド、五箇町民運動場、都万町民運動場の4か所。寄付金は大会運営、球場の整備、交流行事、試合の映像配信などに使う。",
+    "町の2026年度当初予算書では、教育費の350万円のほかに、大会用の備品購入費として58万8千円、総務費にも大会負担金として50万円を計上している。教育費の大会負担金は、2023年度と2024年度が273万円、2025年度が296万円で、年々増えてきた。",
+    "島内では練習が続いている。練習に関わる人がXに投稿したところでは、12日にも島の中学生が練習した。",
+    "前回の第16回大会は2025年8月に沖縄県宮古島市で開かれた。広報はちじょう2025年10月号の町長活動日記によると、八丈町からは11人が出場した。1回戦で久米島に0対18で敗れたが、交流戦では対馬に2対0で勝った。隠岐の島町で大会が開かれるのは2016年に続く開催で、この年も島の中学生選抜チームが出場した。"
+   ],
+   "added": [
+    {
+     "fact": "八丈町は2026年度当初予算で、教育費に全国離島交流中学生野球大会の負担金350万円と大会用の備品購入費58万8千円、総務費に大会負担金50万円を計上した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
+    },
+    {
+     "fact": "教育費の大会負担金は、当初予算で2022年度222万円、2023年度273万円、2024年度273万円、2025年度296万円だった",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf"
+    },
+    {
+     "fact": "第17回大会は隠岐の島町で、8月17日の開会式から20日の決勝・閉会式までの日程で、4会場を使う。町はふるさと納税で2月20日から5月20日まで寄付を募った",
+     "url": "https://www.furusato-tax.jp/city/usage/32528/36"
+    },
+    {
+     "fact": "2025年の第16回大会（宮古島）には八丈町から11人が出場し、1回戦で久米島に0対18で敗れ、交流戦で対馬に2対0で勝った",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "label": "島内からの投稿 2件"
+    },
+    {
+     "label": "八丈町 2026年度当初予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130551/ipp01.pdf"
+    },
+    {
+     "label": "八丈町 2025年度当初予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22124621/ipp01.pdf"
+    },
+    {
+     "label": "八丈町 2024年度当初予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24100955/ipp01-1.pdf"
+    },
+    {
+     "label": "八丈町 2023年度当初予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24113417/ipp01-2.pdf"
+    },
+    {
+     "label": "八丈町 2022年度当初予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24135643/ipp01-3.pdf"
+    },
+    {
+     "label": "隠岐の島町 ふるさと納税「離島甲子園応援プロジェクト」",
+     "url": "https://www.furusato-tax.jp/city/usage/32528/36"
+    },
+    {
+     "label": "広報はちじょう2025年10月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260713-49",
+   "id": "7056d2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/7056d2.jpg?v=268a04",
+    "og": "/img/kiji/7056d2-og.jpg?v=268a04",
+    "s": "/img/kiji/7056d2-s.jpg?v=268a04",
+    "m": "/img/kiji/7056d2-m.jpg?v=268a04",
+    "caption": "新緑のグラウンド",
+    "credit": "",
+    "file": "ac/24106517.jpg"
+   },
+   "edited": "2026-12-15T09:22:03+09:00"
+  },
+  {
+   "headline": "愛らんどリーグ、今年も八丈島で",
+   "body": [
+    "伊豆諸島・小笠原諸島の子どもたちがフットサル大会と島じまん発表会で交流する「愛らんどリーグ」が、昨年に続いて八丈島で開かれる。八丈町が10日、公式Xで2日間の大会がまもなく始まると告知した。昨年は6年ぶりの八丈島開催だった。八丈島のチームは2024年と25年に続けて優勝している。",
+    "大会は伊豆諸島・小笠原諸島地域力創造対策協議会が主催する、島しょの小学生のフットサル大会。町の広報によると、2024年が28回目で、島しょの9町村11島から10チーム約150人が参加した。",
+    "広報はちじょう2025年9月号によると、昨年は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれを会場に開かれ、12チーム約130人の小学生が参加した。このうち約40人が八丈島の子どもだった。26日夜にはおじゃれで島じまん発表会があり、各島の子どもが自分の島の良いところや観光地、伝統文化を紹介した。試合と発表会は限定公開で動画配信し、島外の家族も画面越しに応援できるようにした。総合優勝は八丈島SC Aだった。山下奉也町長は同じ号の活動日記に、各島から来た子どもや保護者に島での対応を喜ばれたと書いている。",
+    "前々回の八丈島開催は2019年。2023年は江東区のMIFA Football Park 豊洲や調布市の味の素スタジアムなど都内の会場で、24年は港区の都立芝商業高校で開かれた。",
+    "八丈島が続けて会場になるのは初めてではない。町の広報によると、2005年と06年は大賀郷園地、07年は南原スポーツ公園で開かれた。その後も2010年や13年、17年、19年に八丈島で開かれており、17年は117人、19年は100人が参加した。"
+   ],
+   "added": [
+    {
+     "fact": "2025年大会は7月25〜27日に南原スポーツ公園と多目的ホールおじゃれで開かれ、6年ぶりの島しょ開催だった。12チーム約130人の小学生が参加し、うち約40人が八丈島の子どもだった。総合優勝は八丈島SC A。発表会と試合は限定公開で配信された",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
+    },
+    {
+     "fact": "2024年大会は7月26〜27日に都立芝商業高校で開かれた28回目の大会で、9町村11島から10チーム約150人が参加し、八丈島チームが優勝した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
+    },
+    {
+     "fact": "2023年大会は江東区のMIFA Football Park 豊洲と調布市の味の素スタジアムでフットサル大会、港区のアジュール竹芝で島じまん発表会を開いた",
+     "url": "https://boost-inc.jp/islands/"
+    },
+    {
+     "fact": "利島村長は2025年大会について、前年は芝商業高校が会場で、2025年は久しぶりの島での開催だったと記した",
+     "url": "http://toshimashito.jp/blog-entry-479.html"
+    },
+    {
+     "fact": "2005年大会は大賀郷園地で開かれた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
+    },
+    {
+     "fact": "2007年大会は南原スポーツ公園で開かれた",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23150613/hachijo0710.pdf"
+    },
+    {
+     "fact": "2017年大会は八丈島では4年ぶりの開催で、117人が参加した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23134934/hachijo1709.pdf"
+    },
+    {
+     "fact": "2019年大会は8月3〜4日に八丈島で開かれ、100人が参加した",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23133624/hachijo1909.pdf"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2075505308248707517"
+    },
+    {
+     "label": "広報はちじょう2025年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114446/hachijo2509.pdf"
+    },
+    {
+     "label": "広報はちじょう2025年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
+    },
+    {
+     "label": "広報はちじょう2024年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23121919/hachijo2409.pdf"
+    },
+    {
+     "label": "株式会社ブースト",
+     "url": "https://boost-inc.jp/islands/"
+    },
+    {
+     "label": "利島村長 村山将人の非公式活動報告",
+     "url": "http://toshimashito.jp/blog-entry-479.html"
+    },
+    {
+     "label": "広報はちじょう2005年9月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151843/hachijo0509.pdf"
+    },
+    {
+     "label": "広報はちじょう2006年7月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23151248/hachijo0607.pdf"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260713-48",
+   "id": "0c8e57",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0c8e57.jpg?v=d93eb3",
+    "og": "/img/kiji/0c8e57-og.jpg?v=d93eb3",
+    "s": "/img/kiji/0c8e57-s.jpg?v=d93eb3",
+    "m": "/img/kiji/0c8e57-m.jpg?v=d93eb3",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-11.jpg"
+   },
+   "edited": "2026-12-15T09:22:03+09:00"
   }
  ]
 }

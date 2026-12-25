@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-23T11:30:22+09:00",
+ "built": "2026-12-25T11:18:33+09:00",
  "prev": "/2026/04/26/",
  "next": "/2026/04/28/",
  "alerts": [],
@@ -58,6 +58,38 @@
  "sora": null,
  "articles": [
   {
+   "headline": "町道22カ所被災、今年度11カ所復旧へ",
+   "body": [
+    "八丈町は昨秋の台風で被災した町道22カ所の災害復旧工事について、2027年度末までの完了を目指す。今年度は22カ所のうち11カ所を予定し、昨年度からの債務負担を含め2億9000万円を計上した。",
+    "町長の施政方針では道路被害が広範囲に及んだことから、東京都の派遣職員を配置し、被災町道の復旧を優先する方針を示している。",
+    "ここで示された22カ所は町が管理する道路の工事箇所であり、都道や都管理林道の被災箇所とは別だ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=3"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "bdb1d0",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/bdb1d0.jpg?v=24a782",
+    "og": "/img/kiji/bdb1d0-og.jpg?v=24a782",
+    "s": "/img/kiji/bdb1d0-s.jpg?v=24a782",
+    "m": "/img/kiji/bdb1d0-m.jpg?v=24a782",
+    "caption": "【資料写真】昨秋の台風で被災した道路の被害調査の様子(八丈島)",
+    "credit": "",
+    "file": "commons/tecforce-202510-H001.jpg"
+   }
+  },
+  {
    "headline": "都管理の林道6路線、全線通行止め",
    "body": [
     "東京都八丈支庁は27日、管理する林道の通行状況を更新した。三原、こん沢、富士環状、富士縦断、三郷田、東山の6路線は、昨年10月7日からの全線通行止めが続いている。いずれも歩行者を含む。",
@@ -94,35 +126,30 @@
    }
   },
   {
-   "headline": "町道22カ所被災、今年度11カ所復旧へ",
+   "headline": "町営バス、乗合・貸切で9800万円見込む",
    "body": [
-    "八丈町は昨秋の台風で被災した町道22カ所の災害復旧工事について、2027年度末までの完了を目指す。今年度は22カ所のうち11カ所を予定し、昨年度からの債務負担を含め2億9000万円を計上した。",
-    "町長の施政方針では道路被害が広範囲に及んだことから、東京都の派遣職員を配置し、被災町道の復旧を優先する方針を示している。",
-    "ここで示された22カ所は町が管理する道路の工事箇所であり、都道や都管理林道の被災箇所とは別だ。"
+    "八丈町の町営バス事業は今年度、乗合と貸切を合わせて9800万円の収益を見込む。町長の施政方針によると、観光客の貸切需要にも対応しながら、安全な運行を続ける方針だ。",
+    "昨秋の台風を踏まえ、災害時の輸送に対応できる体制整備も進める。一般会計から同事業会計に繰り出す予算は昨年度と同じ7000万円となっている。"
    ],
    "sources": [
     {
      "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=3"
-    },
-    {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
-     "url": "https://www.tecforce.jp/202510/index.html"
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
     }
    ],
    "figure": null,
    "label": "町政",
    "audience": "島民",
-   "id": "bdb1d0",
+   "id": "0186d8",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/bdb1d0.jpg?v=24a782",
-    "og": "/img/kiji/bdb1d0-og.jpg?v=24a782",
-    "s": "/img/kiji/bdb1d0-s.jpg?v=24a782",
-    "m": "/img/kiji/bdb1d0-m.jpg?v=24a782",
-    "caption": "【資料写真】昨秋の台風で被災した道路の被害調査の様子(八丈島)",
+    "src": "/img/kiji/0186d8.jpg?v=2c24dd",
+    "og": "/img/kiji/0186d8-og.jpg?v=2c24dd",
+    "s": "/img/kiji/0186d8-s.jpg?v=2c24dd",
+    "m": "/img/kiji/0186d8-m.jpg?v=2c24dd",
+    "caption": "八丈町営バスの営業所",
     "credit": "",
-    "file": "commons/tecforce-202510-H001.jpg"
+    "file": "own/bus-3.jpg"
    }
   },
   {
@@ -150,33 +177,6 @@
     "caption": "「これより樫立」の標識",
     "credit": "",
     "file": "own/hyoshiki-kashitate-1.jpg"
-   }
-  },
-  {
-   "headline": "町営バス、乗合・貸切で9800万円見込む",
-   "body": [
-    "八丈町の町営バス事業は今年度、乗合と貸切を合わせて9800万円の収益を見込む。町長の施政方針によると、観光客の貸切需要にも対応しながら、安全な運行を続ける方針だ。",
-    "昨秋の台風を踏まえ、災害時の輸送に対応できる体制整備も進める。一般会計から同事業会計に繰り出す予算は昨年度と同じ7000万円となっている。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "0186d8",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/0186d8.jpg?v=2c24dd",
-    "og": "/img/kiji/0186d8-og.jpg?v=2c24dd",
-    "s": "/img/kiji/0186d8-s.jpg?v=2c24dd",
-    "m": "/img/kiji/0186d8-m.jpg?v=2c24dd",
-    "caption": "八丈町営バスの営業所",
-    "credit": "",
-    "file": "own/bus-3.jpg"
    }
   },
   {
@@ -287,23 +287,23 @@
   },
   {
    "date": "2026-04-23",
-   "url": "/2026/04/23/77899c/",
+   "url": "/2026/04/23/96a8be/",
    "headlines": [
-    "三原中、長崎で異文化に触れる"
+    "資格試験の島内会場、樫立から要望"
    ]
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/8e0db4/",
+   "url": "/2026/04/22/997b0f/",
    "headlines": [
-    "日テレ、台風後の八丈観光を放送"
+    "被災事業者、都の個別相談きょう開催"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/22492f/",
+   "url": "/2026/04/21/0fcb40/",
    "headlines": [
-    "2月の観光客4474人、台風後初の前年超え"
+    "水道本復旧、設計費2億4000万円"
    ]
   },
   {

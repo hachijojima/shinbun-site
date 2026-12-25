@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:40:01+09:00",
+ "built": "2026-12-25T11:18:33+09:00",
  "prev": "/2026/04/27/",
  "next": "/2026/04/29/",
  "alerts": [],
@@ -93,6 +93,87 @@
    }
   },
   {
+   "headline": "29日、春の八丈富士ハイキング",
+   "body": [
+    "八丈ビジターセンターは29日、春の八丈富士ハイキングを予定している。大型連休の特別行事で、9時30分から15時30分まで。小学生以上が対象で、小学生は保護者同伴が必要だ。",
+    "鉢巻き道路の登山口に集合・解散する予定だが、場所は変更する場合がある。雨天なら中止。定員15人、参加費50円。申し込みと開催の確認はビジターセンター（04996-2-4811）へ。"
+   ],
+   "sources": [
+    {
+     "label": "東京都公園協会「2026年4月の行事」",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/news/event/2026/2026_4.html"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "38b15f",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/38b15f.jpg?v=aef5e3",
+    "og": "/img/kiji/38b15f-og.jpg?v=aef5e3",
+    "s": "/img/kiji/38b15f-s.jpg?v=aef5e3",
+    "m": "/img/kiji/38b15f-m.jpg?v=aef5e3",
+    "caption": "八丈富士のお鉢巡り",
+    "credit": "",
+    "file": "ac/34534871.jpg"
+   }
+  },
+  {
+   "headline": "消防団、可搬ポンプなど更新へ",
+   "body": [
+    "八丈町は今年度、消防団が災害時の救助や復旧作業で使う資機材を更新する方針だ。町長の施政方針では、可搬型消防ポンプのほか、エンジンカッターやチェーンソーなどを更新対象に挙げた。",
+    "昨年10月の台風では、消防団も島内各地の災害対応にあたった。町は設備の更新により災害対応力を強化するとともに、消防団が担う災害後の復旧活動も進める。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "0e2567",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0e2567.jpg?v=ce2cf0",
+    "og": "/img/kiji/0e2567-og.jpg?v=ce2cf0",
+    "s": "/img/kiji/0e2567-s.jpg?v=ce2cf0",
+    "m": "/img/kiji/0e2567-m.jpg?v=ce2cf0",
+    "caption": "八丈町消防団大賀郷分団の詰所",
+    "credit": "",
+    "file": "own/shobodan-okago-1.jpg"
+   }
+  },
+  {
+   "headline": "浄化槽設置へ今年度4800万円",
+   "body": [
+    "八丈町は2026年度、浄化槽の設置工事費に4800万円を計上した。し尿と生活雑排水を合わせて処理する合併処理浄化槽の普及を図り、生活環境と自然環境の保全につなげる。",
+    "町の浄化槽設置管理事業会計の当初予算は1億1971万9000円で、前年度より517万2000円増加した。町は設備の設置と管理を進めるため、一般会計からの資金も繰り入れる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "64befa",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/64befa.jpg?v=1a8901",
+    "og": "/img/kiji/64befa-og.jpg?v=1a8901",
+    "s": "/img/kiji/64befa-s.jpg?v=1a8901",
+    "m": "/img/kiji/64befa-m.jpg?v=1a8901",
+    "caption": "浄化槽のマンホール(維持管理)",
+    "credit": "",
+    "file": "ac/35481483.jpg"
+   }
+  },
+  {
    "headline": "三原小、全校で八丈富士に登頂",
    "body": [
     "町立三原小学校は28日、全校遠足を行い、午前中に八丈富士へ登った。同校の発表によると、児童は学年の違う仲間と班を作り、互いに声を掛けながら山を登った。1年生も5、6年生の支えを受けて頂上にたどり着いた。",
@@ -133,87 +214,6 @@
     "caption": "三原小・三原中の校舎の玄関",
     "credit": "",
     "file": "own/mihara-chu-4.jpg"
-   }
-  },
-  {
-   "headline": "消防団、可搬ポンプなど更新へ",
-   "body": [
-    "八丈町は今年度、消防団が災害時の救助や復旧作業で使う資機材を更新する方針だ。町長の施政方針では、可搬型消防ポンプのほか、エンジンカッターやチェーンソーなどを更新対象に挙げた。",
-    "昨年10月の台風では、消防団も島内各地の災害対応にあたった。町は設備の更新により災害対応力を強化するとともに、消防団が担う災害後の復旧活動も進める。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "0e2567",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/0e2567.jpg?v=ce2cf0",
-    "og": "/img/kiji/0e2567-og.jpg?v=ce2cf0",
-    "s": "/img/kiji/0e2567-s.jpg?v=ce2cf0",
-    "m": "/img/kiji/0e2567-m.jpg?v=ce2cf0",
-    "caption": "八丈町消防団大賀郷分団の詰所",
-    "credit": "",
-    "file": "own/shobodan-okago-1.jpg"
-   }
-  },
-  {
-   "headline": "29日、春の八丈富士ハイキング",
-   "body": [
-    "八丈ビジターセンターは29日、春の八丈富士ハイキングを予定している。大型連休の特別行事で、9時30分から15時30分まで。小学生以上が対象で、小学生は保護者同伴が必要だ。",
-    "鉢巻き道路の登山口に集合・解散する予定だが、場所は変更する場合がある。雨天なら中止。定員15人、参加費50円。申し込みと開催の確認はビジターセンター（04996-2-4811）へ。"
-   ],
-   "sources": [
-    {
-     "label": "東京都公園協会「2026年4月の行事」",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/news/event/2026/2026_4.html"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "38b15f",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/38b15f.jpg?v=aef5e3",
-    "og": "/img/kiji/38b15f-og.jpg?v=aef5e3",
-    "s": "/img/kiji/38b15f-s.jpg?v=aef5e3",
-    "m": "/img/kiji/38b15f-m.jpg?v=aef5e3",
-    "caption": "八丈富士のお鉢巡り",
-    "credit": "",
-    "file": "ac/34534871.jpg"
-   }
-  },
-  {
-   "headline": "浄化槽設置へ今年度4800万円",
-   "body": [
-    "八丈町は2026年度、浄化槽の設置工事費に4800万円を計上した。し尿と生活雑排水を合わせて処理する合併処理浄化槽の普及を図り、生活環境と自然環境の保全につなげる。",
-    "町の浄化槽設置管理事業会計の当初予算は1億1971万9000円で、前年度より517万2000円増加した。町は設備の設置と管理を進めるため、一般会計からの資金も繰り入れる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "64befa",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/64befa.jpg?v=1a8901",
-    "og": "/img/kiji/64befa-og.jpg?v=1a8901",
-    "s": "/img/kiji/64befa-s.jpg?v=1a8901",
-    "m": "/img/kiji/64befa-m.jpg?v=1a8901",
-    "caption": "浄化槽のマンホール(維持管理)",
-    "credit": "",
-    "file": "ac/35481483.jpg"
    }
   }
  ],
@@ -281,9 +281,9 @@
  "ichimen_week": [
   {
    "date": "2026-04-27",
-   "url": "/2026/04/27/ca933e/",
+   "url": "/2026/04/27/bdb1d0/",
    "headlines": [
-    "都管理の林道6路線、全線通行止め"
+    "町道22カ所被災、今年度11カ所復旧へ"
    ]
   },
   {
@@ -309,23 +309,23 @@
   },
   {
    "date": "2026-04-23",
-   "url": "/2026/04/23/77899c/",
+   "url": "/2026/04/23/96a8be/",
    "headlines": [
-    "三原中、長崎で異文化に触れる"
+    "資格試験の島内会場、樫立から要望"
    ]
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/8e0db4/",
+   "url": "/2026/04/22/997b0f/",
    "headlines": [
-    "日テレ、台風後の八丈観光を放送"
+    "被災事業者、都の個別相談きょう開催"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/22492f/",
+   "url": "/2026/04/21/0fcb40/",
    "headlines": [
-    "2月の観光客4474人、台風後初の前年超え"
+    "水道本復旧、設計費2億4000万円"
    ]
   }
  ],

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:58+09:00",
+ "built": "2026-12-25T11:18:33+09:00",
  "prev": "/2026/04/24/",
  "next": "/2026/04/26/",
  "alerts": [],
@@ -125,37 +125,6 @@
    }
   },
   {
-   "headline": "大賀郷中、広島で平和を学ぶ",
-   "body": [
-    "修学旅行中の八丈町立大賀郷中学校3年生は24日、広島県を訪れ、宮島と平和記念資料館などを見学した。同校が同日夕方、4日目の行程を終えて東京へ戻ると知らせた。",
-    "世界遺産の宮島や原爆被害を伝える資料を通じ、歴史と平和について考える機会となった。学校の発表は旅程を終えた時点のもので、島への帰着は別途日程に沿って行われる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町立大賀郷中学校「〖3年〗修学旅行4日目」",
-     "url": "https://okago-jhs.8jo.ed.jp/n/nce528ac2d8d4?magazine_key=m84e8c8ea1cc3"
-    },
-    {
-     "label": "写真:Sarah Stierch、CC BY 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "教育",
-   "audience": "島民",
-   "id": "cf7796",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/cf7796.jpg?v=3c5b46",
-    "og": "/img/kiji/cf7796-og.jpg?v=3c5b46",
-    "s": "/img/kiji/cf7796-s.jpg?v=3c5b46",
-    "m": "/img/kiji/cf7796-m.jpg?v=3c5b46",
-    "caption": "広島市の広島平和記念資料館(資料写真)",
-    "credit": "",
-    "file": "commons/Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
-   }
-  },
-  {
    "headline": "介護保険、今年度予算10億8427万円",
    "body": [
     "八丈町の2026年度介護保険特別会計の予算は10億8427万3000円で、前年度より1783万8000円、1.7％増えた。町が広報4月号で公表した当初予算の会計別集計による。",
@@ -207,6 +176,37 @@
     "caption": "八丈島ビジターセンター入口",
     "credit": "",
     "file": "ac/5026921.jpg"
+   }
+  },
+  {
+   "headline": "大賀郷中、広島で平和を学ぶ",
+   "body": [
+    "修学旅行中の八丈町立大賀郷中学校3年生は24日、広島県を訪れ、宮島と平和記念資料館などを見学した。同校が同日夕方、4日目の行程を終えて東京へ戻ると知らせた。",
+    "世界遺産の宮島や原爆被害を伝える資料を通じ、歴史と平和について考える機会となった。学校の発表は旅程を終えた時点のもので、島への帰着は別途日程に沿って行われる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町立大賀郷中学校「〖3年〗修学旅行4日目」",
+     "url": "https://okago-jhs.8jo.ed.jp/n/nce528ac2d8d4?magazine_key=m84e8c8ea1cc3"
+    },
+    {
+     "label": "写真:Sarah Stierch、CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "cf7796",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/cf7796.jpg?v=3c5b46",
+    "og": "/img/kiji/cf7796-og.jpg?v=3c5b46",
+    "s": "/img/kiji/cf7796-s.jpg?v=3c5b46",
+    "m": "/img/kiji/cf7796-m.jpg?v=3c5b46",
+    "caption": "広島市の広島平和記念資料館(資料写真)",
+    "credit": "",
+    "file": "commons/Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
    }
   }
  ],
@@ -275,23 +275,23 @@
   },
   {
    "date": "2026-04-23",
-   "url": "/2026/04/23/77899c/",
+   "url": "/2026/04/23/96a8be/",
    "headlines": [
-    "三原中、長崎で異文化に触れる"
+    "資格試験の島内会場、樫立から要望"
    ]
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/8e0db4/",
+   "url": "/2026/04/22/997b0f/",
    "headlines": [
-    "日テレ、台風後の八丈観光を放送"
+    "被災事業者、都の個別相談きょう開催"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/22492f/",
+   "url": "/2026/04/21/0fcb40/",
    "headlines": [
-    "2月の観光客4474人、台風後初の前年超え"
+    "水道本復旧、設計費2億4000万円"
    ]
   },
   {

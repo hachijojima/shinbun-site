@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:04+09:00",
+ "built": "2026-12-25T11:18:30+09:00",
  "prev": "/2026/03/25/",
  "next": "/2026/03/27/",
  "alerts": [],
@@ -49,52 +49,6 @@
  "unko": null,
  "sora": null,
  "articles": [
-  {
-   "headline": "八丈病院、介護保険の訪問看護へ",
-   "body": [
-    "町立八丈病院が2月に始めた訪問看護を、医療保険の利用者から介護保険の利用者にも広げる方針だ。4月からの新年度予算に経費を計上した。訪問に出られる看護師がまだ少なく、病棟の人手を確保しながら、今いる職員を育てる。町は25日、看護師らの募集を改めて呼びかけた。",
-    "訪問看護では、看護師が患者宅で病状を確かめ、薬や排便の管理、リハビリなどを担う。同院が現在対象としているのは、同院に通院し、厚生労働相が定める病気や状態に該当するなど、医療保険で利用できる患者に限られる。受け入れられる人数や職員の配置を考えて対象を絞った。",
-    "町議会は18日、介護保険による訪問看護に必要な経費を見込んだ2026年度病院事業会計予算を可決した。病院側によると、対象を広げるには新たなシステムの導入や業務委託の追加が必要になる。担当者の育成をにらんで準備を進める考えで、開始の時期までは示さなかった。",
-    "菊池裕介病院事務長補佐が同日の町議会で説明したところでは、院内の意向調査で、現在の担当者以外にも訪問看護を希望する看護師がいた。一方で、病棟の業務が最優先となり、定数の中でどう配置するか検討しているという。",
-    "町が正職員として募っている看護師は若干名。訪問看護専任の募集ではなく、採用時期は随時としている。問い合わせは町総務課庶務係（04996・2・1121）へ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町公式X「職員募集中」",
-     "url": "https://x.com/hachijomachi/status/2036710218269327618"
-    },
-    {
-     "label": "八丈町「広報はちじょう」3月号・町立八丈病院職員募集",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=22"
-    },
-    {
-     "label": "八丈町議会3月定例会第3日会議録261～263頁・菊池病院事務長補佐答弁",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21115446/R8_3T3G_0318.pdf"
-    },
-    {
-     "label": "町立八丈病院「訪問看護についてのお知らせ」広報はちじょう2月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=10"
-    },
-    {
-     "label": "八丈町議会「令和8年審議結果」第1回定例会・議案第18号",
-     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "304a3d",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/304a3d.jpg?v=ae10ff",
-    "og": "/img/kiji/304a3d-og.jpg?v=ae10ff",
-    "s": "/img/kiji/304a3d-s.jpg?v=ae10ff",
-    "m": "/img/kiji/304a3d-m.jpg?v=ae10ff",
-    "caption": "町立八丈病院の玄関",
-    "credit": "",
-    "file": "own/byoin-3.jpg"
-   }
-  },
   {
    "headline": "低気圧で汐間道路、再び通行止め",
    "body": [
@@ -171,6 +125,52 @@
     "caption": "【資料写真】橘丸(東海汽船)",
     "credit": "",
     "file": "commons/a051f9-1.jpg"
+   }
+  },
+  {
+   "headline": "八丈病院、介護保険の訪問看護へ",
+   "body": [
+    "町立八丈病院が2月に始めた訪問看護を、医療保険の利用者から介護保険の利用者にも広げる方針だ。4月からの新年度予算に経費を計上した。訪問に出られる看護師がまだ少なく、病棟の人手を確保しながら、今いる職員を育てる。町は25日、看護師らの募集を改めて呼びかけた。",
+    "訪問看護では、看護師が患者宅で病状を確かめ、薬や排便の管理、リハビリなどを担う。同院が現在対象としているのは、同院に通院し、厚生労働相が定める病気や状態に該当するなど、医療保険で利用できる患者に限られる。受け入れられる人数や職員の配置を考えて対象を絞った。",
+    "町議会は18日、介護保険による訪問看護に必要な経費を見込んだ2026年度病院事業会計予算を可決した。病院側によると、対象を広げるには新たなシステムの導入や業務委託の追加が必要になる。担当者の育成をにらんで準備を進める考えで、開始の時期までは示さなかった。",
+    "菊池裕介病院事務長補佐が同日の町議会で説明したところでは、院内の意向調査で、現在の担当者以外にも訪問看護を希望する看護師がいた。一方で、病棟の業務が最優先となり、定数の中でどう配置するか検討しているという。",
+    "町が正職員として募っている看護師は若干名。訪問看護専任の募集ではなく、採用時期は随時としている。問い合わせは町総務課庶務係（04996・2・1121）へ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町公式X「職員募集中」",
+     "url": "https://x.com/hachijomachi/status/2036710218269327618"
+    },
+    {
+     "label": "八丈町「広報はちじょう」3月号・町立八丈病院職員募集",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf#page=22"
+    },
+    {
+     "label": "八丈町議会3月定例会第3日会議録261～263頁・菊池病院事務長補佐答弁",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/08/21115446/R8_3T3G_0318.pdf"
+    },
+    {
+     "label": "町立八丈病院「訪問看護についてのお知らせ」広報はちじょう2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=10"
+    },
+    {
+     "label": "八丈町議会「令和8年審議結果」第1回定例会・議案第18号",
+     "url": "https://www.town.hachijo.tokyo.jp/chousei/chougikai/katsushin/shingi-kekka/r8-shingikekka/"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "304a3d",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/304a3d.jpg?v=ae10ff",
+    "og": "/img/kiji/304a3d-og.jpg?v=ae10ff",
+    "s": "/img/kiji/304a3d-s.jpg?v=ae10ff",
+    "m": "/img/kiji/304a3d-m.jpg?v=ae10ff",
+    "caption": "町立八丈病院の玄関",
+    "credit": "",
+    "file": "own/byoin-3.jpg"
    }
   },
   {

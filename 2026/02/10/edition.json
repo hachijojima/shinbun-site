@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:50:59+09:00",
+ "built": "2026-12-25T11:18:26+09:00",
  "prev": "/2026/02/09/",
  "next": "/2026/02/11/",
  "alerts": [],
@@ -154,6 +154,54 @@
    }
   },
   {
+   "headline": "八高全日制に32人が出願",
+   "body": [
+    "東京都教育委員会が9日発表した都立高入試の応募状況によると、八丈高校全日制の第1次募集に計32人が出願した。普通科は80人の募集に29人で応募倍率は0.36倍、園芸科と家政科を合わせて募る併合科は35人に3人で0.09倍だった。12、13日の志願変更を経て人数が確定する。",
+    "普通科を設ける島しょ部の都立高6校では八高の29人が最多。6校合わせて310人の枠に100人が出願し、昨年の同じ時点に比べ募集は3人増え、応募は10人減った。",
+    "八高全日制は今春、普通科、併合科とも推薦入試を実施せず、学力検査に基づいて選ぶ。願書の取り下げは12日午前9時から午後3時まで、再提出は13日午前9時から正午まで。21日に国語、数学、英語、社会、理科の5教科の学力検査がある。合格発表は3月2日で、午前8時半に合否照会サイト、同9時半に校内掲示で知らせる。"
+   ],
+   "sources": [
+    {
+     "label": "東京都教育委員会「令和8年度東京都立高等学校入学者選抜応募状況」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/archives/application/20260209_ichji_oubo"
+    },
+    {
+     "label": "同「普通科（コース・単位制以外）」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200147-844"
+    },
+    {
+     "label": "同「専門学科・定時制課程（単位制）」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200152-261"
+    },
+    {
+     "label": "同「令和8年度東京都立高等学校入学者選抜応募状況総括表」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200145-399"
+    },
+    {
+     "label": "都立八丈高校「令和8年度 都立八丈高等学校全日制課程 第一学年生徒の募集人員等について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8%E3%80%80HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%B9%B4%E5%8B%9F%E9%9B%86%E4%BA%BA%E5%93%A1.pdf"
+    },
+    {
+     "label": "東京都教育委員会「令和8年度 入試実施方法一覧（別表1）」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/20251024_bo_7_0"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "97be8a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/97be8a.jpg?v=6aea60",
+    "og": "/img/kiji/97be8a-og.jpg?v=6aea60",
+    "s": "/img/kiji/97be8a-s.jpg?v=6aea60",
+    "m": "/img/kiji/97be8a-m.jpg?v=6aea60",
+    "caption": "東京都立八丈高等学校の校舎と駐車場",
+    "credit": "",
+    "file": "own/hachijo-koko-2.jpg"
+   }
+  },
+  {
    "headline": "八丈島で0.6度、校庭に雪",
    "body": [
     "八丈島は9日、最低気温が0.6度まで下がり、坂下でも坂上でも校庭が白く染まった。三根小学校では児童が朝の支度を済ませて雪遊びに繰り出した。富士中学校では午前8時を過ぎると、もうグラウンドの雪は解けていたという。",
@@ -230,54 +278,6 @@
     "credit": "",
     "file": "own/shakyo-1.jpg"
    }
-  },
-  {
-   "headline": "八高全日制に32人が出願",
-   "body": [
-    "東京都教育委員会が9日発表した都立高入試の応募状況によると、八丈高校全日制の第1次募集に計32人が出願した。普通科は80人の募集に29人で応募倍率は0.36倍、園芸科と家政科を合わせて募る併合科は35人に3人で0.09倍だった。12、13日の志願変更を経て人数が確定する。",
-    "普通科を設ける島しょ部の都立高6校では八高の29人が最多。6校合わせて310人の枠に100人が出願し、昨年の同じ時点に比べ募集は3人増え、応募は10人減った。",
-    "八高全日制は今春、普通科、併合科とも推薦入試を実施せず、学力検査に基づいて選ぶ。願書の取り下げは12日午前9時から午後3時まで、再提出は13日午前9時から正午まで。21日に国語、数学、英語、社会、理科の5教科の学力検査がある。合格発表は3月2日で、午前8時半に合否照会サイト、同9時半に校内掲示で知らせる。"
-   ],
-   "sources": [
-    {
-     "label": "東京都教育委員会「令和8年度東京都立高等学校入学者選抜応募状況」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/admission/high_school/archives/application/20260209_ichji_oubo"
-    },
-    {
-     "label": "同「普通科（コース・単位制以外）」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200147-844"
-    },
-    {
-     "label": "同「専門学科・定時制課程（単位制）」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200152-261"
-    },
-    {
-     "label": "同「令和8年度東京都立高等学校入学者選抜応募状況総括表」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/2026-02-09-200145-399"
-    },
-    {
-     "label": "都立八丈高校「令和8年度 都立八丈高等学校全日制課程 第一学年生徒の募集人員等について」",
-     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8%E3%80%80HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%B9%B4%E5%8B%9F%E9%9B%86%E4%BA%BA%E5%93%A1.pdf"
-    },
-    {
-     "label": "東京都教育委員会「令和8年度 入試実施方法一覧（別表1）」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/20251024_bo_7_0"
-    }
-   ],
-   "figure": null,
-   "label": "教育",
-   "audience": "島民",
-   "id": "97be8a",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/97be8a.jpg?v=6aea60",
-    "og": "/img/kiji/97be8a-og.jpg?v=6aea60",
-    "s": "/img/kiji/97be8a-s.jpg?v=6aea60",
-    "m": "/img/kiji/97be8a-m.jpg?v=6aea60",
-    "caption": "東京都立八丈高等学校の校舎と駐車場",
-    "credit": "",
-    "file": "own/hachijo-koko-2.jpg"
-   }
   }
  ],
  "agenda": [
@@ -316,16 +316,16 @@
   },
   {
    "date": "2026-02-07",
-   "url": "/2026/02/07/bcc2bc/",
+   "url": "/2026/02/07/b5f5ed/",
    "headlines": [
-    "長田商店、123日ぶり試験製造"
+    "八丈病院、産婦人科医6日間不在"
    ]
   },
   {
    "date": "2026-02-06",
-   "url": "/2026/02/06/120aa6/",
+   "url": "/2026/02/06/ecf97c/",
    "headlines": [
-    "エヌエヌ生命、島の復興に500万円"
+    "衆院選、あべ氏が八丈島で演説"
    ]
   },
   {

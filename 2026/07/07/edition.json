@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:10+09:00",
+ "built": "2026-12-25T11:18:42+09:00",
  "prev": "/2026/07/06/",
  "next": "/2026/07/08/",
  "alerts": [],
@@ -97,9 +97,9 @@
   },
   {
    "date": "2026-07-04",
-   "url": "/2026/07/04/c356ff/",
+   "url": "/2026/07/04/6e5537/",
    "headlines": [
-    "町立図書館、ネットで予約・延長"
+    "アリ防除薬、6日に配布再開"
    ]
   },
   {
@@ -111,23 +111,23 @@
   },
   {
    "date": "2026-07-02",
-   "url": "/2026/07/02/38c21d/",
+   "url": "/2026/07/02/387d29/",
    "headlines": [
-    "夏まつりに爆風スランプの2人ら"
+    "漏水調査で今夜も5時間断水"
    ]
   },
   {
    "date": "2026-07-01",
-   "url": "/2026/07/01/6bf6c8/",
+   "url": "/2026/07/01/c04113/",
    "headlines": [
-    "町営住宅18戸、8日まで入居募集"
+    "登龍道路、6月8日から閉鎖続く"
    ]
   },
   {
    "date": "2026-06-30",
-   "url": "/2026/06/30/b64f48/",
+   "url": "/2026/06/30/9f8ae0/",
    "headlines": [
-    "クワガタの増減、名大が島民調査"
+    "定期船3日ぶり入港、橘丸が復帰"
    ]
   }
  ],
@@ -259,77 +259,6 @@
     "caption": "こころみクリニック",
     "credit": "",
     "file": "own/kokoromi-clinic-1.jpg"
-   }
-  },
-  {
-   "headline": "養和会演芸大会、7年ぶり開催",
-   "body": [
-    "社会福祉法人養和会は、町内で唯一の特別養護老人ホームを運営している。その養和会が6月23日、演芸大会を7年ぶりに開いた。利用者と職員が歌や踊りを披露し、フィリピン出身とインドネシア出身の職員がそれぞれ踊った。法人が6日、Xに4回に分けて当日の様子を投稿した。",
-    "投稿によると、最初の出し物は利用者のカラオケ「津軽の花」だった。続いて利用者と職員が「ヤマケンサンバⅡ」を踊り、職員は「幸せなら手を叩こう」「りんごの唄」「見上げてごらん夜の星を」を歌った。会場の利用者も一緒に歌ったり手を動かしたりした。フィリピン出身の職員たちは「パンダンゴ サ ダンス」を、インドネシア出身の職員は衣装を着けてトルトルダンスを踊った。インドネシア観光省によると、トルトルは北スマトラのトバ地方に伝わるバタック・トバ文化の伝統舞踊だ。後半はデイサービス利用者のカラオケ「河内おとこ節」、「コウリマ ナニエ」のフラダンス、職員と利用者による流行曲のTikTokメドレーと続いた。最後は職員と利用者、ゲストによる八丈太鼓で締めくくった。",
-    "法人のブログによると、演芸大会は2018年の記事で「今年も」と紹介された恒例行事で、前回は2019年6月28日に開かれた。このときは特養とデイサービスの利用者や職員によるカラオケ、劇、ショメ節と八丈舟歌に加え、フラダンス、八丈島手話サークル「おじゃみ」の手話歌など10の出し物が並んだ。最後は利用者と職員、地域の人による八丈太鼓だった。八丈太鼓で締める流れは今回も変わらなかったが、外国出身の職員による踊りは前回の演目になかった。7年間開かれなかった理由について、法人は投稿でもブログでも触れていない。",
-    "福祉の情報サイト「とうきょう福祉ナビゲーション」によると、第二八丈老人ホームは1986年4月に大賀郷で開設された。東京都保健医療局の島しょ保健所の資料では、町内の特別養護老人ホームはこの1カ所で、入所の定員は100人、ショートステイは20人だ。法人はほかに、デイサービスの八丈島高齢者在宅サービスセンター、訪問介護、居宅介護支援の事業所を運営し、介護職員初任者研修も行っている。法人の公式サイトや採用情報には、外国出身の職員の人数や受け入れた時期・経緯は載っていない。"
-   ],
-   "added": [
-    {
-     "fact": "前回の演芸大会は2019年6月28日。利用者・職員のカラオケや劇、ショメ節と八丈舟歌、フラダンス、八丈島手話サークル「おじゃみ」の手話歌など10の出し物があり、最後は利用者・職員・地域の人による八丈太鼓だった。外国出身職員の演目はなかった",
-     "url": "https://yowakai.sakura.ne.jp/posts/post5.html"
-    },
-    {
-     "fact": "2018年の演芸大会は法人ブログで「今年も」と紹介され、毎年の恒例行事だった",
-     "url": "https://yowakai.sakura.ne.jp/posts/post.html"
-    },
-    {
-     "fact": "トルトルは北スマトラのトバ地方に伝わる、バタック・トバ文化の伝統舞踊（インドネシア観光省）",
-     "url": "https://www.indonesia.travel/jp/ja/travel-ideas/culture/tari-tor-tor-mangalek"
-    },
-    {
-     "fact": "第二八丈老人ホームは1986年4月17日に開設され、定員は100人",
-     "url": "https://www.fukunavi.or.jp/fukunavi/controller?AREA1=&AREA2=&AREA3=&HYK_FL=1&HYK_FLG=&JGY_CD=1340100001&JGY_CD1=&JGY_CD2=&JGY_CD3=&JGY_CD4=&JGY_CD5=&KIGSVC_FL=1&KIGSVC_FLG=&LINE=&NAME=&ROW=360&STATION=&SVCSBR_CD=001&actionID=jgytik&cmd=lst_dt"
-    },
-    {
-     "fact": "八丈町の特別養護老人ホームは1カ所で定員100人、短期入所生活介護は1カ所で20人",
-     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
-    },
-    {
-     "fact": "養和会は特養、短期入所、通所介護、訪問介護、居宅介護支援のほか、介護職員初任者研修を事業としている",
-     "url": "https://www.wam.go.jp/wamnet/zaihyoukaiji/pub/PUB0201000E00.do?_FORMID=PUB0211100&vo_headVO_corporationId=1613106812"
-    }
-   ],
-   "sources": [
-    {
-     "label": "養和会",
-     "url": "https://x.com/yowakai_hachijo/status/2073971679009837538"
-    },
-    {
-     "label": "養和会ブログ「演芸大会が開催されました」",
-     "url": "https://yowakai.sakura.ne.jp/posts/post5.html"
-    },
-    {
-     "label": "養和会ブログ「演芸大会が行われました」",
-     "url": "https://yowakai.sakura.ne.jp/posts/post.html"
-    },
-    {
-     "label": "とうきょう福祉ナビゲーション 第二八丈老人ホーム",
-     "url": "https://www.fukunavi.or.jp/fukunavi/controller?AREA1=&AREA2=&AREA3=&HYK_FL=1&HYK_FLG=&JGY_CD=1340100001&JGY_CD1=&JGY_CD2=&JGY_CD3=&JGY_CD4=&JGY_CD5=&KIGSVC_FL=1&KIGSVC_FLG=&LINE=&NAME=&ROW=360&STATION=&SVCSBR_CD=001&actionID=jgytik&cmd=lst_dt"
-    },
-    {
-     "label": "東京都保健医療局 島しょ保健所 八丈町の紹介",
-     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
-    }
-   ],
-   "label": "くらし",
-   "audience": "島民",
-   "thread_id": "t20260707-30",
-   "id": "62a23e",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/62a23e.jpg?v=c78a5a",
-    "og": "/img/kiji/62a23e-og.jpg?v=c78a5a",
-    "s": "/img/kiji/62a23e-s.jpg?v=c78a5a",
-    "m": "/img/kiji/62a23e-m.jpg?v=c78a5a",
-    "caption": "社会福祉法人 養和会",
-    "credit": "",
-    "file": "own/yowakai-1.jpg"
    }
   },
   {
@@ -548,6 +477,77 @@
     "caption": "東京都立八丈高等学校",
     "credit": "",
     "file": "own/hachijo-koko-2.jpg"
+   }
+  },
+  {
+   "headline": "養和会演芸大会、7年ぶり開催",
+   "body": [
+    "社会福祉法人養和会は、町内で唯一の特別養護老人ホームを運営している。その養和会が6月23日、演芸大会を7年ぶりに開いた。利用者と職員が歌や踊りを披露し、フィリピン出身とインドネシア出身の職員がそれぞれ踊った。法人が6日、Xに4回に分けて当日の様子を投稿した。",
+    "投稿によると、最初の出し物は利用者のカラオケ「津軽の花」だった。続いて利用者と職員が「ヤマケンサンバⅡ」を踊り、職員は「幸せなら手を叩こう」「りんごの唄」「見上げてごらん夜の星を」を歌った。会場の利用者も一緒に歌ったり手を動かしたりした。フィリピン出身の職員たちは「パンダンゴ サ ダンス」を、インドネシア出身の職員は衣装を着けてトルトルダンスを踊った。インドネシア観光省によると、トルトルは北スマトラのトバ地方に伝わるバタック・トバ文化の伝統舞踊だ。後半はデイサービス利用者のカラオケ「河内おとこ節」、「コウリマ ナニエ」のフラダンス、職員と利用者による流行曲のTikTokメドレーと続いた。最後は職員と利用者、ゲストによる八丈太鼓で締めくくった。",
+    "法人のブログによると、演芸大会は2018年の記事で「今年も」と紹介された恒例行事で、前回は2019年6月28日に開かれた。このときは特養とデイサービスの利用者や職員によるカラオケ、劇、ショメ節と八丈舟歌に加え、フラダンス、八丈島手話サークル「おじゃみ」の手話歌など10の出し物が並んだ。最後は利用者と職員、地域の人による八丈太鼓だった。八丈太鼓で締める流れは今回も変わらなかったが、外国出身の職員による踊りは前回の演目になかった。7年間開かれなかった理由について、法人は投稿でもブログでも触れていない。",
+    "福祉の情報サイト「とうきょう福祉ナビゲーション」によると、第二八丈老人ホームは1986年4月に大賀郷で開設された。東京都保健医療局の島しょ保健所の資料では、町内の特別養護老人ホームはこの1カ所で、入所の定員は100人、ショートステイは20人だ。法人はほかに、デイサービスの八丈島高齢者在宅サービスセンター、訪問介護、居宅介護支援の事業所を運営し、介護職員初任者研修も行っている。法人の公式サイトや採用情報には、外国出身の職員の人数や受け入れた時期・経緯は載っていない。"
+   ],
+   "added": [
+    {
+     "fact": "前回の演芸大会は2019年6月28日。利用者・職員のカラオケや劇、ショメ節と八丈舟歌、フラダンス、八丈島手話サークル「おじゃみ」の手話歌など10の出し物があり、最後は利用者・職員・地域の人による八丈太鼓だった。外国出身職員の演目はなかった",
+     "url": "https://yowakai.sakura.ne.jp/posts/post5.html"
+    },
+    {
+     "fact": "2018年の演芸大会は法人ブログで「今年も」と紹介され、毎年の恒例行事だった",
+     "url": "https://yowakai.sakura.ne.jp/posts/post.html"
+    },
+    {
+     "fact": "トルトルは北スマトラのトバ地方に伝わる、バタック・トバ文化の伝統舞踊（インドネシア観光省）",
+     "url": "https://www.indonesia.travel/jp/ja/travel-ideas/culture/tari-tor-tor-mangalek"
+    },
+    {
+     "fact": "第二八丈老人ホームは1986年4月17日に開設され、定員は100人",
+     "url": "https://www.fukunavi.or.jp/fukunavi/controller?AREA1=&AREA2=&AREA3=&HYK_FL=1&HYK_FLG=&JGY_CD=1340100001&JGY_CD1=&JGY_CD2=&JGY_CD3=&JGY_CD4=&JGY_CD5=&KIGSVC_FL=1&KIGSVC_FLG=&LINE=&NAME=&ROW=360&STATION=&SVCSBR_CD=001&actionID=jgytik&cmd=lst_dt"
+    },
+    {
+     "fact": "八丈町の特別養護老人ホームは1カ所で定員100人、短期入所生活介護は1カ所で20人",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
+    },
+    {
+     "fact": "養和会は特養、短期入所、通所介護、訪問介護、居宅介護支援のほか、介護職員初任者研修を事業としている",
+     "url": "https://www.wam.go.jp/wamnet/zaihyoukaiji/pub/PUB0201000E00.do?_FORMID=PUB0211100&vo_headVO_corporationId=1613106812"
+    }
+   ],
+   "sources": [
+    {
+     "label": "養和会",
+     "url": "https://x.com/yowakai_hachijo/status/2073971679009837538"
+    },
+    {
+     "label": "養和会ブログ「演芸大会が開催されました」",
+     "url": "https://yowakai.sakura.ne.jp/posts/post5.html"
+    },
+    {
+     "label": "養和会ブログ「演芸大会が行われました」",
+     "url": "https://yowakai.sakura.ne.jp/posts/post.html"
+    },
+    {
+     "label": "とうきょう福祉ナビゲーション 第二八丈老人ホーム",
+     "url": "https://www.fukunavi.or.jp/fukunavi/controller?AREA1=&AREA2=&AREA3=&HYK_FL=1&HYK_FLG=&JGY_CD=1340100001&JGY_CD1=&JGY_CD2=&JGY_CD3=&JGY_CD4=&JGY_CD5=&KIGSVC_FL=1&KIGSVC_FLG=&LINE=&NAME=&ROW=360&STATION=&SVCSBR_CD=001&actionID=jgytik&cmd=lst_dt"
+    },
+    {
+     "label": "東京都保健医療局 島しょ保健所 八丈町の紹介",
+     "url": "https://www.hokeniryo.metro.tokyo.lg.jp/shisetsu/jigyosyo/hokenjyo/tousyo/hokenshibosyu/chouson/hachijo"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260707-30",
+   "id": "62a23e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/62a23e.jpg?v=c78a5a",
+    "og": "/img/kiji/62a23e-og.jpg?v=c78a5a",
+    "s": "/img/kiji/62a23e-s.jpg?v=c78a5a",
+    "m": "/img/kiji/62a23e-m.jpg?v=c78a5a",
+    "caption": "社会福祉法人 養和会",
+    "credit": "",
+    "file": "own/yowakai-1.jpg"
    }
   }
  ]

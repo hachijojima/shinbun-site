@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:50+09:00",
+ "built": "2026-12-25T11:18:32+09:00",
  "prev": "/2026/04/17/",
  "next": "/2026/04/19/",
  "alerts": [],
@@ -122,133 +122,6 @@
     "caption": "東海汽船の大型客船・橘丸",
     "credit": "",
     "file": "commons/a051f9-1.jpg"
-   }
-  },
-  {
-   "headline": "八丈病院、災害時の診療体制を再構築",
-   "body": [
-    "町立八丈病院は昨秋の台風被害を踏まえ、災害時にも医療を続けられる体制を整える。町長の今年度の施政方針が、災害時を想定した病院の業務継続計画の再構築を掲げた。",
-    "町は、島内での救急医療体制の整備に加え、島外の医療機関とデジタル技術を活用した連携を強化する考えを示した。医療従事者の確保と常設診療科を中心とした医療水準の維持も引き続き進める。",
-    "海や空の交通が途絶すると、島外での治療や医療物資の輸送が難しくなる。病院が災害時にどのような診療機能を維持するか、具体的な計画は今後の取り組みで明らかになる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "80e0b8",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/80e0b8.jpg?v=502d96",
-    "og": "/img/kiji/80e0b8-og.jpg?v=502d96",
-    "s": "/img/kiji/80e0b8-s.jpg?v=502d96",
-    "m": "/img/kiji/80e0b8-m.jpg?v=502d96",
-    "caption": "町立八丈病院の案内板",
-    "credit": "",
-    "file": "own/byoin-4.jpg"
-   }
-  },
-  {
-   "headline": "被災者29世帯、町営住宅に特定入居",
-   "body": [
-    "昨年10月の台風で住まいを失った世帯に対し、八丈町は町営住宅の空き住戸を活用した支援を行っている。昨年12月3日までに29世帯が入居したことが、町議会の資料で分かった。",
-    "住まいを失った世帯への支援では、町営住宅の空き住戸を公募によらず提供する「特定入居」がある。相談は昨年10月15～30日に受け付け、12月3日時点で29世帯が入居した(議会だより)。町公式サイトの案内は3月26日に更新されている。町の災害復興計画は、町営住宅や建設型応急住宅で避難生活を送る被災者がいることを挙げ、恒久的な住宅の確保と、各種支援制度の情報発信を課題としている。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町公式X(ロベレニくん)修理費補助制度の案内 2026年4月17日",
-     "url": "https://x.com/hachijomachi/status/2044992824857538578"
-    },
-    {
-     "label": "八丈町からのお知らせ「一部損壊又は準半壊の住宅の修理費補助制度のご案内」",
-     "url": "https://web.archive.org/web/20260129183342/http://hachijo.info/info/?p=29312"
-    },
-    {
-     "label": "八丈町公式X(ロベレニくん)一部損壊補助の申込期限の延長について 2026年3月19日",
-     "url": "https://x.com/hachijomachi/status/2034441685913264491"
-    },
-    {
-     "label": "東京都八丈町X 補助金申請の受付期間延長 2026年3月17日",
-     "url": "https://x.com/hachijotown/status/2033683479502921885"
-    },
-    {
-     "label": "東京都八丈町X 防災八丈 住宅修理の補助金(期限3月31日)2026年1月28日",
-     "url": "https://x.com/hachijotown/status/2016349260179186144"
-    },
-    {
-     "label": "東京都八丈町X 防災八丈 一部損壊住宅の修理費補助 2026年4月8日",
-     "url": "https://x.com/hachijotown/status/2041790649855320126"
-    },
-    {
-     "label": "八丈町公式サイト 新着情報一覧",
-     "url": "https://www.town.hachijo.tokyo.jp/news/?paged=14"
-    },
-    {
-     "label": "八丈町災害復興計画(令和7年台風第22号、第23号)令和8年2月 八丈町",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf"
-    },
-    {
-     "label": "八丈町議会 議会だより217号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24181314/r080225.pdf"
-    },
-    {
-     "label": "令和7年第四回八丈町議会定例会会議録",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24160900/20251215.pdf"
-    },
-    {
-     "label": "令和8年度八丈町一般会計補正予算書",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130550/ipp02.pdf"
-    },
-    {
-     "label": "八丈町公式サイト「台風22号により住居を失った方の町営住宅への入居相談について」",
-     "url": "https://www.town.hachijo.tokyo.jp/kurashi/chouei-jutaku/cho-oshirase/taihuu22nyuukyosoudan/"
-    },
-    {
-     "label": "八丈町公式X(ロベレニくん)KITTE丸の内イベント初日 2026年4月11日",
-     "url": "https://x.com/hachijomachi/status/2042783535581532212"
-    },
-    {
-     "label": "八丈町公式X(ロベレニくん)KITTE丸の内イベント告知 2026年4月10日",
-     "url": "https://x.com/hachijomachi/status/2042528969984217220"
-    },
-    {
-     "label": "あしたば加工工場X KITTE丸の内イベントの御礼 2026年4月14日",
-     "url": "https://x.com/ashitabaya8jo/status/2043853201083118065"
-    },
-    {
-     "label": "あしたば加工工場X 結ノ葉の島グッズ販売 2026年4月17日",
-     "url": "https://x.com/ashitabaya8jo/status/2044931054381982094"
-    },
-    {
-     "label": "For Good あしたば加工工場 活動報告Vol.25 結ノ葉のオープン日程について",
-     "url": "https://for-good.net/project/1002849/activity/detail/12639"
-    },
-    {
-     "label": "松岡千晶 X 八丈島・青ヶ島復興イベント 2026年4月12日",
-     "url": "https://x.com/chibooovv/status/2043277615721849194"
-    },
-    {
-     "label": "麻雀プロの八丈島物語「台風を乗り越えて。たくさんの方の想いが形になったサイコーの復興イベント」2026年4月17日",
-     "url": "https://chibooop.com/12231/"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "71860c",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/71860c.jpg?v=4a0112",
-    "og": "/img/kiji/71860c-og.jpg?v=4a0112",
-    "s": "/img/kiji/71860c-s.jpg?v=4a0112",
-    "m": "/img/kiji/71860c-m.jpg?v=4a0112",
-    "caption": "八丈町営住宅",
-    "credit": "",
-    "file": "own/chouei-jutaku-1.jpg"
    }
   },
   {
@@ -371,6 +244,133 @@
     "credit": "",
     "file": "own/gyokyo-joseibu-2.jpg"
    }
+  },
+  {
+   "headline": "被災者29世帯、町営住宅に特定入居",
+   "body": [
+    "昨年10月の台風で住まいを失った世帯に対し、八丈町は町営住宅の空き住戸を活用した支援を行っている。昨年12月3日までに29世帯が入居したことが、町議会の資料で分かった。",
+    "住まいを失った世帯への支援では、町営住宅の空き住戸を公募によらず提供する「特定入居」がある。相談は昨年10月15～30日に受け付け、12月3日時点で29世帯が入居した(議会だより)。町公式サイトの案内は3月26日に更新されている。町の災害復興計画は、町営住宅や建設型応急住宅で避難生活を送る被災者がいることを挙げ、恒久的な住宅の確保と、各種支援制度の情報発信を課題としている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町公式X(ロベレニくん)修理費補助制度の案内 2026年4月17日",
+     "url": "https://x.com/hachijomachi/status/2044992824857538578"
+    },
+    {
+     "label": "八丈町からのお知らせ「一部損壊又は準半壊の住宅の修理費補助制度のご案内」",
+     "url": "https://web.archive.org/web/20260129183342/http://hachijo.info/info/?p=29312"
+    },
+    {
+     "label": "八丈町公式X(ロベレニくん)一部損壊補助の申込期限の延長について 2026年3月19日",
+     "url": "https://x.com/hachijomachi/status/2034441685913264491"
+    },
+    {
+     "label": "東京都八丈町X 補助金申請の受付期間延長 2026年3月17日",
+     "url": "https://x.com/hachijotown/status/2033683479502921885"
+    },
+    {
+     "label": "東京都八丈町X 防災八丈 住宅修理の補助金(期限3月31日)2026年1月28日",
+     "url": "https://x.com/hachijotown/status/2016349260179186144"
+    },
+    {
+     "label": "東京都八丈町X 防災八丈 一部損壊住宅の修理費補助 2026年4月8日",
+     "url": "https://x.com/hachijotown/status/2041790649855320126"
+    },
+    {
+     "label": "八丈町公式サイト 新着情報一覧",
+     "url": "https://www.town.hachijo.tokyo.jp/news/?paged=14"
+    },
+    {
+     "label": "八丈町災害復興計画(令和7年台風第22号、第23号)令和8年2月 八丈町",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/02152143/drp.pdf"
+    },
+    {
+     "label": "八丈町議会 議会だより217号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24181314/r080225.pdf"
+    },
+    {
+     "label": "令和7年第四回八丈町議会定例会会議録",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/24160900/20251215.pdf"
+    },
+    {
+     "label": "令和8年度八丈町一般会計補正予算書",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/04/17130550/ipp02.pdf"
+    },
+    {
+     "label": "八丈町公式サイト「台風22号により住居を失った方の町営住宅への入居相談について」",
+     "url": "https://www.town.hachijo.tokyo.jp/kurashi/chouei-jutaku/cho-oshirase/taihuu22nyuukyosoudan/"
+    },
+    {
+     "label": "八丈町公式X(ロベレニくん)KITTE丸の内イベント初日 2026年4月11日",
+     "url": "https://x.com/hachijomachi/status/2042783535581532212"
+    },
+    {
+     "label": "八丈町公式X(ロベレニくん)KITTE丸の内イベント告知 2026年4月10日",
+     "url": "https://x.com/hachijomachi/status/2042528969984217220"
+    },
+    {
+     "label": "あしたば加工工場X KITTE丸の内イベントの御礼 2026年4月14日",
+     "url": "https://x.com/ashitabaya8jo/status/2043853201083118065"
+    },
+    {
+     "label": "あしたば加工工場X 結ノ葉の島グッズ販売 2026年4月17日",
+     "url": "https://x.com/ashitabaya8jo/status/2044931054381982094"
+    },
+    {
+     "label": "For Good あしたば加工工場 活動報告Vol.25 結ノ葉のオープン日程について",
+     "url": "https://for-good.net/project/1002849/activity/detail/12639"
+    },
+    {
+     "label": "松岡千晶 X 八丈島・青ヶ島復興イベント 2026年4月12日",
+     "url": "https://x.com/chibooovv/status/2043277615721849194"
+    },
+    {
+     "label": "麻雀プロの八丈島物語「台風を乗り越えて。たくさんの方の想いが形になったサイコーの復興イベント」2026年4月17日",
+     "url": "https://chibooop.com/12231/"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "71860c",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/71860c.jpg?v=4a0112",
+    "og": "/img/kiji/71860c-og.jpg?v=4a0112",
+    "s": "/img/kiji/71860c-s.jpg?v=4a0112",
+    "m": "/img/kiji/71860c-m.jpg?v=4a0112",
+    "caption": "八丈町営住宅",
+    "credit": "",
+    "file": "own/chouei-jutaku-1.jpg"
+   }
+  },
+  {
+   "headline": "八丈病院、災害時の診療体制を再構築",
+   "body": [
+    "町立八丈病院は昨秋の台風被害を踏まえ、災害時にも医療を続けられる体制を整える。町長の今年度の施政方針が、災害時を想定した病院の業務継続計画の再構築を掲げた。",
+    "町は、島内での救急医療体制の整備に加え、島外の医療機関とデジタル技術を活用した連携を強化する考えを示した。医療従事者の確保と常設診療科を中心とした医療水準の維持も引き続き進める。",
+    "海や空の交通が途絶すると、島外での治療や医療物資の輸送が難しくなる。病院が災害時にどのような診療機能を維持するか、具体的な計画は今後の取り組みで明らかになる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "80e0b8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/80e0b8.jpg?v=502d96",
+    "og": "/img/kiji/80e0b8-og.jpg?v=502d96",
+    "s": "/img/kiji/80e0b8-s.jpg?v=502d96",
+    "m": "/img/kiji/80e0b8-m.jpg?v=502d96",
+    "caption": "町立八丈病院の案内板",
+    "credit": "",
+    "file": "own/byoin-4.jpg"
+   }
   }
  ],
  "agenda": [
@@ -423,16 +423,16 @@
   },
   {
    "date": "2026-04-14",
-   "url": "/2026/04/14/1b5095/",
+   "url": "/2026/04/14/58e5b5/",
    "headlines": [
-    "にっぽん丸送別式、きょう8時10分"
+    "固定資産税の縦覧、被災家屋の評価も"
    ]
   },
   {
    "date": "2026-04-13",
-   "url": "/2026/04/13/7b3735/",
+   "url": "/2026/04/13/b7f9da/",
    "headlines": [
-    "農業研修生5人、研修を1年延長"
+    "町一般会計148億円、衛生費が急増"
    ]
   },
   {
@@ -444,9 +444,9 @@
   },
   {
    "date": "2026-04-11",
-   "url": "/2026/04/11/1dd45d/",
+   "url": "/2026/04/11/105582/",
    "headlines": [
-    "東京駅で八丈島・青ヶ島の物産展"
+    "羽田便10日全欠航、船は条件付き"
    ]
   }
  ],

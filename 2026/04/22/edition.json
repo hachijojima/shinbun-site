@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-17T14:39:55+09:00",
+ "built": "2026-12-25T11:18:33+09:00",
  "prev": "/2026/04/21/",
  "next": "/2026/04/23/",
  "alerts": [],
@@ -58,66 +58,6 @@
  "sora": null,
  "articles": [
   {
-   "headline": "日テレ、台風後の八丈観光を放送",
-   "body": [
-    "日本テレビの報道番組「news every.」は21日、昨秋の台風から復興を目指す八丈島の観光を取り上げた。同局は番組の映像を日テレNEWSの公式YouTubeでも公開した。",
-    "番組は3月から始まった東京都の観光復興キャンペーンと、島内の宿泊施設や飲食店を訪れる旅行者を紹介した。観光客を呼び戻そうとする島の取り組みが、首都圏を中心とする視聴者に向けて伝えられた。",
-    "町の推計では2月の観光客は前年同月比3.1％増だった。割引事業が始まった3月以降の来島状況が、観光回復を測る次の材料となる。"
-   ],
-   "sources": [
-    {
-     "label": "日本テレビ「news every.」2026年4月21日放送",
-     "url": "https://www.youtube.com/watch?v=F74HaUbQBYM"
-    },
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
-    }
-   ],
-   "figure": null,
-   "label": "産業",
-   "audience": "両方",
-   "id": "8e0db4",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/8e0db4.jpg?v=567798",
-    "og": "/img/kiji/8e0db4-og.jpg?v=567798",
-    "s": "/img/kiji/8e0db4-s.jpg?v=567798",
-    "m": "/img/kiji/8e0db4-m.jpg?v=567798",
-    "caption": "八丈ビューホテル",
-    "credit": "",
-    "file": "own/view-hotel-1.jpg"
-   }
-  },
-  {
-   "headline": "住家被害調査1574件、罹災証明872件",
-   "body": [
-    "昨秋の台風に伴う住家被害の認定調査は1574件に上り、生活再建支援にかかわる罹災証明の発行は1月末時点で872件だった。山下奉也町長が今年度の施政方針で示した。",
-    "台風の後、町は東京都などからの応援職員と協力し、被害家屋の調査を進めた。被災者の生活再建支援に関するシステムも活用したという。",
-    "町は今年度、同システムを扱える職員の育成と、災害時に他の自治体からの応援を受ける体制の強化に努める。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "6daba9",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/6daba9.jpg?v=d4ca53",
-    "og": "/img/kiji/6daba9-og.jpg?v=d4ca53",
-    "s": "/img/kiji/6daba9-s.jpg?v=d4ca53",
-    "m": "/img/kiji/6daba9-m.jpg?v=d4ca53",
-    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
-    "credit": "",
-    "file": "own/yakuba-5.jpg"
-   }
-  },
-  {
    "headline": "被災事業者、都の個別相談きょう開催",
    "body": [
     "東京都産業労働局は22日、昨秋の台風で被災した中小企業などに向けた個別相談会を八丈島で開く予定だ。施設や設備の再建を支える「地域企業再建支援事業」の申請などが相談の対象となる。",
@@ -157,31 +97,31 @@
    }
   },
   {
-   "headline": "町の無料英会話、5月8日まで募集",
+   "headline": "住家被害調査1574件、罹災証明872件",
    "body": [
-    "八丈町は今年度の英会話教室の参加者を募集している。島に住む小学生以上が対象で、受講料は無料。5月8日まで申し込みを受け付ける。",
-    "小学生向けのほか、中高生を含む一般向け、未就学児を連れて親子で受けられるクラスがある。会場は大賀郷公民館（月・火曜）、三根公民館（水・金曜）、中之郷公民館（木曜）。",
-    "申し込みは広報4月号の申込フォーム、または教育課窓口・各出張所で配る書類で行う。締め切り後にクラスを編成し、受講者に知らせる。問い合わせは教育課生涯学習係（04996-2-7071）。"
+    "昨秋の台風に伴う住家被害の認定調査は1574件に上り、生活再建支援にかかわる罹災証明の発行は1月末時点で872件だった。山下奉也町長が今年度の施政方針で示した。",
+    "台風の後、町は東京都などからの応援職員と協力し、被害家屋の調査を進めた。被災者の生活再建支援に関するシステムも活用したという。",
+    "町は今年度、同システムを扱える職員の育成と、災害時に他の自治体からの応援を受ける体制の強化に努める。"
    ],
    "sources": [
     {
      "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=28"
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
     }
    ],
    "figure": null,
-   "label": "教育",
+   "label": "町政",
    "audience": "島民",
-   "id": "952443",
+   "id": "6daba9",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/952443.jpg?v=d6e055",
-    "og": "/img/kiji/952443-og.jpg?v=d6e055",
-    "s": "/img/kiji/952443-s.jpg?v=d6e055",
-    "m": "/img/kiji/952443-m.jpg?v=d6e055",
-    "caption": "大賀郷公民館",
+    "src": "/img/kiji/6daba9.jpg?v=d4ca53",
+    "og": "/img/kiji/6daba9-og.jpg?v=d4ca53",
+    "s": "/img/kiji/6daba9-s.jpg?v=d4ca53",
+    "m": "/img/kiji/6daba9-m.jpg?v=d4ca53",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
-    "file": "own/okago-kominkan-1.jpg"
+    "file": "own/yakuba-5.jpg"
    }
   },
   {
@@ -209,6 +149,66 @@
     "caption": "八丈町保健福祉センター",
     "credit": "",
     "file": "own/hoken-fukushi-2.jpg"
+   }
+  },
+  {
+   "headline": "日テレ、台風後の八丈観光を放送",
+   "body": [
+    "日本テレビの報道番組「news every.」は21日、昨秋の台風から復興を目指す八丈島の観光を取り上げた。同局は番組の映像を日テレNEWSの公式YouTubeでも公開した。",
+    "番組は3月から始まった東京都の観光復興キャンペーンと、島内の宿泊施設や飲食店を訪れる旅行者を紹介した。観光客を呼び戻そうとする島の取り組みが、首都圏を中心とする視聴者に向けて伝えられた。",
+    "町の推計では2月の観光客は前年同月比3.1％増だった。割引事業が始まった3月以降の来島状況が、観光回復を測る次の材料となる。"
+   ],
+   "sources": [
+    {
+     "label": "日本テレビ「news every.」2026年4月21日放送",
+     "url": "https://www.youtube.com/watch?v=F74HaUbQBYM"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "8e0db4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/8e0db4.jpg?v=567798",
+    "og": "/img/kiji/8e0db4-og.jpg?v=567798",
+    "s": "/img/kiji/8e0db4-s.jpg?v=567798",
+    "m": "/img/kiji/8e0db4-m.jpg?v=567798",
+    "caption": "八丈ビューホテル",
+    "credit": "",
+    "file": "own/view-hotel-1.jpg"
+   }
+  },
+  {
+   "headline": "町の無料英会話、5月8日まで募集",
+   "body": [
+    "八丈町は今年度の英会話教室の参加者を募集している。島に住む小学生以上が対象で、受講料は無料。5月8日まで申し込みを受け付ける。",
+    "小学生向けのほか、中高生を含む一般向け、未就学児を連れて親子で受けられるクラスがある。会場は大賀郷公民館（月・火曜）、三根公民館（水・金曜）、中之郷公民館（木曜）。",
+    "申し込みは広報4月号の申込フォーム、または教育課窓口・各出張所で配る書類で行う。締め切り後にクラスを編成し、受講者に知らせる。問い合わせは教育課生涯学習係（04996-2-7071）。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=28"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "952443",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/952443.jpg?v=d6e055",
+    "og": "/img/kiji/952443-og.jpg?v=d6e055",
+    "s": "/img/kiji/952443-s.jpg?v=d6e055",
+    "m": "/img/kiji/952443-m.jpg?v=d6e055",
+    "caption": "大賀郷公民館",
+    "credit": "",
+    "file": "own/okago-kominkan-1.jpg"
    }
   }
  ],
@@ -252,9 +252,9 @@
  "ichimen_week": [
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/22492f/",
+   "url": "/2026/04/21/0fcb40/",
    "headlines": [
-    "2月の観光客4474人、台風後初の前年超え"
+    "水道本復旧、設計費2億4000万円"
    ]
   },
   {

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:51:04+09:00",
+ "built": "2026-12-25T11:18:30+09:00",
  "prev": "/2026/03/24/",
  "next": "/2026/03/26/",
  "alerts": [],
@@ -136,68 +136,6 @@
    }
   },
   {
-   "headline": "大賀郷小18人、三原小8人卒業",
-   "body": [
-    "八丈町立大賀郷小学校で24日、18人が卒業した。卒業生と在校生が声を合わせて別れの歌と校歌を歌った。三原小学校では8人が卒業した。",
-    "大賀郷小では今月11、12日、感染症やその疑いで6年生を学級閉鎖にした。",
-    "学級閉鎖明けの13日に、全校で初めて卒業式の練習をした。",
-    "卒業式まで1週間となった17日には6年生が全員そろい、式での作法や呼びかけを練習した。雨だった式の前日から一転、24日は朝から日が差した。全校で歌ったのは「さよならを思い出に」と校歌の2曲だ。",
-    "三原小でも晴天の下、卒業生が在校生との別れを惜しんだ。参列した山本忠志町議会議長によると、校長は式辞で「夢」「自立」「共に生きる」の三つを卒業生に伝えた。"
-   ],
-   "sources": [
-    {
-     "label": "大賀郷小「卒業生18名 旅立ちました」",
-     "url": "https://okago-es.8jo.ed.jp/n/n3537c4275664"
-    },
-    {
-     "label": "大賀郷小「6年生は元気です」",
-     "url": "https://okago-es.8jo.ed.jp/n/nb9c68e57111c"
-    },
-    {
-     "label": "大賀郷小「準備万端 明日は卒業式」",
-     "url": "https://okago-es.8jo.ed.jp/n/n98e1bd654b29"
-    },
-    {
-     "label": "三原小「晴れやかに、卒業生8名、門出を祝いました。」",
-     "url": "https://mihara-es.8jo.ed.jp/n/n11f2097d36ba"
-    },
-    {
-     "label": "山本忠志町議会議長「三原小学校卒業式にて」",
-     "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/03/24/"
-    },
-    {
-     "label": "大賀郷小「式歌も心を込めて 大音量で」",
-     "url": "https://okago-es.8jo.ed.jp/n/n5aa3c9a09d9b"
-    },
-    {
-     "label": "大賀郷小「6年生 学級閉鎖のお知らせ」",
-     "url": "https://okago-es.8jo.ed.jp/n/n7880e3fbd9cb"
-    },
-    {
-     "label": "大賀郷小「感謝と決意を形に 卒業式練習が始まりました」",
-     "url": "https://okago-es.8jo.ed.jp/n/n06a04f8abca2"
-    },
-    {
-     "label": "大賀郷小「本日 大賀郷小学校 卒業式です」",
-     "url": "https://okago-es.8jo.ed.jp/n/n2608b7b1c2ef"
-    }
-   ],
-   "figure": null,
-   "label": "教育",
-   "audience": "島民",
-   "id": "b7462c",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/b7462c.jpg?v=c9dbed",
-    "og": "/img/kiji/b7462c-og.jpg?v=c9dbed",
-    "s": "/img/kiji/b7462c-s.jpg?v=c9dbed",
-    "m": "/img/kiji/b7462c-m.jpg?v=c9dbed",
-    "caption": "大賀郷小学校の校門",
-    "credit": "",
-    "file": "own/okago-sho-3.jpg"
-   }
-  },
-  {
    "headline": "防波堤復旧、空撮で着工10日早く",
    "body": [
     "昨年の台風で被災した八丈島の防波堤で、東京都がドローンで上空から測ったデータを使い、復旧工事に取りかかるまでの期間を約10日短縮した。都の田中彰港湾局長が24日、都議会予算特別委員会で明らかにした。",
@@ -260,6 +198,68 @@
     "caption": "三根出張所の看板",
     "credit": "",
     "file": "own/mitsune-shucchojo-2.jpg"
+   }
+  },
+  {
+   "headline": "大賀郷小18人、三原小8人卒業",
+   "body": [
+    "八丈町立大賀郷小学校で24日、18人が卒業した。卒業生と在校生が声を合わせて別れの歌と校歌を歌った。三原小学校では8人が卒業した。",
+    "大賀郷小では今月11、12日、感染症やその疑いで6年生を学級閉鎖にした。",
+    "学級閉鎖明けの13日に、全校で初めて卒業式の練習をした。",
+    "卒業式まで1週間となった17日には6年生が全員そろい、式での作法や呼びかけを練習した。雨だった式の前日から一転、24日は朝から日が差した。全校で歌ったのは「さよならを思い出に」と校歌の2曲だ。",
+    "三原小でも晴天の下、卒業生が在校生との別れを惜しんだ。参列した山本忠志町議会議長によると、校長は式辞で「夢」「自立」「共に生きる」の三つを卒業生に伝えた。"
+   ],
+   "sources": [
+    {
+     "label": "大賀郷小「卒業生18名 旅立ちました」",
+     "url": "https://okago-es.8jo.ed.jp/n/n3537c4275664"
+    },
+    {
+     "label": "大賀郷小「6年生は元気です」",
+     "url": "https://okago-es.8jo.ed.jp/n/nb9c68e57111c"
+    },
+    {
+     "label": "大賀郷小「準備万端 明日は卒業式」",
+     "url": "https://okago-es.8jo.ed.jp/n/n98e1bd654b29"
+    },
+    {
+     "label": "三原小「晴れやかに、卒業生8名、門出を祝いました。」",
+     "url": "https://mihara-es.8jo.ed.jp/n/n11f2097d36ba"
+    },
+    {
+     "label": "山本忠志町議会議長「三原小学校卒業式にて」",
+     "url": "https://www.komei.or.jp/km/hachijou-yamamoto-tadashi/2026/03/24/"
+    },
+    {
+     "label": "大賀郷小「式歌も心を込めて 大音量で」",
+     "url": "https://okago-es.8jo.ed.jp/n/n5aa3c9a09d9b"
+    },
+    {
+     "label": "大賀郷小「6年生 学級閉鎖のお知らせ」",
+     "url": "https://okago-es.8jo.ed.jp/n/n7880e3fbd9cb"
+    },
+    {
+     "label": "大賀郷小「感謝と決意を形に 卒業式練習が始まりました」",
+     "url": "https://okago-es.8jo.ed.jp/n/n06a04f8abca2"
+    },
+    {
+     "label": "大賀郷小「本日 大賀郷小学校 卒業式です」",
+     "url": "https://okago-es.8jo.ed.jp/n/n2608b7b1c2ef"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "b7462c",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/b7462c.jpg?v=c9dbed",
+    "og": "/img/kiji/b7462c-og.jpg?v=c9dbed",
+    "s": "/img/kiji/b7462c-s.jpg?v=c9dbed",
+    "m": "/img/kiji/b7462c-m.jpg?v=c9dbed",
+    "caption": "大賀郷小学校の校門",
+    "credit": "",
+    "file": "own/okago-sho-3.jpg"
    }
   }
  ],
@@ -333,9 +333,9 @@
   },
   {
    "date": "2026-03-18",
-   "url": "/2026/03/18/61e455/",
+   "url": "/2026/03/18/9faa07/",
    "headlines": [
-    "農業復旧、95経営体が補助申請"
+    "一部損壊の修理補助、6月末まで"
    ]
   }
  ],

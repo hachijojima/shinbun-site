@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-21T08:50:58+09:00",
+ "built": "2026-12-25T11:18:25+09:00",
  "prev": "/2026/01/31/",
  "next": "/2026/02/02/",
  "alerts": [],
@@ -57,52 +57,6 @@
  "unko": null,
  "sora": null,
  "articles": [
-  {
-   "headline": "1月の雨32.5ミリ、過去最少",
-   "body": [
-    "八丈島の1月の降水量は32.5ミリで、気象庁に記録が残る1907年以降、1月として最も少なかった。平年のわずか16％。これまで最も少なかった1985年の56ミリを23.5ミリ下回り、41年ぶりに記録を更新した。",
-    "気象庁の観測点「八丈島」の1月1～31日の日別の値を本紙が集計した。平年値は1991～2020年の30年間の平均で201.7ミリ。昨年1月は194.5ミリと平年に近かったが、今年は日降水量が1ミリ以上の日が3日しかなかった。",
-    "最も降ったのは11日の21ミリで、これだけで月の降水量の約3分の2を占めた。13日に7.5ミリ、19日に1.5ミリを観測したものの、以降、月末までの12日間で雨量計の数字が動いたのは22、23、29日の各0.5ミリだけだった。",
-    "一方、日照時間は計124.8時間に上り、平年の84.9時間をほぼ40時間上回った。中旬には、最高気温が17日に18.1度、18日に17.9度、19日に17.8度まで上がった。",
-    "月末にかけては寒さが戻った。最高気温が10度に届かなかった日は8日あり、うち6日は下旬に集中した。31日も最高気温は8.8度だった。"
-   ],
-   "sources": [
-    {
-     "label": "気象庁「八丈島 2026年1月（日ごとの値）主な要素」",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=1&day=&view="
-    },
-    {
-     "label": "気象庁「八丈島 観測史上1～10位の値（1月としての値）」月降水量の少ない方から",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?block_no=47678&day=9&month=01&prec_no=44&view=a1s&year=2025"
-    },
-    {
-     "label": "気象庁「八丈島 平年値（年・月ごとの値）」",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
-    },
-    {
-     "label": "気象庁「八丈島 2025年（月ごとの値）」",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=1&day=&view="
-    },
-    {
-     "label": "写真:日本気象学会『天気』1959年5月号「地方だより 八丈島測候所」から",
-     "url": "https://www.metsoc.jp/tenki/pdf/1959/1959_05_c3.pdf"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "48e80e",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/48e80e.jpg?v=e06d07",
-    "og": "/img/kiji/48e80e-og.jpg?v=e06d07",
-    "s": "/img/kiji/48e80e-s.jpg?v=e06d07",
-    "m": "/img/kiji/48e80e-m.jpg?v=e06d07",
-    "caption": "【資料写真】1959年の八丈島測候所と百葉箱",
-    "credit": "",
-    "file": "commons/tenki1959-hachijo-sokkoujo.jpg"
-   }
-  },
   {
    "headline": "水道料金、4月請求分まで無料",
    "body": [
@@ -240,6 +194,52 @@
    }
   },
   {
+   "headline": "1月の雨32.5ミリ、過去最少",
+   "body": [
+    "八丈島の1月の降水量は32.5ミリで、気象庁に記録が残る1907年以降、1月として最も少なかった。平年のわずか16％。これまで最も少なかった1985年の56ミリを23.5ミリ下回り、41年ぶりに記録を更新した。",
+    "気象庁の観測点「八丈島」の1月1～31日の日別の値を本紙が集計した。平年値は1991～2020年の30年間の平均で201.7ミリ。昨年1月は194.5ミリと平年に近かったが、今年は日降水量が1ミリ以上の日が3日しかなかった。",
+    "最も降ったのは11日の21ミリで、これだけで月の降水量の約3分の2を占めた。13日に7.5ミリ、19日に1.5ミリを観測したものの、以降、月末までの12日間で雨量計の数字が動いたのは22、23、29日の各0.5ミリだけだった。",
+    "一方、日照時間は計124.8時間に上り、平年の84.9時間をほぼ40時間上回った。中旬には、最高気温が17日に18.1度、18日に17.9度、19日に17.8度まで上がった。",
+    "月末にかけては寒さが戻った。最高気温が10度に届かなかった日は8日あり、うち6日は下旬に集中した。31日も最高気温は8.8度だった。"
+   ],
+   "sources": [
+    {
+     "label": "気象庁「八丈島 2026年1月（日ごとの値）主な要素」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=1&day=&view="
+    },
+    {
+     "label": "気象庁「八丈島 観測史上1～10位の値（1月としての値）」月降水量の少ない方から",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/rank_s.php?block_no=47678&day=9&month=01&prec_no=44&view=a1s&year=2025"
+    },
+    {
+     "label": "気象庁「八丈島 平年値（年・月ごとの値）」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "label": "気象庁「八丈島 2025年（月ごとの値）」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=1&day=&view="
+    },
+    {
+     "label": "写真:日本気象学会『天気』1959年5月号「地方だより 八丈島測候所」から",
+     "url": "https://www.metsoc.jp/tenki/pdf/1959/1959_05_c3.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "48e80e",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/48e80e.jpg?v=e06d07",
+    "og": "/img/kiji/48e80e-og.jpg?v=e06d07",
+    "s": "/img/kiji/48e80e-s.jpg?v=e06d07",
+    "m": "/img/kiji/48e80e-m.jpg?v=e06d07",
+    "caption": "【資料写真】1959年の八丈島測候所と百葉箱",
+    "credit": "",
+    "file": "commons/tenki1959-hachijo-sokkoujo.jpg"
+   }
+  },
+  {
    "headline": "大賀郷小、学芸会で歌い継ぐ曲",
    "body": [
     "大賀郷小学校で1月31日、学芸会が開かれた。全校児童の歌声も響いた。開会式に向けて練習を重ねたのは、同校で20年以上歌い継いできた「冬のシューティングスター」だ。保護者や地域の人が会場を訪れた。",
@@ -307,9 +307,9 @@
   },
   {
    "date": "2026-01-30",
-   "url": "/2026/01/30/079cc7/",
+   "url": "/2026/01/30/93737f/",
    "headlines": [
-    "七島信組、障害で送金一時停止"
+    "東京3区、3候補が公報に島の政策"
    ]
   },
   {

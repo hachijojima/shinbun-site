@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-23T11:15:25+09:00",
+ "built": "2026-12-25T11:18:33+09:00",
  "prev": "/2026/04/20/",
  "next": "/2026/04/22/",
  "alerts": [],
@@ -58,6 +58,34 @@
  "sora": null,
  "articles": [
   {
+   "headline": "水道本復旧、設計費2億4000万円",
+   "body": [
+    "台風で被災した水道施設を本格的に復旧するため、八丈町は今年度の設計費に2億4000万円を計上した。広報4月号に掲載した町長の施政方針で示した。",
+    "昨年10月の台風では、水源と浄水場を結ぶ導水管などが各地で被害を受けた。応急復旧と仮設の設備による給水を続けながら、町は国や都と連携して本復旧の準備を進める。",
+    "今回計上されたのは本復旧工事に向けた設計費で、すべての工事費を示したものではない。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "0fcb40",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/0fcb40.jpg?v=948365",
+    "og": "/img/kiji/0fcb40-og.jpg?v=948365",
+    "s": "/img/kiji/0fcb40-s.jpg?v=948365",
+    "m": "/img/kiji/0fcb40-m.jpg?v=948365",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "credit": "",
+    "file": "own/yakuba-6.jpg"
+   }
+  },
+  {
    "headline": "2月の観光客4474人、台風後初の前年超え",
    "body": [
     "八丈島を2月に訪れた観光客は町の推計で4474人となり、前年同月を3.1％上回った。町の広報4月号によると、昨年10月の台風以降で前年同月を超えたのは初めてだ。",
@@ -90,31 +118,63 @@
    }
   },
   {
-   "headline": "水道本復旧、設計費2億4000万円",
+   "headline": "後期高齢者医療、子育て支援金分を新設",
    "body": [
-    "台風で被災した水道施設を本格的に復旧するため、八丈町は今年度の設計費に2億4000万円を計上した。広報4月号に掲載した町長の施政方針で示した。",
-    "昨年10月の台風では、水源と浄水場を結ぶ導水管などが各地で被害を受けた。応急復旧と仮設の設備による給水を続けながら、町は国や都と連携して本復旧の準備を進める。",
-    "今回計上されたのは本復旧工事に向けた設計費で、すべての工事費を示したものではない。"
+    "2026年度の後期高齢者医療保険料には、新たに子ども・子育て支援金の負担分が加わる。八丈町が広報4月号で今年度の保険料の内訳を知らせた。",
+    "医療分の均等割額は年5万3300円、支援金分は1300円で、合わせて5万4600円。これに所得に応じた負担分が加わる。所得割率は医療分9.88％、支援金分0.26％。合計の年間上限は87万1000円となる。",
+    "所得の低い世帯には均等割などの軽減制度があり、所得申告が必要な場合もある。問い合わせは町住民課医療年金係（04996-2-1123）へ。"
    ],
    "sources": [
     {
      "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=22"
     }
    ],
    "figure": null,
    "label": "町政",
    "audience": "島民",
-   "id": "0fcb40",
+   "id": "d6d19a",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/0fcb40.jpg?v=948365",
-    "og": "/img/kiji/0fcb40-og.jpg?v=948365",
-    "s": "/img/kiji/0fcb40-s.jpg?v=948365",
-    "m": "/img/kiji/0fcb40-m.jpg?v=948365",
-    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "src": "/img/kiji/d6d19a.jpg?v=4b017d",
+    "og": "/img/kiji/d6d19a-og.jpg?v=4b017d",
+    "s": "/img/kiji/d6d19a-s.jpg?v=4b017d",
+    "m": "/img/kiji/d6d19a-m.jpg?v=4b017d",
+    "caption": "八丈町役場の中",
     "credit": "",
-    "file": "own/yakuba-6.jpg"
+    "file": "own/yakuba-naka-1.jpg"
+   }
+  },
+  {
+   "headline": "樫立、防災無線が聞きづらいと要望",
+   "body": [
+    "昨秋の台風後、防災行政無線の屋外スピーカーと自宅の受信機の音が重なって聞き取りづらいとの要望が樫立自治会から出された。2月11日の対話集会での町の回答が、広報4月号に掲載された。",
+    "町によると、災害後は緊急情報を伝えるため屋外スピーカーの音量を昨年12月末まで引き上げていた。音量は元に戻したという。放送が途切れる原因については、回答時点で特定できていなかった。2月24～27日に総務省関東総合通信局が電波測定を行う予定としていた。",
+    "町は読み上げ方にも注意を払うとした。災害時に受け手が情報を正しく聞き取れるかどうかは、復旧後の防災体制の課題の一つだ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=18"
+    },
+    {
+     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "77f253",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/77f253.jpg?v=17df34",
+    "og": "/img/kiji/77f253-og.jpg?v=17df34",
+    "s": "/img/kiji/77f253-s.jpg?v=17df34",
+    "m": "/img/kiji/77f253-m.jpg?v=17df34",
+    "caption": "防災行政無線の屋外スピーカー",
+    "credit": "",
+    "file": "commons/bousai-musen-1.jpg"
    }
   },
   {
@@ -223,66 +283,6 @@
     "credit": "",
     "file": "own/fuji-chu-1.jpg"
    }
-  },
-  {
-   "headline": "後期高齢者医療、子育て支援金分を新設",
-   "body": [
-    "2026年度の後期高齢者医療保険料には、新たに子ども・子育て支援金の負担分が加わる。八丈町が広報4月号で今年度の保険料の内訳を知らせた。",
-    "医療分の均等割額は年5万3300円、支援金分は1300円で、合わせて5万4600円。これに所得に応じた負担分が加わる。所得割率は医療分9.88％、支援金分0.26％。合計の年間上限は87万1000円となる。",
-    "所得の低い世帯には均等割などの軽減制度があり、所得申告が必要な場合もある。問い合わせは町住民課医療年金係（04996-2-1123）へ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=22"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "d6d19a",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/d6d19a.jpg?v=4b017d",
-    "og": "/img/kiji/d6d19a-og.jpg?v=4b017d",
-    "s": "/img/kiji/d6d19a-s.jpg?v=4b017d",
-    "m": "/img/kiji/d6d19a-m.jpg?v=4b017d",
-    "caption": "八丈町役場の中",
-    "credit": "",
-    "file": "own/yakuba-naka-1.jpg"
-   }
-  },
-  {
-   "headline": "樫立、防災無線が聞きづらいと要望",
-   "body": [
-    "昨秋の台風後、防災行政無線の屋外スピーカーと自宅の受信機の音が重なって聞き取りづらいとの要望が樫立自治会から出された。2月11日の対話集会での町の回答が、広報4月号に掲載された。",
-    "町によると、災害後は緊急情報を伝えるため屋外スピーカーの音量を昨年12月末まで引き上げていた。音量は元に戻したという。放送が途切れる原因については、回答時点で特定できていなかった。2月24～27日に総務省関東総合通信局が電波測定を行う予定としていた。",
-    "町は読み上げ方にも注意を払うとした。災害時に受け手が情報を正しく聞き取れるかどうかは、復旧後の防災体制の課題の一つだ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=18"
-    },
-    {
-     "label": "写真:防災行政無線チャンネル、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E4%BA%95%E7%9C%8C%E8%B6%8A%E5%89%8D%E5%B8%82%E3%81%AE%E9%98%B2%E7%81%BD%E8%A1%8C%E6%94%BF%E7%84%A1%E7%B7%9A.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "77f253",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/77f253.jpg?v=17df34",
-    "og": "/img/kiji/77f253-og.jpg?v=17df34",
-    "s": "/img/kiji/77f253-s.jpg?v=17df34",
-    "m": "/img/kiji/77f253-m.jpg?v=17df34",
-    "caption": "防災行政無線の屋外スピーカー",
-    "credit": "",
-    "file": "commons/bousai-musen-1.jpg"
-   }
   }
  ],
  "agenda": [
@@ -361,9 +361,9 @@
   },
   {
    "date": "2026-04-14",
-   "url": "/2026/04/14/1b5095/",
+   "url": "/2026/04/14/58e5b5/",
    "headlines": [
-    "にっぽん丸送別式、きょう8時10分"
+    "固定資産税の縦覧、被災家屋の評価も"
    ]
   }
  ],
