@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:53+09:00",
+ "built": "2026-12-26T11:56:17+09:00",
  "prev": "/2026/09/19/",
  "next": "/2026/09/21/",
  "alerts": [],
@@ -119,16 +119,16 @@
   },
   {
    "date": "2026-09-17",
-   "url": "/2026/09/17/ad4a56/",
+   "url": "/2026/09/17/4d36c6/",
    "headlines": [
-    "防災無線の電池、町が確認要請"
+    "愛らんどフェア、八丈焼酎は11種"
    ]
   },
   {
    "date": "2026-09-16",
-   "url": "/2026/09/16/4bd5f6/",
+   "url": "/2026/09/16/bdcb9f/",
    "headlines": [
-    "台風の廃木材、約1.2万トン"
+    "空港の草刈り、外注費の49％"
    ]
   },
   {
@@ -140,16 +140,16 @@
   },
   {
    "date": "2026-09-14",
-   "url": "/2026/09/14/c99dbc/",
+   "url": "/2026/09/14/563331/",
    "headlines": [
-    "町議選は10月18日投票"
+    "明日葉農家のキッチンカー開店"
    ]
   },
   {
    "date": "2026-09-13",
-   "url": "/2026/09/13/9f2a29/",
+   "url": "/2026/09/13/ed7fef/",
    "headlines": [
-    "八高図書館、週14時間を島に"
+    "移住相談52組、17組が移住"
    ]
   }
  ],
@@ -222,6 +222,40 @@
     "credit": "",
     "file": "own/yakuba-4.jpg"
    }
+  },
+  {
+   "headline": "八丈高野球、11対4で初戦突破",
+   "body": [
+    "都立八丈高校硬式野球部は19日、秋季東京都高校野球大会一次予選の初戦で六郷工科を11―4で破った。8回コールド。次戦は23日の予定。",
+    "新チームは1、2年生の選手11人とマネージャー2人。18日に島を離れ、さいたま市のWELLNESS秋ヶ瀬グラウンドで試合に臨んだ。",
+    "前年の秋季大会は初戦で岩倉に0―10の5回コールド負け。今年は少人数の新チームが初戦を逆にコールドで突破した。夏大会後の7月に始動してから最初の公式戦勝利となる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2101255278025158748"
+    },
+    {
+     "label": "写真:小石川人晃、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Takahagi_City_Baseball_Stadium_05.jpg"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260918-64",
+   "followup": true,
+   "id": "e9a247",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/e9a247.jpg?v=5d4f9d",
+    "og": "/img/kiji/e9a247-og.jpg?v=5d4f9d",
+    "s": "/img/kiji/e9a247-s.jpg?v=5d4f9d",
+    "m": "/img/kiji/e9a247-m.jpg?v=5d4f9d",
+    "caption": "野球場",
+    "credit": "",
+    "file": "commons/Takahagi_City_Baseball_Stadium_05.jpg"
+   },
+   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "ANA八丈便、20・21日欠航",
@@ -297,40 +331,6 @@
     "credit": "",
     "file": "ac/5026921.jpg"
    }
-  },
-  {
-   "headline": "八丈高野球、11対4で初戦突破",
-   "body": [
-    "都立八丈高校硬式野球部は19日、秋季東京都高校野球大会一次予選の初戦で六郷工科を11―4で破った。8回コールド。次戦は23日の予定。",
-    "新チームは1、2年生の選手11人とマネージャー2人。18日に島を離れ、さいたま市のWELLNESS秋ヶ瀬グラウンドで試合に臨んだ。",
-    "前年の秋季大会は初戦で岩倉に0―10の5回コールド負け。今年は少人数の新チームが初戦を逆にコールドで突破した。夏大会後の7月に始動してから最初の公式戦勝利となる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈高校",
-     "url": "https://x.com/tokyo8jouhs/status/2101255278025158748"
-    },
-    {
-     "label": "写真:小石川人晃、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Takahagi_City_Baseball_Stadium_05.jpg"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20260918-64",
-   "followup": true,
-   "id": "e9a247",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/e9a247.jpg?v=5d4f9d",
-    "og": "/img/kiji/e9a247-og.jpg?v=5d4f9d",
-    "s": "/img/kiji/e9a247-s.jpg?v=5d4f9d",
-    "m": "/img/kiji/e9a247-m.jpg?v=5d4f9d",
-    "caption": "野球場",
-    "credit": "",
-    "file": "commons/Takahagi_City_Baseball_Stadium_05.jpg"
-   },
-   "edited": "2026-12-15T10:41:05+09:00"
   },
   {
    "headline": "空港のひさし、解体11日早く完了",

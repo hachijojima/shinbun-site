@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:22+09:00",
+ "built": "2026-12-26T11:56:01+09:00",
  "prev": "/2026/04/26/",
  "next": "/2026/04/28/",
  "alerts": [],
@@ -126,30 +126,30 @@
    }
   },
   {
-   "headline": "町立図書館、29・30日は休館",
+   "headline": "町営バス、乗合・貸切で9800万円見込む",
    "body": [
-    "八丈町立図書館は29日の昭和の日と30日を休館日とする。広報4月号のカレンダーで案内した。27日も月曜の定休日に当たる。",
-    "貸し出し中の本などは、図書館が休館でもコミュニティセンターが開いていれば返却箱に入れられる。樫立、中之郷、末吉の各出張所でも業務時間内に返却できる。ほかの図書館から取り寄せた本は、図書館のカウンターへ直接返す必要がある。"
+    "八丈町の町営バス事業は今年度、乗合と貸切を合わせて9800万円の収益を見込む。町長の施政方針によると、観光客の貸切需要にも対応しながら、安全な運行を続ける方針だ。",
+    "昨秋の台風を踏まえ、災害時の輸送に対応できる体制整備も進める。一般会計から同事業会計に繰り出す予算は昨年度と同じ7000万円となっている。"
    ],
    "sources": [
     {
      "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=25"
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
     }
    ],
    "figure": null,
-   "label": "文化",
-   "audience": "両方",
-   "id": "49f942",
+   "label": "町政",
+   "audience": "島民",
+   "id": "0186d8",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/49f942.jpg?v=19ecd4",
-    "og": "/img/kiji/49f942-og.jpg?v=19ecd4",
-    "s": "/img/kiji/49f942-s.jpg?v=19ecd4",
-    "m": "/img/kiji/49f942-m.jpg?v=19ecd4",
-    "caption": "八丈町コミュニティセンター(町立図書館が入る)の外観",
+    "src": "/img/kiji/0186d8.jpg?v=2c24dd",
+    "og": "/img/kiji/0186d8-og.jpg?v=2c24dd",
+    "s": "/img/kiji/0186d8-s.jpg?v=2c24dd",
+    "m": "/img/kiji/0186d8-m.jpg?v=2c24dd",
+    "caption": "八丈町営バスの営業所",
     "credit": "",
-    "file": "own/komyuniti-1.jpg"
+    "file": "own/bus-3.jpg"
    }
   },
   {
@@ -180,30 +180,30 @@
    }
   },
   {
-   "headline": "町営バス、乗合・貸切で9800万円見込む",
+   "headline": "町立図書館、29・30日は休館",
    "body": [
-    "八丈町の町営バス事業は今年度、乗合と貸切を合わせて9800万円の収益を見込む。町長の施政方針によると、観光客の貸切需要にも対応しながら、安全な運行を続ける方針だ。",
-    "昨秋の台風を踏まえ、災害時の輸送に対応できる体制整備も進める。一般会計から同事業会計に繰り出す予算は昨年度と同じ7000万円となっている。"
+    "八丈町立図書館は29日の昭和の日と30日を休館日とする。広報4月号のカレンダーで案内した。27日も月曜の定休日に当たる。",
+    "貸し出し中の本などは、図書館が休館でもコミュニティセンターが開いていれば返却箱に入れられる。樫立、中之郷、末吉の各出張所でも業務時間内に返却できる。ほかの図書館から取り寄せた本は、図書館のカウンターへ直接返す必要がある。"
    ],
    "sources": [
     {
      "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=25"
     }
    ],
    "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "0186d8",
+   "label": "文化",
+   "audience": "両方",
+   "id": "49f942",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/0186d8.jpg?v=2c24dd",
-    "og": "/img/kiji/0186d8-og.jpg?v=2c24dd",
-    "s": "/img/kiji/0186d8-s.jpg?v=2c24dd",
-    "m": "/img/kiji/0186d8-m.jpg?v=2c24dd",
-    "caption": "八丈町営バスの営業所",
+    "src": "/img/kiji/49f942.jpg?v=19ecd4",
+    "og": "/img/kiji/49f942-og.jpg?v=19ecd4",
+    "s": "/img/kiji/49f942-s.jpg?v=19ecd4",
+    "m": "/img/kiji/49f942-m.jpg?v=19ecd4",
+    "caption": "八丈町コミュニティセンター(町立図書館が入る)の外観",
     "credit": "",
-    "file": "own/bus-3.jpg"
+    "file": "own/komyuniti-1.jpg"
    }
   }
  ],
@@ -294,23 +294,23 @@
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/997b0f/",
+   "url": "/2026/04/22/6daba9/",
    "headlines": [
-    "被災事業者、都の個別相談きょう開催"
+    "住家被害調査1574件、罹災証明872件"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/0fcb40/",
+   "url": "/2026/04/21/22492f/",
    "headlines": [
-    "水道本復旧、設計費2億4000万円"
+    "2月の観光客4474人、台風後初の前年超え"
    ]
   },
   {
    "date": "2026-04-20",
-   "url": "/2026/04/20/f5857c/",
+   "url": "/2026/04/20/750607/",
    "headlines": [
-    "橘丸3日ぶり入港、物流の回復へ"
+    "部活の島外遠征費、中学校に250万円"
    ]
   }
  ],

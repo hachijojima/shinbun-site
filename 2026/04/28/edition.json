@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:33+09:00",
+ "built": "2026-12-26T11:56:01+09:00",
  "prev": "/2026/04/27/",
  "next": "/2026/04/29/",
  "alerts": [],
@@ -58,38 +58,46 @@
  "sora": null,
  "articles": [
   {
-   "headline": "末吉の水道工事、規制は5月9日まで延長",
+   "headline": "三原小、全校で八丈富士に登頂",
    "body": [
-    "八丈町は28日、末吉地区の水道連絡管の工事による交通規制を5月9日まで延ばすと知らせた。予定では4月30日で終えることになっていた。規制区間は旧浅沼商店末吉店から長戸路屋敷まで。",
-    "規制時間は8時30分～17時で、5月3～6日は工事を休む。時間外は通行できる。昨秋の台風によって末吉の水源が被害を受けたため、ほかの地区から水を引く連絡管を整備している。"
+    "町立三原小学校は28日、全校遠足を行い、午前中に八丈富士へ登った。同校の発表によると、児童は学年の違う仲間と班を作り、互いに声を掛けながら山を登った。1年生も5、6年生の支えを受けて頂上にたどり着いた。",
+    "下山後はプラザ公園で昼食を取った。午後には班での遊びや自由遊びを行った。三原小は今春、8人の新入生を迎え、全校46人で新年度を始めている。"
    ],
    "sources": [
     {
-     "label": "八丈町 4月28日公式X",
-     "url": "https://x.com/hachijomachi/status/2049051002788352504"
+     "label": "八丈町立三原小学校「晴天に恵まれた全校遠足」2026年4月28日",
+     "url": "https://mihara-es.8jo.ed.jp/n/nba8917309e8e"
     },
     {
-     "label": "八丈町「水道工事に伴う交通規制について（末吉地区）」",
-     "url": "https://hachijo.info/info/?p=30159"
+     "label": "八丈町 公式X",
+     "url": "https://x.com/hachijomachi/status/2041387996524446063"
     },
     {
-     "label": "写真:Wistula、CC BY-SA 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Water_pipe_repair,_Ursynow.jpg"
+     "label": "八丈町立三原小学校 学校だより4月号",
+     "url": "https://mihara-es.8jo.ed.jp/n/n36c960bb9db1"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年5月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114409/hachijo2505.pdf"
     }
    ],
    "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "133818",
+   "label": "教育",
+   "audience": "島民",
+   "id": "316c57",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/133818.jpg?v=e76b5c",
-    "og": "/img/kiji/133818-og.jpg?v=e76b5c",
-    "s": "/img/kiji/133818-s.jpg?v=e76b5c",
-    "m": "/img/kiji/133818-m.jpg?v=e76b5c",
-    "caption": "【資料写真】掘り下げた溝に埋設された水道管の補修作業(八丈町の現場ではない)",
+    "src": "/img/kiji/316c57.jpg?v=221655",
+    "og": "/img/kiji/316c57-og.jpg?v=221655",
+    "s": "/img/kiji/316c57-s.jpg?v=221655",
+    "m": "/img/kiji/316c57-m.jpg?v=221655",
+    "caption": "三原小・三原中の校舎の玄関",
     "credit": "",
-    "file": "commons/Water_pipe_repair__Ursynow.jpg"
+    "file": "own/mihara-chu-4.jpg"
    }
   },
   {
@@ -174,46 +182,38 @@
    }
   },
   {
-   "headline": "三原小、全校で八丈富士に登頂",
+   "headline": "末吉の水道工事、規制は5月9日まで延長",
    "body": [
-    "町立三原小学校は28日、全校遠足を行い、午前中に八丈富士へ登った。同校の発表によると、児童は学年の違う仲間と班を作り、互いに声を掛けながら山を登った。1年生も5、6年生の支えを受けて頂上にたどり着いた。",
-    "下山後はプラザ公園で昼食を取った。午後には班での遊びや自由遊びを行った。三原小は今春、8人の新入生を迎え、全校46人で新年度を始めている。"
+    "八丈町は28日、末吉地区の水道連絡管の工事による交通規制を5月9日まで延ばすと知らせた。予定では4月30日で終えることになっていた。規制区間は旧浅沼商店末吉店から長戸路屋敷まで。",
+    "規制時間は8時30分～17時で、5月3～6日は工事を休む。時間外は通行できる。昨秋の台風によって末吉の水源が被害を受けたため、ほかの地区から水を引く連絡管を整備している。"
    ],
    "sources": [
     {
-     "label": "八丈町立三原小学校「晴天に恵まれた全校遠足」2026年4月28日",
-     "url": "https://mihara-es.8jo.ed.jp/n/nba8917309e8e"
+     "label": "八丈町 4月28日公式X",
+     "url": "https://x.com/hachijomachi/status/2049051002788352504"
     },
     {
-     "label": "八丈町 公式X",
-     "url": "https://x.com/hachijomachi/status/2041387996524446063"
+     "label": "八丈町「水道工事に伴う交通規制について（末吉地区）」",
+     "url": "https://hachijo.info/info/?p=30159"
     },
     {
-     "label": "八丈町立三原小学校 学校だより4月号",
-     "url": "https://mihara-es.8jo.ed.jp/n/n36c960bb9db1"
-    },
-    {
-     "label": "八丈町 広報はちじょう2025年6月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114417/hachijo2506.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2025年5月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114409/hachijo2505.pdf"
+     "label": "写真:Wistula、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Water_pipe_repair,_Ursynow.jpg"
     }
    ],
    "figure": null,
-   "label": "教育",
-   "audience": "島民",
-   "id": "316c57",
+   "label": "くらし",
+   "audience": "両方",
+   "id": "133818",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/316c57.jpg?v=221655",
-    "og": "/img/kiji/316c57-og.jpg?v=221655",
-    "s": "/img/kiji/316c57-s.jpg?v=221655",
-    "m": "/img/kiji/316c57-m.jpg?v=221655",
-    "caption": "三原小・三原中の校舎の玄関",
+    "src": "/img/kiji/133818.jpg?v=e76b5c",
+    "og": "/img/kiji/133818-og.jpg?v=e76b5c",
+    "s": "/img/kiji/133818-s.jpg?v=e76b5c",
+    "m": "/img/kiji/133818-m.jpg?v=e76b5c",
+    "caption": "【資料写真】掘り下げた溝に埋設された水道管の補修作業(八丈町の現場ではない)",
     "credit": "",
-    "file": "own/mihara-chu-4.jpg"
+    "file": "commons/Water_pipe_repair__Ursynow.jpg"
    }
   }
  ],
@@ -316,16 +316,16 @@
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/997b0f/",
+   "url": "/2026/04/22/6daba9/",
    "headlines": [
-    "被災事業者、都の個別相談きょう開催"
+    "住家被害調査1574件、罹災証明872件"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/0fcb40/",
+   "url": "/2026/04/21/22492f/",
    "headlines": [
-    "水道本復旧、設計費2億4000万円"
+    "2月の観光客4474人、台風後初の前年超え"
    ]
   }
  ],

@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:22+09:00",
+ "built": "2026-12-26T11:56:01+09:00",
  "prev": "/2026/04/28/",
  "next": "/2026/04/30/",
  "alerts": [],
@@ -58,6 +58,38 @@
  "sora": null,
  "articles": [
   {
+   "headline": "八丈島アマーロ、第2弾29日発売",
+   "body": [
+    "三根の西野ファームが企画した薬草酒「八丈島アマーロ」の2026年版が29日から販売される。明日葉や島産レモン、バニラ、在来のハーブなどを使い、今回は坂下酒造の焼酎「N-33」をベースにした。",
+    "島の植物と島焼酎を組み合わせた商品で、実際の製造は神奈川県相模原市の伊勢屋酒造が担う。昨秋の台風で被害を受けた畑やハウスの修復と、将来の島内製造に向けた資金を募る取り組みも続いている。",
+    "商品は350ミリリットル入り。"
+   ],
+   "sources": [
+    {
+     "label": "西野ファーム「八丈島AMARO（350ml）2026年版」",
+     "url": "https://nishinofarm-hachijo.raku-uru.jp/item-detail/1836025"
+    },
+    {
+     "label": "CAMPFIRE プロジェクトページ",
+     "url": "https://camp-fire.jp/projects/931021/view"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "両方",
+   "id": "1022a8",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/1022a8.jpg?v=0beb0f",
+    "og": "/img/kiji/1022a8-og.jpg?v=0beb0f",
+    "s": "/img/kiji/1022a8-s.jpg?v=0beb0f",
+    "m": "/img/kiji/1022a8-m.jpg?v=0beb0f",
+    "caption": "アシタバの葉",
+    "credit": "",
+    "file": "ac/35294928.jpg"
+   }
+  },
+  {
    "headline": "第二八丈老人ホーム、東館も面会休止",
    "body": [
     "社会福祉法人養和会は29日から、大賀郷の特別養護老人ホーム「第二八丈老人ホーム」東館の面会を休止すると28日に知らせた。西館もすでに面会を休止しており、東西両館にわたって面会ができないことになる。",
@@ -85,31 +117,34 @@
    }
   },
   {
-   "headline": "し尿収集、祝日・時間外は9200円加算",
+   "headline": "葛西臨海公園で島酒と八丈島の催し",
    "body": [
-    "八丈町のし尿・雑排水の収集運搬業務は、日曜、祝日、第2・4土曜日が休みとなる。29日は昭和の日に当たり、通常業務は休業日。大型連休中に利用を予定する家庭や事業者は、事前に日程を調整する必要がある。",
-    "広報4月号によると、休業日や通常時間外にくみ取りを行う場合には、通常の手数料に加えて1カ所につき9200円の時間外収集手数料がかかる。",
-    "収集依頼先は八丈島衛生総合企画（04996-2-0855）、受付時間は8～12時と13～16時。"
+    "東京島酒と八丈島ふれあい祭りが29日から5月10日まで、江戸川区の葛西臨海公園日本庭園横広場で開かれる予定だ。実行側の案内によると、東京都の島しょ部で造られる焼酎の認知度を高め、八丈島の魅力を伝えるための企画だ。",
+    "昨秋の台風で落ち込んだ島への旅行需要を呼び戻す取り組みが続くなか、大型連休を利用して都内で島の産品や文化を知ってもらう機会となる。"
    ],
    "sources": [
     {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=29"
+     "label": "東京島酒と八丈島ふれあい祭り 公式告知",
+     "url": "https://shimazake-hatijohureai.themedia.jp/posts/58773385/"
+    },
+    {
+     "label": "写真:荻野目さん、CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Kasai_Rinkai_Park_20090815.jpg"
     }
    ],
    "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "17d3ec",
+   "label": "産業",
+   "audience": "両方",
+   "id": "032e46",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/17d3ec.jpg?v=6acaf6",
-    "og": "/img/kiji/17d3ec-og.jpg?v=6acaf6",
-    "s": "/img/kiji/17d3ec-s.jpg?v=6acaf6",
-    "m": "/img/kiji/17d3ec-m.jpg?v=6acaf6",
-    "caption": "浄化槽の維持管理などに使うバキューム式の車(八丈町のものではない)",
+    "src": "/img/kiji/032e46.jpg?v=a89835",
+    "og": "/img/kiji/032e46-og.jpg?v=a89835",
+    "s": "/img/kiji/032e46-s.jpg?v=a89835",
+    "m": "/img/kiji/032e46-m.jpg?v=a89835",
+    "caption": "【資料写真】葛西臨海公園の芝生と大観覧車(2009年撮影)",
     "credit": "",
-    "file": "ac/35506662.jpg"
+    "file": "commons/Kasai_Rinkai_Park_20090815.jpg"
    }
   },
   {
@@ -145,66 +180,31 @@
    }
   },
   {
-   "headline": "葛西臨海公園で島酒と八丈島の催し",
+   "headline": "し尿収集、祝日・時間外は9200円加算",
    "body": [
-    "東京島酒と八丈島ふれあい祭りが29日から5月10日まで、江戸川区の葛西臨海公園日本庭園横広場で開かれる予定だ。実行側の案内によると、東京都の島しょ部で造られる焼酎の認知度を高め、八丈島の魅力を伝えるための企画だ。",
-    "昨秋の台風で落ち込んだ島への旅行需要を呼び戻す取り組みが続くなか、大型連休を利用して都内で島の産品や文化を知ってもらう機会となる。"
+    "八丈町のし尿・雑排水の収集運搬業務は、日曜、祝日、第2・4土曜日が休みとなる。29日は昭和の日に当たり、通常業務は休業日。大型連休中に利用を予定する家庭や事業者は、事前に日程を調整する必要がある。",
+    "広報4月号によると、休業日や通常時間外にくみ取りを行う場合には、通常の手数料に加えて1カ所につき9200円の時間外収集手数料がかかる。",
+    "収集依頼先は八丈島衛生総合企画（04996-2-0855）、受付時間は8～12時と13～16時。"
    ],
    "sources": [
     {
-     "label": "東京島酒と八丈島ふれあい祭り 公式告知",
-     "url": "https://shimazake-hatijohureai.themedia.jp/posts/58773385/"
-    },
-    {
-     "label": "写真:荻野目さん、CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Kasai_Rinkai_Park_20090815.jpg"
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=29"
     }
    ],
    "figure": null,
-   "label": "産業",
-   "audience": "両方",
-   "id": "032e46",
+   "label": "くらし",
+   "audience": "島民",
+   "id": "17d3ec",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/032e46.jpg?v=a89835",
-    "og": "/img/kiji/032e46-og.jpg?v=a89835",
-    "s": "/img/kiji/032e46-s.jpg?v=a89835",
-    "m": "/img/kiji/032e46-m.jpg?v=a89835",
-    "caption": "【資料写真】葛西臨海公園の芝生と大観覧車(2009年撮影)",
+    "src": "/img/kiji/17d3ec.jpg?v=6acaf6",
+    "og": "/img/kiji/17d3ec-og.jpg?v=6acaf6",
+    "s": "/img/kiji/17d3ec-s.jpg?v=6acaf6",
+    "m": "/img/kiji/17d3ec-m.jpg?v=6acaf6",
+    "caption": "浄化槽の維持管理などに使うバキューム式の車(八丈町のものではない)",
     "credit": "",
-    "file": "commons/Kasai_Rinkai_Park_20090815.jpg"
-   }
-  },
-  {
-   "headline": "八丈島アマーロ、第2弾29日発売",
-   "body": [
-    "三根の西野ファームが企画した薬草酒「八丈島アマーロ」の2026年版が29日から販売される。明日葉や島産レモン、バニラ、在来のハーブなどを使い、今回は坂下酒造の焼酎「N-33」をベースにした。",
-    "島の植物と島焼酎を組み合わせた商品で、実際の製造は神奈川県相模原市の伊勢屋酒造が担う。昨秋の台風で被害を受けた畑やハウスの修復と、将来の島内製造に向けた資金を募る取り組みも続いている。",
-    "商品は350ミリリットル入り。"
-   ],
-   "sources": [
-    {
-     "label": "西野ファーム「八丈島AMARO（350ml）2026年版」",
-     "url": "https://nishinofarm-hachijo.raku-uru.jp/item-detail/1836025"
-    },
-    {
-     "label": "CAMPFIRE プロジェクトページ",
-     "url": "https://camp-fire.jp/projects/931021/view"
-    }
-   ],
-   "figure": null,
-   "label": "産業",
-   "audience": "両方",
-   "id": "1022a8",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/1022a8.jpg?v=0beb0f",
-    "og": "/img/kiji/1022a8-og.jpg?v=0beb0f",
-    "s": "/img/kiji/1022a8-s.jpg?v=0beb0f",
-    "m": "/img/kiji/1022a8-m.jpg?v=0beb0f",
-    "caption": "アシタバの葉",
-    "credit": "",
-    "file": "ac/35294928.jpg"
+    "file": "ac/35506662.jpg"
    }
   }
  ],
@@ -272,9 +272,9 @@
  "ichimen_week": [
   {
    "date": "2026-04-28",
-   "url": "/2026/04/28/133818/",
+   "url": "/2026/04/28/316c57/",
    "headlines": [
-    "末吉の水道工事、規制は5月9日まで延長"
+    "三原小、全校で八丈富士に登頂"
    ]
   },
   {
@@ -314,9 +314,9 @@
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/997b0f/",
+   "url": "/2026/04/22/6daba9/",
    "headlines": [
-    "被災事業者、都の個別相談きょう開催"
+    "住家被害調査1574件、罹災証明872件"
    ]
   }
  ],

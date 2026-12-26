@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:21+09:00",
+ "built": "2026-12-26T11:55:58+09:00",
  "prev": "/2026/03/31/",
  "next": "/2026/04/02/",
  "alerts": [],
@@ -63,62 +63,6 @@
  },
  "articles": [
   {
-   "headline": "水道全額補助、10月請求分まで",
-   "body": [
-    "八丈町は3月31日、町の水道料金の全額補助を10月請求分まで延長すると発表した。5～10月の6カ月分を追加する。官公庁を除き、町の水道を利用する世帯・事業者が対象となる。申請は不要で、検針は続ける。",
-    "町の水道料金は、毎月の検針で量った使用分を翌月に請求する仕組みだ。八丈町給水条例の第31条がそう定めている。町のこれまでの告知でも、2～4月請求分は1～3月の検針分と、1か月ずらして示されてきた。今回の期間は、4月から9月に検針する使用分にあたる。町は今回の措置を「補助期間の延長」としている。これまでの期間はいずれも申請が要らず、期間中は料金を請求しない一方で、検針は毎月続けていた。",
-    "台風後の無料化にかかった費用は、町の水道会計の補正予算から分かる。2025年10月31日付の第4号と、12月15日付で議会に出した第5号で、町は料金収入をそれぞれ3000万円減らした。その分は、一般会計からの「被災者生活再建支援水道料金補助金」で補う形にしており、2回で計6000万円になる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町 X",
-     "url": "https://x.com/hachijomachi/status/2038797500707152283"
-    },
-    {
-     "label": "八丈町 広報はちじょう2025年8月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114435/hachijo2508.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2025年12月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年2月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年3月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
-    },
-    {
-     "label": "八丈町 八丈町給水条例",
-     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000377.html"
-    },
-    {
-     "label": "八丈町 令和7年度水道事業会計補正予算",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/sui05.pdf"
-    },
-    {
-     "label": "東京都 令和8年度予算案資料",
-     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260130_39_04"
-    }
-   ],
-   "figure": null,
-   "label": "町政",
-   "audience": "島民",
-   "id": "fa90ed",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/fa90ed.jpg?v=86015f",
-    "og": "/img/kiji/fa90ed-og.jpg?v=86015f",
-    "s": "/img/kiji/fa90ed-s.jpg?v=86015f",
-    "m": "/img/kiji/fa90ed-m.jpg?v=86015f",
-    "caption": "水道メーターと止水栓(メーターボックス内)",
-    "credit": "",
-    "file": "ac/31708009.jpg"
-   }
-  },
-  {
    "headline": "船2日連続欠航、空も条件付き",
    "body": [
     "東京・竹芝を3月31日夜に出る予定だった東海汽船の橘丸が、低気圧による海上不良で欠航した。八丈島には3月31日、4月1日と2日続けて東京からの船が着かない。八丈島観光協会が31日夕に知らせた。",
@@ -157,80 +101,6 @@
     "caption": "【資料写真】竹芝で夜の岸壁に停泊する東海汽船の橘丸(今回の出航便とは限らない)",
     "credit": "",
     "file": "ac/26160853.jpg"
-   }
-  },
-  {
-   "headline": "災害ごみ、6月末まで受け入れ",
-   "body": [
-    "八丈町は昨年10月の台風で発生した災害廃棄物の受け入れ期間を延長した。倒木類と建築系の廃棄物は原則6月30日まで。持ち込むごみの種類で場所と必要な書類が異なる。",
-    "倒木類、伐採木、枝葉は、火葬場下倒木類仮置場と八形山リサイクルヤードに6月30日まで持ち込める。罹災証明書や被災証明書は要らない。樫立、中之郷、末吉の倒木類仮置場は1月31日で受け入れをやめた。このため、坂上の地区からもこの2か所へ運ぶことになる。7月1日からは「南原2次仮置場」で受け入れを続けると、町は説明している。",
-    "南原スポーツ公園仮置場は、建築物から出た災害廃棄物を受け入れる。対象は木質系の建材、プラスチック類、金属類、業務用の家電、ガラス付きのサッシで、種類ごとに分けて運び込む。罹災証明書か被災証明書を見せれば無料になる。受付は9時から12時と13時から16時。休業日は、これまでの水曜日から毎週日曜日に変わった。アスベストを含むおそれのある屋根材、天井材、壁材は、フレコンバッグなどの袋に入れ、飛び散らないようにして運ぶよう求めている。受け入れは7月1日以降も続くが、7月からは環境係に事前申請をしなければならない。",
-    "有明興業八丈島営業所は、建築物以外から出た災害廃棄物を12月30日まで受け入れる。被災した住まいなどから出た家具や家電といった粗大ごみなどが対象だ。罹災証明書か被災証明書を見せれば無料になる。受付は9時から12時と13時から17時。第1・3・5土曜日と毎週日曜日は休みで、4月は4日と18日の土曜日が休業日にあたる。家電4品目は昨年12月の広報で受け入れ対象とされていたが、3月31日で終わった。広報4月号は、期限までに運び込むのが難しい場合は環境係に相談するよう呼びかけている。ふだんのごみとして出す場合、家電4品目はリサイクル料金と運搬費を持ち主が払って処理する決まりだ。4月以降に被災した家電4品目を出したい人は、扱いを環境係に確かめる必要がある。営業所の電話は04996-2-4165。",
-    "コンクリートくずは浅沼組砕石再生プラントに持ち込む。その前に、罹災証明書などの書類を持って町役場の住民課窓口へ行く必要がある。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町（X @HachijoTown）2026年3月31日 災害廃棄物の受入方法の変更",
-     "url": "https://x.com/HachijoTown/status/2038756909772156941"
-    },
-    {
-     "label": "八丈町（X @HachijoTown）2026年3月31日 同",
-     "url": "https://x.com/HachijoTown/status/2038756909898154049"
-    },
-    {
-     "label": "八丈町（X @hachijomachi）2026年3月17日 災害廃棄物の受け入れ方法の変更",
-     "url": "https://x.com/hachijomachi/status/2033758833701724284"
-    },
-    {
-     "label": "八丈町（X @hachijomachi）2026年3月30日 災害廃棄物の受入方法の変更",
-     "url": "https://x.com/hachijomachi/status/2038429353009389849"
-    },
-    {
-     "label": "八丈町（X @HachijoTown）2026年1月31日 坂上地域の倒木類仮置場の休止",
-     "url": "https://x.com/HachijoTown/status/2017436423646024171"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2025年12月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年1月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
-    },
-    {
-     "label": "東京都 報道発表 2025年12月25日 災害廃棄物処理基本協定書の締結",
-     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
-    },
-    {
-     "label": "東京都 災害廃棄物の処理に関する基本協定書",
-     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251225_19_01"
-    },
-    {
-     "label": "東京都環境局 報道発表 2026年1月23日 八丈町災害廃棄物受入れ開始",
-     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/01/2026012304"
-    },
-    {
-     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
-     "url": "https://www.tecforce.jp/202510/index.html"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "840080",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/840080.jpg?v=249c4b",
-    "og": "/img/kiji/840080-og.jpg?v=249c4b",
-    "s": "/img/kiji/840080-s.jpg?v=249c4b",
-    "m": "/img/kiji/840080-m.jpg?v=249c4b",
-    "caption": "【資料写真】台風22号・23号で倒れた木を調べる作業(2025年10月、八丈町。今回の持ち込みの様子ではない)",
-    "credit": "",
-    "file": "commons/tecforce-202510-H002.jpg"
    }
   },
   {
@@ -339,6 +209,136 @@
     "caption": "八丈島に停泊するあおがしま丸",
     "credit": "",
     "file": "ac/4915541.jpg"
+   }
+  },
+  {
+   "headline": "災害ごみ、6月末まで受け入れ",
+   "body": [
+    "八丈町は昨年10月の台風で発生した災害廃棄物の受け入れ期間を延長した。倒木類と建築系の廃棄物は原則6月30日まで。持ち込むごみの種類で場所と必要な書類が異なる。",
+    "倒木類、伐採木、枝葉は、火葬場下倒木類仮置場と八形山リサイクルヤードに6月30日まで持ち込める。罹災証明書や被災証明書は要らない。樫立、中之郷、末吉の倒木類仮置場は1月31日で受け入れをやめた。このため、坂上の地区からもこの2か所へ運ぶことになる。7月1日からは「南原2次仮置場」で受け入れを続けると、町は説明している。",
+    "南原スポーツ公園仮置場は、建築物から出た災害廃棄物を受け入れる。対象は木質系の建材、プラスチック類、金属類、業務用の家電、ガラス付きのサッシで、種類ごとに分けて運び込む。罹災証明書か被災証明書を見せれば無料になる。受付は9時から12時と13時から16時。休業日は、これまでの水曜日から毎週日曜日に変わった。アスベストを含むおそれのある屋根材、天井材、壁材は、フレコンバッグなどの袋に入れ、飛び散らないようにして運ぶよう求めている。受け入れは7月1日以降も続くが、7月からは環境係に事前申請をしなければならない。",
+    "有明興業八丈島営業所は、建築物以外から出た災害廃棄物を12月30日まで受け入れる。被災した住まいなどから出た家具や家電といった粗大ごみなどが対象だ。罹災証明書か被災証明書を見せれば無料になる。受付は9時から12時と13時から17時。第1・3・5土曜日と毎週日曜日は休みで、4月は4日と18日の土曜日が休業日にあたる。家電4品目は昨年12月の広報で受け入れ対象とされていたが、3月31日で終わった。広報4月号は、期限までに運び込むのが難しい場合は環境係に相談するよう呼びかけている。ふだんのごみとして出す場合、家電4品目はリサイクル料金と運搬費を持ち主が払って処理する決まりだ。4月以降に被災した家電4品目を出したい人は、扱いを環境係に確かめる必要がある。営業所の電話は04996-2-4165。",
+    "コンクリートくずは浅沼組砕石再生プラントに持ち込む。その前に、罹災証明書などの書類を持って町役場の住民課窓口へ行く必要がある。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町（X @HachijoTown）2026年3月31日 災害廃棄物の受入方法の変更",
+     "url": "https://x.com/HachijoTown/status/2038756909772156941"
+    },
+    {
+     "label": "八丈町（X @HachijoTown）2026年3月31日 同",
+     "url": "https://x.com/HachijoTown/status/2038756909898154049"
+    },
+    {
+     "label": "八丈町（X @hachijomachi）2026年3月17日 災害廃棄物の受け入れ方法の変更",
+     "url": "https://x.com/hachijomachi/status/2033758833701724284"
+    },
+    {
+     "label": "八丈町（X @hachijomachi）2026年3月30日 災害廃棄物の受入方法の変更",
+     "url": "https://x.com/hachijomachi/status/2038429353009389849"
+    },
+    {
+     "label": "八丈町（X @HachijoTown）2026年1月31日 坂上地域の倒木類仮置場の休止",
+     "url": "https://x.com/HachijoTown/status/2017436423646024171"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年12月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年1月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
+    },
+    {
+     "label": "東京都 報道発表 2025年12月25日 災害廃棄物処理基本協定書の締結",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2025/12/2025122518"
+    },
+    {
+     "label": "東京都 災害廃棄物の処理に関する基本協定書",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20251225_19_01"
+    },
+    {
+     "label": "東京都環境局 報道発表 2026年1月23日 八丈町災害廃棄物受入れ開始",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/01/2026012304"
+    },
+    {
+     "label": "写真:国土交通省TEC-FORCE（テックフォース）撮影",
+     "url": "https://www.tecforce.jp/202510/index.html"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "840080",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/840080.jpg?v=249c4b",
+    "og": "/img/kiji/840080-og.jpg?v=249c4b",
+    "s": "/img/kiji/840080-s.jpg?v=249c4b",
+    "m": "/img/kiji/840080-m.jpg?v=249c4b",
+    "caption": "【資料写真】台風22号・23号で倒れた木を調べる作業(2025年10月、八丈町。今回の持ち込みの様子ではない)",
+    "credit": "",
+    "file": "commons/tecforce-202510-H002.jpg"
+   }
+  },
+  {
+   "headline": "水道全額補助、10月請求分まで",
+   "body": [
+    "八丈町は3月31日、町の水道料金の全額補助を10月請求分まで延長すると発表した。5～10月の6カ月分を追加する。官公庁を除き、町の水道を利用する世帯・事業者が対象となる。申請は不要で、検針は続ける。",
+    "町の水道料金は、毎月の検針で量った使用分を翌月に請求する仕組みだ。八丈町給水条例の第31条がそう定めている。町のこれまでの告知でも、2～4月請求分は1～3月の検針分と、1か月ずらして示されてきた。今回の期間は、4月から9月に検針する使用分にあたる。町は今回の措置を「補助期間の延長」としている。これまでの期間はいずれも申請が要らず、期間中は料金を請求しない一方で、検針は毎月続けていた。",
+    "台風後の無料化にかかった費用は、町の水道会計の補正予算から分かる。2025年10月31日付の第4号と、12月15日付で議会に出した第5号で、町は料金収入をそれぞれ3000万円減らした。その分は、一般会計からの「被災者生活再建支援水道料金補助金」で補う形にしており、2回で計6000万円になる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町 X",
+     "url": "https://x.com/hachijomachi/status/2038797500707152283"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年8月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114435/hachijo2508.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2025年12月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114506/hachijo2512.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年2月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年3月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22174530/hachijo2603.pdf"
+    },
+    {
+     "label": "八丈町 八丈町給水条例",
+     "url": "https://www.town.hachijo.tokyo.jp/reiki_int/reiki_honbun/g162RG00000377.html"
+    },
+    {
+     "label": "八丈町 令和7年度水道事業会計補正予算",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/02/sui05.pdf"
+    },
+    {
+     "label": "東京都 令和8年度予算案資料",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260130_39_04"
+    }
+   ],
+   "figure": null,
+   "label": "町政",
+   "audience": "島民",
+   "id": "fa90ed",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/fa90ed.jpg?v=86015f",
+    "og": "/img/kiji/fa90ed-og.jpg?v=86015f",
+    "s": "/img/kiji/fa90ed-s.jpg?v=86015f",
+    "m": "/img/kiji/fa90ed-m.jpg?v=86015f",
+    "caption": "水道メーターと止水栓(メーターボックス内)",
+    "credit": "",
+    "file": "ac/31708009.jpg"
    }
   }
  ],

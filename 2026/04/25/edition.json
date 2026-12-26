@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:33+09:00",
+ "built": "2026-12-26T11:56:01+09:00",
  "prev": "/2026/04/24/",
  "next": "/2026/04/26/",
  "alerts": [],
@@ -97,58 +97,34 @@
    }
   },
   {
-   "headline": "23、24日の雨86.5ミリ",
+   "headline": "大賀郷中、広島で平和を学ぶ",
    "body": [
-    "気象庁の八丈島観測点では23、24日の2日間で計86.5ミリの雨を観測した。23日の日降水量は46.5ミリで、24日までの4月で最多となった。24日も40ミリの雨が降った。",
-    "23日は22時21分までの1時間に10.5ミリの降水を観測した。日平均湿度は23日が87％、24日は94％だった。",
-    "今月は7日にも44ミリの雨が降っている。昨秋の台風による斜面崩壊や道路の復旧が続く中で、まとまった雨となった。"
+    "修学旅行中の八丈町立大賀郷中学校3年生は24日、広島県を訪れ、宮島と平和記念資料館などを見学した。同校が同日夕方、4日目の行程を終えて東京へ戻ると知らせた。",
+    "世界遺産の宮島や原爆被害を伝える資料を通じ、歴史と平和について考える機会となった。学校の発表は旅程を終えた時点のもので、島への帰着は別途日程に沿って行われる。"
    ],
    "sources": [
     {
-     "label": "気象庁「八丈島 2026年4月 日ごとの値」",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?block_no=47678&day=&month=4&prec_no=44&view=a2&year=2026"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "3459d9",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/3459d9.jpg?v=d49a9b",
-    "og": "/img/kiji/3459d9-og.jpg?v=d49a9b",
-    "s": "/img/kiji/3459d9-s.jpg?v=d49a9b",
-    "m": "/img/kiji/3459d9-m.jpg?v=d49a9b",
-    "caption": "霧に包まれる八丈島の一周道路(資料写真)",
-    "credit": "",
-    "file": "ac/24674191.jpg"
-   }
-  },
-  {
-   "headline": "介護保険、今年度予算10億8427万円",
-   "body": [
-    "八丈町の2026年度介護保険特別会計の予算は10億8427万3000円で、前年度より1783万8000円、1.7％増えた。町が広報4月号で公表した当初予算の会計別集計による。",
-    "一般会計から介護保険特別会計に移す資金は1億9200万4000円。こちらは前年度より1038万3000円増となる。公表額は年度当初の見込みであり、実際の給付や支出額は今後の執行によって変わる。"
-   ],
-   "sources": [
+     "label": "八丈町立大賀郷中学校「〖3年〗修学旅行4日目」",
+     "url": "https://okago-jhs.8jo.ed.jp/n/nce528ac2d8d4?magazine_key=m84e8c8ea1cc3"
+    },
     {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=7"
+     "label": "写真:Sarah Stierch、CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
     }
    ],
    "figure": null,
-   "label": "町政",
+   "label": "教育",
    "audience": "島民",
-   "id": "802865",
+   "id": "cf7796",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/802865.jpg?v=4ceb84",
-    "og": "/img/kiji/802865-og.jpg?v=4ceb84",
-    "s": "/img/kiji/802865-s.jpg?v=4ceb84",
-    "m": "/img/kiji/802865-m.jpg?v=4ceb84",
-    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
+    "src": "/img/kiji/cf7796.jpg?v=3c5b46",
+    "og": "/img/kiji/cf7796-og.jpg?v=3c5b46",
+    "s": "/img/kiji/cf7796-s.jpg?v=3c5b46",
+    "m": "/img/kiji/cf7796-m.jpg?v=3c5b46",
+    "caption": "広島市の広島平和記念資料館(資料写真)",
     "credit": "",
-    "file": "own/yakuba-1.jpg"
+    "file": "commons/Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
    }
   },
   {
@@ -179,34 +155,58 @@
    }
   },
   {
-   "headline": "大賀郷中、広島で平和を学ぶ",
+   "headline": "介護保険、今年度予算10億8427万円",
    "body": [
-    "修学旅行中の八丈町立大賀郷中学校3年生は24日、広島県を訪れ、宮島と平和記念資料館などを見学した。同校が同日夕方、4日目の行程を終えて東京へ戻ると知らせた。",
-    "世界遺産の宮島や原爆被害を伝える資料を通じ、歴史と平和について考える機会となった。学校の発表は旅程を終えた時点のもので、島への帰着は別途日程に沿って行われる。"
+    "八丈町の2026年度介護保険特別会計の予算は10億8427万3000円で、前年度より1783万8000円、1.7％増えた。町が広報4月号で公表した当初予算の会計別集計による。",
+    "一般会計から介護保険特別会計に移す資金は1億9200万4000円。こちらは前年度より1038万3000円増となる。公表額は年度当初の見込みであり、実際の給付や支出額は今後の執行によって変わる。"
    ],
    "sources": [
     {
-     "label": "八丈町立大賀郷中学校「〖3年〗修学旅行4日目」",
-     "url": "https://okago-jhs.8jo.ed.jp/n/nce528ac2d8d4?magazine_key=m84e8c8ea1cc3"
-    },
-    {
-     "label": "写真:Sarah Stierch、CC BY 4.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=7"
     }
    ],
    "figure": null,
-   "label": "教育",
+   "label": "町政",
    "audience": "島民",
-   "id": "cf7796",
+   "id": "802865",
    "photo": {
     "type": "img",
-    "src": "/img/kiji/cf7796.jpg?v=3c5b46",
-    "og": "/img/kiji/cf7796-og.jpg?v=3c5b46",
-    "s": "/img/kiji/cf7796-s.jpg?v=3c5b46",
-    "m": "/img/kiji/cf7796-m.jpg?v=3c5b46",
-    "caption": "広島市の広島平和記念資料館(資料写真)",
+    "src": "/img/kiji/802865.jpg?v=4ceb84",
+    "og": "/img/kiji/802865-og.jpg?v=4ceb84",
+    "s": "/img/kiji/802865-s.jpg?v=4ceb84",
+    "m": "/img/kiji/802865-m.jpg?v=4ceb84",
+    "caption": "八丈町役場・八丈町多目的ホール おじゃれ",
     "credit": "",
-    "file": "commons/Hiroshima_Peace_Memorial_Museum_-_August_2013_-_Sarah_Stierch.jpg"
+    "file": "own/yakuba-1.jpg"
+   }
+  },
+  {
+   "headline": "23、24日の雨86.5ミリ",
+   "body": [
+    "気象庁の八丈島観測点では23、24日の2日間で計86.5ミリの雨を観測した。23日の日降水量は46.5ミリで、24日までの4月で最多となった。24日も40ミリの雨が降った。",
+    "23日は22時21分までの1時間に10.5ミリの降水を観測した。日平均湿度は23日が87％、24日は94％だった。",
+    "今月は7日にも44ミリの雨が降っている。昨秋の台風による斜面崩壊や道路の復旧が続く中で、まとまった雨となった。"
+   ],
+   "sources": [
+    {
+     "label": "気象庁「八丈島 2026年4月 日ごとの値」",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?block_no=47678&day=&month=4&prec_no=44&view=a2&year=2026"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "3459d9",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/3459d9.jpg?v=d49a9b",
+    "og": "/img/kiji/3459d9-og.jpg?v=d49a9b",
+    "s": "/img/kiji/3459d9-s.jpg?v=d49a9b",
+    "m": "/img/kiji/3459d9-m.jpg?v=d49a9b",
+    "caption": "霧に包まれる八丈島の一周道路(資料写真)",
+    "credit": "",
+    "file": "ac/24674191.jpg"
    }
   }
  ],
@@ -282,37 +282,37 @@
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/997b0f/",
+   "url": "/2026/04/22/6daba9/",
    "headlines": [
-    "被災事業者、都の個別相談きょう開催"
+    "住家被害調査1574件、罹災証明872件"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/0fcb40/",
+   "url": "/2026/04/21/22492f/",
    "headlines": [
-    "水道本復旧、設計費2億4000万円"
+    "2月の観光客4474人、台風後初の前年超え"
    ]
   },
   {
    "date": "2026-04-20",
-   "url": "/2026/04/20/f5857c/",
+   "url": "/2026/04/20/750607/",
    "headlines": [
-    "橘丸3日ぶり入港、物流の回復へ"
+    "部活の島外遠征費、中学校に250万円"
    ]
   },
   {
    "date": "2026-04-19",
-   "url": "/2026/04/19/47c633/",
+   "url": "/2026/04/19/df95ea/",
    "headlines": [
-    "定期船2日連続欠航、牛乳など品薄"
+    "春のクジラ、底土・大潟浦で目撃"
    ]
   },
   {
    "date": "2026-04-18",
-   "url": "/2026/04/18/a2b821/",
+   "url": "/2026/04/18/f19958/",
    "headlines": [
-    "船の島民割引、7月から35％に"
+    "おさかな朝市、トビの冷凍新商品"
    ]
   }
  ],

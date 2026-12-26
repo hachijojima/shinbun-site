@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T13:40:22+09:00",
+ "built": "2026-12-26T11:56:01+09:00",
  "prev": "/2026/04/25/",
  "next": "/2026/04/27/",
  "alerts": [],
@@ -89,6 +89,62 @@
    }
   },
   {
+   "headline": "体験型観光の充実に650万円",
+   "body": [
+    "八丈町は2026年度、島の体験型観光を充実させる事業に650万円を計上した。観光客が宿泊や食事に加えて、島内の体験にもお金を使う機会を増やす考えだ。",
+    "町長の施政方針では、東京都と連携した旅行クーポン事業による誘客のほか、被災した観光施設の整備、公式観光アプリやSNSによる情報発信にも取り組むとしている。",
+    "昨年10月の台風後、旅行者が大きく減ったことを受け、観光需要の回復と島内の消費の拡大を目指す。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
+    }
+   ],
+   "figure": null,
+   "label": "産業",
+   "audience": "島民",
+   "id": "d73f20",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/d73f20.jpg?v=0a7d4e",
+    "og": "/img/kiji/d73f20-og.jpg?v=0a7d4e",
+    "s": "/img/kiji/d73f20-s.jpg?v=0a7d4e",
+    "m": "/img/kiji/d73f20-m.jpg?v=0a7d4e",
+    "caption": "八丈島観光協会の建物",
+    "credit": "",
+    "file": "own/kanko-kyokai-1.jpg"
+   }
+  },
+  {
+   "headline": "八丈病院、助産師や看護師を募集",
+   "body": [
+    "町立八丈病院は、助産師1人、診療放射線技師1人、看護師若干名を正職員として募集している。広報4月号によると採用時期は随時で、会計年度任用職員として調理員と看護助手も募集対象となっている。",
+    "正職員は職種に応じた資格などが必要。提出先は町総務課庶務係で、選考方法や書類は町の職員募集案内で確認できる。問い合わせは04996-2-1121。",
+    "町は今年度の施政方針でも、医療人材の確保と災害時の医療体制の強化を掲げている。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年4月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "a202d2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/a202d2.jpg?v=6aa5a7",
+    "og": "/img/kiji/a202d2-og.jpg?v=6aa5a7",
+    "s": "/img/kiji/a202d2-s.jpg?v=6aa5a7",
+    "m": "/img/kiji/a202d2-m.jpg?v=6aa5a7",
+    "caption": "町立八丈病院の庁舎",
+    "credit": "",
+    "file": "own/byoin-2.jpg"
+   }
+  },
+  {
    "headline": "26日夜の八丈航路、さるびあ丸を配船予定",
    "body": [
     "東海汽船が1月に公表した客船配船予定表によると、26日夜に東京を出る八丈島航路には、通常の橘丸ではなく「さるびあ丸」が入る予定だ。27日朝の八丈島発の便も同船を予定している。",
@@ -117,34 +173,6 @@
     "caption": "【資料写真】竹芝桟橋に停泊するさるびあ丸(今回の運航のものとは限らない)",
     "credit": "",
     "file": "commons/Salviamaru_at_Takeshiba_Pier.jpg"
-   }
-  },
-  {
-   "headline": "体験型観光の充実に650万円",
-   "body": [
-    "八丈町は2026年度、島の体験型観光を充実させる事業に650万円を計上した。観光客が宿泊や食事に加えて、島内の体験にもお金を使う機会を増やす考えだ。",
-    "町長の施政方針では、東京都と連携した旅行クーポン事業による誘客のほか、被災した観光施設の整備、公式観光アプリやSNSによる情報発信にも取り組むとしている。",
-    "昨年10月の台風後、旅行者が大きく減ったことを受け、観光需要の回復と島内の消費の拡大を目指す。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=4"
-    }
-   ],
-   "figure": null,
-   "label": "産業",
-   "audience": "島民",
-   "id": "d73f20",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/d73f20.jpg?v=0a7d4e",
-    "og": "/img/kiji/d73f20-og.jpg?v=0a7d4e",
-    "s": "/img/kiji/d73f20-s.jpg?v=0a7d4e",
-    "m": "/img/kiji/d73f20-m.jpg?v=0a7d4e",
-    "caption": "八丈島観光協会の建物",
-    "credit": "",
-    "file": "own/kanko-kyokai-1.jpg"
    }
   },
   {
@@ -177,34 +205,6 @@
     "caption": "八丈島空港前を走る八丈町営バス",
     "credit": "",
     "file": "commons/Hachijo_Town_Bus_in_Hachijo_Airport.jpg"
-   }
-  },
-  {
-   "headline": "八丈病院、助産師や看護師を募集",
-   "body": [
-    "町立八丈病院は、助産師1人、診療放射線技師1人、看護師若干名を正職員として募集している。広報4月号によると採用時期は随時で、会計年度任用職員として調理員と看護助手も募集対象となっている。",
-    "正職員は職種に応じた資格などが必要。提出先は町総務課庶務係で、選考方法や書類は町の職員募集案内で確認できる。問い合わせは04996-2-1121。",
-    "町は今年度の施政方針でも、医療人材の確保と災害時の医療体制の強化を掲げている。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年4月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201941/hachijo2604.pdf#page=30"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "a202d2",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/a202d2.jpg?v=6aa5a7",
-    "og": "/img/kiji/a202d2-og.jpg?v=6aa5a7",
-    "s": "/img/kiji/a202d2-s.jpg?v=6aa5a7",
-    "m": "/img/kiji/a202d2-m.jpg?v=6aa5a7",
-    "caption": "町立八丈病院の庁舎",
-    "credit": "",
-    "file": "own/byoin-2.jpg"
    }
   }
  ],
@@ -293,30 +293,30 @@
   },
   {
    "date": "2026-04-22",
-   "url": "/2026/04/22/997b0f/",
+   "url": "/2026/04/22/6daba9/",
    "headlines": [
-    "被災事業者、都の個別相談きょう開催"
+    "住家被害調査1574件、罹災証明872件"
    ]
   },
   {
    "date": "2026-04-21",
-   "url": "/2026/04/21/0fcb40/",
+   "url": "/2026/04/21/22492f/",
    "headlines": [
-    "水道本復旧、設計費2億4000万円"
+    "2月の観光客4474人、台風後初の前年超え"
    ]
   },
   {
    "date": "2026-04-20",
-   "url": "/2026/04/20/f5857c/",
+   "url": "/2026/04/20/750607/",
    "headlines": [
-    "橘丸3日ぶり入港、物流の回復へ"
+    "部活の島外遠征費、中学校に250万円"
    ]
   },
   {
    "date": "2026-04-19",
-   "url": "/2026/04/19/47c633/",
+   "url": "/2026/04/19/df95ea/",
    "headlines": [
-    "定期船2日連続欠航、牛乳など品薄"
+    "春のクジラ、底土・大潟浦で目撃"
    ]
   }
  ],

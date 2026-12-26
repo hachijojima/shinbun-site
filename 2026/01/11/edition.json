@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-23T11:30:20+09:00",
+ "built": "2026-12-26T11:55:50+09:00",
  "prev": "/2026/01/10/",
  "next": "/2026/01/12/",
  "alerts": [],
@@ -53,6 +53,132 @@
  "unko": null,
  "sora": null,
  "articles": [
+  {
+   "headline": "台風で変わった定点、きょう調査",
+   "body": [
+    "昨年9月、長さ105.9センチ、幅13センチ。八丈植物公園で毎月、同じ株を観察してきたシダの一種、オオタニワタリの記録だ。台風後に調べに行くと、株は岩からはがれ落ちていた。今年初の季節調査会が11日、園内で予定されている。",
+    "東京都八丈ビジターセンターの「こっこめ通信」をたどると、9月14日に長さと幅を記録した後、次に職員が調査したのは2カ月後の11月9日だった。園内の大部分で立ち入りが制限され、この月は一般の参加者を募る行事を中止して職員2人で調べた。定点観察していたオオタニワタリには、岩から落ちたため記録なしと書き添えた。",
+    "オオシマザクラの欄にも変化が見える。9月には食害と若葉が目立つと記した。11月には新芽のほかに花と三つの若い実を確認。12月14日の調査にも新芽の記録が残る。1年前の冬、昨年1月12日に記録したのは、紅葉と冬芽だった。",
+    "11日の調査会では、園内の動植物を観察して季節による変化を調べる。午後1時半にビジターセンターに集まり、所要時間は約1時間半。中学生以上が対象で定員は10人、参加は無料。"
+   ],
+   "sources": [
+    {
+     "label": "東京都八丈ビジターセンター「こっこめ通信」2026年1月号、調査記録・1月の予定",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2601.pdf"
+    },
+    {
+     "label": "同2025年12月号、11月の調査記録",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2512.pdf"
+    },
+    {
+     "label": "同2025年10月号、9月の調査記録",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2510.pdf"
+    },
+    {
+     "label": "同2025年2月号、昨年1月の調査記録",
+     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2502.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "df39cd",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/df39cd.jpg?v=889f3a",
+    "og": "/img/kiji/df39cd-og.jpg?v=889f3a",
+    "s": "/img/kiji/df39cd-s.jpg?v=889f3a",
+    "m": "/img/kiji/df39cd-m.jpg?v=889f3a",
+    "caption": "八丈植物公園の森の中に育つオオタニワタリ",
+    "credit": "",
+    "file": "ac/27266216.jpg"
+   }
+  },
+  {
+   "headline": "ロードレース、850人規模中止",
+   "body": [
+    "八丈島の冬の恒例行事、パブリックロードレースは、11日に第45回大会を開く予定だったが、昨秋の台風被害で中止になった。実行委員会は850人の参加を募る計画だった。大会の発着点となる富士中学校では、被災した体育館の解体が決まっている。",
+    "大会実行委員会が昨年11月21日に八丈島観光協会のホームページで公表した中止の理由には、会場の被害のほか、コースの安全確保や災害からの復旧を優先する事情が挙がった。",
+    "くさやを製造する長田商店の店主は10日、店のブログに、例年であれば大会前日の土曜日は多くのランナーが島に着く日だと記した。富士中では体育館の屋根がはがれ、三根小の体育館も補修工事のため玄関が使えないという。",
+    "実行委員会の大会要項によると、前回はハーフ484人、10キロ216人、3キロ157人の計857人が参加した。3キロは小学3年生から走れる。今回も3種目合わせて850人を募り、午後3時に始まる大懇親会には700人分の枠を用意していた。"
+   ],
+   "sources": [
+    {
+     "label": "長田商店「日記くさやっこ」1月10日、ロードレース前日の記録",
+     "url": "https://kusayaya.com/blog-260110"
+    },
+    {
+     "label": "八丈島観光協会「第45回八丈島パブリックロードレース」中止決定と返金方法",
+     "url": "https://www.hachijo.gr.jp/blogs/45th_hachijojima_publicroadrace/"
+    },
+    {
+     "label": "RUNNET・第45回八丈島パブリックロードレース大会要項と前回実績",
+     "url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?div=1&raceId=381819&tabFlg=1"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2026年1月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
+    },
+    {
+     "label": "写真:さかおり、CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Fuji_Junior_High_School_Hachijo-Town.jpg"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "両方",
+   "id": "5743d3",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/5743d3.jpg?v=87346f",
+    "og": "/img/kiji/5743d3-og.jpg?v=87346f",
+    "s": "/img/kiji/5743d3-s.jpg?v=87346f",
+    "m": "/img/kiji/5743d3-m.jpg?v=87346f",
+    "caption": "八丈町立富士中学校(2017年、解体前の資料写真)",
+    "credit": "",
+    "file": "commons/Fuji_Junior_High_School_Hachijo-Town.jpg"
+   }
+  },
+  {
+   "headline": "刺繍絵や布絵本、島の作品展開幕",
+   "body": [
+    "第36回八丈島文化フェスティバルの作品展が10日、町役場の町民ギャラリーと商工会研修室で始まった。出展予定は17組。布で作った絵本や中学生の美術作品などが並ぶ。会期は12日まで。",
+    "島の刺繍作家Mimozaさんは、大坂トンネル展望台からの眺めを刺繍で表現した作品と八丈フルーツレモンを描いた作品、ゆうちょマチオモイカレンダーの原画の計3点を出展したと、10日に自身のnoteで紹介した。島に移住してから毎回、作品展に参加してきたという。",
+    "出展作品の一つ「大坂トンネル展望台より」は制作途中の状態での展示だ。作家は制作の過程も含めて作品を紹介している。両会場を訪れた山下則子町議は同日のブログで、布絵本の展示などが印象に残ったと記した。"
+   ],
+   "sources": [
+    {
+     "label": "防災八丈・文化フェスティバル作品展の会場と期間",
+     "url": "https://x.com/HachijoTown/status/2009765880956178783"
+    },
+    {
+     "label": "八丈町・作品展の出展組数",
+     "url": "https://x.com/hachijomachi/status/2008339180104073327"
+    },
+    {
+     "label": "山下則子町議「衆院選？」1月10日、作品展を訪れた記録",
+     "url": "https://www.komei.or.jp/km/hachijo-yamashita-noriko/2026/01/10/234318/"
+    },
+    {
+     "label": "Mimoza（2026年1月10日）出展作品の解説",
+     "url": "https://note.com/mimozashoji/n/n7102fac20c2b"
+    }
+   ],
+   "figure": null,
+   "label": "文化",
+   "audience": "両方",
+   "id": "754ce4",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/754ce4.jpg?v=b8384d",
+    "og": "/img/kiji/754ce4-og.jpg?v=b8384d",
+    "s": "/img/kiji/754ce4-s.jpg?v=b8384d",
+    "m": "/img/kiji/754ce4-m.jpg?v=b8384d",
+    "caption": "八丈町商工会の研修室",
+    "credit": "",
+    "file": "own/shokokai-kenshu-2.jpg"
+   }
+  },
   {
    "headline": "羽田線、新年度も3往復を計画",
    "body": [
@@ -125,132 +251,6 @@
     "credit": "",
     "file": "ac/34166936.jpg"
    }
-  },
-  {
-   "headline": "ロードレース、850人規模中止",
-   "body": [
-    "八丈島の冬の恒例行事、パブリックロードレースは、11日に第45回大会を開く予定だったが、昨秋の台風被害で中止になった。実行委員会は850人の参加を募る計画だった。大会の発着点となる富士中学校では、被災した体育館の解体が決まっている。",
-    "大会実行委員会が昨年11月21日に八丈島観光協会のホームページで公表した中止の理由には、会場の被害のほか、コースの安全確保や災害からの復旧を優先する事情が挙がった。",
-    "くさやを製造する長田商店の店主は10日、店のブログに、例年であれば大会前日の土曜日は多くのランナーが島に着く日だと記した。富士中では体育館の屋根がはがれ、三根小の体育館も補修工事のため玄関が使えないという。",
-    "実行委員会の大会要項によると、前回はハーフ484人、10キロ216人、3キロ157人の計857人が参加した。3キロは小学3年生から走れる。今回も3種目合わせて850人を募り、午後3時に始まる大懇親会には700人分の枠を用意していた。"
-   ],
-   "sources": [
-    {
-     "label": "長田商店「日記くさやっこ」1月10日、ロードレース前日の記録",
-     "url": "https://kusayaya.com/blog-260110"
-    },
-    {
-     "label": "八丈島観光協会「第45回八丈島パブリックロードレース」中止決定と返金方法",
-     "url": "https://www.hachijo.gr.jp/blogs/45th_hachijojima_publicroadrace/"
-    },
-    {
-     "label": "RUNNET・第45回八丈島パブリックロードレース大会要項と前回実績",
-     "url": "https://runnet.jp/entry/runtes/user/pc/competitionDetailAction.do?div=1&raceId=381819&tabFlg=1"
-    },
-    {
-     "label": "八丈町「広報はちじょう」2026年1月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181235/hachijo2601.pdf"
-    },
-    {
-     "label": "写真:さかおり、CC BY-SA 4.0（Wikimedia Commons。切り抜いて使用）",
-     "url": "https://commons.wikimedia.org/wiki/File:Fuji_Junior_High_School_Hachijo-Town.jpg"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "5743d3",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/5743d3.jpg?v=87346f",
-    "og": "/img/kiji/5743d3-og.jpg?v=87346f",
-    "s": "/img/kiji/5743d3-s.jpg?v=87346f",
-    "m": "/img/kiji/5743d3-m.jpg?v=87346f",
-    "caption": "八丈町立富士中学校(2017年、解体前の資料写真)",
-    "credit": "",
-    "file": "commons/Fuji_Junior_High_School_Hachijo-Town.jpg"
-   }
-  },
-  {
-   "headline": "刺繍絵や布絵本、島の作品展開幕",
-   "body": [
-    "第36回八丈島文化フェスティバルの作品展が10日、町役場の町民ギャラリーと商工会研修室で始まった。出展予定は17組。布で作った絵本や中学生の美術作品などが並ぶ。会期は12日まで。",
-    "島の刺繍作家Mimozaさんは、大坂トンネル展望台からの眺めを刺繍で表現した作品と八丈フルーツレモンを描いた作品、ゆうちょマチオモイカレンダーの原画の計3点を出展したと、10日に自身のnoteで紹介した。島に移住してから毎回、作品展に参加してきたという。",
-    "出展作品の一つ「大坂トンネル展望台より」は制作途中の状態での展示だ。作家は制作の過程も含めて作品を紹介している。両会場を訪れた山下則子町議は同日のブログで、布絵本の展示などが印象に残ったと記した。"
-   ],
-   "sources": [
-    {
-     "label": "防災八丈・文化フェスティバル作品展の会場と期間",
-     "url": "https://x.com/HachijoTown/status/2009765880956178783"
-    },
-    {
-     "label": "八丈町・作品展の出展組数",
-     "url": "https://x.com/hachijomachi/status/2008339180104073327"
-    },
-    {
-     "label": "山下則子町議「衆院選？」1月10日、作品展を訪れた記録",
-     "url": "https://www.komei.or.jp/km/hachijo-yamashita-noriko/2026/01/10/234318/"
-    },
-    {
-     "label": "Mimoza（2026年1月10日）出展作品の解説",
-     "url": "https://note.com/mimozashoji/n/n7102fac20c2b"
-    }
-   ],
-   "figure": null,
-   "label": "文化",
-   "audience": "両方",
-   "id": "754ce4",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/754ce4.jpg?v=b8384d",
-    "og": "/img/kiji/754ce4-og.jpg?v=b8384d",
-    "s": "/img/kiji/754ce4-s.jpg?v=b8384d",
-    "m": "/img/kiji/754ce4-m.jpg?v=b8384d",
-    "caption": "八丈町商工会の研修室",
-    "credit": "",
-    "file": "own/shokokai-kenshu-2.jpg"
-   }
-  },
-  {
-   "headline": "台風で変わった定点、きょう調査",
-   "body": [
-    "昨年9月、長さ105.9センチ、幅13センチ。八丈植物公園で毎月、同じ株を観察してきたシダの一種、オオタニワタリの記録だ。台風後に調べに行くと、株は岩からはがれ落ちていた。今年初の季節調査会が11日、園内で予定されている。",
-    "東京都八丈ビジターセンターの「こっこめ通信」をたどると、9月14日に長さと幅を記録した後、次に職員が調査したのは2カ月後の11月9日だった。園内の大部分で立ち入りが制限され、この月は一般の参加者を募る行事を中止して職員2人で調べた。定点観察していたオオタニワタリには、岩から落ちたため記録なしと書き添えた。",
-    "オオシマザクラの欄にも変化が見える。9月には食害と若葉が目立つと記した。11月には新芽のほかに花と三つの若い実を確認。12月14日の調査にも新芽の記録が残る。1年前の冬、昨年1月12日に記録したのは、紅葉と冬芽だった。",
-    "11日の調査会では、園内の動植物を観察して季節による変化を調べる。午後1時半にビジターセンターに集まり、所要時間は約1時間半。中学生以上が対象で定員は10人、参加は無料。"
-   ],
-   "sources": [
-    {
-     "label": "東京都八丈ビジターセンター「こっこめ通信」2026年1月号、調査記録・1月の予定",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2601.pdf"
-    },
-    {
-     "label": "同2025年12月号、11月の調査記録",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2512.pdf"
-    },
-    {
-     "label": "同2025年10月号、9月の調査記録",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2510.pdf"
-    },
-    {
-     "label": "同2025年2月号、昨年1月の調査記録",
-     "url": "https://www.tokyo-park.or.jp/park/hachijo/assets/p_2502.pdf"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "両方",
-   "id": "df39cd",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/df39cd.jpg?v=889f3a",
-    "og": "/img/kiji/df39cd-og.jpg?v=889f3a",
-    "s": "/img/kiji/df39cd-s.jpg?v=889f3a",
-    "m": "/img/kiji/df39cd-m.jpg?v=889f3a",
-    "caption": "八丈植物公園の森の中に育つオオタニワタリ",
-    "credit": "",
-    "file": "ac/27266216.jpg"
-   }
   }
  ],
  "agenda": [
@@ -288,9 +288,9 @@
   },
   {
    "date": "2026-01-09",
-   "url": "/2026/01/09/f91913/",
+   "url": "/2026/01/09/7749cc/",
    "headlines": [
-    "断水時の水運び、住民が代役"
+    "陸からクジラ探すバス、運行予定"
    ]
   },
   {
@@ -316,16 +316,16 @@
   },
   {
    "date": "2026-01-05",
-   "url": "/2026/01/05/27f3c1/",
+   "url": "/2026/01/05/4e8615/",
    "headlines": [
-    "災害ごみ、推計7600トン減"
+    "被災の畑でレモン収穫始まる"
    ]
   },
   {
    "date": "2026-01-04",
-   "url": "/2026/01/04/fdc527/",
+   "url": "/2026/01/04/8dd7ce/",
    "headlines": [
-    "被災町道、復旧へ現地調査"
+    "明日葉工場、残った乾燥機の作動確認"
    ]
   }
  ],

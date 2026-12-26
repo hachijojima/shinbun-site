@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:59+09:00",
+ "built": "2026-12-26T11:56:22+09:00",
  "prev": "/2026/11/08/",
  "next": "/2026/11/10/",
  "alerts": [
@@ -235,23 +235,23 @@
   },
   {
    "date": "2026-11-07",
-   "url": "/2026/11/07/bfb2ca/",
+   "url": "/2026/11/07/9d59cc/",
    "headlines": [
-    "海外5社、ビジネスジェットで来島"
+    "残したい風景、支庁が島民投票"
    ]
   },
   {
    "date": "2026-11-06",
-   "url": "/2026/11/06/ad8076/",
+   "url": "/2026/11/06/24e58e/",
    "headlines": [
-    "東海汽船、島民割引きっぷ発売"
+    "島の全3中学校でショメ節作り"
    ]
   },
   {
    "date": "2026-11-05",
-   "url": "/2026/11/05/8e7c46/",
+   "url": "/2026/11/05/f84924/",
    "headlines": [
-    "基礎支援金、期限を約1年延長"
+    "島の椎茸、脇屋シェフの麺に"
    ]
   },
   {
@@ -263,16 +263,16 @@
   },
   {
    "date": "2026-11-03",
-   "url": "/2026/11/03/7ee3f6/",
+   "url": "/2026/11/03/90f1fd/",
    "headlines": [
-    "発酵中フェス、1090人来場"
+    "ロベ茂る農地、サツマイモ畑へ"
    ]
   },
   {
    "date": "2026-11-02",
-   "url": "/2026/11/02/3e2e22/",
+   "url": "/2026/11/02/16c349/",
    "headlines": [
-    "地域振興補助、上限100万円"
+    "三原大運動会、今年は終日開催"
    ]
   }
  ],
@@ -473,6 +473,55 @@
    }
   },
   {
+   "headline": "大賀郷の一棟貸し宿で結婚式",
+   "body": [
+    "大賀郷の一棟貸しの宿「グリーンポスト」が、結婚式のプランを始めた。同施設が6日にXで伝えた。投稿によると、最初のカップルがすでに同施設で式を挙げた。",
+    "グリーンポストは2025年9月に開業した。開業は予約サイト「リゾートグランピングドットコム」を運営する株式会社ブッキングリゾートが発表した。発表によると、1棟を丸ごと貸し切る宿で、建物の広さは120平方メートル。室内と屋外のリビングに加え、自由に使える広い庭があり、目の前に海が広がる。同社の予約サイトによると宿泊は最大6人で、1棟貸しのためスタッフは常駐していない。八丈島空港からは車で約6分。",
+    "同施設はこの8月にもXで改装を伝えていた。展望台にソファーを置き、浴室には背の高い扉を付けた。今回の投稿では、八丈島で大切な人たちと過ごす結婚式を考えている人に、相談を寄せるよう呼びかけている。"
+   ],
+   "sources": [
+    {
+     "label": "グリーンポスト八丈島",
+     "url": "https://x.com/8jo_greenpost/status/2118583696303534451"
+    },
+    {
+     "label": "グリーンポスト八丈島のX投稿",
+     "url": "https://x.com/8jo_greenpost/status/2093560918970089506"
+    },
+    {
+     "label": "りとふる",
+     "url": "https://ritoful.com/archives/44102"
+    },
+    {
+     "label": "リゾートグランピングドットコム（ブッキングリゾート）の施設ページ",
+     "url": "https://www.resort-glamping.com/accommodation/green-post/"
+    },
+    {
+     "label": "グリーンポスト八丈島公式サイト",
+     "url": "https://greenpost-hachijojima.jp/"
+    },
+    {
+     "label": "写真:Shixart1985、CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "両方",
+   "thread_id": "t20261109-55",
+   "id": "2668d2",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/2668d2.jpg?v=d00cc6",
+    "og": "/img/kiji/2668d2-og.jpg?v=d00cc6",
+    "s": "/img/kiji/2668d2-s.jpg?v=d00cc6",
+    "m": "/img/kiji/2668d2-m.jpg?v=d00cc6",
+    "caption": "庭に椅子が並べられた屋外の結婚式会場(資料写真、八丈島の施設ではない)",
+    "credit": "",
+    "file": "commons/Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
+   },
+   "edited": "2026-12-01T10:46:51+09:00"
+  },
+  {
    "headline": "優婆夷例祭、綱引きは椿荘優勝",
    "body": [
     "優婆夷宝明神社の例祭が7、8日に開かれ、8日の綱引き大会では椿荘チームが優勝し、賞品の霜降り牛肉を獲得した。7日は神輿が一日かけて島内を巡り、8日は演芸会や夜店、抽選会などでにぎわった。",
@@ -541,55 +590,6 @@
     "file": "own/mitsune-sho-13.jpg"
    },
    "edited": "2026-12-15T10:41:05+09:00"
-  },
-  {
-   "headline": "大賀郷の一棟貸し宿で結婚式",
-   "body": [
-    "大賀郷の一棟貸しの宿「グリーンポスト」が、結婚式のプランを始めた。同施設が6日にXで伝えた。投稿によると、最初のカップルがすでに同施設で式を挙げた。",
-    "グリーンポストは2025年9月に開業した。開業は予約サイト「リゾートグランピングドットコム」を運営する株式会社ブッキングリゾートが発表した。発表によると、1棟を丸ごと貸し切る宿で、建物の広さは120平方メートル。室内と屋外のリビングに加え、自由に使える広い庭があり、目の前に海が広がる。同社の予約サイトによると宿泊は最大6人で、1棟貸しのためスタッフは常駐していない。八丈島空港からは車で約6分。",
-    "同施設はこの8月にもXで改装を伝えていた。展望台にソファーを置き、浴室には背の高い扉を付けた。今回の投稿では、八丈島で大切な人たちと過ごす結婚式を考えている人に、相談を寄せるよう呼びかけている。"
-   ],
-   "sources": [
-    {
-     "label": "グリーンポスト八丈島",
-     "url": "https://x.com/8jo_greenpost/status/2118583696303534451"
-    },
-    {
-     "label": "グリーンポスト八丈島のX投稿",
-     "url": "https://x.com/8jo_greenpost/status/2093560918970089506"
-    },
-    {
-     "label": "りとふる",
-     "url": "https://ritoful.com/archives/44102"
-    },
-    {
-     "label": "リゾートグランピングドットコム（ブッキングリゾート）の施設ページ",
-     "url": "https://www.resort-glamping.com/accommodation/green-post/"
-    },
-    {
-     "label": "グリーンポスト八丈島公式サイト",
-     "url": "https://greenpost-hachijojima.jp/"
-    },
-    {
-     "label": "写真:Shixart1985、CC BY 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
-    }
-   ],
-   "label": "産業",
-   "audience": "両方",
-   "thread_id": "t20261109-55",
-   "id": "2668d2",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/2668d2.jpg?v=d00cc6",
-    "og": "/img/kiji/2668d2-og.jpg?v=d00cc6",
-    "s": "/img/kiji/2668d2-s.jpg?v=d00cc6",
-    "m": "/img/kiji/2668d2-m.jpg?v=d00cc6",
-    "caption": "庭に椅子が並べられた屋外の結婚式会場(資料写真、八丈島の施設ではない)",
-    "credit": "",
-    "file": "commons/Chairs_are_neatly_arranged_in_a_garden_for_an_outdoor_wedding_ceremony.jpg"
-   },
-   "edited": "2026-12-01T10:46:51+09:00"
   }
  ]
 }

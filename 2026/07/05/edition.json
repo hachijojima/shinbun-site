@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:42+09:00",
+ "built": "2026-12-26T11:56:08+09:00",
  "prev": "/2026/07/04/",
  "next": "/2026/07/06/",
  "alerts": [],
@@ -83,9 +83,9 @@
  "ichimen_week": [
   {
    "date": "2026-07-04",
-   "url": "/2026/07/04/6e5537/",
+   "url": "/2026/07/04/b120b4/",
    "headlines": [
-    "アリ防除薬、6日に配布再開"
+    "姉妹島の中学生、樫立でショメ節"
    ]
   },
   {
@@ -97,37 +97,37 @@
   },
   {
    "date": "2026-07-02",
-   "url": "/2026/07/02/387d29/",
+   "url": "/2026/07/02/38c21d/",
    "headlines": [
-    "漏水調査で今夜も5時間断水"
+    "夏まつりに爆風スランプの2人ら"
    ]
   },
   {
    "date": "2026-07-01",
-   "url": "/2026/07/01/c04113/",
+   "url": "/2026/07/01/e3d407/",
    "headlines": [
-    "登龍道路、6月8日から閉鎖続く"
+    "大賀郷中3年が八丈方言会話集"
    ]
   },
   {
    "date": "2026-06-30",
-   "url": "/2026/06/30/9f8ae0/",
+   "url": "/2026/06/30/3d6e29/",
    "headlines": [
-    "定期船3日ぶり入港、橘丸が復帰"
+    "島婚の女性枠満員、男性は募集中"
    ]
   },
   {
    "date": "2026-06-29",
-   "url": "/2026/06/29/c7aa02/",
+   "url": "/2026/06/29/ad17e9/",
    "headlines": [
-    "防災担当4人、備蓄分散は検討中"
+    "アシタバの採種難、町が都と協議"
    ]
   },
   {
    "date": "2026-06-28",
-   "url": "/2026/06/28/9c432b/",
+   "url": "/2026/06/28/3f273a/",
    "headlines": [
-    "台風通過後も船なし、物流に影響"
+    "24年度町職員32人退職、採用15人"
    ]
   }
  ],
@@ -167,6 +167,188 @@
  },
  "chrome": "e18b3c4fe9ee",
  "articles": [
+  {
+   "headline": "6月日照は平年56％、ネリ不作か",
+   "body": [
+    "島で「ネリ」と呼ぶ丸い莢のオクラについて、スーパーあさぬまは6月30日、入荷を知らせるXの投稿で「今年は不作だそうで、あまり安くならないかも」と伝えた。育つ時期の6月、八丈島はひどい日照不足だった。気象庁の観測では6月の日照時間は49.0時間で平年の56％にとどまり、1907年以降で2番目に少なかった。",
+    "気象庁によると、八丈島の6月の降水量は505.0ミリで、平年の390.3ミリの1.3倍だった。日照時間の平年値は87.1時間で、6月として49.0時間より少なかったのは2012年の44.7時間だけだ。前年の6月は日照138.7時間、降水量131.5ミリで、今年の日照は前年の約3分の1にとどまった。下旬はほとんど日が差さず、21日から30日までの10日間の日照は計4.3時間だった。23日以降は29日の0.2時間を除いてゼロが続いた。",
+    "月平均気温は21.3度で平年並みだったが、前年の6月より1.9度低く、6月としては2013年の20.5度以来の低さだった。5月の日照は135.2時間で平年の9割あり、平均気温も20.0度と平年を1.2度上回っていた。天候が崩れたのは6月に入ってからだ。",
+    "東京都が農家向けに公開している技術対策資料「日照不足に伴う園芸作物の被害の防止」は、野菜について、長雨や日照不足で生育や着果が悪くなりやすく、病害虫も多発しやすいと注意を促している。一方、26日から27日にかけて台風8号と7号が相次いで本州の南を進んだが、八丈島の日最大風速は26日が8.1メートル、27日が10.5メートルだった。6月で最も強い風を観測したのは15日の16.5メートルだった。",
+    "不作だという話を誰から聞いたのか、どの程度の不作なのかは、あさぬまの投稿には書かれていない。島内の出荷量や価格を前年と比べられる公表資料もない。不作の実態や天候とのつながりは、まだ確かめられていない。"
+   ],
+   "added": [
+    {
+     "fact": "八丈島の2026年6月の日照時間は49.0時間。1907年以降の6月で、これより少なかったのは2012年の44.7時間だけ。前年6月は138.7時間だった",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
+    },
+    {
+     "fact": "八丈島の6月の平年値（1991〜2020年）は降水量390.3ミリ、平均気温21.3度、日照時間87.1時間。5月の平年値は日照148.5時間、平均気温18.8度",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "fact": "2026年6月の八丈島の日別観測：降水量は計505.0ミリ。21〜30日の日照は計4.3時間で、23日以降は29日の0.2時間以外ゼロ。日最大風速は26日8.1メートル、27日10.5メートル、月内最大は15日の16.5メートル",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "fact": "2026年5月の八丈島は日照135.2時間、降水量309.0ミリ、平均気温20.0度",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "fact": "2025年6月の八丈島は日照138.7時間、降水量131.5ミリ、平均気温23.2度",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=6&day=&view="
+    },
+    {
+     "fact": "6月の平均気温21.3度は、2014〜2025年のどの年の6月より低く、2013年の20.5度以来の低さ",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
+    },
+    {
+     "fact": "東京都の技術対策資料は、長雨や日照不足で野菜の生育や着果が悪くなりやすく、病害虫も多発しやすいとしている",
+     "url": "https://www.agri.metro.tokyo.lg.jp/files/kisyou/7_E697A5E785A7E4B88DE8B6B3.pdf"
+    },
+    {
+     "fact": "台風8号は6月27日9時に日本の東で温帯低気圧に変わり、台風7号は同日に四国沖を北東へ進んだ",
+     "url": "https://weathernews.jp/news/202606/270111/"
+    }
+   ],
+   "sources": [
+    {
+     "label": "スーパーあさぬま",
+     "url": "https://x.com/umikaze8jo/status/2071821487544410246"
+    },
+    {
+     "label": "気象庁 八丈島 2026年6月の日別値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 6月の日照時間の年ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
+    },
+    {
+     "label": "気象庁 八丈島 6月の平均気温の年ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島の平年値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 2026年の月ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
+    },
+    {
+     "label": "気象庁 八丈島 2025年の月ごとの値",
+     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=6&day=&view="
+    },
+    {
+     "label": "東京都「日照不足に伴う園芸作物の被害の防止」",
+     "url": "https://www.agri.metro.tokyo.lg.jp/files/kisyou/7_E697A5E785A7E4B88DE8B6B3.pdf"
+    },
+    {
+     "label": "写真:Wilfredor、CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island,_Venezuela.jpg"
+    }
+   ],
+   "label": "産業",
+   "audience": "島民",
+   "thread_id": "t20260705-22",
+   "id": "6e7a89",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/6e7a89.jpg?v=3de29e",
+    "og": "/img/kiji/6e7a89-og.jpg?v=3de29e",
+    "s": "/img/kiji/6e7a89-s.jpg?v=3de29e",
+    "m": "/img/kiji/6e7a89-m.jpg?v=3de29e",
+    "caption": "株に実る緑のオクラの莢(資料写真、ベネズエラ・マルガリータ島で撮影。八丈島のネリではない)",
+    "credit": "",
+    "file": "commons/Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island__Venezuela.jpg"
+   },
+   "edited": "2026-12-15T09:22:03+09:00"
+  },
+  {
+   "headline": "定時制給食に自然愛好部のナス",
+   "body": [
+    "都立八丈高等学校定時制課程の給食に6月29日、自然愛好部が校内の八定農園で育てたナスの味噌汁が出た。同校が同日夜にXで伝えた。同校の6月の予定献立表では、この日の汁物はかぼちゃの味噌汁だった。部が育てたナスの味噌汁に替わったことになる。",
+    "同校が公表している今年度の活動計画によると、自然愛好部は「八丈島の自然への理解を深める」ことを年間目標に掲げ、野菜の栽培と工作を通年で続けている。平日は金曜21時15分から30分間活動する。5月の計画作成時点で、部員は1人だった。部は2025年6月29日に定時制の畑を開墾して苗を植えたと、同校が翌日に伝えている。今年のナスも苗から育てたもので、同校は6月23日に「そろそろ収穫」と知らせ、ミニトマトも実を付け始めたと伝えていた。",
+    "同校の学校案内によると、定時制の給食は校内の食堂で作る自校調理だ。献立表では、給食時間は通常18時15分からの25分間で、生徒は週ごとの締め切りまでに予約システムで申し込む。29日は主菜を選べるセレクトメニューの日で、鶏肉かメダイの葱ソースに、三色ごま酢和えとオレンジが付いた。同校が3月23日付で出した昨年度の学校経営報告は、旬の食材や八丈島の特産物、全日制園芸科の生産品を使って献立を工夫したと記している。今回はそこに、定時制の生徒が自ら育てた野菜が加わった。",
+    "翌30日は夏越の祓にちなむ献立で、夏越ご飯、みそドレサラダ、高野豆腐のみそ汁、水無月風の牛乳寒天が出た。7月の献立表によると、1学期の給食は17日まで続く。",
+    "定時制は2日、2時間目に台風を想定した避難訓練を行い、生徒は放送の指示で生徒玄関に整列した。6月26日には八丈町消防本部の職員を招いて防災講話を開き、身近な物が大きな火災につながることを学んでいた。",
+    "3日は生徒会が企画・運営する「特別活動の日」に当たり、9月の八高祭で売る食品の試作会を開いた。試作品ができるまでの間、内装班と外装班がそれぞれの作業を進めた。何を売るかは当日まで明かさないという。昨年度の学校経営報告によると、定時制は前回の八高祭で飲食の提供と各教科の展示を行った。"
+   ],
+   "added": [
+    {
+     "fact": "定時制の6月の予定献立表では、6月29日のセレクトメニューの汁物は「かぼちゃの味噌汁」だった。実際にはナスの味噌汁が出た",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/6月★献立表.pdf"
+    },
+    {
+     "fact": "令和8年度の自然愛好部の活動計画では、年間目標は八丈島の自然への理解を深めることで、野菜の栽培と工作を通年で行う。平日の活動は金曜21時15分〜21時45分で、作成時点の部員は1人",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/R8八丈定%E3%80%80【自然愛好部】_1.pdf"
+    },
+    {
+     "fact": "2025年6月29日、自然愛好部が定時制の畑を開墾し、野菜の苗を植えたと同校が伝えた",
+     "url": "https://x.com/tokyo8jouhs/status/1939637985781440995"
+    },
+    {
+     "fact": "6月23日、同校は自然愛好部が苗から育てたナスが「そろそろ収穫」で、ミニトマトも実がなってきたと伝えた",
+     "url": "https://x.com/tokyo8jouhs/status/2069335419280630128"
+    },
+    {
+     "fact": "定時制の給食時間は通常18時15分〜18時40分の25分間（早出しの日は17時30分から）。給食は予約システムで申し込み、1学期の給食は7月17日まで",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/7月★献立表・給食だより.pdf"
+    },
+    {
+     "fact": "定時制の食堂の給食は自校調理。特別活動の日は生徒会が企画・運営する行事で、八高祭は9月",
+     "url": "https://www.toritsuko.metro.tokyo.lg.jp/wp/wp-content/uploads/2025/10/令和8年度版学校パンフレット八丈定）.pdf"
+    },
+    {
+     "fact": "令和7年度の定時制課程学校経営報告（2026年3月23日付）は、旬の食材、八丈島の特産物、全日制園芸科の生産品を使って給食の献立を工夫したと記す。文化祭では飲食の提供と各教科などの展示を行った",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/令和７年度定時制課程学校経営報告.pdf"
+    },
+    {
+     "fact": "6月26日、定時制は八丈町消防本部の職員を講師に防災講話を開いた",
+     "url": "https://x.com/tokyo8jouhs/status/2070445977065095200"
+    }
+   ],
+   "sources": [
+    {
+     "label": "八丈高校",
+     "url": "https://x.com/tokyo8jouhs/status/2072635658628366578"
+    },
+    {
+     "label": "都立八丈高等学校定時制 令和8年度6月予定献立表",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/6月★献立表.pdf"
+    },
+    {
+     "label": "都立八丈高等学校定時制 令和8年度7月予定献立表",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/7月★献立表・給食だより.pdf"
+    },
+    {
+     "label": "都立八丈高等学校定時制 令和8年度自然愛好部活動計画",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/R8八丈定%E3%80%80【自然愛好部】_1.pdf"
+    },
+    {
+     "label": "都立八丈高等学校 令和7年度定時制課程学校経営報告",
+     "url": "https://www.metro.ed.jp/hachijo-he/assets/令和７年度定時制課程学校経営報告.pdf"
+    },
+    {
+     "label": "写真:securecat、CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Eel_Chazuke_and_eggplants_miso_soup.jpg"
+    }
+   ],
+   "label": "教育",
+   "audience": "島民",
+   "thread_id": "t20260705-23",
+   "id": "bbc5ab",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/bbc5ab.jpg?v=399dc4",
+    "og": "/img/kiji/bbc5ab-og.jpg?v=399dc4",
+    "s": "/img/kiji/bbc5ab-s.jpg?v=399dc4",
+    "m": "/img/kiji/bbc5ab-m.jpg?v=399dc4",
+    "caption": "ナスの味噌汁(資料写真・八丈高校定時制の給食とは別)",
+    "credit": "",
+    "file": "commons/Eel_Chazuke_and_eggplants_miso_soup.jpg"
+   }
+  },
   {
    "headline": "消防団員、定数の7割に届かず",
    "body": [
@@ -331,103 +513,6 @@
    "edited": "2026-12-15T09:22:03+09:00"
   },
   {
-   "headline": "6月日照は平年56％、ネリ不作か",
-   "body": [
-    "島で「ネリ」と呼ぶ丸い莢のオクラについて、スーパーあさぬまは6月30日、入荷を知らせるXの投稿で「今年は不作だそうで、あまり安くならないかも」と伝えた。育つ時期の6月、八丈島はひどい日照不足だった。気象庁の観測では6月の日照時間は49.0時間で平年の56％にとどまり、1907年以降で2番目に少なかった。",
-    "気象庁によると、八丈島の6月の降水量は505.0ミリで、平年の390.3ミリの1.3倍だった。日照時間の平年値は87.1時間で、6月として49.0時間より少なかったのは2012年の44.7時間だけだ。前年の6月は日照138.7時間、降水量131.5ミリで、今年の日照は前年の約3分の1にとどまった。下旬はほとんど日が差さず、21日から30日までの10日間の日照は計4.3時間だった。23日以降は29日の0.2時間を除いてゼロが続いた。",
-    "月平均気温は21.3度で平年並みだったが、前年の6月より1.9度低く、6月としては2013年の20.5度以来の低さだった。5月の日照は135.2時間で平年の9割あり、平均気温も20.0度と平年を1.2度上回っていた。天候が崩れたのは6月に入ってからだ。",
-    "東京都が農家向けに公開している技術対策資料「日照不足に伴う園芸作物の被害の防止」は、野菜について、長雨や日照不足で生育や着果が悪くなりやすく、病害虫も多発しやすいと注意を促している。一方、26日から27日にかけて台風8号と7号が相次いで本州の南を進んだが、八丈島の日最大風速は26日が8.1メートル、27日が10.5メートルだった。6月で最も強い風を観測したのは15日の16.5メートルだった。",
-    "不作だという話を誰から聞いたのか、どの程度の不作なのかは、あさぬまの投稿には書かれていない。島内の出荷量や価格を前年と比べられる公表資料もない。不作の実態や天候とのつながりは、まだ確かめられていない。"
-   ],
-   "added": [
-    {
-     "fact": "八丈島の2026年6月の日照時間は49.0時間。1907年以降の6月で、これより少なかったのは2012年の44.7時間だけ。前年6月は138.7時間だった",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
-    },
-    {
-     "fact": "八丈島の6月の平年値（1991〜2020年）は降水量390.3ミリ、平均気温21.3度、日照時間87.1時間。5月の平年値は日照148.5時間、平均気温18.8度",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
-    },
-    {
-     "fact": "2026年6月の八丈島の日別観測：降水量は計505.0ミリ。21〜30日の日照は計4.3時間で、23日以降は29日の0.2時間以外ゼロ。日最大風速は26日8.1メートル、27日10.5メートル、月内最大は15日の16.5メートル",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-    },
-    {
-     "fact": "2026年5月の八丈島は日照135.2時間、降水量309.0ミリ、平均気温20.0度",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-    },
-    {
-     "fact": "2025年6月の八丈島は日照138.7時間、降水量131.5ミリ、平均気温23.2度",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=6&day=&view="
-    },
-    {
-     "fact": "6月の平均気温21.3度は、2014〜2025年のどの年の6月より低く、2013年の20.5度以来の低さ",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
-    },
-    {
-     "fact": "東京都の技術対策資料は、長雨や日照不足で野菜の生育や着果が悪くなりやすく、病害虫も多発しやすいとしている",
-     "url": "https://www.agri.metro.tokyo.lg.jp/files/kisyou/7_E697A5E785A7E4B88DE8B6B3.pdf"
-    },
-    {
-     "fact": "台風8号は6月27日9時に日本の東で温帯低気圧に変わり、台風7号は同日に四国沖を北東へ進んだ",
-     "url": "https://weathernews.jp/news/202606/270111/"
-    }
-   ],
-   "sources": [
-    {
-     "label": "スーパーあさぬま",
-     "url": "https://x.com/umikaze8jo/status/2071821487544410246"
-    },
-    {
-     "label": "気象庁 八丈島 2026年6月の日別値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/daily_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-    },
-    {
-     "label": "気象庁 八丈島 6月の日照時間の年ごとの値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view=p4"
-    },
-    {
-     "label": "気象庁 八丈島 6月の平均気温の年ごとの値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s3.php?prec_no=44&block_no=47678&year=&month=6&day=&view="
-    },
-    {
-     "label": "気象庁 八丈島の平年値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/nml_sfc_ym.php?prec_no=44&block_no=47678&year=&month=&day=&view="
-    },
-    {
-     "label": "気象庁 八丈島 2026年の月ごとの値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2026&month=6&day=&view="
-    },
-    {
-     "label": "気象庁 八丈島 2025年の月ごとの値",
-     "url": "https://www.data.jma.go.jp/stats/etrn/view/monthly_s1.php?prec_no=44&block_no=47678&year=2025&month=6&day=&view="
-    },
-    {
-     "label": "東京都「日照不足に伴う園芸作物の被害の防止」",
-     "url": "https://www.agri.metro.tokyo.lg.jp/files/kisyou/7_E697A5E785A7E4B88DE8B6B3.pdf"
-    },
-    {
-     "label": "写真:Wilfredor、CC0",
-     "url": "https://commons.wikimedia.org/wiki/File:Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island,_Venezuela.jpg"
-    }
-   ],
-   "label": "産業",
-   "audience": "島民",
-   "thread_id": "t20260705-22",
-   "id": "6e7a89",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/6e7a89.jpg?v=3de29e",
-    "og": "/img/kiji/6e7a89-og.jpg?v=3de29e",
-    "s": "/img/kiji/6e7a89-s.jpg?v=3de29e",
-    "m": "/img/kiji/6e7a89-m.jpg?v=3de29e",
-    "caption": "株に実る緑のオクラの莢(資料写真、ベネズエラ・マルガリータ島で撮影。八丈島のネリではない)",
-    "credit": "",
-    "file": "commons/Okra_pods_on_Abelmoschus_esculentus_plant_in_Margarita_Island__Venezuela.jpg"
-   },
-   "edited": "2026-12-15T09:22:03+09:00"
-  },
-  {
    "headline": "リードパーク、点検終え再開",
    "body": [
     "三根のリゾートホテル「リードパークリゾート八丈島」が1日、6月21日から10日間続けた全館休館を終えて営業を再開した。同ホテルは休館の理由を、館内設備の点検と修繕工事と説明している。夏季限定のサマーバイキング、プール、星空観賞会は再開と同時には始めず、18日から9月22日まで実施する。",
@@ -525,91 +610,6 @@
     "caption": "リードパークリゾート八丈島",
     "credit": "",
     "file": "own/lido-park-1.jpg"
-   }
-  },
-  {
-   "headline": "定時制給食に自然愛好部のナス",
-   "body": [
-    "都立八丈高等学校定時制課程の給食に6月29日、自然愛好部が校内の八定農園で育てたナスの味噌汁が出た。同校が同日夜にXで伝えた。同校の6月の予定献立表では、この日の汁物はかぼちゃの味噌汁だった。部が育てたナスの味噌汁に替わったことになる。",
-    "同校が公表している今年度の活動計画によると、自然愛好部は「八丈島の自然への理解を深める」ことを年間目標に掲げ、野菜の栽培と工作を通年で続けている。平日は金曜21時15分から30分間活動する。5月の計画作成時点で、部員は1人だった。部は2025年6月29日に定時制の畑を開墾して苗を植えたと、同校が翌日に伝えている。今年のナスも苗から育てたもので、同校は6月23日に「そろそろ収穫」と知らせ、ミニトマトも実を付け始めたと伝えていた。",
-    "同校の学校案内によると、定時制の給食は校内の食堂で作る自校調理だ。献立表では、給食時間は通常18時15分からの25分間で、生徒は週ごとの締め切りまでに予約システムで申し込む。29日は主菜を選べるセレクトメニューの日で、鶏肉かメダイの葱ソースに、三色ごま酢和えとオレンジが付いた。同校が3月23日付で出した昨年度の学校経営報告は、旬の食材や八丈島の特産物、全日制園芸科の生産品を使って献立を工夫したと記している。今回はそこに、定時制の生徒が自ら育てた野菜が加わった。",
-    "翌30日は夏越の祓にちなむ献立で、夏越ご飯、みそドレサラダ、高野豆腐のみそ汁、水無月風の牛乳寒天が出た。7月の献立表によると、1学期の給食は17日まで続く。",
-    "定時制は2日、2時間目に台風を想定した避難訓練を行い、生徒は放送の指示で生徒玄関に整列した。6月26日には八丈町消防本部の職員を招いて防災講話を開き、身近な物が大きな火災につながることを学んでいた。",
-    "3日は生徒会が企画・運営する「特別活動の日」に当たり、9月の八高祭で売る食品の試作会を開いた。試作品ができるまでの間、内装班と外装班がそれぞれの作業を進めた。何を売るかは当日まで明かさないという。昨年度の学校経営報告によると、定時制は前回の八高祭で飲食の提供と各教科の展示を行った。"
-   ],
-   "added": [
-    {
-     "fact": "定時制の6月の予定献立表では、6月29日のセレクトメニューの汁物は「かぼちゃの味噌汁」だった。実際にはナスの味噌汁が出た",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/6月★献立表.pdf"
-    },
-    {
-     "fact": "令和8年度の自然愛好部の活動計画では、年間目標は八丈島の自然への理解を深めることで、野菜の栽培と工作を通年で行う。平日の活動は金曜21時15分〜21時45分で、作成時点の部員は1人",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/R8八丈定%E3%80%80【自然愛好部】_1.pdf"
-    },
-    {
-     "fact": "2025年6月29日、自然愛好部が定時制の畑を開墾し、野菜の苗を植えたと同校が伝えた",
-     "url": "https://x.com/tokyo8jouhs/status/1939637985781440995"
-    },
-    {
-     "fact": "6月23日、同校は自然愛好部が苗から育てたナスが「そろそろ収穫」で、ミニトマトも実がなってきたと伝えた",
-     "url": "https://x.com/tokyo8jouhs/status/2069335419280630128"
-    },
-    {
-     "fact": "定時制の給食時間は通常18時15分〜18時40分の25分間（早出しの日は17時30分から）。給食は予約システムで申し込み、1学期の給食は7月17日まで",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/7月★献立表・給食だより.pdf"
-    },
-    {
-     "fact": "定時制の食堂の給食は自校調理。特別活動の日は生徒会が企画・運営する行事で、八高祭は9月",
-     "url": "https://www.toritsuko.metro.tokyo.lg.jp/wp/wp-content/uploads/2025/10/令和8年度版学校パンフレット八丈定）.pdf"
-    },
-    {
-     "fact": "令和7年度の定時制課程学校経営報告（2026年3月23日付）は、旬の食材、八丈島の特産物、全日制園芸科の生産品を使って給食の献立を工夫したと記す。文化祭では飲食の提供と各教科などの展示を行った",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/令和７年度定時制課程学校経営報告.pdf"
-    },
-    {
-     "fact": "6月26日、定時制は八丈町消防本部の職員を講師に防災講話を開いた",
-     "url": "https://x.com/tokyo8jouhs/status/2070445977065095200"
-    }
-   ],
-   "sources": [
-    {
-     "label": "八丈高校",
-     "url": "https://x.com/tokyo8jouhs/status/2072635658628366578"
-    },
-    {
-     "label": "都立八丈高等学校定時制 令和8年度6月予定献立表",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/6月★献立表.pdf"
-    },
-    {
-     "label": "都立八丈高等学校定時制 令和8年度7月予定献立表",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/7月★献立表・給食だより.pdf"
-    },
-    {
-     "label": "都立八丈高等学校定時制 令和8年度自然愛好部活動計画",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/R8八丈定%E3%80%80【自然愛好部】_1.pdf"
-    },
-    {
-     "label": "都立八丈高等学校 令和7年度定時制課程学校経営報告",
-     "url": "https://www.metro.ed.jp/hachijo-he/assets/令和７年度定時制課程学校経営報告.pdf"
-    },
-    {
-     "label": "写真:securecat、CC BY-SA 2.0",
-     "url": "https://commons.wikimedia.org/wiki/File:Eel_Chazuke_and_eggplants_miso_soup.jpg"
-    }
-   ],
-   "label": "教育",
-   "audience": "島民",
-   "thread_id": "t20260705-23",
-   "id": "bbc5ab",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/bbc5ab.jpg?v=399dc4",
-    "og": "/img/kiji/bbc5ab-og.jpg?v=399dc4",
-    "s": "/img/kiji/bbc5ab-s.jpg?v=399dc4",
-    "m": "/img/kiji/bbc5ab-m.jpg?v=399dc4",
-    "caption": "ナスの味噌汁(資料写真・八丈高校定時制の給食とは別)",
-    "credit": "",
-    "file": "commons/Eel_Chazuke_and_eggplants_miso_soup.jpg"
    }
   }
  ]

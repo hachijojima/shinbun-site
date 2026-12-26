@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:26+09:00",
+ "built": "2026-12-26T11:55:54+09:00",
  "prev": "/2026/02/13/",
  "next": "/2026/02/15/",
  "alerts": [],
@@ -57,108 +57,6 @@
  "unko": null,
  "sora": null,
  "articles": [
-  {
-   "headline": "八高の入試、併合科3人で確定",
-   "body": [
-    "都立八丈高校全日制の今春の入試で、学力検査に基づく第1次募集の応募者が普通科29人、園芸科と家政科を合わせて募る併合科3人の計32人に確定した。9日発表の願書受け付け時から両科とも人数は変わらなかった。都教育庁が13日、願書の取り下げと再提出を経た学校別の人数を発表した。",
-    "普通科は募集人員80人に対し応募倍率が0.36倍、併合科は35人に対し0.09倍だった。都は12日に願書の取り下げを受け付け、13日正午に再提出を締め切った。",
-    "昨春の第1次募集は普通科が77人の枠に28人、併合科は35人に1人だった。今回は普通科で1人、併合科で2人多い。ただ、昨春は第1次募集に先立ち、普通科に5％、併合科に8％の推薦枠があった。今春、八高はどちらも推薦入試を行わず、全日制の募集人員全てを第1次募集に充てている。",
-    "学力検査は21日。全日制の合格発表は3月2日で、午前8時半から合否照会サイトで結果を確認できる。校内ではその1時間後の午前9時半に掲示する。"
-   ],
-   "sources": [
-    {
-     "label": "東京都教育庁「令和8年度都立高校入学者選抜応募状況（最終応募状況）」2月13日",
-     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021605"
-    },
-    {
-     "label": "同「普通科」",
-     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_02"
-    },
-    {
-     "label": "同「専門学科・定時制課程」併合科",
-     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_04"
-    },
-    {
-     "label": "東京都教育庁「都立高校入学者選抜応募状況（学力検査入学願書受付）」2月9日",
-     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021015"
-    },
-    {
-     "label": "都立八丈高校「令和8年度入学者選抜 推薦に基づく選抜の不実施について」",
-     "url": "https://www.metro.ed.jp/hachijo-h/news/2025/10/newsentry_184.html"
-    },
-    {
-     "label": "都立八丈高校「全日制課程 第一学年生徒の募集人員等について」",
-     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8%E3%80%80HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%B9%B4%E5%8B%9F%E9%9B%86%E4%BA%BA%E5%93%A1.pdf"
-    },
-    {
-     "label": "東京都教育庁「令和7年度最終応募状況」普通科",
-     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/07_02-1-1"
-    },
-    {
-     "label": "東京都教育委員会「令和7年度東京都立高等学校入学者選抜実施要綱・同細目」普通科",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/10_56"
-    },
-    {
-     "label": "同「専門教育を主とする学科・併合科」",
-     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/12_56"
-    }
-   ],
-   "figure": null,
-   "label": "教育",
-   "audience": "島民",
-   "id": "c948bf",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/c948bf.jpg?v=24b011",
-    "og": "/img/kiji/c948bf-og.jpg?v=24b011",
-    "s": "/img/kiji/c948bf-s.jpg?v=24b011",
-    "m": "/img/kiji/c948bf-m.jpg?v=24b011",
-    "caption": "東京都立八丈高等学校の校舎",
-    "credit": "",
-    "file": "own/hachijo-koko-4.jpg"
-   }
-  },
-  {
-   "headline": "台風で延期の5歳児健診、きょう",
-   "body": [
-    "八丈町は14日、昨年10月の台風22号、23号の影響で延期していた5歳児健診を保健福祉センターで行う。昨年10月25日の予定からちょうど16週間遅れた。対象の子どもは当初と変わらず、2020年4月2日から21年4月1日までに生まれた幼児だ。",
-    "午前と午後に分けて実施する。受付時刻は一律ではなく、町が各家庭に送った通知で確認する。今回の対象には、これから5歳の誕生日を迎える子も含まれる。",
-    "こども家庭庁によると、多くの自治体では3歳児健診を過ぎると小学校に入る前の就学時健診まで、発達を総合的にみる健診の機会がない。国は23年度補正予算で、市町村が5歳児健診を実施する際の費用を助成する事業を設けた。",
-    "身長や体重だけでなく、言葉や体の動き、人との関わり方などの発達を確かめ、子育ての相談も受ける。支援が必要な場合には、就学までの期間を使って療育などにつなぐのが狙いだ。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町「広報はちじょう」2026年2月号21ページ「健康診査・相談会など」",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=21"
-    },
-    {
-     "label": "八丈町「広報はちじょう」2025年10月号16ページ「健康診査」",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf#page=16"
-    },
-    {
-     "label": "こども家庭庁「5歳児健康診査マニュアルについて」2024年3月29日",
-     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d0eb1a48-cf1d-4f57-ac60-e55f28a5ab22/0ea767f6/20251028_policies_boshihoken_nyuyojikenshin_16.pdf"
-    },
-    {
-     "label": "こども家庭審議会成育医療等分科会「乳幼児健診について」2024年11月20日",
-     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0238af12-b583-4c09-9a67-0f2f7cb19c1c/d4613b70/20250415_councils_shingikai_seiiku_iryou_0238af12_16.pdf"
-    }
-   ],
-   "figure": null,
-   "label": "くらし",
-   "audience": "島民",
-   "id": "b7b268",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/b7b268.jpg?v=d1547c",
-    "og": "/img/kiji/b7b268-og.jpg?v=d1547c",
-    "s": "/img/kiji/b7b268-s.jpg?v=d1547c",
-    "m": "/img/kiji/b7b268-m.jpg?v=d1547c",
-    "caption": "八丈町保健福祉センター",
-    "credit": "",
-    "file": "own/hoken-fukushi-1.jpg"
-   }
-  },
   {
    "headline": "声楽ConAnima、今夜最後の公演",
    "body": [
@@ -252,6 +150,108 @@
    }
   },
   {
+   "headline": "台風で延期の5歳児健診、きょう",
+   "body": [
+    "八丈町は14日、昨年10月の台風22号、23号の影響で延期していた5歳児健診を保健福祉センターで行う。昨年10月25日の予定からちょうど16週間遅れた。対象の子どもは当初と変わらず、2020年4月2日から21年4月1日までに生まれた幼児だ。",
+    "午前と午後に分けて実施する。受付時刻は一律ではなく、町が各家庭に送った通知で確認する。今回の対象には、これから5歳の誕生日を迎える子も含まれる。",
+    "こども家庭庁によると、多くの自治体では3歳児健診を過ぎると小学校に入る前の就学時健診まで、発達を総合的にみる健診の機会がない。国は23年度補正予算で、市町村が5歳児健診を実施する際の費用を助成する事業を設けた。",
+    "身長や体重だけでなく、言葉や体の動き、人との関わり方などの発達を確かめ、子育ての相談も受ける。支援が必要な場合には、就学までの期間を使って療育などにつなぐのが狙いだ。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町「広報はちじょう」2026年2月号21ページ「健康診査・相談会など」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/22181202/hachijo2602.pdf#page=21"
+    },
+    {
+     "label": "八丈町「広報はちじょう」2025年10月号16ページ「健康診査」",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/03/23114458/hachijo2510.pdf#page=16"
+    },
+    {
+     "label": "こども家庭庁「5歳児健康診査マニュアルについて」2024年3月29日",
+     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/d0eb1a48-cf1d-4f57-ac60-e55f28a5ab22/0ea767f6/20251028_policies_boshihoken_nyuyojikenshin_16.pdf"
+    },
+    {
+     "label": "こども家庭審議会成育医療等分科会「乳幼児健診について」2024年11月20日",
+     "url": "https://www.cfa.go.jp/assets/contents/node/basic_page/field_ref_resources/0238af12-b583-4c09-9a67-0f2f7cb19c1c/d4613b70/20250415_councils_shingikai_seiiku_iryou_0238af12_16.pdf"
+    }
+   ],
+   "figure": null,
+   "label": "くらし",
+   "audience": "島民",
+   "id": "b7b268",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/b7b268.jpg?v=d1547c",
+    "og": "/img/kiji/b7b268-og.jpg?v=d1547c",
+    "s": "/img/kiji/b7b268-s.jpg?v=d1547c",
+    "m": "/img/kiji/b7b268-m.jpg?v=d1547c",
+    "caption": "八丈町保健福祉センター",
+    "credit": "",
+    "file": "own/hoken-fukushi-1.jpg"
+   }
+  },
+  {
+   "headline": "八高の入試、併合科3人で確定",
+   "body": [
+    "都立八丈高校全日制の今春の入試で、学力検査に基づく第1次募集の応募者が普通科29人、園芸科と家政科を合わせて募る併合科3人の計32人に確定した。9日発表の願書受け付け時から両科とも人数は変わらなかった。都教育庁が13日、願書の取り下げと再提出を経た学校別の人数を発表した。",
+    "普通科は募集人員80人に対し応募倍率が0.36倍、併合科は35人に対し0.09倍だった。都は12日に願書の取り下げを受け付け、13日正午に再提出を締め切った。",
+    "昨春の第1次募集は普通科が77人の枠に28人、併合科は35人に1人だった。今回は普通科で1人、併合科で2人多い。ただ、昨春は第1次募集に先立ち、普通科に5％、併合科に8％の推薦枠があった。今春、八高はどちらも推薦入試を行わず、全日制の募集人員全てを第1次募集に充てている。",
+    "学力検査は21日。全日制の合格発表は3月2日で、午前8時半から合否照会サイトで結果を確認できる。校内ではその1時間後の午前9時半に掲示する。"
+   ],
+   "sources": [
+    {
+     "label": "東京都教育庁「令和8年度都立高校入学者選抜応募状況（最終応募状況）」2月13日",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021605"
+    },
+    {
+     "label": "同「普通科」",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_02"
+    },
+    {
+     "label": "同「専門学科・定時制課程」併合科",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/20260216_13_04"
+    },
+    {
+     "label": "東京都教育庁「都立高校入学者選抜応募状況（学力検査入学願書受付）」2月9日",
+     "url": "https://www.metro.tokyo.lg.jp/information/press/2026/02/2026021015"
+    },
+    {
+     "label": "都立八丈高校「令和8年度入学者選抜 推薦に基づく選抜の不実施について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/news/2025/10/newsentry_184.html"
+    },
+    {
+     "label": "都立八丈高校「全日制課程 第一学年生徒の募集人員等について」",
+     "url": "https://www.metro.ed.jp/hachijo-h/assets/R8%E3%80%80HP%E6%8E%B2%E8%BC%89%E7%94%A8%E3%80%80%E7%AC%AC%E4%B8%80%E5%AD%A6%E5%B9%B4%E5%8B%9F%E9%9B%86%E4%BA%BA%E5%93%A1.pdf"
+    },
+    {
+     "label": "東京都教育庁「令和7年度最終応募状況」普通科",
+     "url": "https://www.metro.tokyo.lg.jp/documents/d/tosei/07_02-1-1"
+    },
+    {
+     "label": "東京都教育委員会「令和7年度東京都立高等学校入学者選抜実施要綱・同細目」普通科",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/10_56"
+    },
+    {
+     "label": "同「専門教育を主とする学科・併合科」",
+     "url": "https://www.kyoiku.metro.tokyo.lg.jp/documents/d/kyoiku/12_56"
+    }
+   ],
+   "figure": null,
+   "label": "教育",
+   "audience": "島民",
+   "id": "c948bf",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/c948bf.jpg?v=24b011",
+    "og": "/img/kiji/c948bf-og.jpg?v=24b011",
+    "s": "/img/kiji/c948bf-s.jpg?v=24b011",
+    "m": "/img/kiji/c948bf-m.jpg?v=24b011",
+    "caption": "東京都立八丈高等学校の校舎",
+    "credit": "",
+    "file": "own/hachijo-koko-4.jpg"
+   }
+  },
+  {
    "headline": "八重根港・藍ヶ江、車規制解除",
    "body": [
     "東京都は13日、波が高く危険なため八重根港と中之郷の藍ヶ江漁港で実施していた車両の通行止めを解除したと発表した。",
@@ -327,16 +327,16 @@
  "ichimen_week": [
   {
    "date": "2026-02-13",
-   "url": "/2026/02/13/8d8484/",
+   "url": "/2026/02/13/5b77bc/",
    "headlines": [
-    "台風の家屋調査、依頼きょうまで"
+    "フリージアまつり、3月20日開幕へ"
    ]
   },
   {
    "date": "2026-02-12",
-   "url": "/2026/02/12/e1259b/",
+   "url": "/2026/02/12/b8aadb/",
    "headlines": [
-    "被災企業の人件費、月30万円上限"
+    "八高の移動教室、強風で船に変更"
    ]
   },
   {
@@ -348,16 +348,16 @@
   },
   {
    "date": "2026-02-10",
-   "url": "/2026/02/10/25bfe9/",
+   "url": "/2026/02/10/7c8f59/",
    "headlines": [
-    "町の比例、自民38％、中道24.9％"
+    "都生協連、復興支援へ町と懇談"
    ]
   },
   {
    "date": "2026-02-09",
-   "url": "/2026/02/09/02eaae/",
+   "url": "/2026/02/09/a06886/",
    "headlines": [
-    "東京3区で石原氏当選、町でも首位"
+    "八高生がトルコ研修の代表発表"
    ]
   },
   {

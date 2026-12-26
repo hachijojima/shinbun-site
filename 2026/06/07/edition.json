@@ -3,7 +3,7 @@
  "edition": "朝刊",
  "published": "05:30",
  "proof": false,
- "built": "2026-12-25T11:18:38+09:00",
+ "built": "2026-12-26T11:56:05+09:00",
  "prev": "/2026/06/06/",
  "next": "/2026/06/08/",
  "alerts": [],
@@ -90,16 +90,16 @@
   },
   {
    "date": "2026-06-05",
-   "url": "/2026/06/05/741983/",
+   "url": "/2026/06/05/6c2265/",
    "headlines": [
-    "台風6号の家屋調査、連絡が前提"
+    "八丈高体育祭、3者の合同種目"
    ]
   },
   {
    "date": "2026-06-04",
-   "url": "/2026/06/04/0098b5/",
+   "url": "/2026/06/04/a8cad3/",
    "headlines": [
-    "台風6号通過、避難指示を解除"
+    "伊勢商人と八丈島の取引記録展"
    ]
   },
   {
@@ -125,9 +125,9 @@
   },
   {
    "date": "2026-05-31",
-   "url": "/2026/05/31/b2c489/",
+   "url": "/2026/05/31/f1b582/",
    "headlines": [
-    "高齢者調査、77%が高齢者のみ"
+    "ナミダフグ、八丈島が北限記録"
    ]
   }
  ],
@@ -167,6 +167,57 @@
  },
  "chrome": "e18b3c4fe9ee",
  "articles": [
+  {
+   "headline": "第70代ミス八丈島に山下玲佳さん",
+   "body": [
+    "八丈町は5日、第70代ミス八丈島に山下玲佳（やました・れいか）さんが選ばれたと発表した。任期は2027年3月31日まで。島内外の行事への参加や観光PRなどを通じ、八丈島の魅力を発信する。",
+    "発表会は町公式YouTubeチャンネルでライブ配信された。ミス八丈島のオンライン発表は2022年以来4年ぶりとなる。",
+    "町は当初、3月20日の八丈島フリージアまつり開会式で新任者を発表する予定だったが、候補者不在のため中止し、5月に再募集を行った。再募集では年齢条件を撤廃し、活動期間を6月1日からの10カ月間に変更した。",
+    "ミス八丈島は島内外の行事で伝統織物の黄八丈を着用し、観光PRを担う。町公式のミス八丈島Instagramでの情報発信や、島外でのフリージアまつりのPR活動などにも携わる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/hachijomachi/status/2062775748625342631"
+    },
+    {
+     "label": "八丈町公式YouTube「第70代ミス八丈島発表会」",
+     "url": "https://www.youtube.com/watch?v=f6kzm3Dkfvo"
+    },
+    {
+     "label": "八丈町「第70代ミス八丈島　オンライン発表会」",
+     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260603-02/"
+    },
+    {
+     "label": "八丈町公式X",
+     "url": "https://x.com/hachijomachi/status/2061660739434365193"
+    },
+    {
+     "label": "ミス八丈島選考会事務局「再募集!! 第70代ミス八丈島」要項",
+     "url": "https://hachijo.info/info/wp-content/uploads/2026/05/1-%E3%83%9F%E3%82%B9%E5%85%AB%E4%B8%88%E5%B3%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%86%8D%E5%8B%9F%E9%9B%86.pdf"
+    },
+    {
+     "label": "あしたば加工工場のX投稿",
+     "url": "https://x.com/ashitabaya8jo/status/2062998807441527117"
+    }
+   ],
+   "label": "文化",
+   "audience": "島民",
+   "thread_id": "t20260603-10",
+   "followup": true,
+   "id": "681a08",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/681a08.jpg?v=c51bb5",
+    "og": "/img/kiji/681a08-og.jpg?v=c51bb5",
+    "s": "/img/kiji/681a08-s.jpg?v=c51bb5",
+    "m": "/img/kiji/681a08-m.jpg?v=c51bb5",
+    "caption": "八丈島のフリージア",
+    "credit": "",
+    "file": "ac/32334255.jpg"
+   },
+   "edited": "2026-12-05T16:33:29+09:00"
+  },
   {
    "headline": "船欠航で材料不足、店が早じまい",
    "body": [
@@ -221,42 +272,6 @@
    "edited": "2026-12-15T09:22:03+09:00"
   },
   {
-   "headline": "きょう島内一斉クリーンデー",
-   "body": [
-    "八丈町では7日、島内一斉のクリーンデーとして、地区ごとにごみ拾いや清掃をする。開始時刻は地区ごとに違い、雨の場合に実施するかどうかも各地区の自治振興委員が判断する。町は当日、空き瓶などの家庭ごみを出さないよう求めている。",
-    "町の広報はちじょう5月号によると、クリーンデーは毎年6月第1日曜日に行う。散乱ごみを減らし、環境への意識を高めることが目的だ。町は、ごみが少なく早く終わった地区の住民にも、賛同できれば近くの海岸の清掃に加わってほしいと呼びかけている。同じ号によると、業者とボランティアが2025年度に回収した海ごみは合わせて約20トンだった。",
-    "土屋農園がXで告知したところでは、神西地区は6時に始まる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/HachijoTown/status/2063181600217858365"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年5月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf"
-    },
-    {
-     "label": "八丈町 広報はちじょう2026年6月号",
-     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
-    }
-   ],
-   "label": "くらし",
-   "audience": "島民",
-   "thread_id": "t20260607-20",
-   "id": "daca5a",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/daca5a.jpg?v=e9b94c",
-    "og": "/img/kiji/daca5a-og.jpg?v=e9b94c",
-    "s": "/img/kiji/daca5a-s.jpg?v=e9b94c",
-    "m": "/img/kiji/daca5a-m.jpg?v=e9b94c",
-    "caption": "八丈島 海岸",
-    "credit": "",
-    "file": "ac/28066005.jpg"
-   }
-  },
-  {
    "headline": "パークホテル、太鼓の場も改修",
    "body": [
     "大賀郷の八丈島パークホテルが、宴会場など建物内部の改修を進めている。昨年10月の台風で被災した宿で、八丈太鼓の練習場にもなってきた宴会場が使えなくなっていた。ホテルが6日にXで明らかにした。工事が始まって1か月余りがたち、宴会場のサッシが8か月ぶりに開いた。エアコンの運び出しや天井材の撤去も進んでいる。",
@@ -302,57 +317,6 @@
     "file": "own/hachijo-taiko-2.jpg"
    },
    "edited": "2026-12-15T09:22:03+09:00"
-  },
-  {
-   "headline": "第70代ミス八丈島に山下玲佳さん",
-   "body": [
-    "八丈町は5日、第70代ミス八丈島に山下玲佳（やました・れいか）さんが選ばれたと発表した。任期は2027年3月31日まで。島内外の行事への参加や観光PRなどを通じ、八丈島の魅力を発信する。",
-    "発表会は町公式YouTubeチャンネルでライブ配信された。ミス八丈島のオンライン発表は2022年以来4年ぶりとなる。",
-    "町は当初、3月20日の八丈島フリージアまつり開会式で新任者を発表する予定だったが、候補者不在のため中止し、5月に再募集を行った。再募集では年齢条件を撤廃し、活動期間を6月1日からの10カ月間に変更した。",
-    "ミス八丈島は島内外の行事で伝統織物の黄八丈を着用し、観光PRを担う。町公式のミス八丈島Instagramでの情報発信や、島外でのフリージアまつりのPR活動などにも携わる。"
-   ],
-   "sources": [
-    {
-     "label": "八丈町",
-     "url": "https://x.com/hachijomachi/status/2062775748625342631"
-    },
-    {
-     "label": "八丈町公式YouTube「第70代ミス八丈島発表会」",
-     "url": "https://www.youtube.com/watch?v=f6kzm3Dkfvo"
-    },
-    {
-     "label": "八丈町「第70代ミス八丈島　オンライン発表会」",
-     "url": "https://www.town.hachijo.tokyo.jp/articles/oshirase-20260603-02/"
-    },
-    {
-     "label": "八丈町公式X",
-     "url": "https://x.com/hachijomachi/status/2061660739434365193"
-    },
-    {
-     "label": "ミス八丈島選考会事務局「再募集!! 第70代ミス八丈島」要項",
-     "url": "https://hachijo.info/info/wp-content/uploads/2026/05/1-%E3%83%9F%E3%82%B9%E5%85%AB%E4%B8%88%E5%B3%B6%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6%E5%86%8D%E5%8B%9F%E9%9B%86.pdf"
-    },
-    {
-     "label": "あしたば加工工場のX投稿",
-     "url": "https://x.com/ashitabaya8jo/status/2062998807441527117"
-    }
-   ],
-   "label": "文化",
-   "audience": "島民",
-   "thread_id": "t20260603-10",
-   "followup": true,
-   "id": "681a08",
-   "photo": {
-    "type": "img",
-    "src": "/img/kiji/681a08.jpg?v=c51bb5",
-    "og": "/img/kiji/681a08-og.jpg?v=c51bb5",
-    "s": "/img/kiji/681a08-s.jpg?v=c51bb5",
-    "m": "/img/kiji/681a08-m.jpg?v=c51bb5",
-    "caption": "八丈島のフリージア",
-    "credit": "",
-    "file": "ac/32334255.jpg"
-   },
-   "edited": "2026-12-05T16:33:29+09:00"
   },
   {
    "headline": "八丈高体育祭、雨で100m走中止",
@@ -402,6 +366,42 @@
     "file": "own/hachijo-koko-3.jpg"
    },
    "edited": "2026-12-15T09:22:03+09:00"
+  },
+  {
+   "headline": "きょう島内一斉クリーンデー",
+   "body": [
+    "八丈町では7日、島内一斉のクリーンデーとして、地区ごとにごみ拾いや清掃をする。開始時刻は地区ごとに違い、雨の場合に実施するかどうかも各地区の自治振興委員が判断する。町は当日、空き瓶などの家庭ごみを出さないよう求めている。",
+    "町の広報はちじょう5月号によると、クリーンデーは毎年6月第1日曜日に行う。散乱ごみを減らし、環境への意識を高めることが目的だ。町は、ごみが少なく早く終わった地区の住民にも、賛同できれば近くの海岸の清掃に加わってほしいと呼びかけている。同じ号によると、業者とボランティアが2025年度に回収した海ごみは合わせて約20トンだった。",
+    "土屋農園がXで告知したところでは、神西地区は6時に始まる。"
+   ],
+   "sources": [
+    {
+     "label": "八丈町",
+     "url": "https://x.com/HachijoTown/status/2063181600217858365"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年5月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27201940/hachijo2605.pdf"
+    },
+    {
+     "label": "八丈町 広報はちじょう2026年6月号",
+     "url": "https://prd-hachijo.s3.ap-northeast-1.amazonaws.com/wp-content/uploads/2026/05/27202107/hachijo2606.pdf"
+    }
+   ],
+   "label": "くらし",
+   "audience": "島民",
+   "thread_id": "t20260607-20",
+   "id": "daca5a",
+   "photo": {
+    "type": "img",
+    "src": "/img/kiji/daca5a.jpg?v=e9b94c",
+    "og": "/img/kiji/daca5a-og.jpg?v=e9b94c",
+    "s": "/img/kiji/daca5a-s.jpg?v=e9b94c",
+    "m": "/img/kiji/daca5a-m.jpg?v=e9b94c",
+    "caption": "八丈島 海岸",
+    "credit": "",
+    "file": "ac/28066005.jpg"
+   }
   }
  ]
 }
